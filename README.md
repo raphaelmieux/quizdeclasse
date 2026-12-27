@@ -54,3 +54,7 @@ Depois abra `http://localhost:8000`.
 - Fontes Jersey 15 e Press Start 2P: SIL Open Font License, em `fonts/`.
 - Trilha de fundo (`audio/trilha.mp3`): tema original gerado com o ElevenLabs Music. Não usa a melodia do Hino dos Desbravadores. Os efeitos gravados em `audio/` também vêm do ElevenLabs.
 - Projeto independente, sem vínculo oficial com o Clube de Desbravadores. Não usa os emblemas oficiais.
+
+## Arte
+
+As figuras isométricas são desenhos próprios, gerados por código. `tools/modelos.py` descreve os objetos, `tools/iso.py` os transforma em pixels e `python3 tools/arte.py` (precisa de `numpy` e `Pillow`) grava `img/`, `js/sprites.js`, `css/arte.css` e os ícones do app.

@@ -56,27 +56,33 @@ function tela(html, { classe = '', aba = null } = {}) {
 const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses };
 
 // ---------- trilha ----------
-const PASSO = 104;
+const PE = 190; // espaço abaixo da primeira fase
 function telaTrilha() {
-  const c = atual(), i0 = M.noAtual(c, estado), fogo = M.fogueira(estado);
-  let i = 0;
+  const c = atual(), i0 = M.noAtual(c, estado), fogo = M.fogueira(estado), cor = CLASSES.find((x) => x.id === estado.classe).cor;
+  // cada trecho gasta dois passos a mais: um para a placa e um de respiro
+  let k = 0;
   const trechos = c.trechos.map((t, ti) => {
-    const nos = c.nos.filter((n) => n.trecho === ti);
-    const altura = nos.length * PASSO + 128;
-    const pontos = nos.map((_, k) => [180 + Math.round(Math.sin((i + k) * .95 + .4) * 82), altura - 146 - k * PASSO]);
-    const cor = nos.map((n, k) => {
-      const idx = i + k, feito = estado.nos[n.id], vez = idx === i0, aberto = feito || vez || estado.ajustes.livre;
+    const passos = c.nos.filter((n) => n.trecho === ti).length + 2, inicio = k;
+    k += passos;
+    return { paisagem: t.paisagem, inicio, passos };
+  });
+  const total = k, altura = PE + total * A.PASSO + 400, yDe = (n) => altura - PE - n * A.PASSO;
+  let i = 0;
+  const secoes = c.trechos.map((t, ti) => {
+    const { inicio } = trechos[ti];
+    const botoes = c.nos.filter((n) => n.trecho === ti).map((n, j) => {
+      const idx = i++, feito = estado.nos[n.id], vez = idx === i0, aberto = feito || vez || estado.ajustes.livre;
       const est = vez ? 'vez' : feito ? 'feito' : aberto ? 'aberto' : 'preso';
       const ic = !aberto ? 'cadeado' : n.tipo === 'desafio' ? 'relogio' : n.tipo === 'revisao' ? 'girar' : feito ? 'check' : 'estrela';
       const rotulo = `${n.nome}${feito ? ', concluída' : vez ? ', próxima fase' : aberto ? '' : ', bloqueada'}`;
-      const [x, y] = pontos[k];
-      return `<button class="no ${est} ${n.tipo}" data-no="${idx}" style="left:${x / 3.6}%;top:${y}px" aria-label="${esc(rotulo)}">${A.icone(ic, vez ? 48 : 32)}</button>${vez ? `<span class="guia" style="left:${(x > 180 ? x - 92 : x + 92) / 3.6}%;top:${y}px">${A.tigre()}</span>` : ''}`;
+      const x = A.xDe(inicio + 1 + j), y = yDe(inicio + 1 + j);
+      const pedra = est === 'feito' ? '#fbba00' : est === 'preso' ? '#cfc6bb' : cor;
+      return `${vez ? `<span class="guia" style="left:${x}px;top:${y}px">${A.tigre()}</span>` : ''}<button class="no ${est} ${n.tipo}" data-no="${idx}" style="left:${x}px;top:${y}px" aria-label="${esc(rotulo)}">${A.bloco(pedra, n.tipo === 'desafio', vez)}${A.icone(ic, vez ? 32 : 24)}</button>`;
     }).join('');
-    i += nos.length;
-    return `<section class="trecho" style="height:${altura}px;z-index:${c.trechos.length - ti}" aria-label="Trecho ${ti + 1}: ${esc(t.nome)}">${A.cenario(t.paisagem, altura, pontos, ti === 0)}<h2 class="placa" style="top:${altura - 76}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${cor}</section>`;
+    return `<section aria-label="Trecho ${ti + 1}: ${esc(t.nome)}"><h2 class="placa" style="top:${yDe(inicio)}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${botoes}</section>`;
   }).join('');
   tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button></header>
-    <main class="trilha">${trechos}<div class="cume">${A.nuvens}${i0 >= c.nos.length ? '<p>Você chegou ao topo!</p>' : ''}</div></main>`, { classe: 't-trilha', aba: 'trilha' });
+    <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 190}px">Você chegou ao topo!</p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
   const alvo = $('.no.vez') || $('.cume');
   scrollTo(0, alvo.getBoundingClientRect().top + scrollY - innerHeight * .55);
 }
@@ -150,7 +156,7 @@ function proxima() {
 }
 
 const referencia = (q) => q.nvi ? `${esc(q.t || q.fonte)}, NVI` : '';
-const cartao = (c) => `<p class="etq">${c.nvi ? 'Versículo' : 'Para aprender'}</p><h1>${esc(c.t)}</h1><div class="fala alto">${A.tigre(true)}<p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p></div>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}<button class="forte fim" data-segue>Entendi</button>`;
+const cartao = (c) => `<p class="etq">${c.nvi ? 'Versículo' : 'Para aprender'}</p><h1>${esc(c.t)}</h1><div class="fala alto">${A.tigre(true, 'm')}<p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p></div>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}<button class="forte fim" data-segue>Entendi</button>`;
 
 const INSTR = { ord: 'Toque nas frases na ordem certa', par: 'Toque em um item e depois no par dele', pistas: 'Quem é? Peça mais pistas se precisar', vf: 'Certo ou errado?' };
 function pergunta(q) {
@@ -252,7 +258,7 @@ function fimSessao() {
   som('fim');
   const f = M.fogueira(estado), tudo = s.errou.size === 0;
   const depois = s.depois;
-  tela(`<main class="vitoria simples">${A.tigre(true)}<h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira.</p>${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão. É assim que a memória fica forte.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : ''}</div></main>`, { classe: 't-vitoria' });
+  tela(`<main class="vitoria simples">${A.tigre(true, 'g')}<h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira.</p>${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão. É assim que a memória fica forte.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : ''}</div></main>`, { classe: 't-vitoria chao-ouro' });
 }
 
 function fimDesafio(acabouTempo) {
@@ -265,7 +271,7 @@ function fimDesafio(acabouTempo) {
     M.marcarDia(estado); guardar();
     const fracas = [...new Set([...s.errou, ...s.fila.map((q) => q.id)])];
     s.fracas = fracas;
-    return tela(`<main class="vitoria simples">${A.tigre()}<h1>${acabouTempo ? 'O tempo acabou!' : s.primeiras >= 6 ? 'Foi por pouco!' : 'Ainda dá!'}</h1><p>Você acertou <b>${s.primeiras}</b>. O distintivo pede ${M.MINIMO_DESAFIO}.</p><p>Você não perdeu nada. Os melhores trilheiros treinam o trecho difícil e voltam.</p><div class="op"><button class="forte" data-acao="fracas">Treinar o que faltou</button><button class="leve" data-acao="repetir">Tentar de novo já</button><button class="leve" data-acao="trilha">Voltar à trilha</button></div></main>`, { classe: 't-vitoria' });
+    return tela(`<main class="vitoria simples">${A.tigre(false, 'm')}<h1>${acabouTempo ? 'O tempo acabou!' : s.primeiras >= 6 ? 'Foi por pouco!' : 'Ainda dá!'}</h1><p>Você acertou <b>${s.primeiras}</b>. O distintivo pede ${M.MINIMO_DESAFIO}.</p><p>Você não perdeu nada. Os melhores trilheiros treinam o trecho difícil e voltam.</p><div class="op"><button class="forte" data-acao="fracas">Treinar o que faltou</button><button class="leve" data-acao="repetir">Tentar de novo já</button><button class="leve" data-acao="trilha">Voltar à trilha</button></div></main>`, { classe: 't-vitoria chao-ouro' });
   }
   const antes = estado.rec[n.id], tempo = Math.max(1, Math.round(s.gasto)), recorde = !antes || tempo < antes, novo = !estado.dist[n.id];
   if (recorde) estado.rec[n.id] = tempo;
@@ -273,7 +279,7 @@ function fimDesafio(acabouTempo) {
   concluir();
   som('festa');
   const topo = M.noAtual(atual(), estado) >= atual().nos.length;
-  tela(`<main class="vitoria grande">${A.listras}${confete()}<div class="festa">${A.tigre(true)}</div><h1>${novo ? 'Que garra!' : recorde ? 'Novo recorde!' : 'Venceu de novo!'}</h1><p>Você venceu o desafio de <b>${esc(t.nome)}</b> com ${s.primeiras} acertos.</p><div class="tempo">${mmss(tempo)}</div><p>${antes ? (recorde ? `Seu recorde anterior era ${mmss(antes)}` : `Seu recorde continua ${mmss(antes)}`) : 'Este é o seu primeiro recorde'}</p>${novo ? `<div class="premio" hidden>${A.distintivo(t.icone, n.trecho)}<b>${esc(t.distintivo)}</b></div>` : ''}<div class="op"><button class="forte" data-acao="${novo ? 'colar' : 'trilha'}">${novo ? 'Colar meu distintivo' : 'Continuar'}</button></div>${topo ? '<p class="aviso">Você terminou toda a trilha desta classe! Agora mostre ao seu instrutor as atividades práticas do cartão.</p>' : ''}</main>`, { classe: 't-vitoria' });
+  tela(`<main class="vitoria grande">${A.listras}${confete()}<div class="festa">${A.tigre(true, 'g')}</div><h1>${novo ? 'Que garra!' : recorde ? 'Novo recorde!' : 'Venceu de novo!'}</h1><p>Você venceu o desafio de <b>${esc(t.nome)}</b> com ${s.primeiras} acertos.</p><div class="tempo">${mmss(tempo)}</div><p>${antes ? (recorde ? `Seu recorde anterior era ${mmss(antes)}` : `Seu recorde continua ${mmss(antes)}`) : 'Este é o seu primeiro recorde'}</p>${novo ? `<div class="premio" hidden>${A.distintivo(t.icone, n.trecho)}<b>${esc(t.distintivo)}</b></div>` : ''}<div class="op"><button class="forte" data-acao="${novo ? 'colar' : 'trilha'}">${novo ? 'Colar meu distintivo' : 'Continuar'}</button></div>${topo ? '<p class="aviso">Você terminou toda a trilha desta classe! Agora mostre ao seu instrutor as atividades práticas do cartão.</p>' : ''}</main>`, { classe: 't-vitoria chao-ouro' });
 }
 const confete = () => `<div class="confete" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${['#fff', '#35180C', '#c9102f', '#0a4da3', '#1c8a3c'][i % 5]};animation-delay:${(i % 9) * .16}s;animation-duration:${2.4 + (i % 5) * .35}s"></i>`).join('')}</div>`;
 
@@ -303,7 +309,7 @@ function telaFogueira() {
     <p>${f.hoje ? 'Fogueira acesa hoje. Ela cresce a cada dia seguido de estudo.' : f.atual ? 'Faça uma fase hoje para ela continuar crescendo.' : f.total ? 'Uma fase hoje e o fogo volta. O que você aprendeu continua com você.' : 'Complete uma fase e o fogo começa.'}</p>
     <div class="semana">${semana.map((d) => `<span class="${estado.dias.includes(d) ? 'sim' : ''}">${letra(d)}${A.icone('fogo', 24)}</span>`).join('')}</div>
     <section class="painel"><h2>Revisão do dia</h2><p>${!vistas ? 'Quando você fizer a primeira lição, as revisões aparecem aqui.' : n ? `${n} ${n === 1 ? 'pergunta pediu' : 'perguntas pediram'} para voltar hoje.` : 'Tudo em dia! Se quiser, dá para treinar mais um pouco.'}</p>${vistas ? `<button class="forte" data-acao="diaria">${n ? 'Revisar agora' : 'Treinar mais'}</button>` : ''}</section>
-    <section class="painel recordes"><h2>Seus recordes</h2><dl><div><dt>Maior fogueira</dt><dd>${f.maior} ${f.maior === 1 ? 'dia' : 'dias'}</dd></div><div><dt>Acertos seguidos</dt><dd>${estado.seq}</dd></div><div><dt>Dias de estudo</dt><dd>${f.total}</dd></div></dl></section></main>`, { classe: 't-fogueira', aba: 'fogueira' });
+    <section class="painel recordes"><h2>Seus recordes</h2><dl><div><dt>Maior fogueira</dt><dd>${f.maior} ${f.maior === 1 ? 'dia' : 'dias'}</dd></div><div><dt>Acertos seguidos</dt><dd>${estado.seq}</dd></div><div><dt>Dias de estudo</dt><dd>${f.total}</dd></div></dl></section></main>`, { classe: 't-fogueira ceu-noite', aba: 'fogueira' });
 }
 
 // ---------- distintivos ----------
@@ -315,7 +321,7 @@ function telaDistintivos() {
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
   }).join('');
-  tela(`<main class="album">${A.listras}<h1>Distintivos</h1>${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album', aba: 'distintivos' });
+  tela(`<main class="album"><h1>Distintivos</h1>${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album chao-ouro', aba: 'distintivos' });
 }
 
 // ---------- classes ----------
@@ -377,7 +383,7 @@ function telaInicio() {
   const volta = Object.keys(estado.itens).length > 0, c = CLASSES.find((x) => x.id === estado.classe), f = M.fogueira(estado);
   const texto = !volta ? 'Uma trilha para aprender tudo do seu cartão, um passo por dia.'
     : f.atual ? `${esc(c.nome)}: ${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira.` : `Sua trilha de ${esc(c.nome)} está esperando.`;
-  tela(`<main class="capa"><div class="letreiro"><h1>Quiz<small>de</small>Classe</h1><p>${texto}</p></div>${A.cenaCapa}<div class="op"><button class="forte" data-ir="trilha">${volta ? 'Continuar' : 'Começar'}</button><button class="leve" data-musica aria-pressed="${estado.ajustes.musica}">${botaoMusica()}</button></div></main>`, { classe: 't-capa' });
+  tela(`<main class="capa"><div class="letreiro"><h1>Quiz<small>de</small>Classe</h1><p>${texto}</p></div>${A.cenaCapa}<div class="op"><button class="forte" data-ir="trilha">${volta ? 'Continuar' : 'Começar'}</button><button class="leve" data-musica aria-pressed="${estado.ajustes.musica}">${botaoMusica()}</button></div></main>`, { classe: 't-capa ceu-dia' });
 }
 try {
   await Promise.all(CLASSES.filter((c) => c.pronta).map((c) => carregarClasse(c.id)));
