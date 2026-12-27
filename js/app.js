@@ -462,6 +462,16 @@ function telaClasses() {
   }).join('')}</ul></main>`, { classe: 't-classes', aba: 'trilha' });
 }
 
+// ---------- tela cheia: só pode começar em um toque; no iPhone o navegador não oferece ----------
+const temCheia = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+function telaCheia(sim) {
+  const r = document.documentElement, atual = document.fullscreenElement || document.webkitFullscreenElement;
+  try {
+    if (sim && !atual) (r.requestFullscreen ? r.requestFullscreen({ navigationUI: 'hide' }) : r.webkitRequestFullscreen())?.catch?.(() => {});
+    if (!sim && atual) (document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen())?.catch?.(() => {});
+  } catch { /* o jogo segue na janela normal */ }
+}
+
 // ---------- ajustes ----------
 function telaAjustes(aviso = '') {
   const a = estado.ajustes;
@@ -470,7 +480,7 @@ function telaAjustes(aviso = '') {
     <section class="painel"><h2>Som</h2>${chave('musica', 'Música de fundo', 'Desligue para ouvir só os efeitos')}
     <fieldset class="trilhas" ${a.musica ? '' : 'disabled'}><legend>Qual música?</legend>${['Variar', ...TRILHAS.map((t) => t.nome)].map((n, i) => `<label><input type="radio" name="trilha" value="${i}" ${(a.trilha || 0) === i ? 'checked' : ''}><span>${n}</span></label>`).join('')}</fieldset>
     ${chave('som', 'Efeitos', 'Toques de acerto, de erro e de festa')}</section>
-    <section class="painel"><h2>Jogo</h2>${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
+    <section class="painel"><h2>Jogo</h2>${temCheia ? chave('cheia', 'Tela cheia', 'Abre sozinha quando você entra no jogo') : ''}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
     ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda só o progresso do jogo, numa pasta escondida da conta. O app não vê seu nome, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><p><a href="privacidade.html">Política de privacidade</a></p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
     <section class="painel"><h2>Para o instrutor</h2><p>Veja os temas que mais precisam de reforço.</p><button class="leve" data-ir="instrutor">Ver o que reforçar</button></section>
     <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
@@ -520,7 +530,7 @@ document.addEventListener('click', async (e) => {
   const b = e.target.closest('button');
   if (!b || b.disabled || caixa.contains(b) || Date.now() - soltou < 60) return;
   const d = b.dataset;
-  if (d.ir) IR[d.ir]();
+  if (d.ir) { if (app.classList.contains('t-capa')) telaCheia(estado.ajustes.cheia); IR[d.ir](); }
   else if (d.no) abrirNo(+d.no);
   else if (d.classe) { estado.classe = d.classe; guardar(); pintar(); telaTrilha(); }
   else if ('musica' in d) { const m = estado.ajustes.musica = !estado.ajustes.musica; guardar(); ligarMusica(); b.textContent = botaoMusica(); b.setAttribute('aria-pressed', m); }
@@ -529,7 +539,7 @@ document.addEventListener('click', async (e) => {
   else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>', [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj }; guardar(); pintar(); telaTrilha(); }]]);
   else if (app.classList.contains('t-sessao')) cliqueSessao(b);
 });
-document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); $('.trilhas').disabled = !estado.ajustes.musica; } som('tique'); }
+document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); $('.trilhas').disabled = !estado.ajustes.musica; } if (k === 'cheia') telaCheia(e.target.checked); som('tique'); }
   if (e.target.name === 'trilha') { estado.ajustes.trilha = +e.target.value; guardar(); ligarMusica(); som('tique'); } });
 // o navegador só libera áudio depois do primeiro toque
 for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => { if (estado.ajustes.som) prepararSons(); if (estado.ajustes.musica) ligarMusica(); });
@@ -551,4 +561,9 @@ try {
 } catch {
   app.innerHTML = '<main class="capa"><h1>Sem sinal na trilha</h1><p>Não consegui carregar as perguntas. Confira a internet e abra de novo.</p></main>';
 }
-if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js');
+if ('serviceWorker' in navigator && isSecureContext) {
+  // versão nova: entra na hora se a pessoa ainda está na tela de início
+  const antiga = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (antiga && app.classList.contains('t-capa') && !caixa.open) location.reload(); });
+  navigator.serviceWorker.register('sw.js');
+}
