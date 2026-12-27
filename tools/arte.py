@@ -172,6 +172,16 @@ def uri(a):
     im.save(f, 'PNG', optimize=True); return 'url(data:image/png;base64,' + base64.b64encode(f.getvalue()).decode() + ')'
 
 
+def icones():
+    """ícones do app: o rosto do tigre (icons/favicon.png, 64 x 64) sobre o céu do jogo"""
+    rosto = Image.open(RAIZ / 'icons/favicon.png').convert('RGBA')
+    # o recorte redondo do Android precisa de mais folga em volta
+    for nome, vezes in (('icone', 7), ('icone-redondo', 6)):
+        f = Image.fromarray(ceu(['#7cc8f5', '#d6f2ff'], 64, 64).astype(np.uint8)).convert('RGB').resize((512, 512), 0)
+        g = rosto.resize((64 * vezes,) * 2, 0); f.paste(g, ((512 - g.width) // 2,) * 2, g)
+        f.save(RAIZ / f'icons/{nome}-512.png', optimize=True); f.resize((192, 192), Image.LANCZOS).save(RAIZ / f'icons/{nome}-192.png', optimize=True)
+
+
 def main():
     nomes = [*SPRITES, *NOTURNOS, 'nuvem0', 'nuvem1', 'lua', *(f'tigre-{h}-{t}' for h, ts in (('serio', 'pm'), ('feliz', 'pmg')) for t in ts), *(f'chao-{t}' for t in ('terra', 'areia', 'tabua', 'pedra')), *(f'chama-{t}' for t in 'pmg'), 'ave', 'brisa', 'borboleta-a', 'borboleta-b', 'borboleta-c']
     for cor in CLASSES: nomes += [f'bloco-{cor[1:]}-{f}-{t}' for f in 'rq' for t in 'pg']
@@ -199,10 +209,7 @@ def main():
         if n != 'ouro': css += f'.borda-{n}{{background-image:{uri(b)}}}\n.topo-{n}{{background-image:{uri(tp)}}}\n'
     css += f".ceu-dia{{background-image:{uri(ceu(['#7cc8f5', '#a9e1ff', '#d6f2ff', '#fff0d2', '#ffe0b8'], 420, 8))}}}\n.ceu-noite{{background-image:{uri(ceu(['#120d3d', '#241a63', '#463089', '#7a469c', '#b85f94'], 300, 128, 60))}}}\n"
     (RAIZ / 'css/arte.css').write_text(css)
-    # símbolo do app
-    c = Cena().grupo(m.tigre(True), giro=-29).render(64, 64, (31, 84), 1.95, sombra=False); f = np.dstack([ceu(['#7cc8f5', '#d6f2ff'], 64, 64), np.full((64, 64), 255)]).astype(np.uint8)
-    f[46:] = chao('campo')[:18, :64]; a = c[..., 3] > 0; f[a] = c[a]; im = Image.fromarray(f).convert('RGB')
-    for n in (192, 512): im.resize((n, n), 0).save(RAIZ / f'icons/icone-{n}.png', optimize=True)
+    icones()
     print('folha', folha.shape, 'cenas', info)
 
 
