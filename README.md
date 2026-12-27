@@ -1,1 +1,51 @@
-# quizdeclasse
+# Quiz de Classe
+
+Jogo de perguntas para Desbravadores estudarem o cartão da classe. É um site estático, sem cadastro, que funciona no celular e também sem internet depois da primeira visita.
+
+## O que já tem
+
+- Amigo: 11 trechos, 41 lições e 310 perguntas
+- Amigo da Natureza: 2 trechos, 8 lições e 57 perguntas
+
+As outras classes aparecem como "Em breve".
+
+## Como funciona
+
+- Cada lição começa retomando duas perguntas antigas, ensina em cartões curtos e depois pergunta.
+- Pergunta errada volta na mesma lição, em outro formato, e de novo no dia seguinte.
+- Pergunta certa volta em 3, 7, 14, 30 e 60 dias.
+- O relógio só aparece no desafio do fim de cada trecho. Assuntos de segurança ficam fora dele.
+- O progresso fica no navegador. O backup no Google é opcional: veja [docs/backup-google.md](docs/backup-google.md).
+
+## Publicar no GitHub Pages
+
+Em **Settings > Pages**, escolha **Deploy from a branch**, depois `main` e `/ (root)`.
+
+## Mudar as perguntas
+
+Edite os arquivos em `conteudo/` e rode:
+
+```bash
+python3 tools/montar.py
+```
+
+O formato está em [docs/conteudo.md](docs/conteudo.md). Ao publicar uma nova classe, acrescente o arquivo em `tools/montar.py`, marque `pronta: true` em `js/config.js` e inclua o JSON em `sw.js`.
+
+## Testar
+
+```bash
+node --test tests/*.mjs
+```
+
+```bash
+python3 -m http.server 8000
+```
+
+Depois abra `http://localhost:8000`.
+
+## Direitos
+
+- Textos bíblicos: Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Citados em pequena quantidade, com referência; o montador conta os versículos e para se passar de 500 ou de 25% do conteúdo.
+- As perguntas são originais. Os textos integrais dos livros e dos cadernos não estão neste repositório e não devem ser incluídos.
+- Fontes Lilita One, Knewave e Nunito: SIL Open Font License, em `fonts/`.
+- Projeto independente, sem vínculo oficial com o Clube de Desbravadores. Não usa os emblemas oficiais.

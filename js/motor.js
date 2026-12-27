@@ -1,0 +1,193 @@
+// Regras do jogo, sem nada de tela: revisão espaçada, montagem das fases e união de backups.
+export const INTERVALOS = [3, 7, 14, 30, 60];
+export const TOTAL_DESAFIO = 10;
+export const MINIMO_DESAFIO = 8;
+
+export const hoje = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000);
+
+export const estadoNovo = () => ({
+  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0,
+  ajustes: { som: true, calmo: false, livre: false }, mod: 0,
+});
+
+export function embaralhar(lista, rnd = Math.random) {
+  const a = [...lista];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+// ---------- revisão espaçada ----------
+// f: degrau do intervalo, d: dia da próxima revisão, u: dia do último acerto,
+// n: acertos em dias diferentes desde o último erro, e: erros, t: quando mudou
+export function registrar(estado, id, acertou, dia = hoje(), agora = Date.now()) {
+  const i = estado.itens[id] || { f: 0, d: dia, u: -1, n: 0, e: 0 };
+  if (!acertou) {
+    Object.assign(i, { f: 0, n: 0, d: dia + 1, e: i.e + 1, x: dia });
+  } else if (i.u !== dia && i.x !== dia) {
+    // quem errou hoje só sobe de degrau amanhã
+    if (i.f === 0 || dia >= i.d) {
+      i.d = dia + INTERVALOS[Math.min(i.f, INTERVALOS.length - 1)];
+      i.f++;
+    }
+    i.n++;
+    i.u = dia;
+  }
+  i.t = agora;
+  estado.itens[id] = i;
+}
+
+export const dominado = (i) => !!i && i.n >= 2;
+
+export function marcarDia(estado, dia = hoje()) {
+  if (!estado.dias.includes(dia)) estado.dias = [...estado.dias, dia].sort((a, b) => a - b);
+}
+
+export function fogueira(estado, dia = hoje()) {
+  const s = new Set(estado.dias);
+  let atual = 0;
+  for (let d = s.has(dia) ? dia : dia - 1; s.has(d); d--) atual++;
+  let maior = 0, corrida = 0, ant = null;
+  for (const d of estado.dias) {
+    corrida = ant !== null && d === ant + 1 ? corrida + 1 : 1;
+    maior = Math.max(maior, corrida);
+    ant = d;
+  }
+  return { atual, maior, hoje: s.has(dia), total: s.size };
+}
+
+// ---------- trilha ----------
+export function indexar(classe) {
+  classe.q = new Map();
+  classe.trechos.forEach((t, ti) => t.licoes.forEach((l) => l.questoes.forEach((q) => {
+    q.licao = l; q.trecho = ti;
+    if (l.seg) q.seg = 1;
+    classe.q.set(q.id, q);
+  })));
+  classe.nos = classe.trechos.flatMap((t, ti) => {
+    const base = `${classe.id}/${t.id}`;
+    const nos = [];
+    const meio = t.licoes.length >= 4 ? Math.ceil(t.licoes.length / 2) : 0;
+    t.licoes.forEach((l, i) => {
+      nos.push({ id: `${base}/${l.id}`, tipo: 'licao', licao: l, trecho: ti, nome: l.nome });
+      if (i + 1 === meio) nos.push({ id: `${base}/revisao-1`, tipo: 'revisao', trecho: ti, nome: 'Revisão', ate: meio });
+    });
+    nos.push({ id: `${base}/revisao-2`, tipo: 'revisao', trecho: ti, nome: 'Grande revisão', ate: t.licoes.length });
+    nos.push({ id: `${base}/desafio`, tipo: 'desafio', trecho: ti, nome: 'Desafio do relógio' });
+    return nos;
+  });
+  return classe;
+}
+
+export const noAtual = (classe, estado) => {
+  const i = classe.nos.findIndex((n) => !estado.nos[n.id]);
+  return i < 0 ? classe.nos.length : i;
+};
+
+// ---------- mudar o formato de uma questão, para o erro não voltar igual ----------
+const preencher = (p, r) => p.replace('____', r);
+
+export function variante(q, rnd = Math.random) {
+  const base = { ...q, variante: true };
+  const sorte = (l) => l[Math.floor(rnd() * l.length)];
+  if (q.tipo === 'mc' || q.tipo === 'pistas') {
+    const certa = rnd() < 0.5;
+    const r = certa ? q.certa : sorte(q.erradas);
+    const p = q.tipo === 'pistas' ? q.pistas.join(' ') + ' Quem sou eu?' : q.p;
+    return p.includes('____')
+      ? { ...base, tipo: 'vf', p: preencher(p, r), certa, correta: q.certa }
+      : { ...base, tipo: 'vf', p, resposta: r, certa, correta: q.certa };
+  }
+  if (q.tipo === 'ord') {
+    const i = Math.floor(rnd() * (q.itens.length - 1));
+    const certa = q.itens[i + 1];
+    const erradas = embaralhar(q.itens.filter((_, k) => k !== i && k !== i + 1), rnd).slice(0, 3);
+    if (erradas.length < 2) return q;
+    return { ...base, tipo: 'mc', p: `Na ordem certa, o que vem logo depois de “${q.itens[i]}”?`, certa, erradas };
+  }
+  if (q.tipo === 'par') {
+    const [a, certa] = sorte(q.pares);
+    const erradas = embaralhar(q.pares.map((x) => x[1]).filter((x) => x !== certa), rnd).slice(0, 3);
+    return { ...base, tipo: 'mc', p: `O que combina com “${a}”?`, certa, erradas };
+  }
+  return q;
+}
+
+// ---------- escolha de questões ----------
+// Prioridade: vencidas, depois as mais erradas, depois as vistas há mais tempo.
+export function prioridade(estado, ids, dia, rnd = Math.random) {
+  const peso = (id) => {
+    const i = estado.itens[id];
+    return (i.d <= dia ? 1000 + (dia - i.d) : 0) + (dominado(i) ? 0 : 60) + Math.min(i.e, 5) * 20 - i.f * 5 + rnd() * 8;
+  };
+  return ids.filter((id) => estado.itens[id]).map((id) => [peso(id), id]).sort((a, b) => b[0] - a[0]).map((x) => x[1]);
+}
+
+const vistas = (classes, estado, filtro = () => true) =>
+  classes.flatMap((c) => [...c.q.values()]).filter((q) => estado.itens[q.id] && filtro(q));
+
+const buscar = (classes, id) => { for (const c of classes) if (c.q.has(id)) return c.q.get(id); return null; };
+
+function escolher(classes, estado, dia, n, filtro, rnd) {
+  const ids = vistas(classes, estado, filtro).map((q) => q.id);
+  return prioridade(estado, ids, dia, rnd).slice(0, n).map((id) => buscar(classes, id));
+}
+
+const variar = (qs, chance, rnd) => qs.map((q) => (rnd() < chance ? variante(q, rnd) : q));
+
+export function montarLicao(classes, licao, estado, dia = hoje(), rnd = Math.random) {
+  const aquecer = variar(escolher(classes, estado, dia, 2, (q) => q.licao !== licao, rnd), 0.6, rnd)
+    .map((q) => ({ ...q, aquecimento: true }));
+  const refazendo = licao.questoes.some((q) => estado.itens[q.id]);
+  const novas = [1, 2, 3].flatMap((n) => embaralhar(licao.questoes.filter((q) => q.nivel === n), rnd));
+  return { aquecer, questoes: refazendo ? variar(embaralhar(novas, rnd), 0.4, rnd) : novas };
+}
+
+export function montarRevisao(classes, classe, trecho, ate, estado, dia = hoje(), rnd = Math.random) {
+  const destas = new Set(classe.trechos[trecho].licoes.slice(0, ate));
+  let antigas = escolher(classes, estado, dia, 5, (q) => !destas.has(q.licao), rnd);
+  const daqui = escolher(classes, estado, dia, 10 - antigas.length, (q) => destas.has(q.licao), rnd);
+  if (daqui.length < 5) antigas = escolher(classes, estado, dia, 10 - daqui.length, (q) => !destas.has(q.licao), rnd);
+  return variar(embaralhar([...daqui, ...antigas], rnd), 0.55, rnd);
+}
+
+export const vencidas = (classes, estado, dia = hoje()) => vistas(classes, estado, (q) => estado.itens[q.id].d <= dia).length;
+
+export function montarDiaria(classes, estado, dia = hoje(), rnd = Math.random) {
+  const devidas = escolher(classes, estado, dia, 12, (q) => estado.itens[q.id].d <= dia, rnd);
+  const qs = devidas.length >= 6 ? devidas : escolher(classes, estado, dia, 8, () => true, rnd);
+  return variar(embaralhar(qs, rnd), 0.55, rnd);
+}
+
+export function montarDesafio(classes, classe, trecho, rnd = Math.random) {
+  const pode = (q) => !q.seg;
+  let lentas = 0;
+  const caber = (q) => (q.tipo === 'ord' || q.tipo === 'par' ? ++lentas <= 2 : true);
+  const daqui = [...classe.q.values()].filter((q) => q.trecho === trecho && pode(q));
+  const fila = [...embaralhar(daqui.filter((q) => q.nivel > 1), rnd), ...embaralhar(daqui.filter((q) => q.nivel === 1), rnd)].filter(caber);
+  const antigas = embaralhar([...classe.q.values()].filter((q) => q.trecho < trecho && pode(q) && q.tipo === 'mc'), rnd).slice(0, 2);
+  return embaralhar([...fila.slice(0, TOTAL_DESAFIO - antigas.length), ...antigas], rnd);
+}
+
+// Tempo proporcional ao tanto de leitura, pensado para quem tem 10 anos.
+export function tempoDesafio(questoes, calmo = false) {
+  const s = questoes.reduce((soma, q) => {
+    const texto = [q.p, q.certa, ...(q.erradas || []), ...(q.itens || []), ...(q.pares || []).flat(), ...(q.pistas || [])].filter((x) => typeof x === 'string').join(' ');
+    return soma + 4 + texto.length / 14 + (q.tipo === 'ord' || q.tipo === 'par' ? 8 : 0);
+  }, 0);
+  return Math.ceil((s * (calmo ? 1.6 : 1)) / 5) * 5;
+}
+
+// ---------- juntar o progresso deste aparelho com o do backup ----------
+export function mesclar(a, b) {
+  const r = { ...estadoNovo(), ...a, itens: { ...a.itens }, nos: { ...a.nos }, rec: { ...a.rec }, dist: { ...a.dist } };
+  for (const [k, v] of Object.entries(b.itens || {})) if (!r.itens[k] || v.t > r.itens[k].t) r.itens[k] = v;
+  for (const [k, v] of Object.entries(b.nos || {})) r.nos[k] = Math.max(v, r.nos[k] || 0);
+  for (const [k, v] of Object.entries(b.rec || {})) r.rec[k] = Math.min(v, r.rec[k] ?? Infinity);
+  for (const [k, v] of Object.entries(b.dist || {})) r.dist[k] = Math.min(v, r.dist[k] ?? Infinity);
+  r.dias = [...new Set([...(a.dias || []), ...(b.dias || [])])].sort((x, y) => x - y);
+  r.seq = Math.max(a.seq || 0, b.seq || 0);
+  return r;
+}
