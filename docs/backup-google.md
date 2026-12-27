@@ -20,6 +20,7 @@ Serve para o Google mostrar o nome e o logotipo na janela de permissão. Preench
 
 - Página inicial: `https://raphaelmieux.github.io/quizdeclasse/`
 - Política de privacidade: `https://raphaelmieux.github.io/quizdeclasse/privacidade.html`
+- Termos de serviço: `https://raphaelmieux.github.io/quizdeclasse/termos.html`
 - Domínio autorizado: `raphaelmieux.github.io`
 
 O site precisa estar registrado no [Google Search Console](https://search.google.com/search-console) com a mesma conta. Use a propriedade **Prefixo do URL** com o endereço da página inicial e o método **Tag HTML**. A tag vai no `<head>` do `index.html`.
