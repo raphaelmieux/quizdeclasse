@@ -52,7 +52,7 @@ function tela(html, { classe = '', aba = null } = {}) {
   clearInterval(sessao?.relogio);
   app.className = classe;
   const n = aba === null ? 0 : M.vencidas(todas(), estado);
-  app.innerHTML = html + (aba === null ? '' : `<nav aria-label="Principal">${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}</nav>`);
+  app.innerHTML = html + (classe.includes('t-capa') || (aba && aba !== 'trilha') || classe === 't-classes' ? botaoCheia('canto') : '') + (aba === null ? '' : `<nav aria-label="Principal">${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}</nav>`);
   scrollTo(0, 0);
 }
 const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses, instrutor: telaInstrutor };
@@ -83,7 +83,7 @@ function telaTrilha() {
     }).join('');
     return `<section aria-label="Trecho ${ti + 1}: ${esc(t.nome)}"><h2 class="placa" style="top:${yDe(inicio)}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${botoes}</section>`;
   }).join('');
-  tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button></header>
+  tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button>${botaoCheia()}</header>
     <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 190}px">Você chegou ao topo!</p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
   A.animar($('.trilha'));
   const alvo = $('.no.vez') || $('.cume');
@@ -181,7 +181,7 @@ function proxima() {
   const p = lugarDe(s);
   app.className = `t-sessao ${s.tempo ? 'desafio' : ''}`;
   if (app.dataset.p !== p || !$('.mesa')) { app.innerHTML = `${A.cenario(p)}<div class="mesa"></div>`; app.dataset.p = p; }
-  $('.mesa').innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}<b class="combo" ${s.seguidas > 1 ? '' : 'hidden'}>${s.seguidas > 1 ? placar(s.seguidas) : ''}</b></header><main class="q">${q.tipo === 'aula' || q.tipo === 'aviso' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
+  $('.mesa').innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}<b class="combo" ${s.seguidas > 1 ? '' : 'hidden'}>${s.seguidas > 1 ? placar(s.seguidas) : ''}</b>${botaoCheia()}</header><main class="q">${q.tipo === 'aula' || q.tipo === 'aviso' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
   s.travado = false;
   scrollTo(0, 0);
   const h = $('.q h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
@@ -462,14 +462,31 @@ function telaClasses() {
   }).join('')}</ul></main>`, { classe: 't-classes', aba: 'trilha' });
 }
 
-// ---------- tela cheia: só pode começar em um toque; no iPhone o navegador não oferece ----------
+// ---------- tela cheia: só pode começar em um toque ----------
 const temCheia = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
-function telaCheia(sim) {
-  const r = document.documentElement, atual = document.fullscreenElement || document.webkitFullscreenElement;
+const instalado = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const estaCheia = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
+async function telaCheia(sim) { // devolve se deu certo
+  const r = document.documentElement;
+  if (sim === estaCheia()) return true;
   try {
-    if (sim && !atual) (r.requestFullscreen ? r.requestFullscreen({ navigationUI: 'hide' }) : r.webkitRequestFullscreen())?.catch?.(() => {});
-    if (!sim && atual) (document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen())?.catch?.(() => {});
-  } catch { /* o jogo segue na janela normal */ }
+    if (sim) await (r.requestFullscreen ? r.requestFullscreen({ navigationUI: 'hide' }) : r.webkitRequestFullscreen());
+    else await (document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen());
+    return true;
+  } catch { return false; } // o jogo segue na janela normal
+}
+const rotuloCheia = () => (estaCheia() ? 'Sair da tela cheia' : 'Abrir em tela cheia');
+// some só quando o jogo já abre sem as barras e o aparelho não oferece mais que isso
+function botaoCheia(onde = '') {
+  return instalado && !temCheia ? '' : `<button class="cheia ${onde}" data-cheia aria-label="${rotuloCheia()}">${A.icone(estaCheia() ? 'janela' : 'cheia', 24)}</button>`;
+}
+const pintarCheia = () => { for (const b of document.querySelectorAll('[data-cheia]')) { b.innerHTML = A.icone(estaCheia() ? 'janela' : 'cheia', 24); b.setAttribute('aria-label', rotuloCheia()); } };
+for (const ev of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(ev, pintarCheia);
+async function alternarCheia() {
+  if (temCheia && await telaCheia(!estaCheia())) return;
+  const maca = /iPhone|iPad|iPod/.test(navigator.userAgent);
+  dialogo(`<h2>Tela cheia</h2>${maca ? '<p>No iPhone, o navegador não abre jogos em tela cheia. Mas dá para jogar sem as barras:</p><p>1. No Safari, toque em <b>Compartilhar</b>.</p><p>2. Escolha <b>Adicionar à Tela de Início</b>.</p><p>3. Abra o jogo pelo novo ícone.</p>'
+    : '<p>Este navegador não deixou abrir em tela cheia. Se você abriu o jogo por um link dentro de outro app, abra no Chrome e tente de novo.</p>'}`, [['Entendi']]);
 }
 
 // ---------- ajustes ----------
@@ -534,6 +551,7 @@ document.addEventListener('click', async (e) => {
   else if (d.no) abrirNo(+d.no);
   else if (d.classe) { estado.classe = d.classe; guardar(); pintar(); telaTrilha(); }
   else if ('musica' in d) { const m = estado.ajustes.musica = !estado.ajustes.musica; guardar(); ligarMusica(); b.textContent = botaoMusica(); b.setAttribute('aria-pressed', m); }
+  else if ('cheia' in d) alternarCheia();
   else if (d.acao) ACOES[d.acao](b);
   else if ('nuvem' in d) { b.disabled = true; b.textContent = 'Conectando...'; ligarNuvem(b); }
   else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>', [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj }; guardar(); pintar(); telaTrilha(); }]]);

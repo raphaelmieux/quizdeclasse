@@ -30,7 +30,7 @@ Todas as doze classes estão prontas.
 - Acertos seguidos formam um combo, comemorado em 3, 5, 8, 10, 15 e 20, e depois a cada 10.
 - O botão com o alto-falante lê a pergunta, as respostas e a explicação com a voz do próprio aparelho. No desafio, o relógio espera a leitura.
 - Em Ajustes, a página do instrutor mostra as lições que mais precisam de reforço. Os dados não saem do aparelho.
-- O jogo abre em tela cheia depois da tela de início, onde o navegador permite. Dá para desligar em Ajustes.
+- O jogo abre em tela cheia depois da tela de início, onde o navegador permite. Um botão em cada tela entra e sai da tela cheia, e Ajustes desliga a abertura automática.
 - Três trilhas de fundo se revezam, e cada visita começa com uma diferente da última. Em Ajustes dá para escolher uma só ou desligar a música e manter os efeitos.
 - O progresso fica no navegador. O backup no Google é opcional: veja [docs/backup-google.md](docs/backup-google.md).
 
