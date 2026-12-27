@@ -1,7 +1,7 @@
 import { CLASSES } from './config.js';
 import * as M from './motor.js';
 import * as A from './arte.js';
-import { tocar, musica } from './som.js';
+import { tocar, musica, prepararSons } from './som.js';
 import * as B from './backup.js';
 
 const CHAVE = 'quizdeclasse';
@@ -369,7 +369,7 @@ document.addEventListener('click', async (e) => {
 });
 document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') musica(estado.ajustes.musica); som('tique'); } });
 // o navegador só libera áudio depois do primeiro toque
-for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => { if (estado.ajustes.musica) musica(true); });
+for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => { if (estado.ajustes.som) prepararSons(); if (estado.ajustes.musica) musica(true); });
 
 // ---------- tela de início: aparece sempre que a página abre ----------
 const botaoMusica = () => `Música: ${estado.ajustes.musica ? 'ligada' : 'desligada'}`;

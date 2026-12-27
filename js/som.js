@@ -17,11 +17,27 @@ const EFEITOS = {
   festa: [[523, 0, .11], [659, .11, .11], [784, .22, .11], [1047, .33, .22], [784, .55, .11], [1047, .66, .5], [1319, .66, .5]],
   tique: [[1200, 0, .04]],
 };
+// efeitos gravados; enquanto o arquivo não chega, vale a versão gerada na hora
+const GRAVADOS = { certo: .5 };
+const prontos = {};
+function buscar(nome) {
+  prontos[nome] = null;
+  fetch(`audio/${nome}.mp3`).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject())).then((d) => ctx.decodeAudioData(d))
+    .then((b) => { prontos[nome] = b; }).catch(() => { delete prontos[nome]; });
+}
+export function prepararSons() {
+  try { audio(); for (const n in GRAVADOS) if (!(n in prontos)) buscar(n); } catch { /* aparelho sem áudio */ }
+}
 export function tocar(nome, ligado = true) {
   if (!ligado) return;
   try {
     audio().resume();
-    EFEITOS[nome].forEach(([f, q, d]) => nota(f, q, d));
+    prepararSons();
+    if (prontos[nome]) {
+      const f = ctx.createBufferSource(), v = ctx.createGain();
+      f.buffer = prontos[nome]; v.gain.value = GRAVADOS[nome];
+      f.connect(v).connect(ctx.destination); f.start();
+    } else EFEITOS[nome].forEach(([f, q, d]) => nota(f, q, d));
   } catch { /* aparelho sem áudio */ }
 }
 
