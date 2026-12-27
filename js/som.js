@@ -18,7 +18,7 @@ const EFEITOS = {
   tique: [[1200, 0, .04]],
 };
 // efeitos gravados; enquanto o arquivo não chega, vale a versão gerada na hora
-const GRAVADOS = { certo: .5, errado: .34, fim: .4, festa: .42 };
+const GRAVADOS = { certo: .5, errado: .34, fim: .4, festa: .42, tique: .22 };
 const prontos = {};
 function buscar(nome) {
   prontos[nome] = null;
