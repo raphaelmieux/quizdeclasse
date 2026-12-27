@@ -51,5 +51,6 @@ Depois abra `http://localhost:8000`.
 
 - Textos bíblicos: Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Citados em pequena quantidade, com referência; o montador conta os versículos e para se passar de 500 ou de 25% do conteúdo.
 - As perguntas são originais. Os textos integrais dos livros e dos cadernos não estão neste repositório e não devem ser incluídos.
-- Fontes Lilita One, Knewave e Nunito: SIL Open Font License, em `fonts/`.
+- Fontes Jersey 15 e Press Start 2P: SIL Open Font License, em `fonts/`.
+- Trilha de fundo (`audio/trilha.mp3`): tema original gerado com o ElevenLabs Music. Não usa a melodia do Hino dos Desbravadores.
 - Projeto independente, sem vínculo oficial com o Clube de Desbravadores. Não usa os emblemas oficiais.

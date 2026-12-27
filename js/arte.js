@@ -1,104 +1,169 @@
-// Desenhos em SVG. O tigre usa as cinco cores do clube.
-const T = (happy) => `<g stroke="#35180C" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
-<path d="M176 205q38-12 30-52q-3-14 9-20" fill="none" stroke-width="20"/><path d="M176 205q38-12 30-52q-3-14 9-20" fill="none" stroke="#FBBA00" stroke-width="11"/>
-<path d="M52 228q-4-66 58-70q62 4 58 70z" fill="#C18010"/>
-${happy ? '<path d="M58 190Q18 170 22 128" fill="none" stroke-width="27"/><path d="M58 190Q18 170 22 128" fill="none" stroke="#FBBA00" stroke-width="17"/><path d="M162 190q40-20 36-62" fill="none" stroke-width="27"/><path d="M162 190q40-20 36-62" fill="none" stroke="#FBBA00" stroke-width="17"/>' : '<path d="M60 186q-14 18-8 40M160 186q14 18 8 40" fill="none"/>'}
-<circle cx="50" cy="42" r="24" fill="#FBBA00"/><circle cx="170" cy="42" r="24" fill="#FBBA00"/><circle cx="51" cy="43" r="10" fill="#fff" stroke="none"/><circle cx="169" cy="43" r="10" fill="#fff" stroke="none"/>
-<path d="M110 18c56 0 84 34 82 76c-2 44-38 68-82 68s-80-24-82-68c-2-42 26-76 82-76z" fill="#FBBA00"/>
-<path d="M30 104c6 38 40 58 80 58s74-20 80-58c-14 30-44 42-80 42s-66-12-80-42z" fill="#C18010" stroke="none"/>
-<path d="M104 21h12l-6 34zM80 25l11-3 2 25zM140 25l-11-3-2 25zM31 78l25 7-26 7zM189 78l-25 7 26 7zM34 108l23-3-17 16zM186 108l-23-3 17 16z" fill="#35180C" stroke="none"/>
-<path d="M110 92c34 0 46 16 42 34c-4 16-22 26-42 26s-38-10-42-26c-4-18 8-34 42-34z" fill="#fff" stroke="none"/>
-${happy ? '<path d="M62 84q14-18 27 0M131 84q14-18 27 0" fill="none" stroke-width="7"/>' : '<ellipse cx="76" cy="78" rx="14" ry="17" fill="#fff"/><ellipse cx="144" cy="78" rx="14" ry="17" fill="#fff"/><circle cx="79" cy="80" r="8" fill="#000" stroke="none"/><circle cx="141" cy="80" r="8" fill="#000" stroke="none"/><circle cx="82" cy="76" r="3" fill="#fff" stroke="none"/><circle cx="144" cy="76" r="3" fill="#fff" stroke="none"/>'}
-<path d="M98 101h24l-12 13z" fill="#000"/>${happy ? '<path d="M88 121q22 7 44 0q-2 24-22 24t-22-24z" fill="#7d1d1d"/>' : '<path d="M110 114v8q-10 13-22 3M110 122q10 13 22 3" fill="none"/>'}
-<path d="M64 160q46 24 92 0l-6 17-32 11 14 33-22-10-22 10 14-33-32-11z" fill="#FBBA00"/><circle cx="110" cy="185" r="8" fill="#fff"/></g>`;
-export const tigre = (feliz = false) => `<svg class="tigre" viewBox="-8 0 240 230" aria-hidden="true">${T(feliz)}</svg>`;
+// Toda a arte do jogo em 8-bit: cada desenho é um mapa de pontos, uma letra por cor.
+const COR = { K: '#35180c', o: '#fbba00', b: '#c18010', w: '#ffffff', n: '#000000', r: '#7d1d1d',
+  t: '#7a4218', v: '#1f6b2b', V: '#2f8a3a', l: '#ff7a3c', L: '#d9531b', f: '#ff6a1f', y: '#ffd34a', c: '#54707f', p: '#2f9a48', q: '#8a5a20', z: '#ffe3b0', Z: '#7a2f1a', a: '#cfe4ff', m: '#ff8fb0', i: '#3db4ff', g: '#fff3d6', G: '#dcc391' };
 
-const g = (x, y, s, d) => `<g transform="translate(${x} ${y}) scale(${s})">${d}</g>`;
-const barraca = (x, y, s = 1, c = '#ff7a3c', d = '#d9531b') => g(x, y, s, `<path d="M-42 0L0-62 42 0z" fill="${c}"/><path d="M0-62L42 0h22L20-60z" fill="${d}"/><path d="M0-46L-16 0h32z" fill="#35180C"/>`);
-const pinheiro = (x, y, s, c) => g(x, y, s, `<path d="M-5 0h10v22h-10z" fill="#7a4218"/><path d="M0-90L22-52H12L30-22H16L36 8H-36L-16-22H-30L-12-52H-22z" fill="${c}"/>`);
-const flor = (x, y, c) => g(x, y, 1, `<path d="M0 0v14" stroke="#2b7a34" stroke-width="3"/><circle r="4.5" cx="-5" fill="${c}"/><circle r="4.5" cx="5" fill="${c}"/><circle r="4.5" cy="-5" fill="${c}"/><circle r="4.5" cy="5" fill="${c}"/><circle r="3.5" fill="#ffe05c"/>`);
-const cacto = (x, y, s) => g(x, y, s, '<path d="M0 10v-62M0-14h-18v-20M0-24h18v-18" fill="none" stroke="#2f8a4e" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>');
-const onda = (x, y, c = '#fff') => g(x, y, 1, `<path d="M-24 0q6-9 12 0t12 0 12 0 12 0" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round" opacity=".7"/>`);
-const peixe = (x, y, c) => g(x, y, 1, `<path d="M-16 0q14-16 30 0q-16 16-30 0l-12-9v18z" fill="${c}"/><circle cx="6" cy="-3" r="2.4" fill="#fff"/>`);
-const pico = (x, y, s, c) => g(x, y, s, `<path d="M-60 0L0-96 60 0z" fill="${c}"/><path d="M0-96l20 32-11 8-9-8-10 9-9-10z" fill="#fff"/>`);
-const palmeira = (x, y, s) => g(x, y, s, '<path d="M0 8q-9-40 4-72" fill="none" stroke="#8a5a20" stroke-width="9" stroke-linecap="round"/><path d="M4-64q-28-22-42 4q20-10 42-4q-8-30 18-34q-12 14-18 34q30-20 42 6q-20-10-42-6q22 4 22 28q-8-18-22-28q-22 4-22 28q4-18 22-28" fill="#2f9a48"/>');
-const casa = (x, y, s, c) => g(x, y, s, `<path d="M-26 0v-36L0-58 26-36V0z" fill="${c}"/><path d="M-32-34L0-62 32-34" fill="none" stroke="#7a2f1a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-8 0v-20H8V0z" fill="#5a3418"/>`);
-const estrela = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" opacity=".85"/>`;
-const caiaque = (x, y, c) => g(x, y, 1, `<path d="M-36-3q36 20 72 0q-8 17-36 17t-36-17z" fill="${c}"/><path d="M-22-22L20 6" stroke="#7a4218" stroke-width="4" stroke-linecap="round"/>`);
-export const chama = (x, y, s) => g(x, y, s, '<path d="M-30 6l60-14M-30-8L30 6" stroke="#7a4218" stroke-width="10" stroke-linecap="round"/><g class="fogo"><path d="M0-74c6 24 32 30 26 54c-3 14-14 20-26 20s-25-7-26-22c-1-16 14-20 26-52z" fill="#ff6a1f"/><path d="M2-42c3 12 15 17 12 29c-2 8-8 11-14 11s-13-4-13-12c0-9 11-14 15-28z" fill="#ffd34a"/></g>');
-const brasa = (x, y, s) => g(x, y, s, '<path d="M-30 6l60-14M-30-8L30 6" stroke="#7a4218" stroke-width="10" stroke-linecap="round"/><circle r="7" cy="-3" fill="#ff6a1f"/><circle r="4" cx="-13" cy="1" fill="#ffb347"/><circle r="4" cx="12" cy="0" fill="#ffb347"/>');
+// junta pontos vizinhos numa linha só e devolve um traçado por cor
+function mapa(linhas, troca = {}, x0 = 0, y0 = 0) {
+  const d = {};
+  linhas.forEach((l, y) => {
+    for (let x = 0; x < l.length;) {
+      const c = l[x]; let n = 1;
+      while (l[x + n] === c) n++;
+      if (c !== '.') d[c] = (d[c] || '') + `M${x + x0} ${y + y0}h${n}v1h-${n}z`;
+      x += n;
+    }
+  });
+  return Object.entries(d).map(([c, p]) => `<path d="${p}" fill="${troca[c] || COR[c] || 'currentColor'}"/>`).join('');
+}
+const espelho = (linhas) => linhas.map((l) => l + [...l].reverse().join(''));
+// desenha com o pé do mapa em (x, y), cada ponto com e unidades
+const por = (x, y, e, linhas, troca) => `<g transform="translate(${x - Math.round(linhas[0].length / 2) * e} ${y - linhas.length * e}) scale(${e})">${mapa(linhas, troca)}</g>`;
+
+// ---------- tigre ----------
+const CABECA = ['..KKK.........', '.KoooK.KKKKKKK', 'KowwooKooKooKK', 'KowwooooKKooKK', 'KoooooooooooKK', '.Koooooooooooo'];
+const SERIO = ['KKKoooKKKooooo', 'KooooKwnnKoooo', 'KKKooKwnnKoooo', 'KoooooKKKowwww', 'KKKoooooowwKKK', 'KboooooowwwwKK', '.KbooowwwKwwwK', '.KbbooowwwKKKw', '..Kbbbbwwwwwww'];
+const FELIZ = ['KKKoooKKKooooo', 'KooooKKoKKoooo', 'KKKooKoooKoooo', 'Kooooooooowwww', 'KKKoooooowwKKK', 'KboooooowwwwKK', '.KbooowwwKKKKK', '.KbbooowwwKrrr', '..KbbbbwwwwKKK'];
+const CORPO = ['...KKbbbbbbbbb', '.....KKKKKKKKK', '....KbKooooooo', '...KbbbKKooooo', '...KbbbbbbKoww', '...KbbbbbbKooK', '...KobbbbKooKb', '...KoobbbKKKbb', '...KoobbbbbbbK', '...KKKbbbbbbKK', '....KooooooKKK', '....KooooooK..', '....KKKKKKKK..'];
+const RABO = ['.....KKK', '.....KooK', '......KooK', '......KbbK', '......KooK', '.....KooK.', '...KKbbK..', 'KKKoooK...', 'oooooK....', 'KKKKK.....'];
+const BRACO = ['.KKK......', 'KoooK.....', 'KoooK.....', 'KooooK....', '.KoooKKK..', '.KooooooK.', '..KKoooooK', '....KKKoo.', '.......KK.'];
+const TS = espelho([...CABECA, ...SERIO, ...CORPO]), TF = espelho([...CABECA, ...FELIZ, ...CORPO]);
+const T = (feliz) => mapa(RABO, {}, 24, 15) + mapa(feliz ? TF : TS)
+  + (feliz ? mapa(BRACO, {}, -4, 12) + mapa(BRACO.map((l) => [...l].reverse().join('')), {}, 22, 12) : '');
+export const tigre = (feliz = false) => `<svg class="tigre" viewBox="-6 0 40 28" shape-rendering="crispEdges" aria-hidden="true">${T(feliz)}</svg>`;
+
+// ---------- enfeites da trilha ----------
+const PINHEIRO = espelho(['......v', '.....vv', '.....vV', '....vvV', '...vvvV', '....vvV', '...vvVV', '..vvvvV', '.vvvvVV', '...vvvV', '..vvvVV', '.vvvvvV', 'vvvvvVV', '......t', '......t']).map((l) => l.slice(0, 6) + l.slice(7));
+const D = {
+  barraca: ['.......lL.......', '......llLL......', '......llLL......', '.....lllLLL.....', '.....lKKLLL.....', '....llKKLLLL....', '....llKKLLLL....', '...llKKKKLLLL...', '...llKKKKLLLL...', '..lllKKKKLLLLL..', '..llKKKKKKLLLL..', '.lllKKKKKKLLLLL.'],
+  cacto: ['.....pp.....', '....pppp....', '....pVpp..p.', '.p..pVpp.pp.', 'pp..pVpp.pp.', 'pp..pVpp.pp.', 'pp..pVpppp..', 'ppp.pVppp...', '.ppppVpp....', '..pppVpp....', '....pVpp....', '....pVpp....', '....pVpp....'],
+  peixe: ['....llll....', 'l..llllll...', 'll.lllwnll..', 'llllllwnlll.', 'll.lllllll..', 'l..lLLLll...', '....LLLL....'],
+  onda: ['..www......www..', '.w...w....w...w.', 'w.....wwww.....w'],
+  pico: ['.........ww.........', '........wwww........', '.......wwwwww.......', '.......wwwwww.......', '......cwwcwwww......', '.....cccwccwwcc.....', '.....cccccccccc.....', '....cccccccccccc....', '...cccccccccccccc...', '..cccccccccccccccc..', '..cccccccccccccccc..', '.cccccccccccccccccc.', 'cccccccccccccccccccc'],
+  palmeira: ['....ppp..ppp....', '..ppppppppppp...', '.ppp..pppp.ppp..', '.pp..ppppppp.pp.', 'pp..ppp.qqppp.p.', 'p..ppp..qq.pp...', '...pp..qq...p...', '...p...qq...p...', '......qq........', '......qq........', '......qq........', '......qq........', '......qq........', '......qqq.......'],
+  casa: ['......ZZ......', '.....ZZZZ.....', '....ZZzzZZ....', '...ZZzzzzZZ...', '..ZZzzzzzzZZ..', '.ZZzzzzzzzzZZ.', '..zzzzzzzzzz..', '..zaazttzaaz..', '..zaazttzaaz..', '..zzzzttzzzz..', '..zzzzttzzzz..'],
+  caiaque: ['...tt...........', '....tt..........', '......tt........', '.......tt.......', 'l........tt....l', 'lll......ttlllll', '.llllllllllttll.', '..LLLLLLLLLLLL..'],
+  flor: ['.mm.mm.', 'mmmymmm', '.myyym.', 'mmmymmm', '.mm.mm.', '...V...', '.V.V...', '..VV...'],
+  fogo: ['......ff......', '......ff......', '.....ffff.....', '.....fffff....', '....fffffff...', '...fffyffff...', '..ffffyyffff..', '..fffyyyffff..', '..ffyyyyyfff..', '..ffyywyyyff..', '..ffyywwyyff..', '...fyywwyyf...'],
+  lenha: ['ttt........ttt', '.ttttt..ttttt.', '...tttttttt...', '.ttttt..ttttt.', 'ttt........ttt'],
+  estrelas: ['...........w....', '..w.............', '...............w', '.........w......', '.......wwwww....', '.........w......', '..........w.....', '.w..............'],
+};
+export const chama = (x, y, e) => `<g class="fogo">${por(x, y - 2 * e, e, D.fogo)}</g>${por(x, y, e, D.lenha)}`;
+const BRANCA = { m: '#ffffff' }, AREIA = { l: COR.g, L: COR.G }, PRETO = { l: '#2a2019', L: '#000000' }, AZUL = { z: COR.a, a: COR.z };
+const e4 = (n, troca) => (x, y) => por(x, y, 4, D[n], troca);
+const pinheiro = (e = 4, troca) => (x, y) => por(x, y, e, PINHEIRO, troca);
 
 const PAISAGENS = {
-  campo: { a: '#7ccf57', b: '#5fb944', d: [(x, y) => flor(x, y, '#fff'), (x, y) => pinheiro(x, y, .6, '#2f8a3a'), (x, y) => flor(x, y, '#ff8fb0')] },
-  floresta: { a: '#3fa23c', b: '#328a34', d: [(x, y) => pinheiro(x, y, .85, '#1f6b2b'), (x, y) => pinheiro(x, y, .65, '#27803a')] },
-  deserto: { a: '#f0c36a', b: '#dda848', d: [(x, y) => cacto(x, y, .85), (x, y) => barraca(x, y, .7, '#fff3d6', '#dcc391')] },
-  mar: { a: '#2f9fe0', b: '#1f84c4', d: [(x, y) => onda(x, y), (x, y) => peixe(x, y, '#ffb02e'), (x, y) => peixe(x, y, '#ff7a3c')] },
-  montanha: { a: '#8ba6b8', b: '#6f8c9f', d: [(x, y) => pico(x, y, .62, '#54707f'), (x, y) => pinheiro(x, y, .6, '#2d6b45')] },
-  praia: { a: '#f7dc93', b: '#e8c56c', d: [(x, y) => palmeira(x, y, .85), (x, y) => onda(x, y, '#3db4ff')] },
-  noite: { a: '#33308a', b: '#262370', d: [(x, y) => barraca(x, y, .7), (x, y) => chama(x, y, .55), (x, y) => estrela(x, y, 3) + estrela(x + 20, y - 26, 2) + estrela(x - 16, y - 40, 2)] },
-  cidade: { a: '#a9d8a0', b: '#86c07d', d: [(x, y) => casa(x, y, .85, '#ffe3b0'), (x, y) => casa(x, y, .7, '#cfe4ff'), (x, y) => pinheiro(x, y, .5, '#2f8a3a')] },
-  rio: { a: '#49b6b0', b: '#349a95', d: [(x, y) => caiaque(x, y, '#ff7a1f'), (x, y) => onda(x, y), (x, y) => caiaque(x, y, '#2a2019')] },
+  campo: { a: '#7ccf57', b: '#5fb944', d: [e4('flor', BRANCA), pinheiro(), e4('flor')] },
+  floresta: { a: '#3fa23c', b: '#328a34', d: [pinheiro(5), pinheiro()] },
+  deserto: { a: '#f0c36a', b: '#dda848', d: [e4('cacto'), e4('barraca', AREIA)] },
+  mar: { a: '#2f9fe0', b: '#1f84c4', d: [e4('onda'), e4('peixe', { l: '#ffb02e', L: '#e08a10' }), e4('peixe')] },
+  montanha: { a: '#8ba6b8', b: '#6f8c9f', d: [e4('pico'), pinheiro(4, { v: '#1f5a38', V: '#2d6b45' })] },
+  praia: { a: '#f7dc93', b: '#e8c56c', d: [e4('palmeira'), e4('onda', { w: COR.i })] },
+  noite: { a: '#33308a', b: '#262370', d: [e4('barraca'), (x, y) => chama(x, y, 4), e4('estrelas')] },
+  cidade: { a: '#a9d8a0', b: '#86c07d', d: [e4('casa'), e4('casa', AZUL), pinheiro()] },
+  rio: { a: '#49b6b0', b: '#349a95', d: [e4('caiaque'), e4('onda'), e4('caiaque', PRETO)] },
 };
 export const corPaisagem = (p) => PAISAGENS[p].a;
 
+// linha do horizonte em degraus de 8
+const degrau = (v, n = 8) => Math.round(v / n) * n;
+function morro(base, fundo, fase = 0) {
+  let d = `M-1400 ${fundo}V${base}`, antes = null;
+  for (let x = -1400; x < 1760; x += 16) {
+    const y = degrau(base + Math.sin(x / 90 + fase) * 9 + Math.sin(x / 37 + fase * 2) * 5);
+    if (y !== antes) d += `H${x}V${y}`;
+    antes = y;
+  }
+  return `${d}H1760V${fundo}z`;
+}
+
 // Um trecho da trilha: largura fixa de 360, o caminho passa pelos pontos recebidos.
 export function cenario(paisagem, altura, pontos, primeiro) {
-  const p = PAISAGENS[paisagem];
-  const seq = [[180, altura + 6], [180, altura - 36], ...pontos, [180, -34]];
-  let d = `M${seq[0]}`;
-  for (let i = 1; i < seq.length; i++) {
-    const [x0, y0] = seq[i - 1], [x1, y1] = seq[i], m = (y0 + y1) / 2;
-    d += ` C${x0} ${m} ${x1} ${m} ${x1} ${y1}`;
+  const p = PAISAGENS[paisagem], fundo = altura + (primeiro ? 400 : 50);
+  const seq = [[180, altura + 8], [180, altura - 36], ...pontos, [180, -32]];
+  let borda = '', chao = '', marcas = '', i = 1;
+  for (let y = degrau(altura + 8); y > -40; y -= 8) {
+    while (i < seq.length - 1 && y < seq[i][1]) i++;
+    const [x0, y0] = seq[i - 1], [x1, y1] = seq[i], t = Math.min(1, Math.max(0, (y0 - y) / (y0 - y1)));
+    const x = degrau(x0 + (x1 - x0) * t * t * (3 - 2 * t));
+    borda += `M${x - 24} ${y}h48v8h-48z`;
+    chao += `M${x - 16} ${y}h32v8h-32z`;
+    if (y % 24 === 0) marcas += `M${x - 4} ${y}h8v8h-8z`;
   }
-  const morro = `M-1400 0Q-900-40-400 6Q-100-46 120-8T500-22Q640-40 760 4Q1200 40 1760-10V${altura + (primeiro ? 400 : 50)}H-1400z`;
-  const enfeites = pontos.map(([x, y], i) => p.d[i % p.d.length](x > 180 ? 52 + (i * 37) % 40 : 308 - (i * 37) % 40, y + 14)).join('');
-  return `<svg class="cena" viewBox="0 0 360 ${altura}" aria-hidden="true"><path d="${morro}" fill="${p.a}"/>
-<path d="M-1400 ${altura * .5}Q-800 ${altura * .4}-400 ${altura * .55}Q0 ${altura * .4} 240 ${altura * .56}T760 ${altura * .5}T1760 ${altura * .5}V${altura + (primeiro ? 400 : 50)}H-1400z" fill="${p.b}" opacity=".55"/>
-<path d="${d}" fill="none" stroke="#f3d79a" stroke-width="34" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="4 14" stroke-linecap="round"/>${enfeites}</svg>`;
+  let mato = '';
+  for (let k = 0; k < altura / 7; k++) mato += `M${degrau(-520 + (k * 389) % 1400)} ${degrau(24 + (k * 173) % (altura - 24))}h${k % 3 ? 8 : 16}v4h-8v4h-8z`;
+  const enfeites = pontos.map(([x, y], k) => p.d[k % p.d.length](x > 180 ? 52 + (k * 36) % 40 : 308 - (k * 36) % 40, degrau(y + 24))).join('');
+  return `<svg class="cena" viewBox="0 0 360 ${altura}" shape-rendering="crispEdges" aria-hidden="true"><path d="${morro(-8, fundo)}" fill="${p.a}"/><path d="${mato}" fill="${p.b}"/>
+<path d="${borda}" fill="#d9ae5f"/><path d="${chao}" fill="#f3d79a"/><path d="${marcas}" fill="#fff"/>${enfeites}</svg>`;
 }
 
-export const nuvens = '<svg class="cena" viewBox="0 0 360 250" aria-hidden="true"><circle cx="292" cy="96" r="34" fill="#ffe05c"/><path d="M24 150q8-26 34-18q12-26 42-10q30-5 28 28zM196 190q10-20 30-12q15-18 35 0q18 0 15 14z" fill="#fff"/><path d="M180 262v-84" stroke="#35180C" stroke-width="7" stroke-linecap="round"/><path d="M182 180l62 16-62 20z" fill="#FBBA00" stroke="#35180C" stroke-width="4" stroke-linejoin="round"/></svg>';
+const NUVEM = ['......wwww......', '....wwwwwwww....', '..wwwwwwwwwwww..', '.wwwwwwwwwwwwww.', 'wwwwwwwwwwwwwwww', '.aaaaaaaaaaaaaa.'];
+const SOL = espelho(['....yy', '..yyyy', '.yyyyy', '.yyyyy', 'yyyyyy', 'yyyyyy', 'yyyyyy', 'yyyyyy', '.yyyyy', '.yyyyy', '..yyyy', '....yy']);
+const MASTRO = ['KK..........', 'KKKKKKK.....', 'KKooooKKKK..', 'KKoooooooKKK', 'KKooooooooK.', 'KKoooooooKKK', 'KKooooKKKK..', 'KKKKKKK.....', ...Array(13).fill('KK..........')];
+export const nuvens = `<svg class="cena" viewBox="0 0 360 250" shape-rendering="crispEdges" aria-hidden="true">${por(292, 128, 6, SOL)}${por(76, 168, 7, NUVEM)}${por(244, 200, 5, NUVEM)}${por(202, 264, 4, MASTRO)}</svg>`;
 
+// ---------- ícones 16 x 16 ----------
 const I = {
-  estrela: '<path d="M0-15l4.4 9.6 10.6 1.2-7.8 7.2 2 10.4L0 8.2l-9.2 5.2 2-10.4-7.8-7.2 10.6-1.2z" fill="currentColor"/>',
-  check: '<path d="M-11 1l8 8 15-17" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>',
-  cadeado: '<path d="M-9-1h18v13H-9zM-6-1v-5a6 6 0 0 1 12 0v5" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>',
-  relogio: '<circle r="13" fill="none" stroke="currentColor" stroke-width="5"/><path d="M0-7V0l5 4" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>',
-  girar: '<path d="M11-6A12.5 12.5 0 1 0 12 5M12-14v9H3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>',
-  fogo: '<path d="M0-16c2 9 13 12 11 22c-1 6-6 9-11 9s-11-3-11-9c0-7 7-9 11-22z" fill="currentColor"/>',
-  trilha: '<path d="M-10 13C-16 2 12 4 8-4S-8-8-2-14" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><circle cx="9" cy="11" r="4" fill="currentColor"/>',
-  engrenagem: '<circle r="7" fill="none" stroke="currentColor" stroke-width="6"/><path d="M0-15v5M0 10v5M-15 0h5M10 0h5M-10.6-10.6l3.5 3.5M7.1 7.1l3.5 3.5M-10.6 10.6l3.5-3.5M7.1-7.1l3.5-3.5" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>',
-  escudo: '<path d="M0-15l13 5v9c0 8-6 13-13 16c-7-3-13-8-13-16v-9z" fill="currentColor"/>',
-  folha: '<path d="M-12 12C-16-8 0-16 14-14C15 2 6 14-8 9M-12 13L4-4" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
-  onda: '<path d="M-15-5q5-8 10 0t10 0 10 0M-15 7q5-8 10 0t10 0 10 0" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>',
-  livro: '<path d="M0-9C-5-13-11-13-15-11V10C-11 8-5 8 0 12C5 8 11 8 15 10V-11C11-13 5-13 0-9z" fill="currentColor"/>',
-  coracao: '<path d="M0 14C-22-1-14-15-6-13C-2-12 0-8 0-8S2-12 6-13C14-15 22-1 0 14z" fill="currentColor"/>',
-  sol: '<circle r="7" fill="currentColor"/><path d="M0-15v3M0 12v3M-15 0h3M12 0h3M-10.6-10.6l2 2M8.6 8.6l2 2M-10.6 10.6l2-2M8.6-8.6l2-2" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>',
-  pata: '<ellipse cy="6" rx="9" ry="7.5" fill="currentColor"/><circle cx="-11" cy="-3" r="4" fill="currentColor"/><circle cx="-4.5" cy="-9" r="4.3" fill="currentColor"/><circle cx="4.5" cy="-9" r="4.3" fill="currentColor"/><circle cx="11" cy="-3" r="4" fill="currentColor"/>',
-  barraca: '<path d="M0-13L15 12H5L0 1l-5 11h-10z" fill="currentColor"/>',
-  vaso: '<path d="M-7-14H7v4c0 3 7 5 7 12c0 7-5 12-9 12H-5c-4 0-9-5-9-12c0-7 7-9 7-12z" fill="currentColor"/>',
-  caiaque: '<path d="M-16-2Q0 6 16-2Q12 9 0 9T-16-2z" fill="currentColor"/><path d="M-8-13L9 4" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>',
-  coroa: '<path d="M-14 11V-9l8 8L0-13L6-1l8-8v20z" fill="currentColor"/>',
-  bussola: '<circle r="13" fill="none" stroke="currentColor" stroke-width="4"/><path d="M7-7L3 3L-7 7L-3-3z" fill="currentColor"/>',
-  bandeira: '<path d="M-11 15V-14" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M-8-13q6-3 11 0t11 0V3q-6 3-11 0t-11 0z" fill="currentColor"/>',
-  flor: '<circle cx="-7" cy="0" r="6" fill="currentColor"/><circle cx="7" cy="0" r="6" fill="currentColor"/><circle cy="-7" r="6" fill="currentColor"/><circle cy="7" r="6" fill="currentColor"/>',
+  estrela: espelho(['.......#', '.......#', '......##', '......##', '.....###', '########', '.#######', '..######', '...#####', '...#####', '..######', '..######', '..####..', '.###....', '.##.....', '........']),
+  check: ['................', '................', '.............##.', '............####', '...........####.', '..........####..', '.........####...', '.##.....####....', '####...####.....', '.####.####......', '..#######.......', '...#####........', '....###.........', '.....#..........', '................', '................'],
+  cadeado: espelho(['........', '.....###', '....####', '...###..', '...##...', '...##...', '..######', '..######', '..######', '..#####.', '..#####.', '..######', '..######', '..######', '........', '........']),
+  relogio: ['.....######.....', '...##########...', '..###......###..', '.###...##...###.', '.##....##....##.', '##.....##.....##', '##.....##.....##', '##.....##.....##', '##.....####...##', '##.....####...##', '##............##', '.##..........##.', '.###........###.', '..###......###..', '...##########...', '.....######.....'],
+  girar: ['.............##.', '....######...##.', '..##########.##.', '..###....######.', '.###......#####.', '.##.....#######.', '.##.....#######.', '.##.............', '.##.............', '.##..........##.', '.##..........##.', '.###........###.', '..###......###..', '..############..', '....########....', '................'],
+  fogo: ['.......##.......', '.......##.......', '......####......', '......#####.....', '.....######.....', '....########.#..', '..#.########.##.', '.##.###########.', '.######..######.', '.#####...######.', '.#####....#####.', '.####......####.', '.####......####.', '..####....####..', '...##########...', '.....######.....'],
+  trilha: ['...........###..', '..........#####.', '..........#####.', '..........#####.', '...........###..', '....#######.#...', '...########.....', '..##............', '..##............', '...########.....', '....########....', '...........##...', '.###.......##...', '#####.#######...', '#####.######....', '.###............'],
+  engrenagem: espelho(['......##', '......##', '..#..###', '.#######', '..######', '..####..', '.####...', '####....']).flatMap((l, i, a) => [l]),
+  escudo: espelho(['........', '.#######', '.#######', '.#######', '.#######', '.#######', '.#######', '.#######', '..######', '..######', '...#####', '....####', '.....###', '......##', '.......#', '........']),
+  folha: ['.............##.', '..........#####.', '.......########.', '.....#########..', '....######.###..', '...######.####..', '..######.#####..', '..#####.#####...', '.#####.######...', '.####.######....', '.###.######.....', '.##.######......', '...#####........', '.##.............', '##..............', '................'],
+  onda: ['................', '................', '...####...####..', '..######.######.', '.##...###...###.', '##.....##....##.', '................', '................', '...####...####..', '..######.######.', '.##...###...###.', '##.....##....##.', '................', '................', '................', '................'],
+  livro: espelho(['........', '........', '.#####..', '#######.', '#######.', '##...##.', '#######.', '##...##.', '#######.', '##...##.', '#######.', '#######.', '..#####.', '.....###', '........', '........']),
+  coracao: espelho(['........', '...###..', '..#####.', '.#######', '.#######', '.#######', '.#######', '.#######', '..######', '...#####', '....####', '.....###', '......##', '.......#', '........', '........']),
+  sol: espelho(['.......#', '.......#', '..#.....', '..##....', '...#.###', '....####', '...#####', '##.#####', '##.#####', '...#####', '....####', '...#.###', '..##....', '..#.....', '.......#', '.......#']),
+  pata: espelho(['........', '....##..', '....###.', '....###.', '##...##.', '###.....', '###...##', '.##..###', '....####', '...#####', '...#####', '...#####', '...#####', '....###.', '........', '........']),
+  barraca: espelho(['........', '......#.', '.......#', '......##', '......##', '.....###', '.....###', '....###.', '....###.', '...###..', '...###..', '..####..', '..###...', '.####...', '########', '........']),
+  vaso: espelho(['........', '....####', '....####', '.....###', '.....###', '....####', '...#####', '..######', '..######', '..######', '..######', '..######', '...#####', '....####', '....####', '........']),
+  caiaque: ['................', '..##............', '..###...........', '...###..........', '.....##.........', '......##........', '.......##.......', '#.......##.....#', '###......##..###', '##########.#####', '.##############.', '..############..', '....########....', '................', '................', '................'],
+  coroa: espelho(['........', '........', '.......#', '.......#', '#.....##', '##....##', '###..###', '########', '########', '########', '########', '........', '########', '########', '........', '........']),
+  bussola: ['.....######.....', '...##########...', '..###......###..', '.###........###.', '.##.......##.##.', '##......####..##', '##.....#####..##', '##....##.###..##', '##..###.##....##', '##..#####.....##', '##..####......##', '.##.##.......##.', '.###........###.', '..###......###..', '...##########...', '.....######.....'],
+  bandeira: ['.##.............', '.##.###.........', '.##.#######.....', '.##.##########..', '.##.##########..', '.##.##########..', '.##.##########..', '.##.##########..', '.##....#######..', '.##.......####..', '.##.............', '.##.............', '.##.............', '.##.............', '.##.............', '................'],
+  flor: espelho(['........', '.....###', '....####', '....####', '..#.####', '.#######', '.######.', '.#####..', '.#####..', '.######.', '.#######', '..#.####', '....####', '....####', '.....###', '........']),
 };
-export const icone = (n, t = 28) => `<svg class="ic" viewBox="-18 -18 36 36" width="${t}" height="${t}" aria-hidden="true">${I[n]}</svg>`;
+I.engrenagem = [...I.engrenagem, ...[...I.engrenagem].reverse()];
+export const icone = (n, t = 32) => `<svg class="ic" viewBox="0 0 16 16" width="${t}" height="${t}" shape-rendering="crispEdges" aria-hidden="true">${mapa(I[n])}</svg>`;
 
-const CORES_D = ['#0a4da3', '#1c8a3c', '#c9102f', '#0f8f9c', '#6b3fa0', '#d8572a'];
+// ---------- distintivos ----------
+const ESCUDO = Array.from({ length: 26 }, (_, y) => (y < 15 ? 12 : Math.max(2, 12 - Math.ceil((y - 14) * .95))));
+const faixa = (folga, cor) => `<path d="${ESCUDO.slice(folga, 26 - folga).map((m, i) => { const w = m - folga; return w > 0 ? `M${14 - w} ${i + folga + 1}h${w * 2}v1h-${w * 2}z` : ''; }).join('')}" fill="${cor}"/>`;
+const CORES_D = [['#0a4da3', '#3b78c8'], ['#1c8a3c', '#4bb268'], ['#c9102f', '#e8506a'], ['#0f8f9c', '#45b9c4'], ['#6b3fa0', '#9468c6'], ['#d8572a', '#f08558']];
 export function distintivo(nomeIcone, i, ganho = true) {
-  const c = ganho ? CORES_D[i % CORES_D.length] : 'none';
-  return `<svg class="distintivo${ganho ? '' : ' vazio'}" viewBox="-54 -50 112 112" aria-hidden="true">${ganho ? '<path d="M-44-40h88v52L0 48-44 12z" transform="translate(4 6)" fill="#35180C"/>' : ''}
-<path d="M-44-40h88v52L0 48-44 12z" fill="${c}" stroke="${ganho ? '#fff' : '#35180C'}" stroke-width="${ganho ? 7 : 4}" stroke-linejoin="round" ${ganho ? '' : 'stroke-dasharray="8 8" opacity=".55"'}/><g transform="translate(0 -8) scale(1.45)" color="${ganho ? '#fff' : '#35180C'}" ${ganho ? '' : 'opacity=".45"'}>${I[nomeIcone]}</g></svg>`;
+  const [c, claro] = CORES_D[i % CORES_D.length];
+  const tracejado = ESCUDO.map((m, y) => (y % 4 < 2 ? `M${14 - m} ${y + 1}h1v1h-1zM${13 + m} ${y + 1}h1v1h-1z` : '')).join('') + 'M4 1h2v1h-2zM8 1h2v1h-2zM12 1h2v1h-2zM16 1h2v1h-2zM20 1h2v1h-2z';
+  return `<svg class="distintivo${ganho ? '' : ' vazio'}" viewBox="0 0 28 28" shape-rendering="crispEdges" aria-hidden="true">${ganho
+    ? `${faixa(0, COR.K)}${faixa(1, '#fff')}${faixa(2, c)}<path d="M4 3h20v1h-19v9h-1z" fill="${claro}"/>` : `<path d="${tracejado}" fill="${COR.K}" opacity=".6"/>`}
+<g transform="translate(6 4)" color="${ganho ? '#fff' : COR.K}" ${ganho ? '' : 'opacity=".4"'}>${mapa(I[nomeIcone])}</g></svg>`;
 }
 
-export const listras = '<svg class="listras" viewBox="0 0 360 700" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60l33 16L0 94zM0 230l26 13-26 15zM0 480l31 15-31 17zM360 130l-32 15 32 18zM360 380l-27 14 27 16zM360 600l-34 16 34 20z" fill="#35180C"/><path d="M0 145l20 9-20 10zM360 255l-19 9 19 10zM0 370l18 9-18 10zM360 500l-20 9 20 10z" fill="#C18010"/></svg>';
+// garras do tigre nas bordas da tela
+const GARRA = ['KKKKKK....', 'KKKKKKKK..', 'KKKKKKKKKK', 'KKKKKKKK..', 'KKKKKK....'], MIUDA = ['bbbb..', 'bbbbbb', 'bbbb..'];
+const lado = (l) => [[8, GARRA], [20, MIUDA], [31, GARRA], [50, MIUDA], [64, GARRA], [82, MIUDA], [92, GARRA]].map(([y, m]) => `<svg class="garra ${l}" style="top:${y}%" viewBox="0 0 ${m[0].length} ${m.length}" width="${m[0].length * 4}" shape-rendering="crispEdges">${mapa(m)}</svg>`).join('');
+export const listras = `<div class="listras" aria-hidden="true">${lado('esq')}${lado('dir')}</div>`;
 
+// ---------- cenas grandes ----------
 export function cenaFogueira(dias, acesa) {
-  const s = Math.min(.8 + dias * .09, 1.75);
-  return `<svg class="cena-fogueira" viewBox="0 0 360 360" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><defs><linearGradient id="ceu" x2="0" y2="1"><stop stop-color="#140f45"/><stop offset=".6" stop-color="#4b2f9c"/><stop offset="1" stop-color="#e0668a"/></linearGradient><radialGradient id="luz"><stop stop-color="#ffb347" stop-opacity=".85"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient></defs>
-<rect x="-1400" width="3160" height="360" fill="url(#ceu)"/>${Array.from({ length: 150 }, (_, i) => `<circle cx="${-700 + i * 67 % 1760}" cy="${i * 41 % 200}" r="${1 + i % 3 * .6}" fill="#fff" opacity=".8"/>`).join('')}
-<circle cx="66" cy="60" r="24" fill="#fff3c4"/><circle cx="76" cy="53" r="21" fill="#2a1f69"/>
-<path d="M-1400 240H-400Q100 210 210 246T760 230H1760V360H-1400z" fill="#33206f"/>${pinheiro(28, 270, 1, '#241656')}${pinheiro(330, 262, 1.15, '#241656')}<path d="M-1400 304H-400Q180 262 760 300H1760V360H-1400z" fill="#1a1042"/>
-${barraca(72, 322, .95)}<g transform="translate(232 214) scale(.5)">${T(dias > 0)}</g>${acesa || dias ? `<circle cx="178" cy="300" r="${60 + s * 45}" fill="url(#luz)"/>${chama(178, 326, s)}` : brasa(178, 326, 1)}</svg>`;
+  const e = Math.min(4 + Math.floor(dias / 3), 8), viva = acesa || dias;
+  const ceu = ['#140f45', '#1c1452', '#261a62', '#322274', '#432b88', '#5b3595', '#7d4398', '#a45292', '#c95f8c'];
+  const halo = (r, o) => { let d = ''; for (let y = -r; y < r; y += 8) { const w = degrau(Math.sqrt(r * r - (y + 4) ** 2)); d += `M${180 - w} ${296 + y}h${w * 2}v8h-${w * 2}z`; } return `<path d="${d}" fill="#ffb347" opacity="${o}"/>`; };
+  const noite = { v: '#241656', V: '#2b1b63', t: '#1a1042' };
+  return `<svg class="cena-fogueira" viewBox="0 0 360 360" preserveAspectRatio="xMidYMax meet" shape-rendering="crispEdges" aria-hidden="true">${ceu.map((c, i) => `<path d="M-1400 ${i * 32 - (i ? 0 : 400)}h3160v${i ? 32 : 432}h-3160z" fill="${c}"/>`).join('')}
+<path d="${Array.from({ length: 150 }, (_, i) => { const t = i % 5 ? 2 : 4; return `M${-700 + i * 67 % 1760} ${i * 41 % 200}h${t}v${t}h-${t}z`; }).join('')}" fill="#fff"/>
+${por(66, 84, 4, SOL, { y: '#fff3c4' })}${por(78, 76, 4, SOL.slice(1, 11), { y: ceu[1] })}
+<path d="${morro(240, 360)}" fill="#33206f"/>${por(28, 288, 7, PINHEIRO, noite)}${por(332, 284, 8, PINHEIRO, noite)}<path d="${morro(296, 360, 2)}" fill="#1a1042"/>
+${viva ? halo(56 + e * 8, .18) + halo(32 + e * 6, .28) : ''}${por(72, 328, 5, D.barraca)}<g transform="translate(238 252) scale(3)">${T(dias > 0)}</g>${viva ? chama(180, 336, e) : `${por(180, 336, 4, D.lenha)}<path d="M168 320h8v4h-8zM180 316h8v8h-8zM192 320h4v4h-4z" fill="#ff6a1f"/>`}</svg>`;
 }
+
+// a tela de início: acampamento de dia, com o tigre no alto do morro
+export const cenaCapa = `<svg class="cena-capa" viewBox="0 0 360 300" preserveAspectRatio="xMidYMax slice" shape-rendering="crispEdges" aria-hidden="true"><g class="ceu">${por(284, 84, 5, SOL)}${por(64, 78, 5, NUVEM)}${por(232, 34, 3, NUVEM)}</g>
+<path d="${morro(176, 304, 1)}" fill="#5fb944"/>${por(26, 200, 6, PINHEIRO)}${por(330, 200, 6, PINHEIRO)}<path d="${morro(224, 304, 3)}" fill="#7ccf57"/>
+${por(70, 252, 5, D.barraca)}${chama(284, 280, 3)}<g transform="translate(108 122) scale(4.5)">${T(true)}</g>${por(30, 288, 4, D.flor)}${por(330, 290, 4, D.flor, BRANCA)}</svg>`;
+
+// símbolo do app: o rosto do tigre
+export const rosto = mapa(espelho([...CABECA, ...FELIZ, '...KKbbbbbbbbb', '.....KKKKKKKKK']));
