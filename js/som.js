@@ -1,5 +1,5 @@
 // Efeitos 8-bit gerados na hora e a trilha de fundo, em laço.
-let ctx, fundo, volume, carregando, quer;
+let ctx, tocando, carregando, quer, escolha = 0, baixo = false, relogio;
 const audio = () => { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); return ctx; };
 const nota = (f, quando, dur, vol = 0.07) => {
   const o = ctx.createOscillator(), v = ctx.createGain(), t = ctx.currentTime + quando;
@@ -41,27 +41,66 @@ export function tocar(nome, ligado = true, tom = 0) { // tom: semitons acima, pa
   } catch { /* aparelho sem áudio */ }
 }
 
-// O arquivo repete o começo depois do laço: assim a emenda não aparece em nenhum aparelho.
-const LACO = 66.6837; // segundos: 20 compassos
-export async function musica(ligada) {
-  quer = ligada;
-  try {
-    if (!ligada) { if (volume) volume.gain.setTargetAtTime(0, ctx.currentTime, .1); if (fundo) { fundo.stop(ctx.currentTime + .5); fundo = null; } return; }
-    audio().resume();
-    if (fundo || carregando) return;
-    carregando = true;
-    const r = await fetch('audio/trilha.mp3');
-    if (!r.ok) return;
-    const b = await ctx.decodeAudioData(await r.arrayBuffer());
-    if (!quer) return;
-    fundo = ctx.createBufferSource(); volume = ctx.createGain();
-    Object.assign(fundo, { buffer: b, loop: true, loopStart: 1, loopEnd: 1 + LACO });
-    volume.gain.setValueAtTime(0, ctx.currentTime);
-    volume.gain.linearRampToValueAtTime(.3, ctx.currentTime + 1.5);
-    fundo.connect(volume).connect(ctx.destination);
-    fundo.start();
-  } catch { /* sem áudio ou sem internet na primeira vez */ } finally { carregando = false; }
+// ---------- trilhas ----------
+// Cada arquivo repete o começo depois do laço: assim a emenda não aparece em nenhum aparelho.
+// laco: segundos da volta; vezes: voltas antes de passar à próxima, quando elas se revezam
+export const TRILHAS = [
+  { nome: 'Fogueira', arq: 'trilha', laco: 66.6837, vezes: 2 },
+  { nome: 'Manhã na mata', arq: 'trilha-2', laco: 48, vezes: 3 },
+  { nome: 'Noite estrelada', arq: 'trilha-3', laco: 58.1801, vezes: 2 },
+];
+const ALTURA = .3, BAIXA = .06, TROCA = 4; // volume normal, volume durante a leitura e segundos de passagem
+let vez = Math.floor(Math.random() * TRILHAS.length);
+const nivel = () => (baixo ? BAIXA : ALTURA);
+function sair(t, dur) {
+  t.volume.gain.cancelScheduledValues(ctx.currentTime);
+  t.volume.gain.setTargetAtTime(0, ctx.currentTime, dur / 4);
+  t.fonte.stop(ctx.currentTime + dur * 1.5);
 }
+async function entrar(n) {
+  if (carregando) return;
+  carregando = true;
+  try {
+    const t = TRILHAS[n], r = await fetch(`audio/${t.arq}.mp3`);
+    if (!r.ok) throw 0;
+    const b = await ctx.decodeAudioData(await r.arrayBuffer());
+    if (!quer || (escolha && escolha - 1 !== n)) return;
+    const fonte = ctx.createBufferSource(), volume = ctx.createGain(), dur = tocando ? TROCA : 1.5;
+    Object.assign(fonte, { buffer: b, loop: true, loopStart: 1, loopEnd: 1 + t.laco });
+    volume.gain.setValueAtTime(0, ctx.currentTime);
+    volume.gain.setTargetAtTime(nivel(), ctx.currentTime, dur / 4);
+    fonte.connect(volume).connect(ctx.destination);
+    fonte.start();
+    if (tocando) sair(tocando, dur);
+    tocando = { n, fonte, volume, fim: ctx.currentTime + t.laco * t.vezes };
+    vez = n;
+  } catch { // sem áudio ou sem internet: fica na trilha que já toca e tenta outra mais tarde
+    if (tocando) tocando.fim = ctx.currentTime + 60; else vez = (n + 1) % TRILHAS.length;
+  } finally {
+    carregando = false;
+    if (quer && escolha && escolha - 1 !== n && tocando?.n !== escolha - 1) entrar(escolha - 1); // a escolha mudou enquanto carregava
+  }
+}
+// qual: 0 reveza as trilhas; 1, 2 ou 3 fica sempre na mesma
+export function musica(ligada, qual = escolha) {
+  quer = ligada;
+  const mudou = qual !== escolha;
+  escolha = qual;
+  try {
+    if (!ligada) { if (tocando) { sair(tocando, .4); tocando = null; } return; }
+    audio().resume();
+    if (!tocando) entrar(escolha ? escolha - 1 : vez);
+    else if (mudou && escolha && tocando.n !== escolha - 1) entrar(escolha - 1);
+    else if (mudou && !escolha) tocando.fim = ctx.currentTime + TRILHAS[tocando.n].laco;
+    relogio ||= setInterval(() => { if (quer && !escolha && tocando && ctx.currentTime >= tocando.fim) entrar((tocando.n + 1) % TRILHAS.length); }, 1000);
+  } catch { /* aparelho sem áudio */ }
+}
+export const trilhaAtual = () => (tocando ? tocando.n + 1 : 0);
 // a trilha fica baixinha enquanto a voz lê
-export function abafar(sim) { if (fundo && volume) volume.gain.setTargetAtTime(sim ? .06 : .3, ctx.currentTime, .15); }
+export function abafar(sim) {
+  baixo = sim;
+  if (!tocando) return;
+  tocando.volume.gain.cancelScheduledValues(ctx.currentTime);
+  tocando.volume.gain.setTargetAtTime(nivel(), ctx.currentTime, .15);
+}
 document.addEventListener('visibilitychange', () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });

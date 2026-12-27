@@ -30,6 +30,7 @@ Todas as doze classes estão prontas.
 - Acertos seguidos formam um combo, comemorado em 3, 5, 8, 10, 15 e 20, e depois a cada 10.
 - O botão com o alto-falante lê a pergunta, as respostas e a explicação com a voz do próprio aparelho. No desafio, o relógio espera a leitura.
 - Em Ajustes, a página do instrutor mostra as lições que mais precisam de reforço. Os dados não saem do aparelho.
+- Três trilhas de fundo se revezam. Em Ajustes dá para escolher uma só ou desligar a música e manter os efeitos.
 - O progresso fica no navegador. O backup no Google é opcional: veja [docs/backup-google.md](docs/backup-google.md).
 
 ## Publicar no GitHub Pages
@@ -63,7 +64,7 @@ Depois abra `http://localhost:8000`.
 - Textos bíblicos: Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Citados em pequena quantidade, com referência; o montador conta os versículos e para se passar de 500 ou de 25% do conteúdo.
 - As perguntas são originais. Os textos integrais dos livros e dos cadernos não estão neste repositório e não devem ser incluídos.
 - Fontes Jersey 15 e Press Start 2P: SIL Open Font License, em `fonts/`.
-- Trilha de fundo (`audio/trilha.mp3`): tema original gerado com o ElevenLabs Music. Não usa a melodia do Hino dos Desbravadores. Os efeitos gravados em `audio/` também vêm do ElevenLabs.
+- Trilhas de fundo (`audio/trilha.mp3`, `trilha-2.mp3` e `trilha-3.mp3`): temas originais gerados com o ElevenLabs Music. Não usam a melodia do Hino dos Desbravadores. Os efeitos gravados em `audio/` também vêm do ElevenLabs.
 - Projeto independente, sem vínculo oficial com o Clube de Desbravadores. Não usa os emblemas oficiais.
 
 ## Arte
