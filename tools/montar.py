@@ -14,7 +14,9 @@ CLASSES = [("amigo", ["amigo-1.txt", "amigo-2.txt", "amigo-3.txt"]),
            ("pesquisador", ["pesquisador-1.txt", "pesquisador-2.txt", "pesquisador-3.txt"]),
            ("pesquisador-de-campo-e-bosque", ["pesquisador-de-campo-e-bosque.txt"]),
            ("pioneiro", ["pioneiro-1.txt", "pioneiro-2.txt", "pioneiro-3.txt"]),
-    ("pioneiro-de-novas-fronteiras", ["pioneiro-de-novas-fronteiras.txt"])]
+    ("pioneiro-de-novas-fronteiras", ["pioneiro-de-novas-fronteiras.txt"]),
+    ("excursionista", ["excursionista-1.txt", "excursionista-2.txt", "excursionista-3.txt"]),
+    ("excursionista-na-mata", ["excursionista-na-mata.txt"])]
 PAISAGENS = {"campo", "floresta", "deserto", "mar", "montanha", "praia", "noite", "cidade", "rio"}
 LIMITE_NVI = 500
 erros, versos_nvi = [], set()
