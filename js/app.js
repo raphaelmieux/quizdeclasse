@@ -1,0 +1,381 @@
+import { CLASSES } from './config.js';
+import * as M from './motor.js';
+import * as A from './arte.js';
+import { tocar } from './som.js';
+import * as B from './backup.js';
+
+const CHAVE = 'quizdeclasse';
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const app = $('#app');
+const caixa = $('#caixa');
+
+// ---------- progresso guardado no aparelho ----------
+let estado = M.estadoNovo();
+let podeGuardar = true;
+try {
+  const lido = JSON.parse(localStorage.getItem(CHAVE));
+  if (lido?.v === 1) estado = { ...estado, ...lido, ajustes: { ...estado.ajustes, ...lido.ajustes } };
+} catch { /* começa do zero */ }
+function guardar() {
+  estado.mod = Date.now();
+  try { localStorage.setItem(CHAVE, JSON.stringify(estado)); } catch { podeGuardar = false; }
+}
+const som = (n) => tocar(n, estado.ajustes.som);
+
+// ---------- conteúdo ----------
+const carregadas = new Map();
+async function carregarClasse(id) {
+  if (!carregadas.has(id)) {
+    const r = await fetch(`data/${id}.json`);
+    if (!r.ok) throw new Error(id);
+    carregadas.set(id, M.indexar(await r.json()));
+  }
+  return carregadas.get(id);
+}
+const todas = () => CLASSES.map((c) => carregadas.get(c.id)).filter(Boolean);
+const atual = () => carregadas.get(estado.classe);
+
+function pintar() {
+  const c = CLASSES.find((x) => x.id === estado.classe);
+  const s = document.documentElement.style;
+  s.setProperty('--c', c.cor); s.setProperty('--cs', c.sombra); s.setProperty('--ct', c.escura ? '#35180C' : '#fff');
+}
+
+// ---------- moldura e navegação ----------
+const ABAS = [['trilha', 'Trilha', 'trilha'], ['fogueira', 'Fogueira', 'fogo'], ['distintivos', 'Distintivos', 'escudo'], ['ajustes', 'Ajustes', 'engrenagem']];
+let sessao = null;
+
+function tela(html, { classe = '', aba = null } = {}) {
+  clearInterval(sessao?.relogio);
+  app.className = classe;
+  const n = aba === null ? 0 : M.vencidas(todas(), estado);
+  app.innerHTML = html + (aba === null ? '' : `<nav aria-label="Principal">${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 26)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}</nav>`);
+  scrollTo(0, 0);
+}
+const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses };
+
+// ---------- trilha ----------
+const PASSO = 104;
+function telaTrilha() {
+  const c = atual(), i0 = M.noAtual(c, estado), fogo = M.fogueira(estado);
+  let i = 0;
+  const trechos = c.trechos.map((t, ti) => {
+    const nos = c.nos.filter((n) => n.trecho === ti);
+    const altura = nos.length * PASSO + 128;
+    const pontos = nos.map((_, k) => [180 + Math.round(Math.sin((i + k) * .95 + .4) * 82), altura - 146 - k * PASSO]);
+    const cor = nos.map((n, k) => {
+      const idx = i + k, feito = estado.nos[n.id], vez = idx === i0, aberto = feito || vez || estado.ajustes.livre;
+      const est = vez ? 'vez' : feito ? 'feito' : aberto ? 'aberto' : 'preso';
+      const ic = !aberto ? 'cadeado' : n.tipo === 'desafio' ? 'relogio' : n.tipo === 'revisao' ? 'girar' : feito ? 'check' : 'estrela';
+      const rotulo = `${n.nome}${feito ? ', concluída' : vez ? ', próxima fase' : aberto ? '' : ', bloqueada'}`;
+      const [x, y] = pontos[k];
+      return `<button class="no ${est} ${n.tipo}" data-no="${idx}" style="left:${x / 3.6}%;top:${y}px" aria-label="${esc(rotulo)}">${A.icone(ic, vez ? 36 : 30)}</button>${vez ? `<span class="guia" style="left:${(x > 180 ? x - 92 : x + 92) / 3.6}%;top:${y}px">${A.tigre()}</span>` : ''}`;
+    }).join('');
+    i += nos.length;
+    return `<section class="trecho" style="height:${altura}px;z-index:${c.trechos.length - ti}" aria-label="Trecho ${ti + 1}: ${esc(t.nome)}">${A.cenario(t.paisagem, altura, pontos, ti === 0)}<h2 class="placa" style="top:${altura - 76}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${cor}</section>`;
+  }).join('');
+  tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 22)}${fogo.atual}</button></header>
+    <main class="trilha">${trechos}<div class="cume">${A.nuvens}${i0 >= c.nos.length ? '<p>Você chegou ao topo!</p>' : ''}</div></main>`, { classe: 't-trilha', aba: 'trilha' });
+  const alvo = $('.no.vez') || $('.cume');
+  scrollTo(0, alvo.getBoundingClientRect().top + scrollY - innerHeight * .55);
+}
+
+function abrirNo(idx) {
+  const c = atual(), n = c.nos[idx], i0 = M.noAtual(c, estado);
+  const feito = estado.nos[n.id], livre = feito || idx === i0 || estado.ajustes.livre;
+  const t = c.trechos[n.trecho];
+  if (!livre) return dialogo(`<h2>Ainda não!</h2><p>Primeiro termine a fase <b>${esc(c.nos[i0].nome)}</b>. Um passo de cada vez.</p>`, [['Ir para a fase', () => abrirNo(i0)], ['Fechar']]);
+  if (n.tipo === 'licao') {
+    return dialogo(`<h2>${esc(n.licao.nome)}</h2><p>${n.licao.questoes.length} perguntas, sem relógio.${feito ? ' Você já passou por aqui: agora algumas voltam de um jeito diferente.' : ''}</p><p class="fonte">Requisito ${esc(n.licao.req)} do cartão</p>`, [[feito ? 'Treinar de novo' : 'Começar', () => comecarLicao(n)], ['Agora não']]);
+  }
+  if (n.tipo === 'revisao') {
+    const qs = M.montarRevisao(todas(), c, n.trecho, n.ate, estado);
+    if (!qs.length) return dialogo('<h2>Nada para revisar ainda</h2><p>Faça uma lição primeiro.</p>', [['Fechar']]);
+    return dialogo(`<h2>${n.nome}</h2><p>Coisas deste trecho misturadas com as antigas, para nada escapar da memória. Sem relógio.</p>`, [['Revisar', () => comecar({ no: n, questoes: qs, titulo: n.nome })], ['Agora não']]);
+  }
+  const rec = estado.rec[n.id];
+  dialogo(`<div class="dist-g">${A.distintivo(t.icone, n.trecho, true)}</div><h2>Desafio do relógio</h2><p>${M.TOTAL_DESAFIO} perguntas contra o tempo. Acerte ${M.MINIMO_DESAFIO} para ganhar o distintivo <b>${esc(t.distintivo)}</b>.</p><p>${rec ? `Seu recorde: <b>${mmss(rec)}</b>. Consegue ser mais rápido?` : 'Se não der, você não perde nada: treina e tenta de novo.'}</p>`, [['Valendo!', () => comecarDesafio(n)], ['Vou treinar mais']]);
+}
+
+function dialogo(html, botoes) {
+  caixa.innerHTML = `<div>${html}<div class="op">${botoes.map(([r], i) => `<button data-b="${i}" class="${i ? 'leve' : 'forte'}">${esc(r)}</button>`).join('')}</div></div>`;
+  caixa.onclick = (e) => {
+    const b = e.target.closest('[data-b]');
+    if (b) { caixa.close(); botoes[b.dataset.b][1]?.(); } else if (e.target === caixa) caixa.close();
+  };
+  if (!caixa.open) caixa.showModal();
+}
+
+// ---------- sessão de perguntas ----------
+const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+function comecarLicao(n) {
+  const { aquecer, questoes } = M.montarLicao(todas(), n.licao, estado);
+  const aula = n.licao.aula.map((c) => ({ tipo: 'aula', ...c }));
+  comecar({ no: n, titulo: n.licao.nome, questoes: [...aquecer, ...aula, ...questoes] });
+}
+function comecarDesafio(n) {
+  const questoes = M.montarDesafio(todas(), atual(), n.trecho);
+  comecar({ no: n, titulo: 'Desafio', questoes, tempo: M.tempoDesafio(questoes, estado.ajustes.calmo) });
+}
+
+function comecar(s) {
+  clearInterval(sessao?.relogio);
+  const fila = [...s.questoes];
+  sessao = { ...s, fila, total: fila.length, feitas: 0, primeiras: 0, perguntas: fila.filter((q) => q.tipo !== 'aula').length, errou: new Set(), seguidas: 0, gasto: 0, vez: 0 };
+  if (s.tempo) {
+    sessao.inicio = performance.now();
+    const passo = () => {
+      sessao.gasto = (performance.now() - sessao.inicio) / 1000;
+      const falta = Math.max(0, sessao.tempo - sessao.gasto), e = $('.relogio');
+      if (e) { e.lastChild.textContent = mmss(Math.ceil(falta)); e.classList.toggle('pouco', falta <= 15); }
+      if (falta <= 0) fimDesafio(true);
+    };
+    proxima();
+    sessao.relogio = setInterval(passo, 250);
+    passo();
+  } else proxima();
+}
+
+function proxima() {
+  const s = sessao, q = s.fila[0];
+  if (!q) return s.tempo ? fimDesafio(false) : fimSessao();
+  const pct = Math.round((s.feitas / s.total) * 100);
+  app.className = `t-sessao ${s.tempo ? 'desafio' : ''}`;
+  app.innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 22)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}</header><main class="q">${q.tipo === 'aula' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
+  s.travado = false;
+  scrollTo(0, 0);
+  const h = $('.q h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+}
+
+const referencia = (q) => q.nvi ? `${esc(q.t || q.fonte)}, NVI` : '';
+const cartao = (c) => `<p class="etq">${c.nvi ? 'Versículo' : 'Para aprender'}</p><h1>${esc(c.t)}</h1><div class="fala alto">${A.tigre(true)}<p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p></div>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}<button class="forte fim" data-segue>Entendi</button>`;
+
+const INSTR = { ord: 'Toque nas frases na ordem certa', par: 'Toque em um item e depois no par dele', pistas: 'Quem é? Peça mais pistas se precisar', vf: 'Certo ou errado?' };
+function pergunta(q) {
+  const etq = q.aquecimento ? 'Para não esquecer' : q.volta ? 'Vamos tentar de outro jeito' : INSTR[q.tipo] || 'Escolha a resposta';
+  let corpo = '';
+  const ops = (lista) => `<div class="op">${M.embaralhar(lista).map((o) => `<button data-r="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+  if (q.tipo === 'mc') corpo = ops([q.certa, ...q.erradas]);
+  if (q.tipo === 'vf') corpo = `${q.resposta ? `<p class="disse">Resposta: <b>${esc(q.resposta)}</b></p>` : ''}<div class="op dois"><button data-vf="1">Certo</button><button data-vf="">Errado</button></div>`;
+  if (q.tipo === 'pistas') { q.abertas = 1; corpo = `<ol class="pistas"><li>${esc(q.pistas[0])}</li></ol><button class="leve mais" data-pista>Mais uma pista</button>${ops([q.certa, ...q.erradas])}`; }
+  if (q.tipo === 'ord') { q.ordem = []; corpo = `<ol class="casas">${q.itens.map(() => '<li></li>').join('')}</ol><div class="banco">${mexer(q.itens).map((o) => `<button data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><button class="forte" data-conferir disabled>Conferir</button>`; }
+  if (q.tipo === 'par') { q.falhas = 0; q.feitos = 0; corpo = `<div class="pares"><div>${M.embaralhar(q.pares).map((p) => `<button data-e="${esc(p[0])}" aria-pressed="false">${esc(p[0])}</button>`).join('')}</div><div>${M.embaralhar(q.pares).map((p) => `<button data-d="${esc(p[1])}">${esc(p[1])}</button>`).join('')}</div></div>`; }
+  const enun = q.tipo === 'par' || q.tipo === 'ord' || q.p.length > 95 ? `<h1 class="menor">${esc(q.p)}</h1>` : `<div class="fala">${A.tigre()}<h1>${esc(q.p).replace('____', '<span class="lacuna"><span class="so-leitor">lacuna</span></span>')}</h1></div>`;
+  return `<p class="etq">${etq}</p>${enun}${corpo}`;
+}
+// nunca entregar a sequência já pronta
+const mexer = (itens) => { let r; do r = M.embaralhar(itens); while (r.every((x, i) => x === itens[i])); return r; };
+
+function responder(certo, detalhe = '') {
+  const s = sessao;
+  if (s.travado) return;
+  s.travado = true;
+  const q = s.fila.shift(), vez = ++s.vez;
+  if (!q.volta) { M.registrar(estado, q.id, certo); if (certo) s.primeiras++; else s.errou.add(q.id); }
+  s.seguidas = certo ? s.seguidas + 1 : 0;
+  estado.seq = Math.max(estado.seq, s.seguidas);
+  if (certo || s.tempo) s.feitas++;
+  else {
+    // o erro volta mais à frente, em outro formato
+    const orig = todas().map((c) => c.q.get(q.id)).find(Boolean);
+    let nova = M.variante(orig);
+    if (nova.tipo === q.tipo && q.variante) nova = orig;
+    s.fila.splice(Math.min(3, s.fila.length), 0, { ...nova, volta: true });
+  }
+  guardar();
+  som(certo ? 'certo' : 'errado');
+  app.querySelectorAll('.q button').forEach((b) => { b.disabled = true; });
+  const i = $('.pg i'); i.style.width = `${(s.feitas / s.total) * 100}%`;
+  const frase = certo ? (s.seguidas >= 5 ? `${s.seguidas} seguidas! Que garra!` : ['Isso aí!', 'Muito bem!', 'Boa!', 'Certinho!'][s.feitas % 4]) : s.tempo ? 'Quase!' : 'Quase! Essa volta daqui a pouco.';
+  $('.retorno').innerHTML = `<div class="${certo ? 'bom' : 'ruim'}"><h2>${frase}</h2>${detalhe ? `<p>${detalhe}</p>` : ''}${s.tempo ? '' : `<p>${esc(q.exp)}</p><p class="fonte">${esc(q.fonte)}${q.nvi ? ', NVI' : ''}</p>`}<button class="forte" data-segue>Continuar</button></div>`;
+  $('.retorno [data-segue]').focus({ preventScroll: true });
+  if (s.tempo && certo) setTimeout(() => { if (sessao === s && s.travado && s.vez === vez) proxima(); }, 650);
+}
+
+const marcar = (sel, certa) => app.querySelectorAll(sel).forEach((b) => { if (Object.values(b.dataset)[0] === certa) b.classList.add('ok'); });
+
+function cliqueSessao(b) {
+  const s = sessao, q = s.fila[0], d = b.dataset;
+  if ('sair' in d) return dialogo('<h2>Sair agora?</h2><p>O que você já respondeu fica guardado, mas a fase recomeça depois.</p>', [['Continuar jogando'], ['Sair', () => { clearInterval(s.relogio); guardar(); telaTrilha(); }]]);
+  if ('segue' in d) { if (!s.travado) { s.fila.shift(); s.feitas++; } return proxima(); }
+  if (s.travado) return;
+  if ('pista' in d) {
+    $('.pistas').insertAdjacentHTML('beforeend', `<li>${esc(q.pistas[q.abertas++])}</li>`);
+    if (q.abertas >= q.pistas.length) b.remove();
+    return;
+  }
+  if ('r' in d) {
+    const ok = d.r === q.certa;
+    b.classList.add(ok ? 'ok' : 'mal'); if (!ok) marcar('[data-r]', q.certa);
+    return responder(ok, ok ? '' : `A resposta é <b>${esc(q.certa)}</b>.`);
+  }
+  if ('vf' in d) {
+    const ok = !!d.vf === q.certa;
+    b.classList.add(ok ? 'ok' : 'mal');
+    return responder(ok, ok ? '' : q.correta ? `A resposta é <b>${esc(q.correta)}</b>.` : `Essa frase está <b>${q.certa ? 'certa' : 'errada'}</b>.`);
+  }
+  if ('o' in d) { b.disabled = true; q.ordem.push(d.o); return casas(q); }
+  if ('tirar' in d) { const [o] = q.ordem.splice(d.tirar, 1); [...app.querySelectorAll('[data-o]')].find((x) => x.dataset.o === o).disabled = false; return casas(q); }
+  if ('conferir' in d) {
+    const ok = q.ordem.every((o, i) => o === q.itens[i]);
+    [...$('.casas').children].forEach((li, i) => li.classList.add(q.ordem[i] === q.itens[i] ? 'ok' : 'mal'));
+    return responder(ok, ok ? '' : `A ordem é: ${q.itens.map((x) => `<b>${esc(x)}</b>`).join(' → ')}.`);
+  }
+  if ('e' in d || 'd' in d) {
+    if ('e' in d) { q.sel = d.e; } else { q.selD = d.d; }
+    app.querySelectorAll('.pares button').forEach((x) => { x.classList.remove('mal'); const sim = x.dataset.e === q.sel && 'e' in x.dataset || x.dataset.d === q.selD && 'd' in x.dataset; x.setAttribute('aria-pressed', !!sim); });
+    if (q.sel === undefined || q.selD === undefined) return;
+    const dois = [...app.querySelectorAll('.pares [aria-pressed=true]')];
+    const ok = q.pares.some(([a, c]) => a === q.sel && c === q.selD);
+    q.sel = q.selD = undefined;
+    dois.forEach((x) => { x.setAttribute('aria-pressed', false); x.classList.add(ok ? 'ok' : 'mal'); if (ok) x.disabled = true; });
+    if (ok) { if (++q.feitos === q.pares.length) responder(q.falhas <= 1, q.falhas > 1 ? 'Vale treinar esses pares mais uma vez.' : ''); else som('tique'); } else q.falhas++;
+  }
+}
+function casas(q) {
+  [...$('.casas').children].forEach((li, i) => { li.innerHTML = q.ordem[i] === undefined ? '' : `<button data-tirar="${i}" aria-label="Tirar: ${esc(q.ordem[i])}">${esc(q.ordem[i])}</button>`; });
+  $('[data-conferir]').disabled = q.ordem.length < q.itens.length;
+}
+
+// ---------- fim de fase ----------
+function concluir() {
+  M.marcarDia(estado);
+  if (sessao.no) estado.nos[sessao.no.id] ||= Date.now();
+  guardar();
+  salvarNuvem();
+}
+function fimSessao() {
+  const s = sessao, primeiroDoDia = !M.fogueira(estado).hoje;
+  concluir();
+  som('fim');
+  const f = M.fogueira(estado), tudo = s.errou.size === 0;
+  const depois = s.depois;
+  tela(`<main class="vitoria simples">${A.tigre(true)}<h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira.</p>${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão. É assim que a memória fica forte.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 34)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : ''}</div></main>`, { classe: 't-vitoria' });
+}
+
+function fimDesafio(acabouTempo) {
+  const s = sessao, n = s.no, t = atual().trechos[n.trecho];
+  clearInterval(s.relogio);
+  if (caixa.open) caixa.close();
+  if (s.primeiras < M.MINIMO_DESAFIO) {
+    M.marcarDia(estado); guardar();
+    const fracas = [...new Set([...s.errou, ...s.fila.map((q) => q.id)])];
+    s.fracas = fracas;
+    return tela(`<main class="vitoria simples">${A.tigre()}<h1>${acabouTempo ? 'O tempo acabou!' : s.primeiras >= 6 ? 'Foi por pouco!' : 'Ainda dá!'}</h1><p>Você acertou <b>${s.primeiras}</b>. O distintivo pede ${M.MINIMO_DESAFIO}.</p><p>Você não perdeu nada. Os melhores trilheiros treinam o trecho difícil e voltam.</p><div class="op"><button class="forte" data-acao="fracas">Treinar o que faltou</button><button class="leve" data-acao="repetir">Tentar de novo já</button><button class="leve" data-acao="trilha">Voltar à trilha</button></div></main>`, { classe: 't-vitoria' });
+  }
+  const antes = estado.rec[n.id], tempo = Math.max(1, Math.round(s.gasto)), recorde = !antes || tempo < antes, novo = !estado.dist[n.id];
+  if (recorde) estado.rec[n.id] = tempo;
+  estado.dist[n.id] ||= M.hoje();
+  concluir();
+  som('festa');
+  const topo = M.noAtual(atual(), estado) >= atual().nos.length;
+  tela(`<main class="vitoria grande">${A.listras}${confete()}<div class="festa">${A.tigre(true)}</div><h1>${novo ? 'Que garra!' : recorde ? 'Novo recorde!' : 'Venceu de novo!'}</h1><p>Você venceu o desafio de <b>${esc(t.nome)}</b> com ${s.primeiras} acertos.</p><div class="tempo">${mmss(tempo)}</div><p>${antes ? (recorde ? `Seu recorde anterior era ${mmss(antes)}` : `Seu recorde continua ${mmss(antes)}`) : 'Este é o seu primeiro recorde'}</p>${novo ? `<div class="premio" hidden>${A.distintivo(t.icone, n.trecho)}<b>${esc(t.distintivo)}</b></div>` : ''}<div class="op"><button class="forte" data-acao="${novo ? 'colar' : 'trilha'}">${novo ? 'Colar meu distintivo' : 'Continuar'}</button></div>${topo ? '<p class="aviso">Você terminou toda a trilha desta classe! Agora mostre ao seu instrutor as atividades práticas do cartão.</p>' : ''}</main>`, { classe: 't-vitoria' });
+}
+const confete = () => `<div class="confete" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${['#fff', '#35180C', '#c9102f', '#0a4da3', '#1c8a3c'][i % 5]};animation-delay:${(i % 9) * .16}s;animation-duration:${2.4 + (i % 5) * .35}s"></i>`).join('')}</div>`;
+
+const ACOES = {
+  trilha: () => telaTrilha(),
+  repetir: () => comecarDesafio(sessao.no),
+  depois: () => comecarDesafio(sessao.depois),
+  fracas: () => {
+    const n = sessao.no, qs = sessao.fracas.map((id) => todas().map((c) => c.q.get(id)).find(Boolean)).map((q) => M.variante(q));
+    comecar({ questoes: qs, titulo: 'Treino', depois: n });
+  },
+  colar: (b) => {
+    const p = $('.premio'); p.hidden = false; som('certo');
+    b.textContent = 'Continuar'; b.dataset.acao = 'trilha';
+    p.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  },
+  diaria: () => comecar({ questoes: M.montarDiaria(todas(), estado), titulo: 'Revisão do dia' }),
+};
+
+// ---------- fogueira ----------
+function telaFogueira() {
+  const f = M.fogueira(estado), n = M.vencidas(todas(), estado), dia = M.hoje();
+  const semana = Array.from({ length: 7 }, (_, i) => dia - 6 + i);
+  const letra = (d) => 'DSTQQSS'[(d + 4) % 7];
+  const vistas = Object.keys(estado.itens).length;
+  tela(`<main class="fogueira">${A.cenaFogueira(f.atual, f.hoje)}<h1>${f.atual ? `${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira` : f.total ? 'A brasa ainda está quente' : 'Acenda sua fogueira'}</h1>
+    <p>${f.hoje ? 'Fogueira acesa hoje. Ela cresce a cada dia seguido de estudo.' : f.atual ? 'Faça uma fase hoje para ela continuar crescendo.' : f.total ? 'Uma fase hoje e o fogo volta. O que você aprendeu continua com você.' : 'Complete uma fase e o fogo começa.'}</p>
+    <div class="semana">${semana.map((d) => `<span class="${estado.dias.includes(d) ? 'sim' : ''}">${letra(d)}${A.icone('fogo', 22)}</span>`).join('')}</div>
+    <section class="painel"><h2>Revisão do dia</h2><p>${!vistas ? 'Quando você fizer a primeira lição, as revisões aparecem aqui.' : n ? `${n} ${n === 1 ? 'pergunta pediu' : 'perguntas pediram'} para voltar hoje.` : 'Tudo em dia! Se quiser, dá para treinar mais um pouco.'}</p>${vistas ? `<button class="forte" data-acao="diaria">${n ? 'Revisar agora' : 'Treinar mais'}</button>` : ''}</section>
+    <section class="painel recordes"><h2>Seus recordes</h2><dl><div><dt>Maior fogueira</dt><dd>${f.maior} ${f.maior === 1 ? 'dia' : 'dias'}</dd></div><div><dt>Acertos seguidos</dt><dd>${estado.seq}</dd></div><div><dt>Dias de estudo</dt><dd>${f.total}</dd></div></dl></section></main>`, { classe: 't-fogueira', aba: 'fogueira' });
+}
+
+// ---------- distintivos ----------
+function telaDistintivos() {
+  const blocos = todas().map((c) => {
+    const ids = [...c.q.keys()], dom = ids.filter((id) => M.dominado(estado.itens[id])).length;
+    return `<section><h2>${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
+      const id = `${c.id}/${t.id}/desafio`, tem = estado.dist[id];
+      return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
+    }).join('')}</ul></section>`;
+  }).join('');
+  tela(`<main class="album">${A.listras}<h1>Distintivos</h1>${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album', aba: 'distintivos' });
+}
+
+// ---------- classes ----------
+function telaClasses() {
+  tela(`<main class="classes"><h1>Escolha a classe</h1><p>Cada classe avançada vem logo depois da regular.</p><ul>${CLASSES.map((c) => {
+    const dados = carregadas.get(c.id), feitos = dados ? dados.nos.filter((n) => estado.nos[n.id]).length : 0;
+    return `<li><button style="--b:${c.cor};--bs:${c.sombra};--bt:${c.escura ? '#35180C' : '#fff'}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}><b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small></button></li>`;
+  }).join('')}</ul></main>`, { classe: 't-classes', aba: 'trilha' });
+}
+
+// ---------- ajustes ----------
+function telaAjustes(aviso = '') {
+  const a = estado.ajustes;
+  const chave = (id, t, x) => `<label class="chave"><span><b>${t}</b><small>${x}</small></span><input type="checkbox" role="switch" data-aj="${id}" ${a[id] ? 'checked' : ''}></label>`;
+  tela(`<main class="ajustes"><h1>Ajustes</h1>
+    <section class="painel">${chave('som', 'Sons', 'Toques de acerto e de festa')}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
+    ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda só o progresso do jogo, numa pasta escondida da conta. O app não vê seu nome, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><button class="forte" data-nuvem>${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
+    <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
+    <section class="painel creditos"><h2>Sobre</h2><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira (CPB), e em <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi (CPB). Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
+}
+
+async function ligarNuvem() {
+  try {
+    await B.conectar();
+    const la = await B.baixar();
+    if (la) { estado = M.mesclar(estado, la); }
+    estado.nuvem = Date.now();
+    guardar();
+    await B.salvar(estado);
+    telaAjustes('Pronto! Seu progresso está salvo.');
+  } catch (e) { telaAjustes(e.message); }
+}
+async function salvarNuvem() {
+  if (!B.conectado()) return;
+  try { estado.nuvem = Date.now(); guardar(); await B.salvar(estado); } catch { /* tenta na próxima fase */ }
+}
+
+// ---------- eventos ----------
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('button');
+  if (!b || b.disabled || caixa.contains(b)) return;
+  const d = b.dataset;
+  if (d.ir) IR[d.ir]();
+  else if (d.no) abrirNo(+d.no);
+  else if (d.classe) { estado.classe = d.classe; guardar(); pintar(); telaTrilha(); }
+  else if (d.acao) ACOES[d.acao](b);
+  else if ('nuvem' in d) { b.disabled = true; b.textContent = 'Conectando...'; ligarNuvem(); }
+  else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>', [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj }; guardar(); pintar(); telaTrilha(); }]]);
+  else if (app.classList.contains('t-sessao')) cliqueSessao(b);
+});
+document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); som('tique'); } });
+
+// ---------- início ----------
+function boasVindas() {
+  tela(`<main class="capa">${A.listras}<div class="festa">${A.tigre(true)}</div><h1>Quiz de Classe</h1><p>Uma trilha para aprender tudo do seu cartão, um passo por dia.</p><button class="forte" data-ir="trilha">Entrar na trilha</button></main>`, { classe: 't-capa' });
+}
+try {
+  await Promise.all(CLASSES.filter((c) => c.pronta).map((c) => carregarClasse(c.id)));
+  if (!carregadas.has(estado.classe)) estado.classe = 'amigo';
+  pintar();
+  if (Object.keys(estado.itens).length) telaTrilha(); else boasVindas();
+} catch {
+  app.innerHTML = '<main class="capa"><h1>Sem sinal na trilha</h1><p>Não consegui carregar as perguntas. Confira a internet e abra de novo.</p></main>';
+}
+if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js');

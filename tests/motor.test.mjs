@@ -1,0 +1,91 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import * as M from '../js/motor.js';
+
+const ler = (id) => M.indexar(JSON.parse(readFileSync(new URL(`../data/${id}.json`, import.meta.url))));
+const classe = ler('amigo'), natureza = ler('amigo-da-natureza');
+const todas = [classe, natureza];
+
+test('acerto sobe os intervalos 3, 7, 14, 30, 60', () => {
+  const e = M.estadoNovo();
+  let dia = 100;
+  for (const esperado of [3, 7, 14, 30, 60, 60]) {
+    M.registrar(e, 'x', true, dia);
+    assert.equal(e.itens.x.d - dia, esperado);
+    dia = e.itens.x.d;
+  }
+});
+
+test('erro volta amanhã e acertar no mesmo dia não apaga isso', () => {
+  const e = M.estadoNovo();
+  M.registrar(e, 'x', true, 10);
+  M.registrar(e, 'x', false, 13);
+  M.registrar(e, 'x', true, 13);
+  assert.equal(e.itens.x.d, 14);
+  assert.equal(M.dominado(e.itens.x), false);
+});
+
+test('domínio exige acertos em dois dias diferentes', () => {
+  const e = M.estadoNovo();
+  M.registrar(e, 'x', true, 10); M.registrar(e, 'x', true, 10);
+  assert.equal(M.dominado(e.itens.x), false);
+  M.registrar(e, 'x', true, 11);
+  assert.equal(M.dominado(e.itens.x), true);
+  assert.equal(e.itens.x.d, 13, 'acerto antes da hora não estica o prazo');
+});
+
+test('fogueira conta dias seguidos e tolera o dia de hoje em aberto', () => {
+  const e = { ...M.estadoNovo(), dias: [1, 2, 3, 7, 8] };
+  assert.deepEqual(M.fogueira(e, 9), { atual: 2, maior: 3, hoje: false, total: 5 });
+  assert.equal(M.fogueira(e, 10).atual, 0);
+});
+
+test('variantes mantêm o gabarito de todas as questões', () => {
+  for (const c of todas) for (const q of c.q.values()) for (let k = 0; k < 12; k++) {
+    const v = M.variante(q);
+    assert.equal(v.id, q.id);
+    if (q.tipo === 'mc') {
+      const dita = v.resposta ?? null;
+      if (dita !== null) assert.equal(v.certa, dita === q.certa);
+      else assert.equal(v.certa, v.p === q.p.replace('____', q.certa));
+    }
+    if (q.tipo === 'ord' && v !== q) assert.equal(q.itens.indexOf(v.certa) - 1, q.itens.findIndex((x) => v.p.includes(`“${x}”`)));
+    if (q.tipo === 'par') assert.ok(q.pares.some(([a, b]) => v.p.includes(`“${a}”`) && b === v.certa));
+    if (v.tipo === 'mc') assert.ok(!v.erradas.includes(v.certa) && v.erradas.length >= 2);
+  }
+});
+
+test('desafio tem 10 questões, sem temas de segurança, em todos os trechos', () => {
+  for (const c of todas) c.trechos.forEach((_, i) => {
+    const d = M.montarDesafio([c], c, i);
+    assert.equal(d.length, 10);
+    assert.equal(new Set(d.map((q) => q.id)).size, 10);
+    assert.ok(d.every((q) => !q.seg));
+    const t = M.tempoDesafio(d);
+    assert.ok(t >= 60 && t <= 240, `tempo ${t}`);
+  });
+});
+
+test('a partir da segunda lição, começa com revisão; revisões misturam conteúdo antigo', () => {
+  const e = M.estadoNovo();
+  const [l1, l2] = classe.trechos[0].licoes;
+  assert.equal(M.montarLicao(todas, l1, e, 1).aquecer.length, 0);
+  classe.trechos[0].licoes.forEach((l) => l.questoes.forEach((q) => M.registrar(e, q.id, true, 1)));
+  classe.trechos[1].licoes.forEach((l) => l.questoes.forEach((q) => M.registrar(e, q.id, true, 2)));
+  const m = M.montarLicao(todas, l2, e, 4);
+  assert.equal(m.aquecer.length, 2);
+  assert.ok(m.aquecer.every((q) => q.licao !== l2));
+  const r = M.montarRevisao(todas, classe, 1, 3, e, 5);
+  assert.equal(r.length, 10);
+  assert.ok(r.filter((q) => q.trecho === 0).length >= 4);
+});
+
+test('mesclar nunca perde progresso', () => {
+  const a = M.estadoNovo(), b = M.estadoNovo();
+  M.registrar(a, 'x', true, 1, 10); M.registrar(b, 'x', false, 2, 20); M.registrar(b, 'y', true, 2, 20);
+  a.rec.d = 50; b.rec.d = 40; a.dias = [1]; b.dias = [2]; b.nos.n = 5;
+  const m = M.mesclar(a, b);
+  assert.equal(m.itens.x.e, 1); assert.ok(m.itens.y); assert.equal(m.rec.d, 40);
+  assert.deepEqual(m.dias, [1, 2]); assert.equal(m.nos.n, 5);
+});
