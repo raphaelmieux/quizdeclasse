@@ -15,6 +15,6 @@ export const CLASSES = [
   { id: 'pioneiro-de-novas-fronteiras', nome: 'Pioneiro de Novas Fronteiras', cor: '#7a716d', sombra: '#554e4b', pronta: true, avancada: true },
   { id: 'excursionista', nome: 'Excursionista', cor: '#960a56', sombra: '#66043a', pronta: true },
   { id: 'excursionista-na-mata', nome: 'Excursionista na Mata', cor: '#960a56', sombra: '#66043a', pronta: true, avancada: true },
-  { id: 'guia', nome: 'Guia', cor: '#eac600', sombra: '#a68c00', escura: true },
-  { id: 'guia-de-exploracao', nome: 'Guia de Exploração', cor: '#eac600', sombra: '#a68c00', escura: true, avancada: true },
+  { id: 'guia', nome: 'Guia', cor: '#eac600', sombra: '#a68c00', escura: true, pronta: true },
+  { id: 'guia-de-exploracao', nome: 'Guia de Exploração', cor: '#eac600', sombra: '#a68c00', escura: true, pronta: true, avancada: true },
 ];

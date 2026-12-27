@@ -39,7 +39,7 @@ const atual = () => carregadas.get(estado.classe);
 function pintar() {
   const c = CLASSES.find((x) => x.id === estado.classe);
   const s = document.documentElement.style;
-  s.setProperty('--c', c.cor); s.setProperty('--cs', c.sombra); s.setProperty('--ct', c.escura ? '#35180C' : '#fff');
+  s.setProperty('--c', c.cor); s.setProperty('--cs', c.sombra); s.setProperty('--ct', c.escura ? '#35180C' : '#fff'); s.setProperty('--cl', c.escura ? '#6E5C00' : c.cor); s.setProperty('--cls', c.escura ? '#6E5C00' : c.sombra);
 }
 
 // ---------- moldura e navegação ----------
