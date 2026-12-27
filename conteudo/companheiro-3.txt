@@ -17,10 +17,10 @@ L planejar1 | Servir com plano | III.1–2 | Caderno Companheiro, p. 12–13
 A Duas missões :: O requisito pede pelo menos 2 horas servindo alguém da comunidade e 5 horas num projeto da igreja ou do bairro.
 A Bom serviço tem plano :: Descubra a necessidade, converse com a pessoa, peça autorização, divida tarefas, faça e depois avalie.
 A Respeito sempre :: Quem recebe ajuda não é troféu. Nada de fotos que envergonhem a pessoa.
-? 1 Qual o tempo mínimo servindo a comunidade no primeiro requisito? :: 2 horas | 30 minutos | 10 horas | 1 mês :: E 5 horas no projeto maior.
+? 1 O cartão de Companheiro pede tempo servindo a comunidade. Quanto, no mínimo? {id:9d1326} :: 2 horas | 30 minutos | 10 horas | 1 mês :: E 5 horas no projeto maior.
 ? 1 Qual é o primeiro passo de um bom projeto de serviço? :: Descobrir a necessidade real | Fazer as camisetas do grupo | Tirar fotos para divulgar | Escolher quem vai aparecer :: Ouvir antes de agir. :: Enciclopédia, item SOC-01
-O 2 Coloque o projeto em ordem. :: Descobrir a necessidade > Pedir autorização e planejar > Dividir as tarefas > Fazer o serviço > Avaliar o resultado :: Avaliar ajuda a fazer melhor da próxima vez. :: Enciclopédia, item SOC-01
-? 2 Qual destas ideias está no caderno para o projeto de 5 horas? :: Plantar flores para presentear | Vender ingressos | Assistir a um filme | Jogar bola :: Reformar uma sala da igreja e cuidar da natureza também valem.
+O 2 Você vai planejar um projeto para ajudar a comunidade. Coloque em ordem. {id:9e4aa3} :: Descobrir a necessidade > Pedir autorização e planejar > Dividir as tarefas > Fazer o serviço > Avaliar o resultado :: Avaliar ajuda a fazer melhor da próxima vez. :: Enciclopédia, item SOC-01
+? 2 O cartão também pede um projeto de 5 horas. Qual destas ideias serve para ele? {id:e1bff7} :: Plantar flores para presentear | Vender ingressos de um show | Assistir a um filme em casa | Jogar bola com a unidade :: Reformar uma sala da igreja e cuidar da natureza também valem.
 ? 2 Num asilo, o que mais costuma alegrar os idosos? :: Conversar e ouvir histórias com atenção | Entregar um folheto e ir logo embora | Tirar fotos e mexer no celular | Conversar só com os amigos da unidade :: Companheirismo é presença.
 ? 2 Antes de visitar um hospital com a unidade, é preciso: :: Ter autorização do hospital e dos pais | Ir sem avisar | Levar animais | Escolher horário de madrugada :: Hospital tem regras que protegem os doentes. :: Enciclopédia, item SOC-01
 ? 3 Vocês entregaram cestas e alguém quer postar o rosto da família. O melhor é: :: Não expor a família | Postar com nome | Pedir pose triste | Marcar o endereço :: Servir com respeito protege quem recebe. :: Enciclopédia, item SOC-01
@@ -48,7 +48,7 @@ A Vape também :: Cigarro eletrônico pode viciar e fazer mal. Não é “só va
 ? 2 O que é fumante passivo? :: Quem respira a fumaça dos outros | Quem fuma só de vez em quando | Quem já parou de fumar | Quem fuma sem gostar muito :: A fumaça faz mal a quem está perto, principalmente a crianças.
 ? 2 O que o monóxido de carbono faz? :: Atrapalha o sangue de levar oxigênio | Limpa os pulmões de quem fuma | Dá mais energia para os músculos | Ajuda o coração a descansar :: É o mesmo gás perigoso do escapamento dos carros.
 V 1 O cigarro eletrônico não faz mal porque é só vapor. :: F :: Ele pode ter nicotina e outras substâncias que viciam e prejudicam.
-P 2 Ligue ao que é. :: Nicotina = Substância que vicia | Alcatrão = Mistura que suja os pulmões | Enfisema = Doença que tira o fôlego :: Conhecer o perigo ajuda a dizer não.
+P 2 Ligue cada palavra sobre o cigarro ao que ela é. {id:c5206e} :: Nicotina = Substância que vicia | Alcatrão = Mistura que suja os pulmões | Enfisema = Doença que tira o fôlego :: Conhecer o perigo ajuda a dizer não.
 ? 2 Que tóxicos também estão na fumaça? :: Arsênio, benzeno e amônia | Ferro, cálcio e zinco | Açúcar, sal e água | Vitaminas A, C e D :: Ninguém colocaria isso na comida!
 ? 3 Um primo oferece: “só uma vez, não dá nada”. Qual a melhor resposta? :: “Não, obrigado”, e sair dali | “Só uma, então” | “Deixa para amanhã” | “Só se ninguém contar” :: Recuse com clareza, saia e conte a um adulto de confiança. :: Enciclopédia, itens SOC-02 e 15.8
 
@@ -151,7 +151,7 @@ A Palavras da fazenda :: Arroba: 15 kg. Curral: onde se junta o gado. Brete: cor
 A Corte e leite :: Nelore, Angus e Hereford são de corte. Holandesa, Jersey e Gir Leiteiro dão leite.
 A O bezerro :: Logo ao nascer, precisa do colostro, o primeiro leite da mãe, cheio de defesas.
 ? 1 Quantos quilos tem uma arroba? :: 15 | 10 | 20 | 50 :: Dez arrobas são 150 kg.
-? 1 O que é ordenha? :: Tirar o leite da vaca | Cortar o pasto | Marcar o gado | Fechar a cerca :: Lave bem as mãos e os baldes!
+? 1 O que é ordenha? :: Tirar o leite da vaca | Cortar o capim do pasto | Marcar o gado novo | Fechar a cerca do curral :: Lave bem as mãos e os baldes!
 ? 2 Qual destas raças é de leite? :: Jersey | Nelore | Angus | Hereford :: As outras três são de corte.
 P 2 Ligue a palavra ao significado. :: Mocho = Sem chifres | Forragem = Alimento vegetal do gado | Prenhez = Gravidez da vaca | Brete = Corredor de contenção :: Já dá para conversar com um fazendeiro!
 ? 2 O que é braquiária? :: Um capim para pasto | Uma doença | Uma raça de boi | Um tipo de cerca :: Napier e quicuio também são capins.
@@ -169,7 +169,7 @@ A Orientar-se pelo sol :: Aponte o braço direito para onde o sol nasce: à fren
 ? 2 Qual ponto fica entre o norte e o leste? :: Nordeste | Noroeste | Sudeste | Sudoeste :: NE é a sigla.
 ? 2 Braço direito para o nascer do sol. O que está à sua frente? :: Norte | Sul | Oeste | Leste :: Atrás fica o sul.
 O 2 No sentido do relógio, começando do norte. :: Norte > Nordeste > Leste > Sudeste > Sul > Sudoeste :: Depois viriam oeste e noroeste.
-? 2 No desenho do caderno, às 15 horas o sol está perto de qual ponto? :: Noroeste | Nordeste | Sudeste | Leste :: Às 9 horas, nordeste. Ao meio-dia, norte. À tarde ele vai para o oeste.
+? 2 No Brasil, às 3 horas da tarde, o sol está perto de qual ponto? {id:2d71d5} :: Noroeste | Nordeste | Sudeste | Leste :: Às 9 horas, nordeste. Ao meio-dia, norte. À tarde ele vai para o oeste.
 P 2 Ligue a sigla ao ponto. :: NE = Nordeste | SE = Sudeste | SO = Sudoeste | NO = Noroeste :: Os colaterais ficam no meio dos cardeais.
 ? 3 Que constelação ajuda a achar o sul à noite? :: Cruzeiro do Sul | Órion | Escorpião | Touro :: Ela aparece até na bandeira do Brasil.
 ? 3 Você olha para o pôr do sol. O que está à sua direita? :: Norte | Sul | Leste | Oeste :: De frente para o oeste, o norte fica à direita.
@@ -183,7 +183,7 @@ V 1 Nunca se deve acampar perto de barranco, por perigo de desabamento. :: V :: 
 ? 1 Por que não armar a barraca debaixo de árvores? :: Galhos podem cair com o vento | Árvores fazem barulho | Folhas são verdes | Não há motivo :: Galho seco é um perigo escondido.
 ? 2 Para que lado virar a barraca e pegar o sol da manhã? :: Leste | Oeste | Sul | Sudoeste :: O sol nasce no leste, não no sudoeste.
 ? 2 Quando usar um plástico sob o saco de dormir? :: Sempre, em qualquer terreno | Só em terreno muito úmido | Só na praia | Nunca :: Todo chão solta umidade durante a noite.
-? 2 Na lista da especialidade, o que é “boa vontade”? :: Bom trato com o dono do local e os vizinhos | Vontade de acordar cedo e fazer ginástica | Força para carregar as barracas de todos | Um jeito de arrumar a lenha da fogueira :: Um acampamento educado é sempre bem-vindo.
+? 2 Ao escolher onde acampar, é preciso pensar na “boa vontade”. O que é isso? {id:bf4f58} :: Bom trato com o dono do local e os vizinhos | Vontade de acordar cedo e fazer ginástica | Força para carregar as barracas de todos | Um jeito de arrumar a lenha da fogueira :: Um acampamento educado é sempre bem-vindo.
 ? 3 O leito do rio está seco, plano e com areia macia. É bom lugar? :: Não, a água pode chegar de repente | Sim, é macio | Sim, se for noite | Só para barracas grandes :: Chuva longe dali pode encher o rio depressa.
 P 3 Ligue o fator à pergunta certa. :: Vento = De que lado ele sopra? | Água = Há fonte limpa por perto? | Vida silvestre = Há ninhos ou tocas aqui? | Boa vontade = O dono autorizou? :: São os fatores da especialidade de Acampamento II.
 
@@ -218,10 +218,10 @@ A Cronograma :: É a lista do que vai acontecer e a que horas.
 A Meditação criativa :: Conte uma história bíblica como se fosse hoje. O caderno sugere Jó como um grande empresário. Precisa de roteiro, cenário e figurino.
 ? 1 O que é um cronograma? :: Lista de atividades com horários | Mapa com o caminho da trilha | Conta de tudo o que foi gasto | Lista de músicas da fogueira :: Assim ninguém fica perdido no tempo.
 ? 1 O que os pais precisam assinar antes do acampamento? :: A autorização | O cardápio | O mapa | O roteiro da peça :: Sem ela, o desbravador não viaja.
-O 2 Coloque o planejamento em ordem. :: Escolher local e data > Pedir autorizações > Dividir as tarefas > Separar comida e equipamento > Partir > Avaliar :: Bom acampamento começa semanas antes.
+O 2 A unidade vai acampar. Coloque o planejamento em ordem. {id:26b132} :: Escolher local e data > Pedir autorizações > Dividir as tarefas > Separar comida e equipamento > Partir > Avaliar :: Bom acampamento começa semanas antes.
 ? 2 Para que serve um plano B? :: Para agir se o tempo ou o local mudar | Para gastar todo o dinheiro do clube | Para cada um acampar onde quiser | Para não precisar pedir autorização :: Chuva não avisa.
-? 2 No exemplo do caderno, Jó seria hoje: :: Um grande empresário | Um astronauta | Um jogador | Um cantor :: A história antiga ganha roupa nova.
-? 2 O que uma encenação bíblica precisa respeitar? :: A mensagem da história da Bíblia | O tamanho do palco | A moda | A opinião da plateia :: Mude o cenário, nunca a lição.
+? 2 O caderno imagina as histórias da Bíblia hoje. Jó, que era muito rico, seria: {id:78ece5} :: Um grande empresário | Um astronauta famoso | Um jogador de futebol | Um cantor de sucesso :: A história antiga ganha roupa nova.
+? 2 O que uma encenação bíblica precisa respeitar? :: A mensagem da história da Bíblia | O tamanho do palco e das cortinas | A roupa que está na moda agora | A opinião de quem está na plateia :: Mude o cenário, nunca a lição.
 ? 3 Falta um dia para sair e a previsão é de temporal. O que fazer? :: Os líderes mudam o plano ou a data | Todos vão e torcem para não chover | Ninguém conta aos pais sobre a chuva | Cada família decide na hora de sair :: Coragem prudente também é cancelar.
 
 T ano2 | Mais do livro do ano | rio | Leitor Companheiro | livro
@@ -229,12 +229,12 @@ L ano1 | Detalhes de Léo | I.4 | Servo de Deus e Amigo de Todos, cap. 1–3
 A Ler de novo, ver mais :: Companheiro também lê o livro do ano. Se você já jogou em Amigo, agora vêm os detalhes.
 A Perto de Léo :: Dona Eleonora chama Léo ao quadro. Marcos, um amigo, se mudou porque o pai não conseguiu trabalho. Tio Pedro ajuda o clube no transporte.
 ? 1 Qual é o nome completo de Léo? :: Leonardo | Leandro | Leonel | Leopoldo :: É assim que a professora o chama.
-? 1 Por que Marcos se mudou? :: O pai não conseguiu trabalho na cidade | Brigou com Léo | Ganhou uma viagem | Mudou de escola por nota :: Marcos quer ser médico. :: Servo de Deus e Amigo de Todos, cap. 1
+? 1 Por que Marcos se mudou? :: O pai não conseguiu trabalho na cidade | Ele brigou com Léo e quis ir embora | A família ganhou uma viagem longa | Ele trocou de escola por causa das notas :: Marcos quer ser médico. :: Servo de Deus e Amigo de Todos, cap. 1
 ? 2 Quantos quilômetros teria o passeio no total? :: 40 | 23 | 17 | 60 :: 23 num dia mais 17 no outro. :: Servo de Deus e Amigo de Todos, cap. 1
 ? 2 Quem esqueceu José na prisão, na história de André? :: O copeiro | O padeiro | O faraó | O carcereiro :: Só se lembrou dois anos depois. :: Servo de Deus e Amigo de Todos, cap. 1; Gênesis 40–41
 ? 2 Quem ajudaria a transportar os barcos? :: Tio Pedro | O pai de Léo | Dona Eleonora | Marcos :: O clube conta com muitas mãos. :: Servo de Deus e Amigo de Todos, cap. 1
 ? 2 O que o pai de Léo cobrava dele? :: Dedicação aos estudos e pensar numa profissão | Tocar violão todas as noites para a família | Acordar cedo para trabalhar com os vizinhos | Vender o computador para comprar um barco :: E a mãe tentava acalmar os dois. :: Servo de Deus e Amigo de Todos, cap. 3
-? 3 Léo parece com o copeiro de José. Por quê? :: Esqueceu de quem precisava dele | Trabalhava no palácio | Sonhava com vacas | Estava preso :: Daniel contava com ele, e Léo falhou. :: Servo de Deus e Amigo de Todos, cap. 1
+? 3 Léo parece com o copeiro de José. Por quê? :: Esqueceu de quem precisava dele | Trabalhava dentro do palácio | Sonhava com vacas e espigas | Estava preso por engano :: Daniel contava com ele, e Léo falhou. :: Servo de Deus e Amigo de Todos, cap. 1
 
 L ano3 | Na água e na vida | I.4 | Servo de Deus e Amigo de Todos, cap. 4–6
 A No rio :: Cada balsa tinha quatro barris, três cilindros de PVC e tábuas. O grupo se encontrou depois da barragem.
@@ -245,4 +245,4 @@ A Perguntas grandes :: Vanessa pede oração pela prima. Diego fala de José, Mo
 ? 2 De qual livro da Bíblia era a promessa que Diego citou? :: Jeremias | Jonas | Juízes | Romanos :: Helena reconheceu na hora. :: Servo de Deus e Amigo de Todos, cap. 5
 ? 2 O que Léo percebeu ao visitar Marina? :: Que não tinha visitado Henrique antes | Que queria ser médico como Marcos | Que tinha esquecido o violão em casa | Que Marina não queria a visita dele :: Às vezes a gente enxerga tarde, mas dá para mudar. :: Servo de Deus e Amigo de Todos, cap. 5
 V 2 No fim do livro, Léo já aparece batizado. :: F :: Ele decide se preparar. O livro termina com a decisão. :: Servo de Deus e Amigo de Todos, cap. 6
-? 3 O caderno pede um parágrafo sobre o que mais chamou sua atenção. Qual é o melhor começo? :: “Achei importante quando Léo pediu perdão, porque…” | “O livro tem páginas.” | “Não li, mas gostei.” | “Fim.” :: Diga o que foi e por quê. :: Caderno Companheiro, p. 6
+? 3 O caderno pede um parágrafo sobre o que mais chamou sua atenção. Qual é o melhor começo? :: “Achei importante quando Léo pediu perdão, porque…” | “O livro tem muitas páginas e a capa é colorida.” | “Não li até o fim, mas gostei bastante da capa.” | “É um livro sobre um menino. Fim do parágrafo.” :: Diga o que foi e por quê. :: Caderno Companheiro, p. 6

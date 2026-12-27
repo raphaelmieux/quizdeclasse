@@ -31,7 +31,7 @@ VENTO = {**{n: (1.5, 32) for n in ('pinheiro', 'pinheiro-claro', 'pinheiro-neve'
 LUZES = {'n-barraca': ((26, 0, 8), .7, 34), 'n-fogueira': ((0, 0, 12), 1.1, 34), 'n-lampiao': ((3, 3, 8), .9, 22)}
 
 
-def fases(nome): return 8 if nome.startswith('brisa') else 6 if nome.startswith('chama') else 4 if nome in VENTO or nome in ('bandeira', 'n-fogueira', 'ave') or nome.startswith('borboleta') else 1
+def fases(nome): return 8 if nome.startswith(('brisa', 'tigre')) else 6 if nome.startswith('chama') else 4 if nome in VENTO or nome in ('bandeira', 'n-fogueira', 'ave') or nome.startswith('borboleta') else 1
 def tira(quadros):
     """põe os quadros lado a lado, todos com o mesmo recorte"""
     a = np.stack([q[..., 3] for q in quadros]).max(0); ys, xs = np.where(a > 0); y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
@@ -66,7 +66,7 @@ def desenhar(nome, q):
         if nome in LUZES: c.ponto(*LUZES[nome])
     elif nome.startswith('tigre'):
         _, humor, tam = nome.split('-'); esc = {'p': 1, 'm': 1.7, 'g': 2.4}[tam]
-        c = Cena().grupo(m.tigre(humor == 'feliz'), giro=-29); l, a, pe = int(110 * esc), int(60 * esc), (int(30 * esc), int(48 * esc))
+        w = np.sin(2 * np.pi * q); c = Cena().grupo(m.tigre(humor == 'feliz', aceno=w if humor == 'feliz' else 0, rabo=w * 1.3, pisca=round(q * 8) == 5, sobe=-1 / esc if w < -.3 else 0), giro=-29); l, a, pe = int(110 * esc), int(60 * esc), (int(30 * esc), int(48 * esc))
         op['sombra'] = tam == 'p'
     elif nome.startswith('bloco'):
         _, cor, forma, tam = nome.split('-'); c = Cena(luz=.5).grupo(m.bloco('#' + cor, forma == 'q', 12.4 if tam == 'g' else 10.2))
@@ -172,8 +172,18 @@ def uri(a):
     im.save(f, 'PNG', optimize=True); return 'url(data:image/png;base64,' + base64.b64encode(f.getvalue()).decode() + ')'
 
 
+def icones():
+    """ícones do app: o rosto do tigre (icons/favicon.png, 64 x 64) sobre o céu do jogo"""
+    rosto = Image.open(RAIZ / 'icons/favicon.png').convert('RGBA')
+    # o recorte redondo do Android precisa de mais folga em volta
+    for nome, vezes in (('icone', 7), ('icone-redondo', 6)):
+        f = Image.fromarray(ceu(['#7cc8f5', '#d6f2ff'], 64, 64).astype(np.uint8)).convert('RGB').resize((512, 512), 0)
+        g = rosto.resize((64 * vezes,) * 2, 0); f.paste(g, ((512 - g.width) // 2,) * 2, g)
+        f.save(RAIZ / f'icons/{nome}-512.png', optimize=True); f.resize((192, 192), Image.LANCZOS).save(RAIZ / f'icons/{nome}-192.png', optimize=True)
+
+
 def main():
-    nomes = [*SPRITES, *NOTURNOS, 'nuvem0', 'nuvem1', 'lua', *(f'tigre-{h}-{t}' for h in ('serio', 'feliz') for t in 'pmg'), *(f'chao-{t}' for t in ('terra', 'areia', 'tabua', 'pedra')), *(f'chama-{t}' for t in 'pmg'), 'ave', 'brisa', 'borboleta-a', 'borboleta-b', 'borboleta-c']
+    nomes = [*SPRITES, *NOTURNOS, 'nuvem0', 'nuvem1', 'lua', *(f'tigre-{h}-{t}' for h, ts in (('serio', 'pm'), ('feliz', 'pmg')) for t in ts), *(f'chao-{t}' for t in ('terra', 'areia', 'tabua', 'pedra')), *(f'chama-{t}' for t in 'pmg'), 'ave', 'brisa', 'borboleta-a', 'borboleta-b', 'borboleta-c']
     for cor in CLASSES: nomes += [f'bloco-{cor[1:]}-{f}-{t}' for f in 'rq' for t in 'pg']
     nomes += [f'bloco-{c}-{f}-p' for c in ('fbba00', 'cfc6bb') for f in 'rq']
     with ProcessPoolExecutor() as ex: res = list(ex.map(um, nomes)); cenas = list(ex.map(cena, ['inicio', 'fogueira-acesa', 'fogueira-brasa']))
@@ -199,10 +209,7 @@ def main():
         if n != 'ouro': css += f'.borda-{n}{{background-image:{uri(b)}}}\n.topo-{n}{{background-image:{uri(tp)}}}\n'
     css += f".ceu-dia{{background-image:{uri(ceu(['#7cc8f5', '#a9e1ff', '#d6f2ff', '#fff0d2', '#ffe0b8'], 420, 8))}}}\n.ceu-noite{{background-image:{uri(ceu(['#120d3d', '#241a63', '#463089', '#7a469c', '#b85f94'], 300, 128, 60))}}}\n"
     (RAIZ / 'css/arte.css').write_text(css)
-    # símbolo do app
-    c = Cena().grupo(m.tigre(True), giro=-29).render(64, 64, (31, 84), 1.95, sombra=False); f = np.dstack([ceu(['#7cc8f5', '#d6f2ff'], 64, 64), np.full((64, 64), 255)]).astype(np.uint8)
-    f[46:] = chao('campo')[:18, :64]; a = c[..., 3] > 0; f[a] = c[a]; im = Image.fromarray(f).convert('RGB')
-    for n in (192, 512): im.resize((n, n), 0).save(RAIZ / f'icons/icone-{n}.png', optimize=True)
+    icones()
     print('folha', folha.shape, 'cenas', info)
 
 

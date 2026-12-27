@@ -4,7 +4,7 @@
 Uso: python3 tools/montar.py
 O formato dos arquivos está explicado em docs/conteudo.md.
 """
-import hashlib, json, pathlib, re, sys
+import hashlib, json, pathlib, re, sys, unicodedata
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CLASSES = [("amigo", ["amigo-1.txt", "amigo-2.txt", "amigo-3.txt"]),
@@ -41,9 +41,13 @@ def questao(linha, onde, lic):
     nivel, resto = resto.split(" ", 1)
     c = campos(resto)
     falha = lambda m: erros.append(f"{onde}: {m}: {resto[:70]}")
+    guardado = re.search(r"\s*\{id:(\w{6})\}", c[0])  # pergunta reescrita que mantém o progresso de quem já respondeu
+    if guardado: c[0] = c[0].replace(guardado[0], "")
     tipo = {"?": "mc", "V": "vf", "O": "ord", "P": "par", "Q": "pistas"}[tipo_ch]
     q = {"id": f"{lic['id']}-{hashlib.sha1((tipo + c[0] + (c[1] if tipo in ('ord','par','pistas') else '')).encode()).hexdigest()[:6]}",
          "tipo": tipo, "nivel": int(nivel), "p": c[0]}
+    if guardado: q["id"] = f"{lic['id']}-{guardado[1]}"
+    if tipo == "ord" and re.fullmatch(r"Coloque (a história |os fatos |o projeto )?em ordem\.", c[0]): falha("diga o assunto da ordem")
     if tipo == "pistas":
         q["pistas"] = campos(c.pop(1), " / ")
         if len(q["pistas"]) < 2: falha("poucas pistas")
@@ -55,6 +59,8 @@ def questao(linha, onde, lic):
         q["certa"], q["erradas"] = ops[0], ops[1:]
         if len(ops) != 4: falha(f"{len(ops)} alternativas (são 4)")
         if len({o.lower() for o in ops}) != len(ops): falha("alternativa repetida")
+        maior = max(map(len, ops[1:]), default=0)
+        if len(ops[0]) > 18 and len(ops[0]) > 1.45 * maior or len(ops[0]) > 1.6 * maior and len(ops[0]) - maior >= 10: falha("a certa é bem mais comprida que as outras: o tamanho entrega a resposta")
     elif tipo == "vf":
         if c[1] not in ("V", "F"): falha("gabarito deve ser V ou F")
         q["certa"] = c[1] == "V"
@@ -75,6 +81,46 @@ def questao(linha, onde, lic):
     if not fonte: falha("sem fonte")
     if q["nivel"] not in (1, 2, 3): falha("nível inválido")
     return q
+
+
+def ler_contexto():
+    """conteudo/contexto.txt: de que trata cada lição e a apresentação dos livros."""
+    obras, licoes = {}, {}
+    for n, linha in enumerate((RAIZ / "conteudo" / "contexto.txt").read_text("utf8").splitlines(), 1):
+        linha = linha.strip()
+        if not linha or linha.startswith("#"): continue
+        c = campos(linha, "|")
+        if linha.startswith("OBRA "): obras[c[0][5:]] = c[1]; continue
+        if c[0] in licoes: erros.append(f"contexto.txt:{n}: {c[0]} repetido")
+        if len(c[1]) > 70: erros.append(f"contexto.txt:{n}: assunto comprido demais ({len(c[1])})")
+        abre = c[2] if len(c) > 2 else ""
+        if abre.startswith("@"):
+            chave, _, parte = abre[1:].partition(" ")
+            if chave not in obras: erros.append(f"contexto.txt:{n}: obra {chave} não existe"); continue
+            abre = f"{obras[chave]} {parte}".strip()
+        licoes[c[0]] = (c[1], abre)
+    return licoes
+
+
+CONTEXTO = ler_contexto()
+usados = set()
+
+
+def simples(t):
+    return unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode()
+
+
+def contextualizar(lic):
+    if lic["id"] not in CONTEXTO:
+        erros.append(f"{lic['id']}: falta o assunto em contexto.txt"); return
+    usados.add(lic["id"])
+    lic["ctx"], abre = CONTEXTO[lic["id"]]
+    if abre: lic["abre"] = abre
+    for q in lic["questoes"]:  # o assunto fica acima da pergunta: não pode entregar a resposta
+        if q["tipo"] != "mc": continue
+        pal = [w for w in re.findall(r"\w+", simples(q["certa"])) if len(w) > 3 or w.isdigit()]
+        if pal and all(re.search(rf"\b{w}\b", simples(lic["ctx"])) for w in pal) and not all(w in simples(q["p"]) for w in pal):
+            erros.append(f"{q['id']}: o assunto “{lic['ctx']}” entrega a resposta “{q['certa']}”")
 
 
 def montar(cid, arquivos):
@@ -122,6 +168,7 @@ def montar(cid, arquivos):
     for t in classe["trechos"]:
         livres = 0
         for l in t["licoes"]:
+            contextualizar(l)
             if len(l["questoes"]) < 5 or len(l["aula"]) < 2: erros.append(f"{l['id']}: lição curta demais")
             livres += 0 if l.get("seg") else len(l["questoes"])
         if livres < 12: erros.append(f"{t['id']}: poucas questões para o desafio do relógio")
@@ -129,6 +176,7 @@ def montar(cid, arquivos):
 
 
 prontas = [montar(*c) for c in CLASSES]
+for i in CONTEXTO.keys() - usados: erros.append(f"contexto.txt: {i} não é uma lição")
 if len(versos_nvi) > LIMITE_NVI: erros.append(f"{len(versos_nvi)} versículos da NVI: passa do limite")
 if palavras_nvi > palavras_total * .25: erros.append("citações da NVI passam de 25% do conteúdo")
 if erros:

@@ -48,7 +48,7 @@ P 2 Ligue o interesse à profissão. :: Ideias = Arquiteto | Pessoas = Enfermeir
 ? 2 Qual destes combina com quem gosta de lidar com pessoas? :: Professor | Relojoeiro | Marceneiro | Programador :: Mas toda profissão serve a alguém.
 ? 2 O que é integridade no trabalho? :: Fazer o certo sem ninguém olhando | Chegar antes de todo mundo | Ganhar mais que os colegas | Saber conversar com o chefe :: É ser inteiro: o mesmo por dentro e por fora.
 V 2 Uma profissão só agrada a Deus se for dentro da igreja. :: F :: Todo trabalho honesto pode servir a Deus. :: Colossenses 3:23
-? 2 Que obra o caderno chama de a mais elevada de todas? :: Ajudar a salvar pessoas | Governar um país | Descobrir um remédio | Escrever um livro :: Dá para fazer isso em qualquer profissão.
+? 2 Segundo o caderno de Guia, qual é a obra mais elevada que alguém pode fazer? {id:2b439f} :: Ajudar a salvar pessoas | Governar um país | Descobrir um remédio | Escrever um livro :: Dá para fazer isso em qualquer profissão.
 ? 3 Ofereceram um emprego que paga bem, mas pede para enganar clientes. O que fazer? :: Recusar e procurar outro | Aceitar por pouco tempo | Aceitar e dar o dízimo | Aceitar e não contar :: Salário nenhum paga a consciência.
 
 L profiss2 | Como escolher a profissão | IV | Caderno Guia, p. 23
@@ -82,7 +82,7 @@ L namorog | Amizade, paixão e amor | IV | Caderno Guia, p. 25–27
 SEG
 A Sem pressa :: Na adolescência, o melhor é conviver em grupo e fazer bons amigos. Namoro sério fica para mais tarde.
 A Paixão e amor :: Paixão chega rápido e pode ir embora rápido. Amor cresce devagar e pensa no outro.
-? 1 O que o caderno sugere para o começo da adolescência? :: Amizades em grupo | Namoro escondido | Casamento cedo | Ficar sozinho :: Dá para rir muito sem pressa.
+? 1 O que o caderno de Guia sugere para o começo da adolescência, em vez de namoro? {id:5bc0f4} :: Amizades em grupo | Namoro escondido | Casamento cedo | Ficar sozinho :: Dá para rir muito sem pressa.
 ? 2 Qual é uma diferença entre paixão e amor? :: O amor precisa de tempo | A paixão é sempre pecado | O amor só pensa em si | A paixão nunca acaba :: O tempo mostra o que é.
 P 2 Ligue o teste do amor à pergunta. :: Tempo = O sentimento continua depois de meses? | Separação = A distância apaga ou fortalece? | Companheirismo = Gostamos de conversar e fazer coisas juntos? :: Três testes, nenhuma pressa.
 ? 2 Com quem o caderno manda conversar sobre namoro? :: Com Deus e com os pais | Só com amigos da internet | Com ninguém | Com quem já terminou :: Quem ama você quer ajudar.
@@ -102,7 +102,7 @@ V 2 Quem começa a puberdade mais tarde que os amigos tem algum problema. :: F :
 ? 2 Que ajuda dá Filipenses 4:8 na hora de escolher o que ver? :: Pensar no que é verdadeiro e puro | Ver só o que está na moda | Ver tudo para saber opinar | Não ver nada nunca mais :: É um filtro para a mente. :: Filipenses 4:8
 ? 2 Por que a propaganda usa corpos “perfeitos”? :: Para vender | Para ensinar saúde | Para ajudar os jovens | Para contar a verdade :: Muitas fotos são retocadas.
 ? 2 Com quem tirar dúvidas sobre o corpo? :: Pais, médico ou líder de confiança | Desconhecidos em bate-papo | Vídeos sem autor | Piadas dos colegas :: Pergunta boa merece resposta boa.
-? 2 O que ajuda no cuidado com o corpo nessa fase? :: Banho, sono, comida boa e exercício | Pular refeições para mudar rápido | Comparar-se com fotos todo dia | Ficar sem dormir no fim de semana :: Seu corpo está em obra. Dê bom material!
+? 2 O que ajuda a cuidar do corpo na adolescência? {id:a3e1d0} :: Banho, sono, comida boa e exercício | Pular refeições para mudar rápido | Comparar-se com fotos todo dia | Ficar sem dormir no fim de semana :: Seu corpo está em obra. Dê bom material!
 ? 3 Alguém pede uma foto íntima sua pela internet. O que fazer? :: Não mandar, guardar a conversa e contar a um adulto | Mandar uma só para a pessoa parar de pedir | Apagar tudo e não contar para ninguém | Pedir uma foto em troca primeiro :: A culpa nunca é sua. O Disque 100 recebe denúncias.
 
 T saudeguia | Força e equilíbrio | praia | Templo Cuidado | sol
@@ -113,7 +113,7 @@ A Você ensina :: O requisito pede uma apresentação para crianças. Seja curto
 ? 1 Qual destes está entre os oito? :: Repouso | Perfume | Açúcar | Café :: Dormir bem é remédio.
 P 2 Ligue o remédio à atividade com crianças. :: Ar puro = Respirar fundo junto à janela | Água = Encher a garrafinha | Exercício = Brincar de estátua | Alimentação = Montar um prato colorido :: Quem faz aprende.
 ? 2 O que quer dizer domínio próprio na saúde? :: Evitar o que faz mal e não exagerar no bom | Comer só o que os outros mandarem | Fazer tudo o que dá vontade na hora | Nunca comer nada gostoso :: É a velha temperança.
-? 2 Qual exercício o caderno elogia por mover tantos músculos? :: Caminhar | Digitar | Bocejar | Assistir a jogos :: Barato e para quase todo mundo.
+? 2 Qual exercício simples move quase todos os músculos do corpo? {id:6cac33} :: Caminhar | Digitar | Bocejar | Assistir a jogos :: Barato e para quase todo mundo.
 V 2 Confiar em Deus é um motivo para não ir ao médico. :: F :: Deus também cuida por meio dos profissionais de saúde.
 ? 2 O que prende melhor a atenção de crianças numa apresentação? :: Objetos, perguntas e movimento | Um texto longo lido em pé | Palavras difíceis de médico | Vinte minutos de silêncio :: Dez minutos bem usados valem ouro.
 ? 3 Uma criança diz: “Na minha casa quase não tem fruta”. Como responder? :: Com carinho, mostrando opções simples e avisando o líder | Dizendo que a família dela está errada | Mudando de assunto depressa na frente de todos | Dizendo que sem fruta não há saúde :: Ninguém deve sair envergonhado.
@@ -173,7 +173,7 @@ A Tipos de exercício :: Aeróbio é longo e constante. Anaeróbio é curto e in
 A Começo, meio e fim :: Aquecer, treinar e desacelerar.
 ? 1 Qual destes é um exercício aeróbio? :: Pedalar meia hora | Levantar um peso uma vez | Segurar a prancha | Correr só 50 metros :: O fôlego trabalha o tempo todo.
 P 2 Ligue o tipo ao exemplo. :: Isométrico = Prancha parada | Isotônico = Agachamento | Aeróbio = Natação contínua | Anaeróbio = Corrida de 100 metros :: Um bom programa mistura tipos.
-O 1 Coloque o treino em ordem. :: Aquecimento > Exercício principal > Desaceleração > Descanso e água :: O corpo agradece.
+O 1 Coloque em ordem as partes de um bom treino físico. {id:26507d} :: Aquecimento > Exercício principal > Desaceleração > Descanso e água :: O corpo agradece.
 ? 2 Como medir a frequência cardíaca? :: Contar as batidas em um minuto | Contar os passos em uma hora | Medir a altura antes do treino | Ver a cor do rosto no espelho :: Pode contar 30 segundos e dobrar.
 ? 2 O que acontece com o coração depois do exercício? :: Volta aos poucos ao ritmo de repouso | Para de bater por um instante | Fica acelerado o dia inteiro | Bate mais devagar que dormindo :: Com treino, ele se recupera mais rápido.
 ? 2 Qual destes é um benefício do exercício regular? :: Dormir melhor | Não precisar de água | Nunca ficar doente | Crescer dez centímetros :: Também melhora humor e fôlego.
@@ -199,7 +199,7 @@ A Três gavetas :: Necessário, útil e supérfluo. A ordem de cuidar é essa.
 ? 1 Qual destes gastos é necessário? :: Conta de água | Capinha nova | Terceiro boné | Figurinha de jogo :: Sem água não dá.
 ? 1 O que é receita num orçamento? :: O dinheiro que entra | O dinheiro que sai | A lista de compras | O troco da feira :: Salário, por exemplo.
 P 2 Ligue o gasto à gaveta. :: Aluguel = Necessário | Ventilador novo = Útil | Quinto par de tênis = Supérfluo :: Cada família pesa de um jeito.
-O 2 Monte um orçamento em ordem. :: Anotar o que entra > Listar os gastos > Comparar os dois > Cortar o que sobra :: E rever todo mês.
+O 2 Como montar o orçamento de uma casa? Coloque em ordem. {id:a43fa7} :: Anotar o que entra > Listar os gastos > Comparar os dois > Cortar o que sobra :: E rever todo mês.
 ? 2 O que ajuda a gastar menos no mercado? :: Ir com lista e comparar preços | Ir com fome e sem pressa | Comprar tudo o que está na ponta | Levar sempre a maior embalagem :: Olhe o preço por quilo ou litro.
 ? 2 Qual atitude economiza luz em casa? :: Apagar a luz ao sair do quarto | Deixar a geladeira aberta | Tomar banho mais demorado | Carregar o celular sem precisar :: A conta e a natureza agradecem.
 V 2 Inflação é quando os preços, em geral, vão subindo. :: V :: O mesmo dinheiro compra menos.
@@ -225,14 +225,14 @@ P 1 Ligue o papel ao que ele faz. :: Recibo = Prova que alguém recebeu | Boleto
 ? 2 O que é endossar um cheque? :: Assinar atrás para passar a outra pessoa | Rasgar para ninguém usar mais | Tirar uma cópia para guardar em casa | Trocar o valor escrito à caneta :: Hoje se usa pouco, mas o caderno pede.
 ? 2 O que conferir antes de pagar um boleto ou Pix? :: Nome de quem recebe e valor | Cor da tela e do botão | Horário do almoço | Tamanho do código :: Golpes contam com a pressa.
 V 2 Senha do banco pode ser passada por telefone se a pessoa disser que é do banco. :: F :: Banco não pede senha. Desligue e avise um adulto.
-? 2 Por quanto tempo o caderno pede o registro do orçamento? :: Seis meses | Um dia | Dez anos | Uma semana :: Assim dá para ver os costumes.
+? 2 A especialidade pede para anotar o orçamento da família. Por quanto tempo? {id:e703d9} :: Seis meses | Um dia | Dez anos | Uma semana :: Assim dá para ver os costumes.
 ? 2 Segundo Malaquias 3:10, o que levar à casa de Deus? :: O dízimo | O ouro do rei | O cordeiro mais velho | A espada :: E Deus promete bênçãos. :: Malaquias 3:10
 ? 3 Chega mensagem: “Você ganhou um prêmio, pague só uma taxa”. O que fazer? :: Não pagar nem clicar, e mostrar a um adulto | Pagar rápido, antes que o prêmio acabe | Mandar para os amigos ganharem também | Responder com seus dados para conferir :: Prêmio de verdade não cobra taxa.
 
 L ensinar2 | Ensinar uma especialidade | VI.2 | Caderno Guia, p. 38
 A Aula de desbravador :: Pouca fala, muita mão na massa.
 A Plano de aula :: O que quero que aprendam? Com que material? Em quanto tempo? Como vou saber se aprenderam?
-O 1 Coloque os passos da aula em ordem. :: Planejar e juntar o material > Mostrar como se faz > Deixar que tentem > Corrigir com paciência :: Eu faço, nós fazemos, você faz.
+O 1 Você vai ensinar um nó a colegas mais novos. Coloque os passos da aula em ordem. {id:4bf355} :: Planejar e juntar o material > Mostrar como se faz > Deixar que tentem > Corrigir com paciência :: Eu faço, nós fazemos, você faz.
 ? 1 Qual é o jeito mais forte de aprender um nó? :: Fazendo várias vezes | Vendo uma foto | Copiando o nome | Ouvindo falar :: A mão também aprende.
 ? 2 O que fazer se um aluno não entende? :: Explicar de outro jeito | Repetir igual e mais alto | Pular para o próximo | Fazer no lugar dele :: O erro pode ser da explicação.
 ? 2 Por que testar a atividade antes? :: Para saber se funciona e quanto demora | Para contar o resultado aos alunos | Para gastar todo o material | Para não precisar ensinar :: Surpresa boa é a planejada.
@@ -258,7 +258,7 @@ V 2 O livro conta que Jesus fazia milagres em Nazaré para impressionar os amigo
 L ecog1 | Palavras da ecologia | VII.2 | Caderno Guia, p. 40–41
 A Do pequeno ao grande :: População, comunidade, ecossistema, bioma. Cada nível cabe dentro do outro.
 A Vivos e não vivos :: Biótico é o que tem vida. Abiótico é água, luz, solo, temperatura.
-O 1 Coloque do menor para o maior. :: Indivíduo > População > Comunidade > Ecossistema > Bioma :: Um peixe, o cardume, o lago inteiro.
+O 1 A ecologia estuda grupos de seres vivos. Coloque do menor para o maior. {id:cf10c0} :: Indivíduo > População > Comunidade > Ecossistema > Bioma :: Um peixe, o cardume, o lago inteiro.
 ? 1 O que é uma população, em ecologia? :: Seres da mesma espécie num lugar | Todos os seres vivos do planeta | Os moradores de uma cidade | As plantas e as pedras do rio :: Todos os sapos da lagoa, por exemplo.
 P 2 Ligue a palavra ao sentido. :: Habitat = Lugar onde vive | Plâncton = Seres que flutuam na água | Sucessão = Mudança da vegetação com o tempo | Bioma = Grande região com clima e vida parecidos :: Palavras para usar na trilha.
 ? 2 Qual destes é um fator abiótico? :: Temperatura | Formiga | Fungo | Capim :: Os outros três estão vivos.
@@ -270,7 +270,7 @@ V 2 Comunidade clímax é a mata que já chegou a um equilíbrio. :: V :: Depois
 L ecog2 | Quem come quem | VII.2 | Caderno Guia, p. 41
 A Cadeia alimentar :: A energia passa da planta para quem a come e para quem vem depois.
 A Pirâmide :: Embaixo há muitas plantas. No alto, poucos caçadores.
-O 1 Monte a cadeia alimentar. :: Capim > Gafanhoto > Sapo > Cobra > Gavião :: Tudo começou com o Sol no capim.
+O 1 Quem come quem? Monte a cadeia alimentar, começando pela planta. {id:773be5} :: Capim > Gafanhoto > Sapo > Cobra > Gavião :: Tudo começou com o Sol no capim.
 ? 1 Quem começa quase toda cadeia alimentar? :: As plantas | Os gaviões | Os sapos | Os fungos :: São os produtores.
 ? 2 O que fazem os decompositores? :: Devolvem nutrientes ao solo | Caçam os maiores animais | Produzem luz para as plantas | Guardam sementes no inverno :: Fungos e bactérias trabalham em silêncio.
 ? 2 Se todas as cobras sumirem de um campo, o que pode acontecer? :: Aumentam os ratos | Somem os ratos | Nasce uma floresta | Nada muda :: Cada um segura o outro.
@@ -309,7 +309,7 @@ SEG
 A O desafio :: Participar de um acampamento com pioneiria, ajudar a planejar e cozinhar ao ar livre.
 A Antes da mochila :: Autorização, lista, cardápio, tarefas e previsão do tempo.
 ? 1 O que pegar primeiro ao planejar um acampamento com menores? :: Autorização dos responsáveis | Lenha para a fogueira | Músicas para a noite | Bexigas para a festa :: Sem ela, ninguém sai.
-O 2 Coloque o planejamento em ordem. :: Visitar o local > Fazer cardápio e tarefas > Conferir o equipamento > Viajar e montar tudo > Deixar o lugar limpo :: Acampamento bom começa semanas antes.
+O 2 Você vai liderar um acampamento. Coloque o planejamento em ordem. {id:ff18fb} :: Visitar o local > Fazer cardápio e tarefas > Conferir o equipamento > Viajar e montar tudo > Deixar o lugar limpo :: Acampamento bom começa semanas antes.
 ? 2 Por que chegar antes do pôr do sol de sexta? :: Montar tudo e receber o sábado em paz | Ter mais tempo para brincar no escuro | Escolher a barraca de outra unidade | Jantar duas vezes :: Sábado começa ao pôr do sol. :: Levítico 23:32
 ? 2 Qual refeição deixar quase pronta para o sábado? :: Todas | Só o lanche | Só a janta | Nenhuma :: Sexta é o dia da preparação. :: Êxodo 16:23
 P 2 Ligue o item à função. :: Lona = Proteger da chuva | Sisal = Fazer amarras | Lanterna = Enxergar à noite | Cantil = Levar água :: Confira duas vezes.

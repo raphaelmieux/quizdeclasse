@@ -28,16 +28,16 @@ function buscar(nome) {
 export function prepararSons() {
   try { audio(); for (const n in GRAVADOS) if (!(n in prontos)) buscar(n); } catch { /* aparelho sem áudio */ }
 }
-export function tocar(nome, ligado = true) {
+export function tocar(nome, ligado = true, tom = 0) { // tom: semitons acima, para o combo subir
   if (!ligado) return;
   try {
     audio().resume();
     prepararSons();
     if (prontos[nome]) {
       const f = ctx.createBufferSource(), v = ctx.createGain();
-      f.buffer = prontos[nome]; v.gain.value = GRAVADOS[nome];
+      f.buffer = prontos[nome]; f.playbackRate.value = 2 ** (tom / 12); v.gain.value = GRAVADOS[nome];
       f.connect(v).connect(ctx.destination); f.start();
-    } else EFEITOS[nome].forEach(([f, q, d]) => nota(f, q, d));
+    } else EFEITOS[nome].forEach(([f, q, d]) => nota(f * 2 ** (tom / 12), q, d));
   } catch { /* aparelho sem áudio */ }
 }
 
@@ -62,4 +62,6 @@ export async function musica(ligada) {
     fundo.start();
   } catch { /* sem áudio ou sem internet na primeira vez */ } finally { carregando = false; }
 }
+// a trilha fica baixinha enquanto a voz lê
+export function abafar(sim) { if (fundo && volume) volume.gain.setTargetAtTime(sim ? .06 : .3, ctx.currentTime, .15); }
 document.addEventListener('visibilitychange', () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });

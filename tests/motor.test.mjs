@@ -89,3 +89,52 @@ test('mesclar nunca perde progresso', () => {
   assert.equal(m.itens.x.e, 1); assert.ok(m.itens.y); assert.equal(m.rec.d, 40);
   assert.deepEqual(m.dias, [1, 2]); assert.equal(m.nos.n, 5);
 });
+
+test('erro fica pendente até ser corrigido, sem repetir nem sumir', () => {
+  const e = M.estadoNovo(), [q1, q2] = [...classe.q.keys()];
+  M.anotarErro(e, q1, false); M.anotarErro(e, q2, false); M.anotarErro(e, q1, false);
+  assert.deepEqual(e.pend, [q2, q1]);
+  assert.deepEqual(M.montarCorrecao(todas, e).map((q) => [q.id, q.volta]), [[q2, true], [q1, true]]);
+  M.anotarErro(e, q2, true);
+  assert.deepEqual(e.pend, [q1]);
+});
+
+test('progresso antigo, sem a lista de correções, continua valendo; questão que saiu do app não trava', () => {
+  const e = { itens: {} };
+  M.anotarErro(e, 'nao-existe', false);
+  assert.deepEqual(M.montarCorrecao(todas, e), []);
+  assert.deepEqual(e.pend, []);
+  assert.deepEqual(M.mesclar({ itens: {} }, { pend: ['x'] }).pend, []);
+});
+
+test('combo comemora em degraus que só crescem', () => {
+  const festas = [...Array(41).keys()].filter((n) => M.combo(n).festa);
+  assert.deepEqual(festas, [3, 5, 8, 10, 15, 20, 30, 40]);
+  for (let n = 1; n < 41; n++) assert.ok(M.combo(n).grau >= M.combo(n - 1).grau);
+});
+
+test('arrastar: pôr, mudar de lugar e devolver', () => {
+  assert.deepEqual(M.encaixar(['a', 'b', 'c'], 'x', 1), ['a', 'x', 'b', 'c']);
+  assert.deepEqual(M.encaixar(['a', 'b', 'c'], 'a', 3), ['b', 'c', 'a']);
+  assert.deepEqual(M.encaixar(['a', 'b', 'c'], 'c', 0), ['c', 'a', 'b']);
+  assert.deepEqual(M.encaixar(['a', 'b', 'c'], 'b', null), ['a', 'c']);
+  assert.deepEqual(M.encaixar(['a'], 'z', 9), ['a', 'z']);
+});
+
+test('toda lição diz de que trata, e a de livro apresenta o livro', () => {
+  for (const c of todas) for (const t of c.trechos) for (const l of t.licoes) {
+    assert.ok(l.ctx && l.ctx.length <= 70, l.id);
+    if (/^Livro /.test(l.ctx) && !/^Livros? de|^Livro do profeta/.test(l.ctx)) assert.ok(l.abre?.length > 60, l.id);
+  }
+});
+
+test('página do instrutor: só o que errou e ainda não domina, do mais difícil ao mais fácil', () => {
+  const e = M.estadoNovo(), [l1, l2, l3] = classe.trechos[0].licoes;
+  M.registrar(e, l1.questoes[0].id, false, 5);
+  M.registrar(e, l2.questoes[0].id, false, 5); M.registrar(e, l2.questoes[1].id, false, 5);
+  M.registrar(e, l3.questoes[0].id, true, 5);
+  assert.deepEqual(M.paraReforcar(classe, e).map((x) => [x.licao.id, x.erros]), [[l2.id, 2], [l1.id, 1]]);
+  M.registrar(e, l1.questoes[0].id, true, 6); M.registrar(e, l1.questoes[0].id, true, 9);
+  assert.deepEqual(M.paraReforcar(classe, e).map((x) => x.licao.id), [l2.id]);
+  for (const c of todas) for (const q of c.q.values()) assert.ok(M.gabarito(q).length > 0, q.id);
+});

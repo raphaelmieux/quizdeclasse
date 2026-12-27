@@ -5,7 +5,7 @@ A A flor do lago :: O lírio tem as raízes no lodo e abre uma flor limpa. O lug
 A Autoconceito :: É a ideia que você tem de si. Ela fica firme quando se apoia no que Deus diz de você.
 N Salmos 71:5 :: Pois tu és a minha esperança, ó Soberano SENHOR; em ti está a minha confiança desde a juventude.
 N 1 Timóteo 4:12 :: Ninguém o despreze pelo fato de você ser jovem, mas seja um exemplo para os fiéis na palavra, no procedimento, no amor, na fé e na pureza.
-? 1 No caderno, que flor mostra que dá para crescer limpo em lugar difícil? :: O lírio do lago | O cravo do jardim | A rosa do deserto | O girassol do campo :: Raiz no lodo, flor pura. :: Caderno Excursionista, p. 21
+? 1 Que flor nasce na lama e continua limpa e bonita? {id:c671fb} :: O lírio do lago | O cravo do jardim | A rosa do deserto | O girassol do campo :: Raiz no lodo, flor pura. :: Caderno Excursionista, p. 21
 ? 1 Complete: “Ninguém o despreze pelo fato de você ser ____”. :: jovem | novo | tímido | pobre :: Paulo escreveu isso a Timóteo. :: 1 Timóteo 4:12 {NVI}
 ? 2 O que é autoconceito? :: A ideia que eu tenho de mim | A nota que os outros me dão | O número de amigos que tenho | A minha foto preferida :: Vale conferir se ela combina com o que Deus diz.
 ? 2 Em que Timóteo devia ser exemplo? :: Palavra, amor, fé e pureza | Força, fama, sorte e dinheiro | Música, esporte, arte e dança | Notas, roupas, fotos e viagens :: Jovem também ensina pelo jeito de viver. :: 1 Timóteo 4:12
@@ -46,7 +46,7 @@ A Quatro técnicas :: Dar menos valor ao que os outros pensam, conversar sobre p
 N Romanos 12:2 :: Não se amoldem ao padrão deste mundo, mas transformem-se pela renovação da sua mente, para que vocês experimentem a boa, agradável e perfeita vontade de Deus.
 N Colossenses 3:23 :: Tudo o que fizerem, façam de todo o coração, como para o Senhor, não para os homens
 ? 1 Complete: “Não se amoldem ao ____ deste mundo”. :: padrão | povo | tempo | medo :: Amoldar é ficar com a forma do molde. :: Romanos 12:2 {NVI}
-? 1 Qual destas é uma das quatro técnicas do caderno? :: Formar um grupo com bons valores | Responder com um apelido pior | Fazer só uma vez para ver como é | Ficar sozinho para sempre :: Amigo certo dá força. :: Caderno Excursionista, p. 27
+? 1 O caderno ensina quatro técnicas contra a pressão do grupo. Qual destas é uma delas? {id:8a9fe6} :: Formar um grupo com bons valores | Responder com um apelido pior | Fazer só uma vez para ver como é | Ficar sozinho para sempre :: Amigo certo dá força. :: Caderno Excursionista, p. 27
 P 2 Ligue a técnica ao exemplo. :: Dar menos valor à opinião alheia = “Podem rir, eu não vou” | Conversar sobre prós e contras = “E se der errado, o que acontece?” | Afastar-se = Ir embora da festa | Formar outro grupo = Chamar a unidade para sair :: Treine antes de precisar. :: Caderno Excursionista, p. 27
 ? 2 A turma faz corpo mole no trabalho. Que texto ajuda? :: Colossenses 3:23 | Marcos 16:3 | Atos 8:27 | João 11:35 :: Faça para o Senhor, não para a turma.
 ? 2 O que é “usar pessoas”? :: Fingir amizade para ganhar algo | Pedir ajuda e agradecer | Trabalhar em equipe | Convidar para o clube :: Romanos 12:9 pede amor sincero. :: Romanos 12:9
@@ -59,10 +59,10 @@ L convite | Convidar com carinho | III.1 e 3 | Caderno Excursionista, p. 17–20
 A Um amigo na reunião :: O requisito pede convidar um amigo para uma atividade social da igreja ou do clube.
 A Perto das pessoas :: O caderno lembra que não devemos nos isolar. Uma amizade pode mudar um destino.
 ? 1 Qual é um bom primeiro convite para quem não conhece a igreja? :: Um passeio com a unidade | Uma reunião de comissão | Um debate de duas horas | Uma prova da Bíblia :: Amizade primeiro. As perguntas vêm depois.
-? 1 Segundo o caderno, como tratar os vizinhos? :: Com amabilidade e respeito | Com pressa e poucas palavras | Só com quem é da igreja | Com cuidado para não falar :: Gentileza abre portas. :: Caderno Excursionista, p. 19
+? 1 Segundo o caderno, como o cristão trata os vizinhos? {id:a37524} :: Com amabilidade e respeito | Com pressa e poucas palavras | Só com quem é da igreja | Com cuidado para não falar :: Gentileza abre portas. :: Caderno Excursionista, p. 19
 ? 2 O que faz um convite dar certo? :: Combinar a carona e ficar junto | Mandar o endereço e sumir | Insistir dez vezes por dia | Dizer que vai ser obrigatório :: Ninguém gosta de chegar sozinho.
 ? 2 Como respeitar os direitos do vizinho no dia a dia? :: Baixar o som à noite | Entrar sem bater | Jogar o lixo na calçada dele | Usar a bicicleta sem pedir :: Testemunho também é silêncio às dez da noite.
-O 2 Coloque em ordem. :: Fazer amizade > Convidar > Buscar e receber bem > Apresentar aos amigos > Conversar depois sobre como foi :: Amigo não é número.
+O 2 Você quer levar um amigo ao clube. Coloque os passos em ordem. {id:6e081c} :: Fazer amizade > Convidar > Buscar e receber bem > Apresentar aos amigos > Conversar depois sobre como foi :: Amigo não é número.
 V 2 Para ser fiel, o cristão deve evitar quem não é da igreja. :: F :: Jesus comia com todo mundo. Ele influenciava sem Se deixar levar. :: Lucas 5:29–32
 ? 2 Seu amigo perguntou o que ele precisa levar. O melhor é: :: explicar com calma o que vai acontecer | rir, porque todo mundo sabe | dizer que ele descobre lá | mandar uma lista de regras :: Quem sabe o que esperar fica à vontade.
 ? 3 Seu amigo foi, mas não gostou da reunião. E agora? :: Ouvir o que ele achou e seguir amigo | Parar de falar com ele por um tempo | Dizer que ele não entendeu nada | Obrigar a ir mais três vezes :: A amizade não depende da resposta dele.
@@ -71,7 +71,7 @@ L projetoex | Planejar, organizar, executar | III.2 | Caderno Excursionista, p. 
 A Três verbos :: O caderno pede ajudar a planejar, a organizar e a executar um projeto comunitário.
 A Pessoas de verdade :: Pergunte ao bairro do que ele precisa. Quem é ajudado também opina.
 N Lucas 10:37 :: Vá e faça o mesmo
-? 1 Quais são os três verbos do requisito? :: Planejar, organizar, executar | Pensar, falar, esquecer | Pedir, esperar, receber | Comprar, vender, doar :: Nessa ordem! :: Caderno Excursionista, p. 18
+? 1 O cartão pede um projeto na comunidade. Quais são os três passos dele? {id:0ab919} :: Planejar, organizar, executar | Pensar, falar, esquecer | Pedir, esperar, receber | Comprar, vender, doar :: Nessa ordem! :: Caderno Excursionista, p. 18
 P 2 Ligue a tarefa à fase. :: Conversar com a associação do bairro = Planejar | Dividir as equipes = Organizar | Pintar a praça = Executar | Anotar o que deu certo = Avaliar :: A avaliação prepara o próximo projeto.
 ? 2 Antes de limpar uma praça, com quem falar? :: Com a prefeitura ou o responsável | Com quem vende sorvete ali | Com o grupo de outra cidade | Com ninguém, é lugar público :: Autorização evita dor de cabeça.
 ? 2 Por que ouvir a comunidade antes de começar? :: Para ajudar no que ela precisa mesmo | Para ela fazer o trabalho por nós | Para deixar o projeto mais demorado | Para saber quem vai agradecer :: Boa intenção sem escuta erra o alvo.
@@ -112,7 +112,7 @@ A Escolha duas :: Inspiração Juvenil, lição da Escola Sabatina, ano bíblico
 ? 2 Se eu escolher o culto familiar, com que frequência ele deve acontecer? :: Uma vez por semana | Uma vez por ano | Uma vez por mês | Só nas férias :: No pôr do sol de sexta fica uma delícia. :: Caderno Excursionista, p. 33
 ? 2 O que ajuda um hábito novo a pegar? :: Mesmo horário e mesmo lugar | Esperar sentir vontade | Começar com três horas | Não contar para ninguém :: Dez minutos todo dia vencem três horas uma vez.
 V 2 Se eu falhar um dia no hábito, perdi tudo e devo parar. :: F :: Falhou hoje? Volte amanhã. Deus não conta falhas, Ele espera você.
-O 2 Um devocional simples, em ordem. :: Orar pedindo ajuda > Ler o texto > Pensar no que ele diz a mim > Orar em resposta > Contar a alguém :: Cabe em quinze minutos.
+O 2 Devocional é um momento a sós com Deus. Coloque um bem simples em ordem. {id:e8d878} :: Orar pedindo ajuda > Ler o texto > Pensar no que ele diz a mim > Orar em resposta > Contar a alguém :: Cabe em quinze minutos.
 ? 3 Você sempre dorme antes de ler a Bíblia à noite. O que tentar? :: Ler de manhã, antes do celular | Desistir, porque não tenho jeito | Ler só no sábado, na igreja | Colocar o livro sob o travesseiro :: Mude o horário, não o alvo.
 
 L acristo2 | Iniciativas de amor | VI.3 | Caderno Excursionista, p. 34–35
@@ -196,7 +196,7 @@ A A expedição :: Pelo menos 20 km em área rural ou deserta, com uma noite ao 
 A O grupo :: No mínimo quatro pessoas e mais um conselheiro adulto experiente.
 ? 1 Quantos quilômetros tem a expedição, no mínimo? :: 20 | 5 | 50 | 10 :: Com um pernoite no caminho. :: Caderno Excursionista, p. 38
 ? 1 Quem precisa ir junto com o grupo? :: Um adulto experiente | Um cão treinado | Um repórter | Um guia de museu :: Sem ele, não tem expedição. :: Caderno Excursionista, p. 38
-O 2 Coloque o preparo em ordem. :: Escolher o lugar e pedir licença > Estudar o mapa e o clima > Dividir equipamento > Avisar as famílias da rota > Partir cedo :: Metade da aventura é planejamento.
+O 2 O grupo vai fazer uma expedição a pé. Coloque o preparo em ordem. {id:7c0b17} :: Escolher o lugar e pedir licença > Estudar o mapa e o clima > Dividir equipamento > Avisar as famílias da rota > Partir cedo :: Metade da aventura é planejamento.
 ? 2 O que não pode faltar no plano deixado com as famílias? :: Rota, horários e contatos | A lista das músicas | O nome das barracas | A cor das mochilas :: Se algo atrasar, alguém sabe onde procurar.
 ? 2 Na véspera, a previsão mostra tempestade forte. O que fazer? :: Adiar ou mudar o plano | Sair mais cedo e correr | Levar mais uma capa e ir | Ir e decidir no meio :: Coragem também é saber esperar.
 ? 2 Como preparar os pés? :: Usar um calçado já amaciado | Estrear a bota no dia | Ir de chinelo para ventilar | Usar meia molhada :: Bolha estraga qualquer paisagem.
@@ -210,7 +210,7 @@ A Contar :: Depois, o grupo conversa sobre a expedição e entrega um relatório
 P 2 Ligue a palavra ao que ela inclui. :: Flora = Árvores, flores e capins | Fauna = Aves, insetos e mamíferos | Relevo = Morros, vales e planícies | Clima = Vento, chuva e temperatura :: Quatro colunas para a sua caderneta.
 ? 2 Qual anotação é mais útil? :: 9h40, garça branca, na beira do açude | Vi um bicho bonito por ali | Acho que era uma ave, sei lá | Muito legal, adorei o passeio :: Hora, nome e lugar.
 ? 2 Você não sabe o nome de uma planta. O que faz? :: Desenha, fotografa e pesquisa depois | Arranca e leva para casa | Prova um pedacinho da folha | Inventa um nome e anota :: Nunca prove planta desconhecida.
-O 2 Coloque o relatório em ordem. :: Data, lugar e participantes > O percurso > O que observamos > Problemas e soluções > O que aprendemos :: Assim outro grupo pode repetir a expedição.
+O 2 Você vai escrever o relatório da expedição. Coloque as partes em ordem. {id:ee67f6} :: Data, lugar e participantes > O percurso > O que observamos > Problemas e soluções > O que aprendemos :: Assim outro grupo pode repetir a expedição.
 ? 2 Qual pergunta é boa para a conversa final do grupo? :: O que faríamos diferente? | Quem foi o mais lento? | Quem reclamou mais? | Por que você errou? :: Avaliar é aprender junto, sem achar culpados.
 V 2 Um relatório honesto conta também o que deu errado. :: V :: É o que mais ajuda a próxima turma.
 ? 3 À noite, longe da cidade, o céu está cheio de estrelas. Qual culto combina? :: Ler o Salmo 8 olhando para o céu | Ficar cada um no celular | Pular o culto por causa do cansaço | Cantar bem alto até a meia-noite :: “Quando contemplo os teus céus…” :: Salmo 8:3–4
@@ -224,13 +224,13 @@ A Lâmina afiada, cabeça atenta :: Quem afia é gente treinada. Lâmina cega es
 ? 2 Qual distância manter de quem está cortando? :: Bem longe do alcance da ferramenta | Do lado, para segurar a madeira | Na frente, para ver melhor | Atrás, com a mão no ombro :: Se der para encostar, está perto demais.
 ? 2 Para que lado se corta? :: Para longe do corpo | Na direção do joelho | Na direção da outra mão | Para o lado do colega :: Pense: se escapar, para onde a lâmina vai?
 V 2 Ferramenta sem uso pode ficar espetada no chão ou numa árvore. :: F :: Vai limpa e protegida para a bainha ou a caixa.
-? 2 Que equipamento protege nessa hora? :: Luvas e calçado fechado | Chinelo e boné | Pulseira e lenço | Mochila cheia :: Cabelo preso e nada pendurado também.
+? 2 Que equipamento protege quem corta madeira? {id:70e3c3} :: Luvas e calçado fechado | Chinelo e boné | Pulseira e lenço | Mochila cheia :: Cabelo preso e nada pendurado também.
 ? 3 Já escureceu, e falta serrar duas varas. O que fazer? :: Parar e terminar amanhã | Pedir que alguém segure a lanterna | Serrar rápido antes de escurecer mais | Trocar a serra pelo facão :: Cansaço e escuro são uma dupla perigosa.
 
 L pionobra | Só madeira e corda | VIII.2 | Caderno Excursionista, p. 41; Enciclopédia, 15.11
 A Sem pregos :: Em pioneiria não entram pregos, parafusos nem arames. Quem segura tudo é a amarra.
 A Cinco amarras :: Quadrada, diagonal, paralela (ou redonda), contínua paralela e contínua diagonal.
-? 1 O que segura as peças numa pioneiria? :: Amarras de corda | Pregos | Cola | Arame :: Montou, usou, desmontou, e a madeira fica inteira. :: Caderno Excursionista, p. 41
+? 1 O que segura as peças numa pioneiria? :: Amarras de corda | Pregos grandes | Cola de madeira | Arame farpado :: Montou, usou, desmontou, e a madeira fica inteira. :: Caderno Excursionista, p. 41
 ? 1 Quantas pernas tem um tripé? :: Três | Duas | Quatro | Cinco :: Por isso fica firme até em chão torto.
 P 2 Ligue a obra do caderno à função. :: Tripé de dois metros = Pendurar o lampião | Sapateira = Guardar calçados | Fogão suspenso = Cozinhar em pé | Pia com coletor = Levar a água suja até a fossa :: Campo organizado, vida fácil. :: Caderno Excursionista, p. 41
 ? 2 Quantas amarras, no mínimo, leva a mesa de quatro bases? :: Oito | Duas | Quatro | Vinte :: Duas para cada base. :: Caderno Excursionista, p. 41
@@ -245,7 +245,7 @@ A O livro :: Michelson Borges escreveu para ajudar o leitor a perceber as ideias
 A O palco :: O livro compara o mundo a um teatro. Nos bastidores acontece o grande conflito entre Cristo e Satanás.
 A Duas mentiras antigas :: Que ninguém morreria e que todos seriam como Deus. O autor diz que elas ainda aparecem, com roupa nova.
 ? 1 Quem escreveu “Nos Bastidores da Mídia”? :: Michelson Borges | Ellen White | Rodrigo Silva | Enéias Tognini :: É jornalista. O livro saiu pela Casa Publicadora Brasileira.
-? 1 O que quer dizer “mídia”, no livro? :: Meios de comunicação de massa | Só a internet do celular | Uma marca de televisão | O meio de um jogo :: Vem do latim “media”, que quer dizer “meios”. :: Nos Bastidores da Mídia, introdução
+? 1 O que quer dizer “mídia”? {id:8e003c} :: Meios de comunicação de massa | Só a internet do celular | Uma marca de televisão | O meio de um jogo :: Vem do latim “media”, que quer dizer “meios”. :: Nos Bastidores da Mídia, introdução
 ? 2 Que filme famoso abre a introdução do livro? :: Matrix | Tarzan | Titanic | O Rei Leão :: Ele serve para perguntar: o que é real? :: Nos Bastidores da Mídia, introdução
 ? 2 Onde a serpente contou a primeira mentira da história humana? :: No Éden | Em Babel | No Egito | Em Sodoma :: “Certamente não morrerão!” Era mentira. :: Gênesis 3:4–5
 ? 2 Segundo o livro, qual é o palco principal do grande conflito? :: A nossa mente | O cinema | Um estádio | O espaço :: Por isso vale cuidar do que entra nela. :: Nos Bastidores da Mídia, cap. 13
@@ -272,7 +272,7 @@ A Critério :: A proposta não é jogar o aparelho fora. É escolher o que merec
 N Salmos 101:3 :: Não olharei com aprovação para nada que seja perverso.
 ? 1 Segundo o livro, o que a TV mais rouba de nós? :: Tempo | Dinheiro | Força | Memória :: Hoje, o celular entrou na lista. :: Nos Bastidores da Mídia, cap. 4
 ? 1 Que texto o livro sugere como medida para escolher programas? :: Filipenses 4:8 | João 11:35 | Marcos 7:34 | Atos 1:26 :: Verdadeiro, justo, puro, amável, de boa fama. :: Nos Bastidores da Mídia, cap. 4
-? 2 Na oração contada no livro, por que a criança queria ser uma televisão? :: Para receber atenção dos pais | Para aparecer nos programas | Para ficar acordada até tarde | Para saber todas as notícias :: Olho no olho vale mais que tela. :: Nos Bastidores da Mídia, cap. 4
+? 2 O livro conta a oração de uma criança que queria ser uma televisão. Por quê? {id:5940c3} :: Para receber atenção dos pais | Para aparecer nos programas | Para ficar acordada até tarde | Para saber todas as notícias :: Olho no olho vale mais que tela. :: Nos Bastidores da Mídia, cap. 4
 ? 2 Onde o livro sugere deixar a TV e o computador? :: Num lugar comum da casa | No quarto de cada filho | Trancados no armário | Na cozinha do vizinho :: Assim a família acompanha e conversa. :: Nos Bastidores da Mídia, cap. 4
 ? 2 Que problema dos videogames o livro destaca? :: Podem prender e viciar | Gastam muita água | Estragam o aparelho | Fazem barulho demais :: Repare se você consegue parar quando decide. :: Nos Bastidores da Mídia, cap. 9
 V 2 Se não consigo largar o jogo nem para comer, ele está mandando em mim. :: V :: É hora de combinar limites e pedir ajuda em casa.
@@ -300,7 +300,7 @@ A Ler faz pensar :: O livro defende a leitura, e a Bíblia em primeiro lugar.
 P 2 Ligue a peça ao que ela representa. :: Cinto = Verdade | Couraça = Justiça | Escudo = Fé | Espada = Palavra de Deus :: E o capacete é a salvação. :: Efésios 6:14–17
 ? 2 Quantas vezes por dia Daniel orava? :: Três | Uma | Sete | Doze :: Nem a cova dos leões mudou isso. :: Daniel 6:10
 ? 2 Segundo o livro, como João deixou de ser “filho do trovão”? :: Convivendo com Jesus | Morando sozinho numa ilha | Aprendendo a pescar melhor | Estudando em Roma :: A gente fica parecido com quem convive. :: Nos Bastidores da Mídia, cap. 11
-? 2 Na história do livro, qual é a arma mais usada contra os cristãos? :: Roubar o tempo deles | Quebrar suas Bíblias | Fechar as igrejas | Mudar o nome deles :: Sem tempo com Jesus, a fé enfraquece. :: Nos Bastidores da Mídia, cap. 11
+? 2 O livro imagina uma reunião dos inimigos de Deus. Qual é a arma mais usada contra os cristãos? {id:a383a7} :: Roubar o tempo deles | Quebrar suas Bíblias | Fechar as igrejas | Mudar o nome deles :: Sem tempo com Jesus, a fé enfraquece. :: Nos Bastidores da Mídia, cap. 11
 V 2 O autor marca uma data para a volta de Jesus. :: F :: Ele lembra que ninguém sabe a data e que os sinais mantêm viva a esperança. :: Nos Bastidores da Mídia, cap. 13
-? 2 O que a experiência dos cinco macacos mostra, na história do livro? :: Repetir costumes sem saber por quê | Bananas fazem bem à saúde | Escadas são perigosas na jaula | Macacos gostam de água fria :: Pergunte “por que eu faço isso?”. :: Nos Bastidores da Mídia, cap. 12
+? 2 O livro conta uma experiência com cinco macacos. O que ela mostra? {id:74c360} :: Repetir costumes sem saber por quê | Bananas fazem bem à saúde | Escadas são perigosas na jaula | Macacos gostam de água fria :: Pergunte “por que eu faço isso?”. :: Nos Bastidores da Mídia, cap. 12
 ? 3 Você quer pôr o livro em prática esta semana. Qual meta é melhor? :: Trocar 30 minutos de tela por leitura e oração | Nunca mais usar nenhum aparelho eletrônico | Ler o livro inteiro em uma noite e pronto | Vigiar o que os seus irmãos assistem :: Meta pequena e clara vira hábito.

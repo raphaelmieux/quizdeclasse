@@ -53,7 +53,7 @@ O 2 Coloque a Criação em ordem. :: Luz > Céu separando as águas > Terra seca
 P 2 Ligue o dia ao que foi criado. :: Dia 1 = Luz | Dia 3 = Plantas | Dia 4 = Sol, lua e estrelas | Dia 6 = Ser humano :: Repare: primeiro Deus preparou os lugares e depois os encheu.
 V 2 As plantas foram criadas antes do sol. :: V :: Plantas no terceiro dia; sol, lua e estrelas no quarto.
 ? 2 À imagem de quem o ser humano foi criado? :: De Deus | Dos anjos | Dos animais | Das estrelas :: Gênesis 1:27 conta que Deus criou homem e mulher à Sua imagem.
-? 3 Que alimento Deus deu ao ser humano na Criação? :: Plantas com sementes e frutos | Peixes e aves | Leite e mel | Pão e carne :: Em Gênesis 1:29, Deus oferece as plantas que dão sementes e os frutos. :: Gênesis 1:29
+? 3 Que alimento Deus deu ao ser humano na Criação? :: Plantas com sementes e frutos | Peixes do mar e aves do céu | Leite das vacas e mel | Pão de trigo e carne :: Em Gênesis 1:29, Deus oferece as plantas que dão sementes e os frutos. :: Gênesis 1:29
 
 L eden | O Éden e a queda | II.6 | Gênesis 2–4
 A O jardim :: Deus formou Adão do pó da terra e soprou nele o fôlego de vida. Depois fez a mulher. Os dois cuidavam do jardim do Éden.
@@ -66,7 +66,7 @@ V 2 A Bíblia diz que o fruto proibido era uma maçã. :: F :: A Bíblia fala s�
 ? 2 Qual era o trabalho de Abel? :: Cuidar de ovelhas | Cultivar a terra | Construir barcos | Vender tecidos :: Abel era pastor; Caim era lavrador. :: Gênesis 4:2
 ? 2 O que Deus fez antes de Caim atacar Abel? :: Avisou Caim do perigo | Mandou Abel embora | Escondeu Abel | Ficou em silêncio :: Deus falou com Caim e o avisou para dominar o pecado. :: Gênesis 4:6–7
 ? 3 Quem ficou guardando o caminho da árvore da vida? :: Querubins | Noé e os filhos | Leões | Caim :: Quando o casal saiu do jardim, querubins guardaram o caminho. :: Gênesis 3:24
-O 2 O que aconteceu primeiro? :: Deus forma Adão > Deus faz a mulher > O casal come o fruto > Saem do jardim > Caim mata Abel :: A história vai do jardim perfeito até a dor do primeiro crime.
+O 2 Coloque em ordem o que aconteceu com Adão e Eva no jardim. {id:ae89b4} :: Deus forma Adão > Deus faz a mulher > O casal come o fruto > Saem do jardim > Caim mata Abel :: A história vai do jardim perfeito até a dor do primeiro crime.
 
 L diluvio | Noé e Babel | II.6 | Gênesis 6–9 e 11
 A Um barco gigante :: O mundo estava cheio de violência. Deus mandou Noé construir a arca e salvou a família dele e os animais.
@@ -79,7 +79,7 @@ A A torre :: Mais tarde, em Babel, quiseram fazer uma torre para ficar famosos. 
 ? 2 Onde a arca parou? :: Nos montes de Ararate | No monte Sinai | No monte Moriá | Na terra de Sinar :: Ararate foi o lugar do recomeço. :: Gênesis 8:4
 P 3 Ligue o número ao que ele conta. :: 40 = Dias de chuva | 150 = Dias de águas altas | 3 = Filhos de Noé | 300 = Côvados de comprimento da arca :: A arca tinha 300 côvados de comprimento, e os filhos eram Sem, Cam e Jafé. :: Gênesis 6–9
 ? 2 Quais eram os filhos de Noé? :: Sem, Cam e Jafé | Abraão, Isaque e Jacó | Caim, Abel e Sete | Pedro, Tiago e João :: Os três entraram na arca com suas esposas. :: Gênesis 7:13
-? 2 Por que o povo quis construir a torre de Babel? :: Para ficar famoso e não se espalhar | Para fugir de um leão | Para adorar a Deus | Para guardar trigo :: Eles queriam “fazer um nome” e não se dispersar. :: Gênesis 11:4
+? 2 Por que o povo quis construir a torre de Babel? :: Para ficar famoso e não se espalhar | Para fugir de outro dilúvio no vale | Para adorar o Deus de Noé no alto | Para guardar o trigo da colheita :: Eles queriam “fazer um nome” e não se dispersar. :: Gênesis 11:4
 O 2 Coloque a história de Noé em ordem. :: Noé constrói a arca > Família e animais entram > Chove 40 dias > A pomba traz a folha > Noé faz um altar > Aparece o arco-íris :: Obediência, salvação e promessa, nessa ordem. :: Gênesis 6–9
 
 T patriarcas | Os patriarcas | deserto | Amigo das Promessas | estrela
@@ -91,7 +91,7 @@ A A prova :: No monte Moriá, Abraão mostrou que confiava em Deus. Um anjo o im
 ? 1 Como se chamava o sobrinho de Abraão? :: Ló | Labão | Ismael | Esaú :: Ló viajou com Abraão e depois escolheu morar perto do Jordão. :: Gênesis 12–13
 ? 2 Deus disse que os descendentes de Abraão seriam como o quê? :: As estrelas do céu | As folhas da oliveira | Os peixes do Nilo | As pedras do altar :: Abraão olhou o céu estrelado e creu na promessa. :: Gênesis 15:5
 ? 2 Quando os pastores brigaram, o que Abrão fez? :: Deixou Ló escolher primeiro | Ficou com a melhor terra | Voltou para o Egito | Mandou os pastores embora :: Abrão preferiu a paz e deixou o sobrinho escolher. :: Gênesis 13:8–9
-? 2 Quem era Melquisedeque? :: Rei de Salém e sacerdote | Pai de Labão | Servo de Isaque | Rei de Sodoma :: Ele abençoou Abrão, e Abrão lhe deu o dízimo. :: Gênesis 14:18–20
+? 2 Quem era Melquisedeque? :: Rei de Salém e sacerdote | Pai de Labão e pastor | Servo mais velho de Isaque | Rei de Sodoma e guerreiro :: Ele abençoou Abrão, e Abrão lhe deu o dízimo. :: Gênesis 14:18–20
 ? 2 O que Deus providenciou no lugar de Isaque? :: Um carneiro | Uma pomba | Um bezerro de ouro | Um cordeiro de pedra :: O carneiro estava preso pelos chifres num arbusto. :: Gênesis 22:13
 ? 3 Por Sodoma, até quantos justos Abraão pediu a Deus? :: 10 | 1 | 40 | 100 :: Ele começou em 50 e foi diminuindo até 10. :: Gênesis 18:24–32
 Q 2 Quem sou eu? :: Saí da minha terra com meu marido. / Ri quando ouvi uma promessa. / Tive um filho já idosa. :: Sara | Rebeca | Raquel | Agar :: Sara riu, mas Deus cumpriu: Isaque nasceu. :: Gênesis 18 e 21
@@ -128,10 +128,10 @@ A Um bebê no rio :: O faraó mandou matar os meninos hebreus. A mãe de Moisés
 A O fogo que não queimava :: Adulto, Moisés fugiu para Midiã. No monte Horebe viu uma sarça em chamas que não se consumia. Deus o chamou dali.
 A Uma dupla :: Moisés achava que não falava bem. Deus enviou Arão, o irmão, para falar com ele diante do faraó.
 ? 1 Onde a mãe de Moisés o escondeu? :: Num cesto no rio | Numa caverna | Num poço | Na arca :: O cesto ficou entre os juncos do Nilo, e a irmã vigiava. :: Êxodo 2
-? 1 O que chamou a atenção de Moisés no monte? :: Uma sarça que ardia e não se consumia | Uma nuvem dourada | Um carneiro preso | Uma escada :: Do meio do fogo Deus falou com ele. :: Êxodo 3:2
+? 1 O que chamou a atenção de Moisés no monte? :: Uma sarça que ardia sem queimar | Uma nuvem dourada sobre a rocha | Um carneiro preso nos galhos | Uma escada que ia até o céu :: Do meio do fogo Deus falou com ele. :: Êxodo 3:2
 ? 2 O que Deus pediu que Moisés tirasse diante da sarça? :: As sandálias | O manto | O cajado | O anel :: Era lugar santo. Isso é reverência! :: Êxodo 3:5
 ? 2 Quem falaria ao povo junto com Moisés? :: Arão | Josué | Jetro | Hur :: Arão, irmão de Moisés, foi o porta-voz. :: Êxodo 4:14–16
-? 3 Quem eram Sifrá e Puá? :: Parteiras que salvaram bebês | Irmãs de Moisés | Filhas do faraó | Esposas de Arão :: Elas respeitaram a Deus e não obedeceram à ordem do faraó. :: Êxodo 1:15–17
+? 3 Quem eram Sifrá e Puá? :: Parteiras que salvaram bebês | Irmãs mais velhas de Moisés | Filhas do faraó do Egito | Esposas de Arão e Moisés :: Elas respeitaram a Deus e não obedeceram à ordem do faraó. :: Êxodo 1:15–17
 ? 2 O que o faraó tirou dos hebreus para dificultar o trabalho? :: A palha dos tijolos | A água | As ferramentas | O sábado de festa :: Eles tinham de buscar a palha e entregar o mesmo número de tijolos. :: Êxodo 5
 Q 2 Quem sou eu? :: Cresci num palácio, mas não era egípcio. / Cuidei de ovelhas em Midiã. / Deus me chamou de um arbusto em fogo. :: Moisés | José | Arão | Daniel :: Moisés passou do palácio ao deserto, e ali Deus o preparou. :: Êxodo 2–3
 
@@ -139,8 +139,8 @@ L pragas | As dez pragas | II.2 | Êxodo 7–12; Caderno Amigo, p. 12
 A “Deixe o meu povo ir!” :: O faraó não quis libertar Israel. Dez pragas mostraram que o Deus de Israel é maior que os deuses do Egito.
 A As cinco primeiras :: 1. Água em sangue. 2. Rãs. 3. Piolhos. 4. Moscas. 5. Morte dos animais.
 A As cinco últimas :: 6. Úlceras (feridas). 7. Granizo. 8. Gafanhotos. 9. Trevas. 10. Morte dos primogênitos.
-? 1 Qual foi a primeira praga? :: Água transformada em sangue | Rãs | Trevas | Granizo :: O rio Nilo virou sangue. :: Êxodo 7
-? 1 Qual foi a última praga? :: Morte dos primogênitos | Trevas | Gafanhotos | Úlceras :: Depois dela o faraó deixou o povo partir. :: Êxodo 12
+? 1 Qual foi a primeira praga? :: Água transformada em sangue | Rãs por toda a terra | Trevas durante três dias | Granizo que caiu com fogo :: O rio Nilo virou sangue. :: Êxodo 7
+? 1 Qual foi a última praga? :: Morte dos primogênitos | Trevas por três dias | Nuvem de gafanhotos | Úlceras nas pessoas :: Depois dela o faraó deixou o povo partir. :: Êxodo 12
 O 2 Coloque as cinco primeiras pragas em ordem. :: Água em sangue > Rãs > Piolhos > Moscas > Morte dos animais :: Do rio para a terra, e da terra para os animais.
 O 3 Coloque as cinco últimas pragas em ordem. :: Úlceras > Granizo > Gafanhotos > Trevas > Morte dos primogênitos :: Úlceras, granizo, gafanhotos, trevas e primogênitos.
 ? 2 Qual praga veio logo depois das rãs? :: Piolhos | Moscas | Granizo | Sangue :: Sangue, rãs, piolhos, moscas…
@@ -157,8 +157,8 @@ A Pão do céu :: No deserto, Deus mandou o maná. Na sexta-feira caía em dobro
 ? 2 Em que dia o povo recolhia maná em dobro? :: No sexto dia | No primeiro dia | No sábado | Todos os dias :: Assim ninguém precisava trabalhar no sábado. :: Êxodo 16:22–26
 ? 2 O que aconteceu com as águas amargas de Mara? :: Ficaram doces | Viraram sangue | Secaram | Congelaram :: Deus mostrou a Moisés uma madeira para jogar na água. :: Êxodo 15:23–25
 ? 3 Quem segurou as mãos de Moisés na batalha contra Amaleque? :: Arão e Hur | Josué e Calebe | Jetro e Gérson | Judá e Levi :: Enquanto as mãos ficavam erguidas, Israel vencia. :: Êxodo 17:12
-? 3 Que conselho Jetro deu a Moisés? :: Dividir o trabalho com outros líderes | Voltar ao Egito | Trabalhar mais horas | Parar de julgar o povo :: Bons líderes sabem delegar. :: Êxodo 18
-O 2 Coloque a viagem em ordem. :: Noite da Páscoa > Travessia do mar > Águas de Mara > Maná no deserto > Conselho de Jetro :: Do Egito ao Sinai, Deus cuidou de cada passo. :: Êxodo 12–18
+? 3 Que conselho Jetro deu a Moisés? :: Dividir o trabalho com outros líderes | Voltar ao Egito para pedir ajuda | Trabalhar mais horas todos os dias | Deixar o povo sem nenhum juiz :: Bons líderes sabem delegar. :: Êxodo 18
+O 2 Israel saiu do Egito. Coloque a viagem em ordem. {id:c82407} :: Noite da Páscoa > Travessia do mar > Águas de Mara > Maná no deserto > Conselho de Jetro :: Do Egito ao Sinai, Deus cuidou de cada passo. :: Êxodo 12–18
 
 L sinai | O Sinai e o santuário | II.6 | Êxodo 19–40
 A Os Dez Mandamentos :: No monte Sinai, Deus deu ao povo os Dez Mandamentos, a lei do amor a Deus e às pessoas.

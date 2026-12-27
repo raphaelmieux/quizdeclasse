@@ -5,7 +5,7 @@ A Pentateuco :: Gênesis, Êxodo, Levítico, Números e Deuteronômio. “Penta�
 A Históricos :: Josué, Juízes, Rute, 1 e 2 Samuel, 1 e 2 Reis, 1 e 2 Crônicas, Esdras, Neemias e Ester.
 ? 1 Quantos livros tem o Antigo Testamento? :: 39 | 27 | 66 | 12 :: São 39 no Antigo e 27 no Novo: 66 na Bíblia toda.
 ? 1 Qual é o primeiro livro da Bíblia? :: Gênesis | Êxodo | Salmos | Mateus :: Gênesis conta o começo de tudo.
-O 2 Coloque o Pentateuco em ordem. :: Gênesis > Êxodo > Levítico > Números > Deuteronômio :: São os cinco livros da Lei.
+O 2 O Pentateuco são os cinco primeiros livros da Bíblia. Coloque em ordem. {id:702450} :: Gênesis > Êxodo > Levítico > Números > Deuteronômio :: São os cinco livros da Lei.
 ? 2 Qual destes é um livro histórico? :: Josué | Jó | Isaías | Levítico :: Josué abre os 12 livros históricos.
 O 3 Coloque estes livros históricos em ordem. :: Josué > Juízes > Rute > 1 Samuel > 1 Reis :: Depois vêm as Crônicas, Esdras, Neemias e Ester.
 ? 2 Qual livro histórico tem nome de uma rainha? :: Ester | Rute | Neemias | Juízes :: Ester foi rainha da Pérsia. É o último dos históricos.
@@ -59,14 +59,14 @@ A Deus e a pátria :: Jesus ensinou a dar a César o que é de César e a Deus o
 ? 2 Quem disse para dar a César o que é de César e a Deus o que é de Deus? :: Jesus | Paulo | Moisés | Pedro :: Jesus respondeu assim a quem queria pegá-lo numa armadilha. :: Mateus 22:21
 ? 2 Antes de ajudar uma família, qual é o primeiro passo de um bom projeto? :: Descobrir do que ela precisa | Tirar fotos | Comprar qualquer coisa | Contar para todos :: Servir bem começa por ouvir. :: Enciclopédia, item SOC-01
 P 2 Ligue a qualidade ao exemplo. :: Responsabilidade = Cumprir a tarefa no prazo | Cooperação = Trabalhar junto na limpeza | Respeito = Ouvir sem interromper | Civismo = Cuidar da praça :: Cidadania se aprende praticando.
-? 3 Sua unidade vai entregar cestas de alimento. Qual é a melhor atitude? :: Entregar com respeito, sem expor a família | Postar o rosto de todos | Exigir que venham ao clube | Entregar só a quem agradecer :: Quem serve cuida também da dignidade da pessoa. :: Enciclopédia, item SOC-01
+? 3 Sua unidade vai entregar cestas de alimento. Qual é a melhor atitude? :: Entregar com respeito, sem expor a família | Postar uma foto com o rosto de todos | Exigir que a família venha ao clube | Entregar só a quem agradecer primeiro :: Quem serve cuida também da dignidade da pessoa. :: Enciclopédia, item SOC-01
 
 L regra | A Regra Áurea | IV.1 | Caderno Amigo, p. 20
 N Mateus 7:12 :: Assim, em tudo, façam às pessoas o que querem que elas façam a vocês, pois esta é a Lei e os Profetas.
 A O que é a Regra Áurea :: Áurea quer dizer “de ouro”. Jesus ensinou a tratar os outros como queremos ser tratados, mesmo quando eles não fazem o mesmo.
 A Um bom amigo :: É leal, honesto, escuta, respeita, coopera e fica por perto nos dias difíceis.
 ? 1 Onde está a Regra Áurea na Bíblia? :: Mateus 7:12 | João 3:16 | Salmos 1:3 | Gênesis 1:29 :: Ela faz parte do Sermão do Monte.
-? 1 O que a Regra Áurea ensina? :: Tratar os outros como você quer ser tratado | Ajudar só quem ajuda você | Devolver na mesma moeda | Nunca discordar :: Não é troca: é amor que começa primeiro.
+? 1 O que a Regra Áurea ensina? :: Tratar os outros como você quer ser tratado | Ajudar somente quem já ajudou você antes | Devolver tudo o que fizeram, na mesma moeda | Concordar sempre com tudo o que os outros dizem :: Não é troca: é amor que começa primeiro.
 ? 2 Um colega riu do seu desenho. Seguindo a Regra Áurea, você: :: Conversa sem humilhar o colega | Ri do desenho dele | Conta para todos zombarem | Rasga o papel dele :: Você faz o que gostaria que fizessem com você.
 ? 2 O que quer dizer “áurea”? :: De ouro | Antiga | Secreta | Difícil :: É tão valiosa quanto ouro.
 ? 2 Ouvir com atenção e tentar sentir o que o outro sente é: :: Empatia | Inveja | Orgulho | Preguiça :: Empatia é uma das qualidades de um bom amigo. :: Enciclopédia, item SOC-02
@@ -81,7 +81,7 @@ A Palavras antigas :: Plácidas: calmas. Brado: grito. Impávido: destemido. Pen
 ? 2 Em “margens plácidas”, o que quer dizer plácidas? :: Calmas | Largas | Escuras | Frias :: As margens tranquilas do riacho Ipiranga. :: Enciclopédia, item CIV-01
 P 2 Ligue a palavra do hino ao significado. :: Brado = Grito | Impávido = Destemido | Penhor = Garantia | Lábaro = Bandeira :: Agora você canta entendendo. :: Enciclopédia, item CIV-01
 ? 2 O Ipiranga, do começo do hino, é: :: Um riacho | Uma montanha | Um general | Uma espada :: O riacho lembra a proclamação da independência. :: Enciclopédia, item CIV-01
-? 1 Como agir quando o Hino Nacional é tocado? :: Com respeito e atenção | Correndo | Conversando | Comendo :: O respeito mostra amor pelo país. :: Enciclopédia, resumo Amigo IV
+? 1 Como agir quando o Hino Nacional é tocado? :: Com respeito e atenção | Conversando com os amigos | Correndo pelo pátio | Comendo o seu lanche :: O respeito mostra amor pelo país. :: Enciclopédia, resumo Amigo IV
 V 3 Em “clava forte”, clava é uma arma antiga. :: V :: A clava é uma arma de madeira, usada no hino como imagem de luta. :: Enciclopédia, item CIV-01
 
 T saude | Corpo forte | praia | Atleta de Daniel | sol
@@ -92,9 +92,9 @@ A Temperança :: É ficar longe do que faz mal e usar com equilíbrio o que é b
 ? 1 O que Daniel recusou? :: A comida e o vinho do rei | A roupa do rei | O estudo na Babilônia | A viagem :: Daniel decidiu ser fiel a Deus também na mesa. :: Daniel 1:8
 ? 1 Quantos dias durou o teste de Daniel? :: 10 | 3 | 7 | 40 :: Depois de dez dias, eles pareciam melhores que os demais. :: Daniel 1:12–15
 ? 2 O que Daniel e os amigos pediram para comer e beber? :: Vegetais e água | Peixe e leite | Pão e vinho | Carne e suco :: Comida simples, e deu certo! :: Daniel 1:12
-? 2 O que é temperança? :: Evitar o que faz mal e usar bem o que é bom | Comer de tudo sem limite | Temperar a comida | Nunca descansar :: Temperança é domínio próprio. :: Enciclopédia, 15.8
-? 2 Como Daniel fez o pedido? :: Com educação, pedindo permissão | Gritando com o rei | Fugindo do palácio | Escondendo a comida :: Dá para ser firme e cortês ao mesmo tempo. :: Daniel 1:8
-? 3 Um primo mais velho oferece cigarro eletrônico e diz que “não vicia”. O que é verdade? :: Pode causar dependência e danos | É só vapor de água | Faz bem ao pulmão | Só vicia adultos :: Os dispositivos eletrônicos também podem ter nicotina. Diga não e conte a um adulto de confiança. :: Enciclopédia, 15.8
+? 2 O que é temperança? :: Evitar o que faz mal e usar bem o que é bom | Comer de tudo, na quantidade que quiser | Pôr bastante tempero em toda a comida | Trabalhar sempre, sem nunca descansar :: Temperança é domínio próprio. :: Enciclopédia, 15.8
+? 2 Como Daniel fez o pedido? :: Com educação, pedindo permissão | Gritando com o rei no banquete | Fugindo do palácio à noite | Escondendo a comida debaixo da mesa :: Dá para ser firme e cortês ao mesmo tempo. :: Daniel 1:8
+? 3 Um primo mais velho oferece cigarro eletrônico e diz que “não vicia”. O que é verdade? :: Pode causar dependência e danos | É só vapor de água com sabor | Faz bem para limpar o pulmão | Só vicia quem já é adulto :: Os dispositivos eletrônicos também podem ter nicotina. Diga não e conte a um adulto de confiança. :: Enciclopédia, 15.8
 ? 3 O que respirar a fumaça do cigarro dos outros se chama? :: Tabagismo passivo | Temperança | Desidratação | Aquecimento :: A fumaça também prejudica quem está por perto. :: Enciclopédia, 15.8
 
 L alimentos | Alimentos e energia | V.3 | Caderno Amigo, p. 27–31
@@ -102,7 +102,7 @@ A Energia :: Carboidratos dão energia: arroz, aveia, milho, batata e mandioca. 
 A Construção :: Proteínas ajudam a crescer e a consertar o corpo: feijão, lentilha, soja, ovos e leite.
 A Proteção :: Frutas e hortaliças têm vitaminas e minerais, que fazem o corpo funcionar bem.
 ? 1 Qual alimento é rico em carboidratos? :: Arroz | Ovo | Alface | Azeite :: Arroz, batata e mandioca dão energia. :: Enciclopédia, 15.8
-? 1 Para que servem as proteínas? :: Ajudar a crescer e a reparar o corpo | Dar cor ao cabelo | Substituir a água | Dar sono :: Elas são os “tijolos” do corpo. :: Enciclopédia, 15.8
+? 1 Para que servem as proteínas? :: Ajudar a crescer e a reparar o corpo | Dar cor aos olhos e aos cabelos | Substituir a água que bebemos | Fazer a pessoa dormir mais cedo :: Elas são os “tijolos” do corpo. :: Enciclopédia, 15.8
 P 2 Ligue o alimento ao que ele mais oferece. :: Mandioca = Energia | Feijão = Proteína | Laranja = Vitamina C | Azeite = Gordura boa :: Um prato variado reúne todos. :: Enciclopédia, 15.8
 ? 2 Qual mineral ajuda a formar ossos e dentes? :: Cálcio | Sódio | Ferro | Iodo :: Há cálcio no leite, no iogurte e em folhas verdes. :: Enciclopédia, 15.8
 ? 2 O feijão tem ferro. Que fruta ajuda o corpo a aproveitá-lo? :: Laranja | Coco | Abacate | Banana :: A vitamina C melhora o aproveitamento do ferro das plantas. :: Enciclopédia, 15.8
@@ -115,7 +115,7 @@ A Oito remédios naturais :: Ar puro, luz do sol, temperança, descanso, exercí
 A Tipos de exercício :: Aeróbico: longo e contínuo, como caminhar. Anaeróbico: curto e forte, como uma corrida rápida. Isométrico: força sem se mexer, como a prancha.
 A Antes e depois :: Aqueça aos poucos antes e diminua o ritmo aos poucos no fim.
 ? 1 Qual destes é um dos oito remédios naturais? :: Descanso | Café | Refrigerante | Televisão :: Descansar também é cuidar do corpo.
-? 1 Para que serve o aquecimento? :: Preparar o corpo para o esforço | Secar o suor | Fazer a pessoa dormir | Trocar de roupa :: O corpo entra no ritmo aos poucos.
+? 1 Para que serve o aquecimento? :: Preparar o corpo para o esforço | Secar o suor depois do jogo | Fazer a pessoa dormir melhor | Dar tempo de trocar de roupa :: O corpo entra no ritmo aos poucos.
 ? 2 Caminhada longa é exercício: :: Aeróbico | Isométrico | Anaeróbico | Parado :: Aeróbico é contínuo e usa bastante oxigênio.
 ? 2 Fazer prancha, sem se mexer, é exercício: :: Isométrico | Aeróbico | Isotônico | De corrida :: O músculo faz força, mas não muda de tamanho.
 P 3 Ligue o exercício ao tipo. :: Prancha = Isométrico | Agachamento = Isotônico | Bicicleta por meia hora = Aeróbico | Corrida curta e forte = Anaeróbico :: Cada tipo treina o corpo de um jeito.
@@ -127,8 +127,8 @@ SEG
 A Regra número um :: Nunca entre na água sem um adulto responsável olhando de perto.
 A Se alguém estiver se afogando :: Grite por ajuda. Estenda algo ou jogue um objeto que flutue. Não entre na água: você também pode se afogar.
 A Colete :: O colete precisa ser do seu tamanho, estar ajustado e vestido antes de entrar no barco. Nadar se aprende com um instrutor.
-? 1 Quando o colete deve ser vestido? :: Antes de começar o passeio na água | Quando o barco virar | Só se chover | Depois de nadar :: No fundo do barco ele não protege ninguém.
-? 1 Seu amigo está se afogando. O que você faz primeiro? :: Chama um adulto e pede socorro | Pula para buscá-lo | Espera um pouco | Filma :: Pular sem treino pode fazer duas vítimas.
+? 1 Quando o colete deve ser vestido? :: Antes de começar o passeio na água | Quando o barco já estiver virando | Só se começar a chover forte | Depois que terminar de nadar :: No fundo do barco ele não protege ninguém.
+? 1 Seu amigo está se afogando. O que você faz primeiro? :: Chama um adulto e pede socorro | Pula na água para buscá-lo | Espera um pouco para ver se passa | Filma para mostrar depois :: Pular sem treino pode fazer duas vítimas.
 ? 2 Qual é um jeito mais seguro de ajudar enquanto o socorro vem? :: Jogar algo que flutue, sem entrar na água | Nadar até a pessoa | Puxar pelo cabelo | Fazer uma corrente de crianças na água :: Alcançar ou lançar, sem se colocar em perigo.
 ? 2 Dá para mergulhar de cabeça num rio que você não conhece? :: Não: pode ser raso ou ter pedras | Sim, se for rápido | Sim, se for bonito | Sim, se um amigo pular antes :: Mergulho em lugar desconhecido causa acidentes graves.
 V 1 Quem sabe nadar não precisa de supervisão. :: F :: Até bons nadadores precisam de alguém por perto.

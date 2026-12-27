@@ -5,10 +5,10 @@ A Uma família que leu :: Entre os que leram a mensagem estava Guilherme Belz, d
 ? 1 Como a mensagem adventista chegou primeiro ao Brasil? :: Por revistas | Por rádio | Por um navio de médicos | Por uma escola :: O papel chegou antes dos pregadores.
 ? 1 Em que estado fica Brusque? :: Santa Catarina | Bahia | Pará | Goiás :: Muitos imigrantes alemães moravam lá.
 ? 2 Em que língua estavam as primeiras revistas? :: Alemão | Português | Inglês | Espanhol :: O nome era “A Voz da Verdade”.
-? 2 Onde o pacote foi aberto? :: Numa venda | Num navio | Num templo | Numa prisão :: Na loja de Davi Hort.
+? 2 Onde foi aberto o pacote de revistas que chegou a Brusque? {id:0ee67c} :: Numa venda | Num navio | Num templo | Numa prisão :: Na loja de Davi Hort.
 ? 2 Quem começou a guardar o sábado em Gaspar Alto? :: Guilherme Belz | Carlos Dreefke | Henry Bergh | Davi Hort :: Ele leu e conferiu na Bíblia.
 V 2 O pacote foi enviado a Carlos Dreefke, que já era adventista. :: F :: Ele nem sabia do que se tratava.
-O 2 Coloque a história em ordem. :: O pacote chega ao porto > É aberto na venda > As revistas passam de mão em mão > Belz descobre o sábado :: Uma semente achou terra boa.
+O 2 As primeiras revistas adventistas chegaram a Brusque. Coloque a história em ordem. {id:01d7d9} :: O pacote chega ao porto > É aberto na venda > As revistas passam de mão em mão > Belz descobre o sábado :: Uma semente achou terra boa.
 ? 3 Você deixa uma revista de esperança com um vizinho e ele não diz nada. O que a história de Brusque lembra? :: A semente pode brotar mais tarde | Não adiantou nada ter entregado | Só vale se ele responder no dia | É melhor cobrar uma resposta logo :: Deus continua o trabalho.
 
 L brasil2 | Primeiros batismos | I.4 | Pioneiros Adventistas; Nossa Herança, cap. 14
@@ -19,7 +19,7 @@ A O pastor chega :: Em 1895, o pastor Westphal fez os primeiros batismos adventi
 ? 2 Quem foi o primeiro batizado no Brasil, em 1895? :: Guilherme Stein Jr. | Guilherme Belz | Albert Stauffer | Tiago White :: Foi em abril, no interior de São Paulo.
 ? 2 Que pastor fez os primeiros batismos no Brasil? :: Westphal | Byington | Prescott | Wheeler :: Ele viajava pela América do Sul.
 ? 2 Onde foi construído o primeiro templo adventista do Brasil? :: Gaspar Alto | Brasília | Rio de Janeiro | Manaus :: Foi em 1896, em Santa Catarina.
-O 2 Coloque os fatos em ordem. :: Pacote em Brusque > Stauffer vende livros > Primeiros batismos > Primeiro templo :: De 1884 a 1896.
+O 2 Coloque em ordem o começo da Igreja Adventista no Brasil. {id:e71b90} :: Pacote em Brusque > Stauffer vende livros > Primeiros batismos > Primeiro templo :: De 1884 a 1896.
 V 2 Uma das primeiras escolas adventistas do Brasil foi aberta em Curitiba. :: V :: O Colégio Internacional, em 1896.
 ? 3 Que atitude de hoje parece com a de um colportor antigo? :: Oferecer um bom livro com respeito | Insistir até a pessoa comprar | Deixar folhetos jogados na calçada | Enganar para entrar na casa :: Respeito abre portas.
 
@@ -40,7 +40,7 @@ A Divisão Sul-Americana :: Foi organizada em 1916. Hoje a sede fica em Brasíli
 A Linha do tempo :: Organizar datas ajuda a ver a mão de Deus na história.
 ? 1 Em que cidade fica a sede da Divisão Sul-Americana? :: Brasília | Lima | Buenos Aires | Santiago :: Antes, já esteve em outros países.
 ? 2 Em que ano a Divisão Sul-Americana foi organizada? :: 1916 | 1844 | 1863 | 1980 :: Pouco mais de 30 anos depois do pacote de Brusque.
-O 2 Coloque a linha do tempo em ordem. :: Pacote em Brusque > Primeiro templo no Brasil > Divisão Sul-Americana > Lancha Luzeiro > Primeiro clube no Peru :: De 1884 a 1955.
+O 2 Monte a linha do tempo da Igreja Adventista na América do Sul. {id:33a0c6} :: Pacote em Brusque > Primeiro templo no Brasil > Divisão Sul-Americana > Lancha Luzeiro > Primeiro clube no Peru :: De 1884 a 1955.
 ? 2 O que a Igreja começou a fazer no Brasil em 1900? :: Publicar em português | Transmitir pela TV | Construir navios | Imprimir a Bíblia NVI :: A mensagem começou a falar a nossa língua.
 V 2 No começo, muitos adventistas do Brasil falavam alemão em casa. :: V :: Eram famílias de imigrantes.
 ? 2 Que tipo de fonte ajuda a contar a história da sua igreja local? :: Atas, fotos e entrevistas | Boatos e apelidos | Horóscopo e sorte | Propagandas de loja :: Pergunte aos mais velhos!
@@ -53,7 +53,7 @@ A Ananias :: Deus pediu a um cristão que ajudasse o perseguidor. Ele teve medo 
 N Atos 9:15 :: O Senhor, porém, disse a Ananias: ― Vá! Este homem é o instrumento que escolhi para levar o meu nome diante dos gentios e dos seus reis, bem como diante do povo de Israel.
 ? 1 Para que cidade Saulo ia quando viu a luz? :: Damasco | Roma | Belém | Éfeso :: Ele queria prender cristãos. :: Atos 9:2–3
 ? 1 Quantos dias Saulo ficou sem enxergar? :: Três | Sete | Um | Quarenta :: Também não comeu nem bebeu. :: Atos 9:9
-? 2 Quem orou por Saulo para ele voltar a ver? :: Ananias | Barnabé | Pedro | Silas :: E o chamou de irmão. :: Atos 9:17
+? 2 Saulo ficou cego. Quem orou para ele voltar a ver? {id:fa28fc} :: Ananias | Barnabé | Pedro | Silas :: E o chamou de irmão. :: Atos 9:17
 ? 2 Como Saulo escapou de Damasco? :: Num cesto, pelo muro | Num barco, pelo rio | Num carro, pelo portão | Vestido de soldado :: Os amigos o desceram à noite. :: Atos 9:25
 ? 2 Quem apresentou Saulo aos apóstolos em Jerusalém? :: Barnabé | Ananias | Lucas | Timóteo :: Todos tinham medo dele. :: Atos 9:27
 ? 2 Quem fazia roupas para as viúvas e voltou a viver em Jope? :: Dorcas | Lídia | Priscila | Rode :: Pedro orou, e ela abriu os olhos. :: Atos 9:36–41
@@ -79,11 +79,11 @@ A Aplausos perigosos :: Em Listra, quiseram adorar os dois como deuses. Eles ras
 N Atos 13:47 :: Pois assim o Senhor nos ordenou: “Eu fiz de você uma luz para os gentios, para que você leve a salvação até os confins da terra”.
 ? 1 Quem viajou com Paulo na primeira viagem missionária? :: Barnabé | Silas | Lucas | Apolo :: João Marcos foi junto no começo. :: Atos 13:2–5
 ? 1 Que cidade enviou Paulo e Barnabé? :: Antioquia | Belém | Atenas | Corinto :: Depois de orar e jejuar. :: Atos 13:1–3
-? 2 Em que ilha eles pregaram primeiro? :: Chipre | Malta | Patmos | Creta :: Era a terra de Barnabé. :: Atos 13:4
+? 2 Em que ilha Paulo e Barnabé pregaram primeiro? {id:492457} :: Chipre | Malta | Patmos | Creta :: Era a terra de Barnabé. :: Atos 13:4
 ? 2 O que aconteceu com o homem que nunca tinha andado, em Listra? :: Levantou e andou | Fugiu da cidade | Foi preso | Ficou rico :: Ele estava ouvindo Paulo com fé. :: Atos 14:8–10
 ? 2 O que a multidão de Listra pensou de Paulo e Barnabé? :: Que eram deuses | Que eram ladrões | Que eram reis | Que eram loucos :: Eles recusaram na hora. :: Atos 14:11–15
 V 2 Em Listra, a mesma multidão que aplaudiu depois apedrejou Paulo. :: V :: Aplauso muda rápido. :: Atos 14:19
-O 2 Coloque os fatos em ordem. :: A igreja ora e envia > Pregam em Chipre > Curam um homem em Listra > Voltam e animam as igrejas :: Missão também é voltar para cuidar. :: Atos 13–14
+O 2 Coloque em ordem a primeira viagem de Paulo e Barnabé. {id:713241} :: A igreja ora e envia > Pregam em Chipre > Curam um homem em Listra > Voltam e animam as igrejas :: Missão também é voltar para cuidar. :: Atos 13–14
 ? 3 Você foi muito elogiado por um projeto do clube. O que Paulo e Barnabé ensinam? :: Agradecer e dar o crédito a Deus | Aceitar tudo como mérito próprio | Pedir um prêmio maior na próxima vez | Fingir que não gostou do elogio :: Elogio é bom. Trono é só de Deus.
 
 L at16 | Cantando à meia-noite | II.6 | Atos 16
@@ -95,7 +95,7 @@ N Atos 16:31 :: Eles responderam: ― Creia no Senhor Jesus e serão salvos, voc
 ? 2 O que Lídia vendia? :: Tecido de púrpura | Peixe salgado | Óleo de oliva | Vasos de barro :: Ela abriu a casa para os missionários. :: Atos 16:14–15
 ? 2 Que jovem se juntou a Paulo em Listra? :: Timóteo | Tito | Marcos | Êutico :: Todos falavam bem dele. :: Atos 16:1–3
 ? 2 O que abriu as portas da prisão? :: Um terremoto | Uma chave roubada | Um guarda amigo | Uma ordem do rei :: E ninguém fugiu. :: Atos 16:26–28
-O 2 Coloque a noite em ordem. :: Cantam na prisão > Vem o terremoto > O carcereiro pergunta como ser salvo > A família é batizada :: Uma noite mudou uma casa inteira. :: Atos 16:25–33
+O 2 O que aconteceu na noite em que Paulo e Silas foram presos? Coloque em ordem. {id:cf5215} :: Cantam na prisão > Vem o terremoto > O carcereiro pergunta como ser salvo > A família é batizada :: Uma noite mudou uma casa inteira. :: Atos 16:25–33
 ? 2 O que o carcereiro fez com as feridas dos missionários? :: Lavou | Ignorou | Cobriu com areia | Mostrou ao juiz :: O coração mudou, e as mãos também. :: Atos 16:33
 ? 3 O passeio foi cancelado pela chuva e todos estão bravos. O que a prisão de Filipos inspira? :: Puxar uma canção e animar o grupo | Procurar quem é o culpado da chuva | Ir embora sem falar com ninguém | Reclamar até o diretor desistir :: Quem canta no aperto muda o ambiente.
 
@@ -122,7 +122,7 @@ A Dar é melhor :: Paulo lembrou uma frase de Jesus: há mais felicidade em dar 
 ? 2 Que deusa era adorada em Éfeso? :: Ártemis | Ísis | Vênus | Atena :: Também chamada de Diana. :: Atos 19:28
 ? 2 Por que o ourives Demétrio ficou bravo com Paulo? :: Vendia menos imagens | Perdeu o navio | Não foi convidado | Teve a casa roubada :: O problema era o bolso. :: Atos 19:24–27
 ? 2 De que cidade eram os líderes que se despediram de Paulo em Mileto? :: Éfeso | Roma | Corinto | Damasco :: Choraram e oraram de joelhos. :: Atos 20:17, 36–37
-O 2 Coloque a noite de Trôade em ordem. :: Paulo fala até tarde > Êutico dorme na janela > Ele cai do terceiro andar > Volta vivo para casa :: Todos ficaram muito aliviados. :: Atos 20:7–12
+O 2 O que aconteceu com o jovem Êutico em Trôade? Coloque em ordem. {id:b6daf5} :: Paulo fala até tarde > Êutico dorme na janela > Ele cai do terceiro andar > Volta vivo para casa :: Todos ficaram muito aliviados. :: Atos 20:7–12
 V 2 Paulo trabalhava com as próprias mãos para não pesar para ninguém. :: V :: E ainda ajudava os fracos. :: Atos 20:34–35
 ? 3 Você deixou um hábito ruim, mas ainda guarda algo que puxa de volta. O que os de Éfeso fariam? :: Livrar-se disso de uma vez | Guardar num lugar escondido | Usar só no fim de semana | Emprestar para um amigo :: Cortar o caminho de volta ajuda.
 
@@ -255,7 +255,7 @@ N Filemom 1:16 :: não mais como escravo, mas, muito além de escravo, como irm�
 ? 2 Como Paulo pediu que Onésimo fosse recebido? :: Como irmão amado | Como hóspede pago | Como soldado novo | Como devedor :: Isso muda tudo entre os dois. :: Filemom 1:16
 ? 2 O que Paulo prometeu sobre a dívida de Onésimo? :: Que ele mesmo pagaria | Que ficaria esquecida | Que o rei cobraria | Que seria dobrada :: É o que Jesus fez por nós. :: Filemom 1:18–19
 V 2 A carta a Filemom prova que Deus aprova a escravidão. :: F :: Ela mina a escravidão por dentro: ninguém é dono de um irmão.
-O 2 Coloque a história em ordem. :: Onésimo foge > Conhece Jesus com Paulo > Paulo escreve a carta > Onésimo volta como irmão :: Um recomeço para os dois. :: Filemom 1:10–17
+O 2 Coloque em ordem a história de Onésimo, o escravo que fugiu. {id:6af4cd} :: Onésimo foge > Conhece Jesus com Paulo > Paulo escreve a carta > Onésimo volta como irmão :: Um recomeço para os dois. :: Filemom 1:10–17
 ? 2 Por que Paulo pede em vez de mandar? :: Queria um bem feito de coração | Tinha medo de Filemom | Não conhecia Filemom | Não sabia escrever ordens :: Amor obrigado não é amor. :: Filemom 1:8–9, 14
 ? 3 Dois amigos seus brigaram e você gosta dos dois. Como agir como Paulo? :: Ajudar os dois a se ouvirem | Escolher um lado e espalhar | Sair de perto dos dois | Inventar que um pediu perdão :: Quem faz a paz se parece com Jesus.
 
@@ -359,7 +359,7 @@ A O Rei chega :: João vê Jesus num cavalo branco. O nome dEle é Fiel e Verdad
 A Depois da volta :: Os salvos ficam com Cristo mil anos. No fim, o mal acaba para sempre.
 ? 1 Qual é o nome do cavaleiro do cavalo branco? :: Fiel e Verdadeiro | Forte e Veloz | Alto e Poderoso | Justo e Severo :: É Jesus, o Rei dos reis. :: Apocalipse 19:11, 16
 ? 1 Quanto tempo Satanás fica preso? :: Mil anos | Sete dias | Cem anos | Quarenta anos :: Sem ninguém para enganar. :: Apocalipse 20:2–3
-O 2 Coloque os fatos em ordem. :: Jesus volta > Os salvos passam mil anos com Ele > A cidade santa desce > O mal é destruído > Deus faz tudo novo :: O final é vida. :: Apocalipse 19–21
+O 2 Coloque em ordem os acontecimentos, da volta de Jesus até a nova Terra. {id:6e5b69} :: Jesus volta > Os salvos passam mil anos com Ele > A cidade santa desce > O mal é destruído > Deus faz tudo novo :: O final é vida. :: Apocalipse 19–21
 ? 2 Que festa Apocalipse 19 anuncia? :: O casamento do Cordeiro | A Páscoa judaica | A coroação de Davi | A inauguração do templo :: E você está convidado. :: Apocalipse 19:7–9
 ? 2 O que os salvos fazem durante os mil anos? :: Reinam com Cristo | Dormem na Terra | Constroem Roma | Esperam sozinhos :: Tiram suas dúvidas e julgam com Ele. :: Apocalipse 20:4, 6
 V 2 No fim, até a morte acaba. :: V :: Ela é o último inimigo. :: Apocalipse 20:14; 1 Coríntios 15:26

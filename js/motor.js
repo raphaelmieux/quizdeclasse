@@ -6,7 +6,7 @@ export const MINIMO_DESAFIO = 8;
 export const hoje = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000);
 
 export const estadoNovo = () => ({
-  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0,
+  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0, pend: [],
   ajustes: { som: true, musica: true, calmo: false, livre: false }, mod: 0,
 });
 
@@ -180,6 +180,47 @@ export function tempoDesafio(questoes, calmo = false) {
   return Math.ceil((s * (calmo ? 1.6 : 1)) / 5) * 5;
 }
 
+// ---------- correções: nenhuma resposta errada fica para trás ----------
+export function anotarErro(estado, id, acertou) {
+  const resto = (estado.pend || []).filter((x) => x !== id);
+  estado.pend = acertou ? resto : [...resto, id];
+}
+// a pergunta volta no formato original, para a criança corrigir a própria resposta
+export function montarCorrecao(classes, estado) {
+  const qs = (estado.pend || []).map((id) => buscar(classes, id)).filter(Boolean);
+  estado.pend = qs.map((q) => q.id);
+  return qs.map((q) => ({ ...q, volta: true }));
+}
+
+// ---------- para o instrutor: em que lições a criança mais errou ----------
+export const gabarito = (q) => q.itens ? q.itens.join(' > ') : q.pares ? q.pares.map((p) => p.join(': ')).join('; ') : typeof q.certa === 'boolean' ? (q.certa ? 'Certo' : 'Errado') : q.certa;
+// só entra o que ainda não foi dominado; quem acerta em dois dias diferentes sai da lista
+export function paraReforcar(classe, estado) {
+  const licoes = classe.trechos.flatMap((t) => t.licoes.map((l) => {
+    const qs = l.questoes.filter((q) => estado.itens[q.id]?.e > 0 && !dominado(estado.itens[q.id]));
+    qs.sort((a, b) => estado.itens[b.id].e - estado.itens[a.id].e);
+    return { licao: l, trecho: t, questoes: qs, erros: qs.reduce((n, q) => n + estado.itens[q.id].e, 0) };
+  }));
+  return licoes.filter((x) => x.questoes.length).sort((a, b) => b.questoes.length - a.questoes.length || b.erros - a.erros);
+}
+
+// ---------- combo: acertos seguidos comemorados em degraus ----------
+export const COMBOS = [[3, 'Boa sequência!'], [5, 'Que garra!'], [8, 'Rugido de tigre!'], [10, 'Imparável!'], [15, 'Mestre da trilha!'], [20, 'Lendário!']];
+export function combo(n) {
+  const grau = COMBOS.filter(([m]) => n >= m).length;
+  // depois do último degrau, festa a cada 10
+  const festa = COMBOS.some(([m]) => m === n) || (n > 20 && n % 10 === 0);
+  return { grau, festa, nome: grau ? COMBOS[grau - 1][1] : '' };
+}
+
+// ---------- montar a sequência: tirar de um lugar e pôr em outro ----------
+export function encaixar(ordem, item, lugar) {
+  const de = ordem.indexOf(item), r = ordem.filter((x) => x !== item);
+  if (lugar === null) return r;
+  r.splice(Math.min(de >= 0 && de < lugar ? lugar - 1 : lugar, r.length), 0, item);
+  return r;
+}
+
 // ---------- juntar o progresso deste aparelho com o do backup ----------
 export function mesclar(a, b) {
   const r = { ...estadoNovo(), ...a, itens: { ...a.itens }, nos: { ...a.nos }, rec: { ...a.rec }, dist: { ...a.dist } };
@@ -189,5 +230,6 @@ export function mesclar(a, b) {
   for (const [k, v] of Object.entries(b.dist || {})) r.dist[k] = Math.min(v, r.dist[k] ?? Infinity);
   r.dias = [...new Set([...(a.dias || []), ...(b.dias || [])])].sort((x, y) => x - y);
   r.seq = Math.max(a.seq || 0, b.seq || 0);
+  r.pend = a.pend || []; // o que falta corrigir é da partida deste aparelho
   return r;
 }

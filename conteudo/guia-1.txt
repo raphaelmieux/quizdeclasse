@@ -22,7 +22,7 @@ A Um passo de cada vez :: Léo não muda num estalo. Ele pensa, conversa, ora e 
 ? 2 Que livro da Bíblia foi citado quando o clube falou dos planos de Deus? :: Jeremias | Gênesis | Marcos | Rute :: Alguém lembrou que o verso estava na lista de decorar.
 V 2 Diego diz que Deus força a pessoa a aceitar a amizade dEle. :: F :: Deus respeita a escolha. Ele espera o convite.
 ? 2 Como Léo ficou depois de contar tudo a Deus em oração? :: Mais calmo | Mais confuso | Com raiva | Com fome :: Até o quarto escuro pareceu seguro. :: Servo de Deus e Amigo de Todos, cap. 6
-O 2 Coloque a mudança de Léo em ordem. :: Vê a briga na escola > Pensa sozinho na represa > Ora no quarto à noite > Ouve o apelo no sábado do lenço :: Cada passo preparou o outro. :: Servo de Deus e Amigo de Todos, cap. 5–6
+O 2 Como Léo mudou no fim do livro? Coloque em ordem. {id:c3f6b3} :: Vê a briga na escola > Pensa sozinho na represa > Ora no quarto à noite > Ouve o apelo no sábado do lenço :: Cada passo preparou o outro. :: Servo de Deus e Amigo de Todos, cap. 5–6
 ? 3 Um amigo diz: “Nada faz sentido, para que estudar?”. O que Diego faria? :: Ouviria com calma e falaria do plano de Deus | Diria que ele está exagerando e mudaria de assunto | Mandaria o amigo parar de pensar nessas coisas | Contaria a conversa para o clube inteiro :: Ouvir vem primeiro. Se a tristeza durar, chame também um adulto.
 
 L poder1 | Sermões na campal | I.4 | No Poder do Espírito
@@ -234,7 +234,7 @@ A Do lado de fora para dentro :: Altar, bacia, tenda, véu, arca. Cada passo lev
 N Êxodo 25:8 :: ― Depois, farão um santuário para mim, e habitarei no meio deles.
 ? 1 Complete: “farão um santuário para mim, e ____ no meio deles”. :: habitarei | cantarei | lutarei | passarei :: Deus quer morar perto. :: Êxodo 25:8 {NVI}
 ? 1 Em quantas partes se dividia o santuário, contando o pátio? :: Três | Duas | Sete | Doze :: Pátio, Lugar Santo e Lugar Santíssimo.
-O 2 Coloque o caminho em ordem, de fora para dentro. :: Altar do sacrifício > Bacia com água > Lugar Santo > Véu > Lugar Santíssimo :: É o caminho para perto de Deus. :: Êxodo 40:3–8
+O 2 Você entra no santuário. Coloque o caminho em ordem, de fora para dentro. {id:107c31} :: Altar do sacrifício > Bacia com água > Lugar Santo > Véu > Lugar Santíssimo :: É o caminho para perto de Deus. :: Êxodo 40:3–8
 P 2 Ligue o móvel ao lugar. :: Altar do sacrifício = Pátio | Candelabro = Lugar Santo | Arca da aliança = Lugar Santíssimo :: Cada peça tinha seu endereço. :: Êxodo 40:3–7
 ? 2 Quais móveis ficavam no Lugar Santo? :: Mesa, candelabro e altar do incenso | Arca, bacia e altar do sacrifício | Trono, espada e coroa | Cama, mesa e cadeira :: Eram três. :: Êxodo 40:22–27
 ? 2 O que ficava dentro da arca da aliança? :: As tábuas da Lei | As vestes do rei | As pedras de Davi | O óleo do candelabro :: A Lei ficava no centro. :: Êxodo 25:16
@@ -263,7 +263,7 @@ N Salmos 103:12 :: como o oriente está longe do ocidente, assim ele afasta para
 ? 2 Complete: “como o oriente está longe do ____, assim ele afasta para longe de nós as nossas transgressões”. :: ocidente | templo | deserto | mar :: Essa distância não acaba nunca. :: Salmos 103:12 {NVI}
 ? 2 Que roupa o sumo sacerdote usava para entrar no Santíssimo nesse dia? :: Linho branco simples | Armadura de bronze | Manto de rei | Pele de ovelha :: Branco fala de pureza. :: Levítico 16:4
 V 2 O Dia da Expiação era um dia comum de trabalho. :: F :: O povo parava tudo e se voltava para Deus. :: Levítico 16:29–31
-O 2 Coloque o ritual em ordem. :: O sacerdote veste o linho > Um bode é oferecido > O sangue é levado ao Santíssimo > O outro bode vai ao deserto :: Perdão e limpeza completa. :: Levítico 16:4–22
+O 2 Coloque em ordem o que acontecia no Dia da Expiação. {id:6d2064} :: O sacerdote veste o linho > Um bode é oferecido > O sangue é levado ao Santíssimo > O outro bode vai ao deserto :: Perdão e limpeza completa. :: Levítico 16:4–22
 ? 3 Você já confessou um erro a Deus e continua se castigando. O que o segundo bode ensina? :: O pecado perdoado foi levado embora | O pecado volta todo ano para cobrar | É preciso pagar o erro com sofrimento | Deus perdoa, mas anota para depois :: Ele não guarda para jogar na sua cara. :: Salmos 103:12
 
 L sant4 | As roupas do sacerdote | II.4 | Caderno Guia, p. 17; Êxodo 28
@@ -311,7 +311,7 @@ A De volta à Bíblia :: Na manhã seguinte, um grupo orou e voltou a estudar. E
 ? 1 Que nome recebeu a tristeza de 22 de outubro de 1844? :: Grande Desapontamento | Grande Despertar | Grande Silêncio | Grande Partida :: Foi uma dor profunda.
 ? 2 Quem passou por um milharal e entendeu melhor o santuário? :: Hiram Edson | Tiago White | José Bates | John Byington :: Ele ia animar outros irmãos.
 ? 2 O que o grupo de Edson descobriu na Bíblia? :: O santuário da profecia é o do Céu | A volta de Jesus já tinha acontecido | A Terra era o santuário a queimar | O dia certo era no ano seguinte :: A conta tinha base. O acontecimento era outro. :: Nossa Herança, cap. 3; Hebreus 8:1–2
-O 2 Coloque a história em ordem. :: Miller estuda a Bíblia > Miller começa a pregar > Chega o dia 22 de outubro de 1844 > O grupo entende o santuário do Céu :: Da decepção nasceu um movimento.
+O 2 Coloque em ordem a história de Miller e do Grande Desapontamento. {id:a80778} :: Miller estuda a Bíblia > Miller começa a pregar > Chega o dia 22 de outubro de 1844 > O grupo entende o santuário do Céu :: Da decepção nasceu um movimento.
 ? 2 O que Jesus já tinha dito sobre a data da Sua volta? :: Que ninguém sabe o dia nem a hora | Que seria num mês de outubro | Que os anjos contariam a data | Que bastava fazer a conta certa :: Por isso não marcamos datas. :: Mateus 24:36
 V 2 Depois de 1844, todos os que esperavam Jesus desistiram da fé. :: F :: Um grupo pequeno orou, estudou e continuou.
 ? 2 Que livro do Apocalipse, doce na boca e amargo no estômago, lembra essa experiência? :: O livrinho aberto | O livro da vida | O livro selado | O livro da lei :: Doce esperança, amarga decepção. :: Apocalipse 10:9–10
@@ -336,7 +336,7 @@ A Mais que prédios :: Logo vieram o cuidado com a saúde, as escolas e os missi
 ? 2 O que o nome “Adventista do Sétimo Dia” anuncia? :: A volta de Jesus e o sábado | A cidade e o fundador | O batismo e a música | O país e a língua :: Duas verdades num nome só.
 ? 2 Quem foi o primeiro presidente da Associação Geral? :: John Byington | Guilherme Miller | José Bates | Hiram Edson :: Tiago White foi escolhido antes e não aceitou.
 ? 2 Quem foi enviado oficialmente à Suíça em 1874? :: J. N. Andrews | Tiago White | Raquel Oakes | Joshua Himes :: Foi com os filhos, Charles e Mary.
-O 2 Coloque os fatos em ordem. :: Grande Desapontamento, 1844 > Escolha do nome, 1860 > Associação Geral, 1863 > Andrews na Suíça, 1874 :: Em trinta anos, o mundo ficou mais perto.
+O 2 Como a Igreja Adventista se organizou? Coloque os fatos em ordem. {id:b3127f} :: Grande Desapontamento, 1844 > Escolha do nome, 1860 > Associação Geral, 1863 > Andrews na Suíça, 1874 :: Em trinta anos, o mundo ficou mais perto.
 ? 2 Quantos anos tinha Luther Warren ao ajudar a criar uma sociedade de jovens? :: 14 | 30 | 45 | 8 :: Harry Fenner, o amigo, tinha 17. Foi em 1879.
 V 2 O barco Pitcairn levou missionários para ilhas do Pacífico. :: V :: As Escolas Sabatinas juntaram ofertas para o barco. :: Nossa Herança, cap. 6
 ? 3 Você tem uma ideia boa para a igreja, mas acha que é novo demais. Que história responde? :: A de Harry e Luther, em 1879 | A do navio Titanic, em 1912 | A do rei Saul e a lança | A de Jonas fugindo no navio :: Dois adolescentes começaram o que virou um grande movimento.

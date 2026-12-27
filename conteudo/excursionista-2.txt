@@ -80,7 +80,7 @@ A João teve dúvidas :: Preso, ele mandou perguntar se Jesus era mesmo o espera
 A Quatro tipos de chão :: O semeador joga a mesma semente. Muda é o solo.
 ? 1 O que é a semente, na parábola do semeador? :: A palavra de Deus | O dinheiro do rico | O trabalho do dia | A água da chuva :: Que tipo de chão sou eu hoje? :: Lucas 8:11
 ? 2 Que prova Jesus mandou para João na prisão? :: Cegos veem e coxos andam | Uma carta com o selo do rei | Um exército para soltá-lo | Uma espada de prata :: Era o que Isaías tinha escrito. :: Lucas 7:22
-? 2 João duvidou. O que Jesus disse dele depois? :: Que era mais que um profeta | Que tinha perdido a fé | Que merecia a prisão | Que nunca foi profeta :: Uma pergunta sincera não apaga uma vida fiel. :: Lucas 7:26–28
+? 2 João Batista, preso, teve dúvidas. O que Jesus disse dele depois? {id:cf23ab} :: Que era mais que um profeta | Que tinha perdido a fé | Que merecia a prisão | Que nunca foi profeta :: Uma pergunta sincera não apaga uma vida fiel. :: Lucas 7:26–28
 ? 2 O que a mulher doente tocou para ser curada? :: A borda do manto de Jesus | A mão direita de Pedro | A água do tanque de Betesda | A porta da casa de Jairo :: Doze anos de sofrimento acabaram ali. :: Lucas 8:43–48
 ? 2 Quem era a menina de doze anos que Jesus ressuscitou? :: A filha de Jairo | A filha de Herodes | A irmã de Marta | A neta de Ana :: “Menina, levante-se!” :: Lucas 8:41–42, 54
 P 2 Ligue o solo ao tipo de ouvinte. :: Caminho = Ouve e logo esquece | Pedras = Anima, mas desiste no aperto | Espinhos = Fica sufocado de preocupação | Terra boa = Guarda e dá fruto :: O solo pode ser cuidado. :: Lucas 8:12–15
@@ -133,7 +133,7 @@ A Dez curados :: Dez leprosos foram curados no caminho. Só um voltou para agrad
 A Duas orações :: Um fariseu se elogiou. Um publicano pediu misericórdia. Deus ouviu o segundo.
 N Lucas 18:27 :: O que é impossível para o homem é possível para Deus.
 ? 1 Quantos leprosos voltaram para agradecer? :: Um | Dez | Nove | Cinco :: “Onde estão os outros nove?” :: Lucas 17:15–17
-? 1 De que povo era o que voltou? :: Samaritano | Romano | Egípcio | Grego :: Justo quem os judeus evitavam. :: Lucas 17:16
+? 1 De que povo era o leproso que voltou para agradecer? {id:3890c0} :: Samaritano | Romano | Egípcio | Grego :: Justo quem os judeus evitavam. :: Lucas 17:16
 ? 2 O que o publicano pediu na oração? :: Misericórdia | Riqueza | Vingança | Um cargo :: Nem levantava os olhos. :: Lucas 18:13
 ? 2 Como a viúva conseguiu justiça com o juiz mau? :: Insistindo sem desistir | Pagando com moedas | Ameaçando o juiz | Mudando de cidade :: Se até ele ouviu, imagine Deus, que é bom. :: Lucas 18:1–8
 ? 2 Que tamanho de fé Jesus usou como exemplo? :: Um grão de mostarda | Uma montanha alta | Um cedro do Líbano | Uma pérola grande :: Pouca fé num Deus grande já basta. :: Lucas 17:6
@@ -202,7 +202,7 @@ N João 8:32 :: então, conhecerão a verdade, e a verdade os libertará.
 ? 1 Complete: “conhecerão a verdade, e a verdade os ____”. :: libertará | assustará | ensinará | seguirá :: Mentira prende. Verdade solta. :: João 8:32 {NVI}
 ? 2 O que Jesus fez enquanto acusavam a mulher? :: Escreveu no chão com o dedo | Subiu num barco e saiu | Chamou os guardas do Templo | Pegou a primeira pedra :: Deu tempo para todos pensarem. :: João 8:6
 ? 2 Quem podia atirar a primeira pedra, segundo Jesus? :: Quem não tivesse pecado | Quem fosse o mais velho | Quem viu o que aconteceu | Quem fosse sacerdote :: Ninguém pôde. :: João 8:7
-? 2 O que Jesus disse à mulher no fim? :: Não condenou e pediu vida nova | Mandou pagar uma multa ao Templo | Disse que ela não fez nada errado | Pediu que mudasse de cidade :: Perdão e mudança andam juntos. :: João 8:11
+? 2 O que Jesus disse, no fim, à mulher que todos acusavam? {id:5bfc1f} :: Não condenou e pediu vida nova | Mandou pagar uma multa ao Templo | Disse que ela não fez nada errado | Pediu que mudasse de cidade :: Perdão e mudança andam juntos. :: João 8:11
 ? 2 Quem defendeu que Jesus fosse ouvido antes de ser julgado? :: Nicodemos | Caifás | Pilatos | Barnabé :: Aquele da visita à noite. :: João 7:50–51
 V 2 Os guardas voltaram sem prender Jesus porque ficaram admirados com o que Ele falava. :: V :: Nunca tinham ouvido ninguém falar assim. :: João 7:45–46
 ? 3 A turma toda está atacando um colega que errou. O que combina com João 8? :: Não atirar pedra e ajudar a consertar | Atacar também, porque ele errou mesmo | Filmar para ter prova contra ele | Fingir que o erro nunca existiu :: Jesus não apoiou o erro nem o apedrejamento.
@@ -215,7 +215,7 @@ N João 10:11 :: Eu sou o bom pastor. O bom pastor dá a sua vida pelas ovelhas.
 ? 1 Complete: “O bom pastor dá a sua ____ pelas ovelhas”. :: vida | casa | voz | comida :: E foi o que Jesus fez. :: João 10:11 {NVI}
 ? 2 Com que Jesus untou os olhos do cego? :: Barro feito com saliva | Azeite de oliva puro | Água com sal do mar | Mel com ervas do campo :: Depois mandou que se lavasse no tanque de Siloé. :: João 9:6–7
 ? 2 O que o ex-cego respondeu aos que duvidavam? :: Eu era cego e agora vejo | Perguntem aos meus vizinhos | Não me lembro de nada | Jesus me pediu segredo :: Contra a experiência dele, não havia argumento. :: João 9:25
-? 2 O que fizeram com ele por defender Jesus? :: Expulsaram | Premiaram | Prenderam | Esconderam :: E Jesus foi procurá-lo. :: João 9:34–35
+? 2 O que os líderes fizeram com o ex-cego por ele defender Jesus? {id:60407e} :: Expulsaram | Premiaram | Prenderam | Esconderam :: E Jesus foi procurá-lo. :: João 9:34–35
 ? 2 Quem foge quando o lobo vem? :: O empregado contratado | O bom pastor | A ovelha mais velha | O dono do campo :: As ovelhas não são dele. :: João 10:12–13
 V 1 Jesus disse que a cegueira daquele homem era castigo pelos pais dele. :: F :: Nem ele nem os pais tinham causado aquilo. :: João 9:2–3
 Q 2 O que Jesus disse que é? :: Por ela as ovelhas entram / Quem entra é salvo / Encontra pastagem :: Porta | Videira | Luz | Pão :: “Eu sou a porta”. :: João 10:9
@@ -256,7 +256,7 @@ N João 20:29 :: Bem-aventurados os que não viram e creram.
 ? 2 O que Jesus pediu na oração de João 17? :: Que os discípulos fossem unidos | Que Roma fosse destruída | Que o Templo fosse maior | Que ninguém mais sofresse :: “Para que todos sejam um.” :: João 17:20–21
 ? 2 Quem Jesus, da cruz, pediu que João cuidasse? :: De Maria, Sua mãe | De Pedro, Seu amigo | De Marta e Lázaro | Dos sacerdotes :: Até na dor, pensou na família. :: João 19:26–27
 ? 2 O que Jesus perguntou três vezes a Pedro? :: “Você me ama?” | “Você fugiu?” | “Você tem fome?” | “Você se lembra?” :: Três negações, três chances de responder com amor. :: João 21:15–17
-? 2 E o que mandou Pedro fazer? :: Cuidar das ovelhas | Voltar a pescar | Escrever um livro | Pagar pelos erros :: Quem ama Jesus cuida do povo dEle. :: João 21:17
+? 2 Pedro respondeu que amava Jesus. O que Jesus mandou Pedro fazer? {id:496575} :: Cuidar das ovelhas | Voltar a pescar | Escrever um livro | Pagar pelos erros :: Quem ama Jesus cuida do povo dEle. :: João 21:17
 ? 2 Para que João escreveu o seu livro? :: Para que creiamos em Jesus | Para contar viagens de barco | Para guardar receitas da época | Para ensinar as leis de Roma :: E, crendo, tenhamos vida. :: João 20:31
 P 2 Ligue a pessoa à cena. :: Pilatos = “O que é a verdade?” | Tomé = “Senhor meu e Deus meu!” | José de Arimateia = Pediu o corpo de Jesus | Pedro = Pulou na água para chegar à praia :: Quatro encontros, quatro respostas. :: João 18–21
 ? 3 Você falhou com um amigo e tem vergonha de olhar para ele. O que João 21 mostra? :: Jesus dá chance de recomeçar | Erro grande acaba com a amizade | É só esperar que ele esqueça | Melhor fingir que nada aconteceu :: Pedro voltou e virou líder.
@@ -269,7 +269,7 @@ N Atos 1:8 :: Mas receberão poder quando o Espírito Santo descer sobre vocês,
 N Atos 2:42 :: Eles se dedicavam ao ensino dos apóstolos e à comunhão, ao partir do pão e às orações.
 ? 1 Complete: “serão minhas ____ tanto em Jerusalém como em toda a Judeia e Samaria”. :: testemunhas | ovelhas | visitas | famílias :: Testemunha conta o que viu. :: Atos 1:8 {NVI}
 ? 1 Em que festa o Espírito Santo veio com poder? :: Pentecostes | Páscoa | Cabanas | Purim :: Cinquenta dias depois da Páscoa. :: Atos 2:1–4
-? 2 Quem pregou à multidão naquele dia? :: Pedro | Paulo | Estêvão | Lucas :: O mesmo que tinha negado Jesus. :: Atos 2:14
+? 2 Quem pregou à multidão no dia de Pentecostes? {id:9c0785} :: Pedro | Paulo | Estêvão | Lucas :: O mesmo que tinha negado Jesus. :: Atos 2:14
 ? 2 Quantas pessoas foram batizadas? :: Cerca de três mil | Cerca de cem | Cerca de quinhentas | Cerca de trinta :: Num dia só! :: Atos 2:41
 O 2 Coloque os lugares de Atos 1:8 na ordem. :: Jerusalém > Judeia > Samaria > Confins da terra :: Começa em casa e vai até longe.
 P 2 Ligue o que a igreja fazia ao que podemos fazer hoje. :: Ensino dos apóstolos = Estudar a Bíblia | Comunhão = Pequeno grupo | Orações = Orar juntos | Repartir bens = Campanha de alimentos :: A receita continua boa. :: Atos 2:42–45
@@ -306,10 +306,10 @@ L at8 | Carona no deserto | II.6 | Caderno Excursionista, p. 17; Atos 8
 A Espalhados :: A perseguição espalhou os cristãos, e eles foram pregando pelo caminho.
 A Filipe e o viajante :: Um alto oficial da Etiópia lia Isaías na carruagem, sem entender.
 ? 1 De que país era o oficial da carruagem? :: Etiópia | Grécia | Pérsia | Roma :: Cuidava do tesouro da rainha. :: Atos 8:27
-? 1 O que ele estava lendo? :: Isaías | Salmos | Gênesis | Jonas :: Justo o capítulo 53, sobre o Cordeiro. :: Atos 8:28–33
+? 1 O que o oficial da carruagem estava lendo quando Filipe chegou? {id:692c56} :: Isaías | Salmos | Gênesis | Jonas :: Justo o capítulo 53, sobre o Cordeiro. :: Atos 8:28–33
 ? 2 O que Filipe perguntou ao se aproximar? :: Se ele entendia o que lia | Se tinha lugar para mais um | Se conhecia a rainha | Se ia para Jerusalém :: Boa pergunta abre boa conversa. :: Atos 8:30
 ? 2 O que o etíope pediu quando viu água? :: O batismo | Um copo | Um barco | Um descanso :: E seguiu viagem cheio de alegria. :: Atos 8:36–39
 ? 2 O que Simão, o mago, tentou comprar? :: O poder do Espírito | O livro de Isaías | A carruagem do etíope | A casa de Filipe :: Dom de Deus não se vende. :: Atos 8:18–20
-O 2 Coloque em ordem. :: Filipe ouve a ordem de ir > Corre até a carruagem > Explica Isaías > Fala de Jesus > Batiza o etíope :: Um estudo bíblico completo! :: Atos 8:26–39
+O 2 Filipe encontra um oficial da Etiópia na estrada. Coloque em ordem. {id:b41af1} :: Filipe ouve a ordem de ir > Corre até a carruagem > Explica Isaías > Fala de Jesus > Batiza o etíope :: Um estudo bíblico completo! :: Atos 8:26–39
 V 2 A perseguição acabou com a igreja de Jerusalém para sempre. :: F :: Quanto mais espalhavam os cristãos, mais a mensagem corria. :: Atos 8:4
 ? 3 Um colega pergunta sobre um texto da Bíblia que você não conhece. O que fazer? :: Dizer “vamos descobrir juntos?” | Inventar uma resposta bonita | Mudar logo de assunto | Dizer que é difícil demais :: Filipe começou de onde o outro estava. :: Atos 8:35
