@@ -8,6 +8,8 @@ Jogo de perguntas para Desbravadores estudarem o cartão da classe. É um site e
 - Amigo da Natureza: 2 trechos, 8 lições e 57 perguntas
 - Companheiro: 13 trechos, 57 lições e 431 perguntas
 - Companheiro de Excursionismo: 3 trechos, 13 lições e 96 perguntas
+- Pesquisador: 13 trechos, 56 lições e 441 perguntas
+- Pesquisador de Campo e Bosque: 4 trechos, 18 lições e 133 perguntas
 
 As outras classes aparecem como "Em breve".
 
