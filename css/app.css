@@ -404,3 +404,12 @@ dialog .assunto{color:var(--cls);font-size:20px}
 .reforco summary{min-height:44px;display:flex;align-items:center;font-size:19px;text-decoration:underline;cursor:pointer}
 .reforco details ul{list-style:none;padding:0;display:grid;gap:12px;font-size:19px;line-height:1.35}
 .reforco details li{display:grid;gap:3px;overflow-wrap:anywhere}.reforco details b{font-weight:400;text-decoration:none}.reforco details span{color:#1b6b33}
+/* apresentação, abaixo da tela de início, e página de privacidade */
+#sobre{max-width:640px;margin:0 auto;padding:36px 24px 56px;display:grid;gap:14px}
+#app[class]:not(.t-capa)~#sobre{display:none}
+#sobre h2{font-size:27px;line-height:1.2}#sobre p{font-size:21px;line-height:1.45}#sobre a,.texto a,.painel a{color:#033a7e;text-decoration:underline;display:inline-block;padding:6px 0}
+body:has(.t-capa),body.texto{background:var(--papel)}
+.texto main{max-width:720px;margin:0 auto;padding:24px 24px 72px;display:grid;gap:16px;overflow-wrap:anywhere}
+.texto h1{font-size:36px;line-height:1.15}.texto h2{font-size:29px;margin-top:18px}.texto h3{font-size:24px;margin-top:6px}
+.texto p,.texto li{font-size:21px;line-height:1.5}.texto ul,.texto ol{padding-left:26px;display:grid;gap:8px}.texto a{display:inline;padding:0}
+.texto b{text-decoration:none;color:#8a4b1c}

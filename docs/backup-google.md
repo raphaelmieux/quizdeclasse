@@ -14,4 +14,14 @@ O nome dos botões do Google pode mudar com o tempo.
 6. Copie o código que termina em `.apps.googleusercontent.com` e cole em `js/config.js`, em `GOOGLE_CLIENT_ID`. Esse código é público por natureza. A "chave secreta" do cliente não é usada: nunca a coloque aqui.
 7. Enquanto o app estiver em teste, só entram as contas cadastradas como testadoras. Para abrir a todos, use **Publicar app**.
 
+## Verificação da marca
+
+Serve para o Google mostrar o nome e o logotipo na janela de permissão. Preencha em **Branding**:
+
+- Página inicial: `https://raphaelmieux.github.io/quizdeclasse/`
+- Política de privacidade: `https://raphaelmieux.github.io/quizdeclasse/privacidade.html`
+- Domínio autorizado: `raphaelmieux.github.io`
+
+O site precisa estar registrado no [Google Search Console](https://search.google.com/search-console) com a mesma conta. Use a propriedade **Prefixo do URL** com o endereço da página inicial e o método **Tag HTML**. A tag vai no `<head>` do `index.html`.
+
 Contas Google de crianças gerenciadas pelos pais (Family Link) podem pedir a autorização de um responsável ou não permitir o acesso. Nesse caso, o jogo segue funcionando sem o backup.
