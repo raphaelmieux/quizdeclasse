@@ -50,7 +50,11 @@ export const TRILHAS = [
   { nome: 'Noite estrelada', arq: 'trilha-3', laco: 58.1801, vezes: 2 },
 ];
 const ALTURA = .3, BAIXA = .06, TROCA = 4; // volume normal, volume durante a leitura e segundos de passagem
-let vez = Math.floor(Math.random() * TRILHAS.length);
+// sorteia uma trilha diferente da última, também de uma visita para a outra
+const ULTIMA = 'quizdeclasse-trilha';
+const sortear = (menos) => { const o = TRILHAS.map((_, i) => i).filter((i) => i !== menos); return o[Math.floor(Math.random() * o.length)]; };
+let vez = 0;
+try { vez = sortear(Number(localStorage.getItem(ULTIMA) ?? -1)); } catch { vez = sortear(-1); }
 const nivel = () => (baixo ? BAIXA : ALTURA);
 function sair(t, dur) {
   t.volume.gain.cancelScheduledValues(ctx.currentTime);
@@ -74,6 +78,7 @@ async function entrar(n) {
     if (tocando) sair(tocando, dur);
     tocando = { n, fonte, volume, fim: ctx.currentTime + t.laco * t.vezes };
     vez = n;
+    try { localStorage.setItem(ULTIMA, n); } catch { /* sem armazenamento */ }
   } catch { // sem áudio ou sem internet: fica na trilha que já toca e tenta outra mais tarde
     if (tocando) tocando.fim = ctx.currentTime + 60; else vez = (n + 1) % TRILHAS.length;
   } finally {
@@ -92,7 +97,7 @@ export function musica(ligada, qual = escolha) {
     if (!tocando) entrar(escolha ? escolha - 1 : vez);
     else if (mudou && escolha && tocando.n !== escolha - 1) entrar(escolha - 1);
     else if (mudou && !escolha) tocando.fim = ctx.currentTime + TRILHAS[tocando.n].laco;
-    relogio ||= setInterval(() => { if (quer && !escolha && tocando && ctx.currentTime >= tocando.fim) entrar((tocando.n + 1) % TRILHAS.length); }, 1000);
+    relogio ||= setInterval(() => { if (quer && !escolha && tocando && ctx.currentTime >= tocando.fim) entrar(sortear(tocando.n)); }, 1000);
   } catch { /* aparelho sem áudio */ }
 }
 export const trilhaAtual = () => (tocando ? tocando.n + 1 : 0);
