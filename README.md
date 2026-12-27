@@ -10,6 +10,8 @@ Jogo de perguntas para Desbravadores estudarem o cartão da classe. É um site e
 - Companheiro de Excursionismo: 3 trechos, 13 lições e 96 perguntas
 - Pesquisador: 13 trechos, 56 lições e 441 perguntas
 - Pesquisador de Campo e Bosque: 4 trechos, 18 lições e 133 perguntas
+- Pioneiro: 16 trechos, 66 lições e 534 perguntas
+- Pioneiro de Novas Fronteiras: 5 trechos, 22 lições e 153 perguntas
 
 As outras classes aparecem como "Em breve".
 
