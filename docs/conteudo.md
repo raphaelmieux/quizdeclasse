@@ -17,6 +17,7 @@ Cada linha começa com uma letra que diz o que ela é. As partes são separadas 
 
 - Nível: 1 fácil, 2 médio, 3 difícil.
 - A primeira alternativa é sempre a certa. O jogo embaralha.
+- As quatro alternativas precisam ter tamanho parecido. O `montar.py` recusa a pergunta em que a certa é bem mais comprida.
 - Para usar uma fonte diferente da fonte da lição, acrescente ` :: fonte` no fim.
 - Se a pergunta cita palavras da NVI, ponha `{NVI}` depois da referência.
 - Use `____` para uma lacuna.

@@ -62,4 +62,6 @@ export async function musica(ligada) {
     fundo.start();
   } catch { /* sem áudio ou sem internet na primeira vez */ } finally { carregando = false; }
 }
+// a trilha fica baixinha enquanto a voz lê
+export function abafar(sim) { if (fundo && volume) volume.gain.setTargetAtTime(sim ? .06 : .3, ctx.currentTime, .15); }
 document.addEventListener('visibilitychange', () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });

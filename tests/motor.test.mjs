@@ -127,3 +127,14 @@ test('toda lição diz de que trata, e a de livro apresenta o livro', () => {
     if (/^Livro /.test(l.ctx) && !/^Livros? de|^Livro do profeta/.test(l.ctx)) assert.ok(l.abre?.length > 60, l.id);
   }
 });
+
+test('página do instrutor: só o que errou e ainda não domina, do mais difícil ao mais fácil', () => {
+  const e = M.estadoNovo(), [l1, l2, l3] = classe.trechos[0].licoes;
+  M.registrar(e, l1.questoes[0].id, false, 5);
+  M.registrar(e, l2.questoes[0].id, false, 5); M.registrar(e, l2.questoes[1].id, false, 5);
+  M.registrar(e, l3.questoes[0].id, true, 5);
+  assert.deepEqual(M.paraReforcar(classe, e).map((x) => [x.licao.id, x.erros]), [[l2.id, 2], [l1.id, 1]]);
+  M.registrar(e, l1.questoes[0].id, true, 6); M.registrar(e, l1.questoes[0].id, true, 9);
+  assert.deepEqual(M.paraReforcar(classe, e).map((x) => x.licao.id), [l2.id]);
+  for (const c of todas) for (const q of c.q.values()) assert.ok(M.gabarito(q).length > 0, q.id);
+});

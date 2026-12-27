@@ -3,6 +3,7 @@ import * as M from './motor.js';
 import * as A from './arte.js';
 import { tocar, musica, prepararSons } from './som.js';
 import * as B from './backup.js';
+import * as V from './voz.js';
 
 const CHAVE = 'quizdeclasse';
 const $ = (s, r = document) => r.querySelector(s);
@@ -47,13 +48,14 @@ const ABAS = [['trilha', 'Trilha', 'trilha'], ['fogueira', 'Fogueira', 'fogo'], 
 let sessao = null;
 
 function tela(html, { classe = '', aba = null } = {}) {
+  V.calar();
   clearInterval(sessao?.relogio);
   app.className = classe;
   const n = aba === null ? 0 : M.vencidas(todas(), estado);
   app.innerHTML = html + (aba === null ? '' : `<nav aria-label="Principal">${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}</nav>`);
   scrollTo(0, 0);
 }
-const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses };
+const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses, instrutor: telaInstrutor };
 
 // ---------- trilha ----------
 const PE = 190; // espaço abaixo da primeira fase
@@ -147,8 +149,12 @@ function comecar(s) {
   sessao = { ...s, fila, total: fila.length, feitas: 0, primeiras: 0, perguntas: fila.filter((q) => q.tipo !== 'aula').length, errou: new Set(), seguidas: 0, melhor: 0, gasto: 0, vez: 0 };
   if (s.tempo) {
     sessao.inicio = performance.now();
+    let antes = sessao.inicio;
     const passo = () => {
-      sessao.gasto = (performance.now() - sessao.inicio) / 1000;
+      const agora = performance.now();
+      if (V.falando()) sessao.inicio += agora - antes; // ouvir a pergunta não gasta o relógio
+      antes = agora;
+      sessao.gasto = (agora - sessao.inicio) / 1000;
       const falta = Math.max(0, sessao.tempo - sessao.gasto), e = $('.relogio');
       if (e) { e.lastChild.textContent = mmss(Math.ceil(falta)); e.classList.toggle('pouco', falta <= 15); }
       if (falta <= 0) fimDesafio(true);
@@ -162,6 +168,7 @@ function comecar(s) {
 // a paisagem do mapa onde a fase está; revisão e correção solta ficam no acampamento, à noite
 const lugarDe = (s) => { const n = s.no || s.ondeFoi; return n ? atual().trechos[n.trecho].paisagem : 'noite'; };
 function proxima() {
+  V.calar();
   const s = sessao, q = s.fila[0];
   if (!q) return s.tempo ? fimDesafio(false) : s.aoFim ? s.aoFim() : fimSessao();
   if (q.volta && !s.avisou) {
@@ -182,8 +189,9 @@ function proxima() {
 
 const referencia = (q) => q.nvi ? `${esc(q.t || q.fonte)}, NVI` : '';
 const placar = (n) => `${A.icone('fogo', 24)}<span aria-label="Combo de ${n} acertos">x${n}</span>`;
+const ouvir = (oque) => `<button class="ouvir" data-ouvir="${oque}" aria-label="${oque === 'r' ? 'Ouvir a explicação' : 'Ouvir a pergunta'}">${A.icone('som', 28)}</button>`;
 const placaAssunto = (texto) => `<p class="assunto placa-a">${esc(texto)}</p>`;
-const cartao = (c) => `${c.tipo === 'aviso' ? '' : placaAssunto(assunto(sessao.no.licao))}<div class="fala alto"><div class="balao"><p class="etq">${c.tipo === 'aviso' ? 'Quase lá' : c.etq || (c.nvi ? 'Versículo' : 'Para aprender')}</p><h1>${esc(c.t)}</h1><p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}</div>${A.tigre(true, 'm')}</div><button class="forte fim" data-segue>${c.tipo === 'aviso' ? 'Corrigir' : 'Entendi'}</button>`;
+const cartao = (c) => `${c.tipo === 'aviso' ? '' : placaAssunto(assunto(sessao.no.licao))}<div class="fala alto"><div class="balao"><p class="etq">${c.tipo === 'aviso' ? 'Quase lá' : c.etq || (c.nvi ? 'Versículo' : 'Para aprender')}</p>${ouvir('q')}<h1>${esc(c.t)}</h1><p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}</div>${A.tigre(true, 'm')}</div><button class="forte fim" data-segue>${c.tipo === 'aviso' ? 'Corrigir' : 'Entendi'}</button>`;
 
 const INSTR = { ord: 'Arraste ou toque para pôr em ordem', par: 'Toque em um item e depois no par dele', pistas: 'Quem é? Peça mais pistas se precisar', vf: 'Certo ou errado?' };
 function pergunta(q) {
@@ -195,7 +203,7 @@ function pergunta(q) {
   if (q.tipo === 'pistas') { q.abertas = 1; corpo = `<ol class="pistas"><li>${esc(q.pistas[0])}</li></ol><button class="leve mais" data-pista>Mais uma pista</button>${ops([q.certa, ...q.erradas])}`; }
   if (q.tipo === 'ord') { q.ordem = []; corpo = `<ol class="casas">${q.itens.map(() => '<li></li>').join('')}</ol><div class="banco">${mexer(q.itens).map((o) => `<button data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><button class="forte" data-conferir disabled>Conferir</button>`; }
   if (q.tipo === 'par') { q.falhas = 0; q.feitos = 0; corpo = `<div class="pares"><div>${M.embaralhar(q.pares).map((p) => `<button data-e="${esc(p[0])}" aria-pressed="false">${esc(p[0])}</button>`).join('')}</div><div>${M.embaralhar(q.pares).map((p) => `<button data-d="${esc(p[1])}">${esc(p[1])}</button>`).join('')}</div></div>`; }
-  const enun = `<div class="fala ${q.tipo === 'par' || q.tipo === 'ord' || q.p.length > 95 ? 'menor' : ''}">${A.tigre()}<div class="balao"><p class="etq">${etq}</p><h1>${esc(q.p).replace('____', '<span class="lacuna"><span class="so-leitor">lacuna</span></span>')}</h1></div></div>`;
+  const enun = `<div class="fala ${q.tipo === 'par' || q.tipo === 'ord' || q.p.length > 95 ? 'menor' : ''}">${A.tigre()}<div class="balao"><p class="etq">${etq}</p>${ouvir('q')}<h1>${esc(q.p).replace('____', '<span class="lacuna"><span class="so-leitor">lacuna</span></span>')}</h1></div></div>`;
   return `${q.tipo === 'pistas' ? '' : placaAssunto(assunto(q.licao))}${enun}${corpo}`;
 }
 // nunca entregar a sequência já pronta
@@ -204,6 +212,7 @@ const mexer = (itens) => { let r; do r = M.embaralhar(itens); while (r.every((x,
 function responder(certo, detalhe = '') {
   const s = sessao;
   if (s.travado) return;
+  V.calar();
   s.travado = true;
   const q = s.fila.shift(), vez = ++s.vez;
   if (!q.volta) { M.registrar(estado, q.id, certo); if (certo) s.primeiras++; else s.errou.add(q.id); }
@@ -224,16 +233,35 @@ function responder(certo, detalhe = '') {
   const pl = $('.combo'); pl.hidden = s.seguidas < 2; pl.innerHTML = s.seguidas > 1 ? placar(s.seguidas) : ''; pl.dataset.g = cb.grau;
   const tg = $('.q .tigre'); if (tg) { tg.outerHTML = A.tigre(certo); $('.q .tigre').classList.add(certo ? 'pula' : 'pensa'); }
   app.querySelectorAll('.q button').forEach((b) => { b.disabled = true; });
+  $('.q .ouvir')?.remove();
   const i = $('.pg i'); i.style.width = `${(s.feitas / s.total) * 100}%`;
   const frase = certo ? (festa ? cb.nome : ['Isso aí!', 'Muito bem!', 'Boa!', 'Certinho!'][s.feitas % 4]) : s.tempo ? 'Quase!' : 'Quase! Você corrige no fim.';
-  $('.retorno').innerHTML = `<div class="${certo ? 'bom' : 'ruim'}">${festa ? `<p class="combao g${cb.grau}">${A.estouro(6 + cb.grau * 4)}<b>Combo x${s.seguidas}</b></p>` : ''}<h2>${frase}</h2>${detalhe ? `<p>${detalhe}</p>` : ''}${s.tempo ? '' : `<p>${esc(q.exp)}</p><p class="fonte">${esc(q.fonte)}${q.nvi ? ', NVI' : ''}</p>`}<button class="forte" data-segue>Continuar</button></div>`;
+  $('.retorno').innerHTML = `<div class="${certo ? 'bom' : 'ruim'}">${festa ? `<p class="combao g${cb.grau}">${A.estouro(6 + cb.grau * 4)}<b>Combo x${s.seguidas}</b></p>` : ''}${s.tempo ? '' : ouvir('r')}<h2>${frase}</h2>${detalhe ? `<p>${detalhe}</p>` : ''}${s.tempo ? '' : `<p>${esc(q.exp)}</p><p class="fonte">${esc(q.fonte)}${q.nvi ? ', NVI' : ''}</p>`}<button class="forte" data-segue>Continuar</button></div>`;
   $('.retorno [data-segue]').focus({ preventScroll: true });
   if (s.tempo && certo) setTimeout(() => { if (sessao === s && !s.fim && s.travado && s.vez === vez) proxima(); }, festa ? 1000 : 650);
 }
 
 const marcar = (sel, certa) => app.querySelectorAll(sel).forEach((b) => { if (Object.values(b.dataset)[0] === certa) b.classList.add('ok'); });
 
+// lê na ordem em que está na tela, e acende o que está lendo
+function lerTela(b) {
+  const t = (e) => [e, e.textContent], todos = (sel) => [...app.querySelectorAll(sel)].map(t);
+  let partes;
+  if (b.dataset.ouvir === 'r') partes = todos('.retorno h2,.retorno p:not(.fonte):not(.combao)');
+  else {
+    const h = $('.q h1'), l = $('.lacuna', h), op = todos('.op [data-r]');
+    partes = [[h, l ? h.textContent.replace('lacuna', ' … espaço em branco … ') : h.textContent], ...todos('.fala.alto .balao>p:not([class]),.disse,.pistas li')];
+    if (op.length) partes.push(...op.map(([e, x], i) => [e, `${['Primeira', 'Segunda', 'Terceira', 'Quarta'][i]} opção: ${x}`]));
+    if ($('[data-vf]')) partes.push([null, 'Certo, ou errado?']);
+    partes.push(...todos('.casas [data-tirar],.banco [data-o]'));
+    const d = todos('.pares [data-d]');
+    if (d.length) partes.push(...todos('.pares [data-e]'), [null, 'Combina com:'], ...d);
+  }
+  V.ler(partes, () => dialogo('<h2>Não consegui ler</h2><p>Este aparelho não tem uma voz em português pronta. Um adulto pode instalar nas configurações do aparelho, em “Conversão de texto em voz”.</p>', [['Entendi']]));
+}
+
 function cliqueSessao(b) {
+  if ('ouvir' in b.dataset) return lerTela(b);
   const s = sessao, q = s.fila[0], d = b.dataset;
   if ('sair' in d && estado.pend.length) {
     const n = estado.pend.length;
@@ -393,6 +421,11 @@ const ACOES = {
     b.textContent = seguir(); b.dataset.acao = 'trilha';
     p.scrollIntoView({ block: 'center', behavior: 'smooth' });
   },
+  treinar: (b) => semPendencia(() => {
+    const alvo = todas().flatMap((c) => M.paraReforcar(c, estado)).find((x) => x.licao.id === b.dataset.licao);
+    if (!alvo) return telaInstrutor();
+    comecar({ no: null, questoes: alvo.questoes.slice(0, 10), titulo: 'Treino' });
+  }),
   diaria: () => semPendencia(() => comecar({ no: null, questoes: M.montarDiaria(todas(), estado), titulo: 'Revisão do dia' })),
 };
 
@@ -436,8 +469,23 @@ function telaAjustes(aviso = '') {
   tela(`<main class="ajustes"><h1>Ajustes</h1>
     <section class="painel">${chave('musica', 'Música de fundo', 'Trilha 8-bit durante o jogo')}${chave('som', 'Sons', 'Toques de acerto e de festa')}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
     ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda só o progresso do jogo, numa pasta escondida da conta. O app não vê seu nome, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
+    <section class="painel"><h2>Para o instrutor</h2><p>Veja os temas que mais precisam de reforço.</p><button class="leve" data-ir="instrutor">Ver o que reforçar</button></section>
     <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
     <section class="painel creditos"><h2>Sobre</h2><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira, <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi, <i>Além da Magia</i>, de Denis Cruz, <i>A História da Vida</i>, <i>Expedição Galápagos</i> e <i>Nos Bastidores da Mídia</i>, de Michelson Borges, todos da CPB, em <i>No Poder do Espírito</i>, <i>Nossa Herança</i> e <i>Pioneiros Adventistas</i>, no artigo “John Nevins Andrews: um legado de missão”, de Edmilson Marçal (Centro de Pesquisas Ellen G. White, 2023), e nos livros de Ellen G. White: <i>Caminho a Cristo</i>, <i>Primeiros Escritos</i>, <i>Temperança</i>, <i>O Desejado de Todas as Nações</i>, <i>O Maior Discurso de Cristo</i>, <i>Serviço Cristão</i> e <i>A Ciência do Bom Viver</i>. Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
+}
+
+// ---------- para o instrutor: só mostra o que já está guardado neste aparelho ----------
+function telaInstrutor() {
+  const vez = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+  const blocos = todas().map((c) => {
+    const vistas = [...c.q.keys()].filter((id) => estado.itens[id]);
+    if (!vistas.length) return '';
+    const dom = vistas.filter((id) => M.dominado(estado.itens[id])).length, lista = M.paraReforcar(c, estado), top = lista.slice(0, 8);
+    return `<section class="painel"><h2>${esc(c.nome)}</h2><p>${vez(vistas.length, 'pergunta respondida', 'perguntas respondidas')}, ${vez(dom, 'dominada', 'dominadas')}.</p>${top.length
+      ? `<ol class="reforco">${top.map(({ licao: l, questoes: qs, erros }) => `<li><h3>${esc(l.nome)}${l.seg ? ' <span class="selo">Segurança</span>' : ''}</h3><p>${esc(assunto(l))}</p><p class="fonte">Errou ${vez(erros, 'vez', 'vezes')}, em ${vez(qs.length, 'pergunta', 'perguntas')}. Requisito ${esc(l.req)}</p><details><summary>Ver as perguntas</summary><ul>${qs.map((q) => `<li><b>${esc(q.p).replace('____', '...')}</b><span>${esc(M.gabarito(q))}</span></li>`).join('')}</ul></details><button class="leve" data-acao="treinar" data-licao="${l.id}">Treinar agora</button></li>`).join('')}</ol>${lista.length > top.length ? `<p class="fonte">E mais ${vez(lista.length - top.length, 'lição', 'lições')} com erros menores.</p>` : ''}`
+      : '<p>Nada para reforçar por enquanto.</p>'}</section>`;
+  }).join('');
+  tela(`<main class="ajustes instrutor"><button class="leve" data-ir="ajustes">Voltar aos ajustes</button><h1>O que reforçar</h1><p>Use para escolher o assunto da próxima reunião, não para dar nota. O tema sai da lista quando a criança acerta em dois dias diferentes. Nada sai deste aparelho por aqui.</p>${blocos || '<section class="painel"><p>Ainda não há respostas neste aparelho. Volte depois da primeira lição.</p></section>'}</main>`, { classe: 't-ajustes', aba: 'ajustes' });
 }
 
 // o Google encerra a permissão depois de uma hora: aí a criança salva com um toque no fim da fase

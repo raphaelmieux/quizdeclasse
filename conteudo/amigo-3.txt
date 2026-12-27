@@ -6,7 +6,7 @@ A Manchas :: Tigre tem listras. Onça tem rosetas, muitas com pontinhos dentro. 
 ? 1 Qual é o maior felino do mundo? :: Tigre | Leão | Onça-pintada | Puma :: O tigre vive na Ásia. É o parente do nosso mascote!
 ? 1 Qual é o animal terrestre mais veloz? :: Guepardo | Tigre | Cavalo | Leopardo :: O guepardo é imbatível em corridas curtas.
 ? 2 Qual é o maior felino da América do Sul? :: Onça-pintada | Jaguatirica | Leão | Lince :: Ela tem o corpo forte e rosetas na pelagem.
-? 2 Para que servem os bigodes do gato? :: Sentir o que está por perto | Aquecer o rosto | Cheirar | Ouvir melhor :: Eles são sensores de toque.
+? 2 Para que servem os bigodes do gato? :: Sentir o que está por perto | Aquecer o rosto no inverno | Cheirar a comida de longe | Ouvir melhor os ratos :: Eles são sensores de toque.
 P 2 Ligue o felino à sua marca. :: Tigre = Listras | Onça-pintada = Rosetas com pontos | Lince = Tufos nas orelhas | Puma = Pelagem de uma cor só :: Cada um tem um desenho feito pelo Criador.
 ? 2 Qual raça de gato costuma ter olhos azuis e pontas do corpo escuras? :: Siamês | Persa | Maine Coon | Vira-lata :: O siamês também costuma miar bastante.
 ? 2 Quem Deus protegeu na cova dos leões? :: Daniel | Davi | Sansão | José :: Deus enviou um anjo e fechou a boca dos leões. :: Daniel 6
@@ -20,7 +20,7 @@ A Cães que ajudam :: Há cães-guia, cães de busca, pastores e farejadores.
 ? 1 Qual canídeo silvestre vive no Cerrado? :: Lobo-guará | Coiote | Raposa-vermelha | Husky :: Ele tem pernas longas e pelagem avermelhada.
 ? 2 Qual raça é conhecida por puxar trenós? :: Husky siberiano | Pug | Beagle | Dálmata :: A pelagem dupla protege do frio.
 P 2 Ligue a raça à característica. :: Dálmata = Branco com manchas | Chihuahua = Uma das menores | Dogue alemão = Uma das mais altas | Border collie = Pastoreia ovelhas :: Tamanhos e trabalhos bem diferentes!
-? 2 O que faz um cão-guia? :: Ajuda pessoas com deficiência visual | Vigia ovelhas | Puxa trenós | Caça raposas :: Não distraia um cão-guia: ele está trabalhando.
+? 2 O que faz um cão-guia? :: Ajuda pessoas com deficiência visual | Vigia as ovelhas durante a noite | Puxa os trenós em lugares com neve | Procura raposas dentro da floresta :: Não distraia um cão-guia: ele está trabalhando.
 ? 2 Qual destes cuidados todo cão precisa? :: Água, abrigo e vacinas | Doces todo dia | Ficar sempre preso | Dormir na chuva :: Cuidar bem é ser responsável pela criação de Deus.
 Q 2 Que cão sou eu? :: Sou pequeno, com orelhas longas. / Tenho um ótimo faro. / Sou usado para rastrear. :: Beagle | Greyhound | Chow-chow | Maltês :: O beagle segue rastros pelo cheiro.
 
@@ -28,7 +28,7 @@ L mamiferos | Mamíferos | VII.1 | Enciclopédia, 15.9; Caderno Amigo, p. 35
 A O que faz um mamífero :: As mães produzem leite. Eles têm pelos, respiram com pulmões e mantêm o corpo quente.
 A Surpresas :: O morcego voa e é mamífero. A baleia vive no mar e é mamífero, por isso sobe para respirar.
 A Recorde :: A baleia-azul é o maior de todos e se alimenta principalmente de krill, um animalzinho do mar.
-? 1 O que todo mamífero tem? :: Mães que produzem leite | Penas | Escamas | Bico :: O nome vem de mamas.
+? 1 O que todo mamífero tem? :: Mães que produzem leite | Penas por todo o corpo | Escamas que protegem a pele | Bico no lugar da boca :: O nome vem de mamas.
 ? 1 Qual é o maior mamífero do mundo? :: Baleia-azul | Elefante | Girafa | Tubarão :: Ela come principalmente krill.
 ? 2 Qual mamífero voa de verdade? :: Morcego | Esquilo | Tatu | Lontra :: As asas são membranas entre os dedos.
 ? 2 Por que o golfinho sobe à superfície? :: Para respirar | Para dormir em terra | Para secar | Para comer aves :: Ele tem pulmões, não brânquias.
@@ -44,10 +44,10 @@ A Aves de estimação :: O periquito-australiano veio da Austrália. Pegar ave s
 ? 1 Que parte da semente vira a nova planta? :: Embrião | Tegumento | Casca | Pólen :: O resto alimenta e protege o embrião.
 ? 1 Como o coco costuma viajar? :: Pela água | Pelo vento | Grudado em animais | Explodindo :: Ele boia até encontrar uma praia.
 P 2 Ligue a semente ao jeito de viajar. :: Dente-de-leão = Vento | Coco = Água | Carrapicho = Animais | Mamona = Explosão :: Deus deu a cada planta um jeito de se espalhar.
-? 2 O que toda semente precisa para brotar? :: Água, ar e boa temperatura | Sal | Gelo | Barulho :: Algumas também precisam de luz.
+? 2 O que toda semente precisa para brotar? :: Água, ar e boa temperatura | Sal, areia e muito vento | Gelo, escuro e silêncio | Barulho, luz forte e calor :: Algumas também precisam de luz.
 ? 2 Qual destas sementes dá óleo? :: Girassol | Arroz | Lentilha | Feijão :: Girassol, soja e gergelim são oleaginosas.
 ? 1 De que país vem o periquito-australiano? :: Austrália | Brasil | Índia | Egito :: O nome já conta!
-? 2 Encontrou um filhote de papagaio na mata. O que é certo? :: Não levar e avisar um adulto | Levar para casa | Vender | Pôr na gaiola :: Animal silvestre é protegido por lei. :: Caderno Amigo, p. 37
+? 2 Encontrou um filhote de papagaio na mata. O que é certo? :: Não levar e avisar um adulto | Levar para casa e dar comida | Vender para quem saiba cuidar | Pôr na gaiola até ele crescer :: Animal silvestre é protegido por lei. :: Caderno Amigo, p. 37
 ? 3 Qual destas sementes é usada na alimentação de canários? :: Alpiste | Café | Caroço de manga | Feijão cru :: Alpiste, painço e níger são exemplos.
 
 L biblianat | A natureza na Bíblia | VI | Caderno Amigo, p. 32
@@ -59,7 +59,7 @@ N Isaías 40:8 :: A relva murcha, e as flores caem, mas a palavra do nosso Deus 
 ? 2 Em Apocalipse 22, para que servem as folhas da árvore da vida? :: Para curar as nações | Para fazer roupas | Para fazer sombra | Para o fogo :: No Céu, Deus vai curar todas as tristezas. :: Apocalipse 22:2
 P 3 Ligue o elemento ao texto. :: Pedras = Mateus 4:3 | Sementes = Mateus 13:24 | Pássaros = Salmos 124:7 | Flores = Isaías 40:8 | Folhas = Apocalipse 22:2 :: Leve a lista na próxima caminhada!
 ? 1 De quantos quilômetros é a caminhada do cartão de Amigo? :: 5 | 2 | 10 | 20 :: São 5 km, com adultos responsáveis.
-? 3 Em Mateus 13:24, a que Jesus compara o reino dos céus? :: A um homem que semeou boa semente | A um pássaro livre | A uma flor | A um rio :: É a parábola do trigo e do joio. :: Mateus 13:24
+? 3 Em Mateus 13:24, a que Jesus compara o reino dos céus? :: A um homem que semeou boa semente | A um pássaro que voou bem alto | A uma flor que cresceu no deserto | A um rio que nunca ficou seco :: É a parábola do trigo e do joio. :: Mateus 13:24
 
 T campo | Vida no campo | noite | Lenço de Trilheiro | barraca
 L nos1 | Cordas e nós 1 | VIII.1 | Enciclopédia, 15.11; Caderno Amigo, p. 39–42
@@ -84,7 +84,7 @@ A Amarra :: Amarra não é nó: é um conjunto de voltas que une varas. A quadra
 ? 1 Qual é o nó mais básico, feito na ponta da corda? :: Simples | Catau | Lais de guia | Fateixa :: Uma laçada, e a ponta passa por dentro.
 ? 2 Qual nó serve para prender uma corda num tronco? :: Volta da ribeira | Pescador | Direito | Cirurgião :: O chicote dá voltas em si mesmo e aperta ao puxar.
 ? 2 Qual nó é usado para prender a corda numa argola? :: Fateixa | Catau | Pescador | Simples :: É conhecido também como nó de âncora.
-? 2 O que o nó de cirurgião tem de diferente do direito? :: Uma volta a mais no começo | Uma alça | Três cordas | Uma argola :: A volta extra aumenta o atrito.
+? 2 O que o nó de cirurgião tem de diferente do direito? :: Uma volta a mais no começo | Uma alça grande no meio | Três cordas em vez de duas | Uma argola presa na ponta :: A volta extra aumenta o atrito.
 P 3 Ligue o nó à função. :: Catau = Encurtar a corda | Pescador = Unir cordões parecidos | Fateixa = Prender em argola | Volta da ribeira = Prender em tronco :: Mais quatro nós na sua mochila!
 ? 2 Qual amarra une duas varas em forma de cruz? :: Quadrada | Paralela | Tripé | Redonda :: As voltas passam pelas duas varas e são apertadas no meio.
 ? 3 A Bíblia diz que o cordão de três dobras: :: Não se rompe com facilidade | É o mais bonito | Só serve para barcos | Deve ser queimado :: Unidos somos mais fortes. :: Eclesiastes 4:12
@@ -95,13 +95,13 @@ A Três barracas :: Iglu: varetas em arco. Canadense: forma de triângulo. Túne
 A Água boa para beber :: Água limpa por fora pode ter micróbios. Com um adulto, ferva bem por pelo menos 1 minuto. Se houver veneno ou óleo, ferver não resolve: não beba.
 N João 4:14 :: mas quem beber da água que eu lhe der nunca mais terá sede. Ao contrário, a água que eu lhe der se tornará nele uma fonte de água a jorrar para a vida eterna.
 ? 1 Qual barraca tem forma de triângulo? :: Canadense | Iglu | Túnel | Geodésica :: O iglu é arredondado; a canadense parece uma letra A.
-? 1 Qual é o melhor lugar para a barraca? :: Chão firme e plano que não alague | Ao lado do rio | Embaixo de galho seco | No fundo de um buraco :: Chuva faz o rio subir e galhos podem cair.
+? 1 Qual é o melhor lugar para a barraca? :: Chão firme e plano que não alague | Na beira do rio, perto da água | Embaixo de um galho bem seco | No fundo de um buraco fechado :: Chuva faz o rio subir e galhos podem cair.
 ? 2 Água transparente é sempre segura para beber? :: Não, pode ter micróbios | Sim, sempre | Sim, se estiver fria | Sim, se for de rio :: Micróbios não aparecem a olho nu. :: Caderno Amigo, p. 38
 ? 2 O que ferver a água faz? :: Mata micróbios | Tira venenos e óleo | Deixa doce | Tira a areia :: Ferver não remove produtos químicos.
-? 2 Com quem Jesus falou sobre a água viva, junto a um poço? :: A mulher samaritana | Rebeca | Marta | Zaqueu :: Foi no poço de Jacó. :: João 4
+? 2 Com quem Jesus falou sobre a água viva, junto a um poço? :: A mulher samaritana | Rebeca, esposa de Isaque | Marta, irmã de Lázaro | Zaqueu, o cobrador :: Foi no poço de Jacó. :: João 4
 ? 2 O que Jesus quis dizer com a água viva? :: Só Ele satisfaz o coração e dá vida eterna | Que devemos morar perto de rios | Que o poço era mágico | Que não precisamos beber água :: Jesus é a Água da Vida. :: João 4:14
 P 2 Ligue a barraca ao formato. :: Iglu = Varetas em arco | Canadense = Triângulo | Túnel = Arcos em fila :: Três tipos para o requisito do cartão.
-? 3 Por que usar isolante embaixo do saco de dormir? :: Porque o chão rouba o calor do corpo | Para ficar mais alto | Para afastar o barulho | Para a barraca não voar :: Dormir direto no chão dá mais frio.
+? 3 Por que usar isolante embaixo do saco de dormir? :: Porque o chão rouba o calor do corpo | Porque assim a cama fica mais alta | Porque ele afasta o barulho da noite | Porque a barraca pode voar sem ele :: Dormir direto no chão dá mais frio.
 
 L perdido | Caminhada e perdido | VIII.3 | Enciclopédia, 15.12; Caderno Amigo, p. 43–45
 SEG
@@ -111,7 +111,7 @@ A Se você se perder :: Pare. Pense. Observe. Planeje. Fique num lugar seguro e 
 O 2 Você se perdeu na mata. Coloque em ordem o que fazer. {id:6e2453} :: Pare > Pense > Observe > Planeje :: Quatro passos que ajudam a decidir com calma.
 ? 1 No grupo, quem marca o ritmo da caminhada? :: O mais lento | O mais rápido | O mais alto | O mais novo no clube :: Assim ninguém fica para trás.
 ? 2 Qual objeto ajuda a chamar socorro sem cansar a voz? :: Apito | Boné | Corda | Caneca :: Três sinais repetidos costumam ser entendidos como pedido de ajuda.
-? 2 Antes de sair, o que é importante fazer? :: Avisar um responsável sobre o caminho | Guardar segredo | Deixar a água em casa | Sair sem olhar o tempo :: Se algo der errado, saberão onde procurar.
+? 2 Antes de sair, o que é importante fazer? :: Avisar um responsável sobre o caminho | Guardar segredo sobre o passeio | Deixar a água em casa, por causa do peso | Sair depressa, sem olhar o tempo :: Se algo der errado, saberão onde procurar.
 ? 2 Começou uma tempestade com raios. O que evitar? :: Ficar embaixo de árvore isolada | Procurar abrigo seguro | Sair da água | Seguir o líder :: Raios atingem pontos altos e isolados.
 V 2 Se o grupo se perder, cada um deve ir para um lado. :: F :: Juntos vocês ficam mais seguros e são achados mais depressa.
 
@@ -172,11 +172,11 @@ A A surpresa :: No casamento do irmão Roger, Gary entrega a Anna um livro escri
 A Anos depois :: Gary vira pastor, e os dois se casam. O “nosso livro” é publicado.
 ? 1 Qual versículo dá nome ao livro? :: 2 Coríntios 4:7 | João 3:16 | Jeremias 29:11 | Salmos 23:1 :: O tesouro é de Deus; nós somos o vaso. :: Vaso de Barro, cap. 17
 ? 1 Qual foi a surpresa de Gary para Anna? :: Um livro escrito à mão | Um vestido | Um cavalo | Um vaso de flores :: Ele pôs o nome dos dois como autores. :: Vaso de Barro, cap. 17
-? 2 Por que Ellen é comparada a um vaso de barro? :: Era frágil, mas levava um tesouro de Deus | Gostava de cerâmica | Era muito rica | Morava numa olaria :: “Aparência frágil, conteúdo valioso.” :: Vaso de Barro, cap. 17
-? 2 Em que evento Anna recebeu a surpresa? :: No casamento de Roger | No funeral | No Natal | Na formatura :: O casamento foi em Riverside, em fevereiro de 1916. :: Vaso de Barro, cap. 16–17
+? 2 Por que Ellen é comparada a um vaso de barro? :: Era frágil, mas levava um tesouro de Deus | Gostava muito de fazer cerâmica | Era rica e tinha vasos muito caros | Morava numa olaria com a família :: “Aparência frágil, conteúdo valioso.” :: Vaso de Barro, cap. 17
+? 2 Em que evento Anna recebeu a surpresa? :: No casamento de Roger | No funeral do avô | Na ceia de Natal | Na festa de formatura :: O casamento foi em Riverside, em fevereiro de 1916. :: Vaso de Barro, cap. 16–17
 ? 2 Que profissão Gary seguiu? :: Pastor | Médico | Carteiro | Fazendeiro :: Ele também trabalhou como editor. :: Vaso de Barro, cap. 18
 ? 3 O que aconteceu com a editora Review and Herald em 1902? :: Pegou fogo | Mudou para a Austrália | Fechou por falta de papel | Foi inundada :: Ellen já tinha dado avisos aos líderes. :: Vaso de Barro, cap. 16
-? 3 Que lição o vaso de barro ensina para você? :: Deus usa pessoas simples que se entregam a Ele | Só adultos servem a Deus | É preciso ser forte sozinho | Vasos bonitos valem mais :: O oleiro molda quem se deixa moldar. :: Vaso de Barro, cap. 17
+? 3 Que lição o vaso de barro ensina para você? :: Deus usa pessoas simples que se entregam a Ele | Somente os adultos podem servir a Deus | É preciso ser forte e fazer tudo sozinho | Os vasos mais bonitos valem mais para Deus :: O oleiro molda quem se deixa moldar. :: Vaso de Barro, cap. 17
 O 2 Coloque a história de Anna em ordem. :: Vai ao acampamento > Troca cartas com Gary > Visita Alissa > Ganha o livro surpresa > Casa-se com Gary :: De 1915 a 1919, uma grande amizade. :: Vaso de Barro
 
 T servo | Livro do ano 2026 | rio | Servo e Amigo | caiaque
@@ -215,6 +215,6 @@ A A decisão :: Na cerimônia do lenço, o pastor fala de Timóteo. Léo decide 
 ? 2 Aonde Léo ia quando precisava pensar? :: À represa | Ao cinema | À igreja | Ao mercado :: Ele foi de bicicleta. :: Servo de Deus e Amigo de Todos, cap. 5
 ? 2 Quem brigou na escola? :: Igor e Ricardo | Léo e Daniel | Diego e André | Tomás e Mateus :: A briga fez todos pensarem sobre violência. :: Servo de Deus e Amigo de Todos, cap. 5
 ? 2 De qual jovem da Bíblia o pastor falou na cerimônia? :: Timóteo | Samuel | Josias | Marcos :: Timóteo era bem jovem quando se juntou a Paulo. :: Servo de Deus e Amigo de Todos, cap. 6
-? 2 Que decisão Léo tomou no final? :: Preparar-se para o batismo | Sair do clube | Ser médico | Tocar no palco :: Daniel ficou ao lado dele. :: Servo de Deus e Amigo de Todos, cap. 6
+? 2 Que decisão Léo tomou no final? :: Preparar-se para o batismo | Sair do clube e da escola | Estudar para ser médico | Tocar bateria no palco :: Daniel ficou ao lado dele. :: Servo de Deus e Amigo de Todos, cap. 6
 ? 2 Como se chama o jogo de adivinhar personagens da Bíblia? :: Contato | Batalha | Trilha | Espelho :: Jonas e Zaqueu apareceram nas pistas. :: Servo de Deus e Amigo de Todos, cap. 6
-? 3 Qual parte do Voto dá nome ao livro? :: Servo de Deus e amigo de todos | Puro, bondoso e leal | Guardarei a Lei | Pela graça de Deus :: Léo descobre na prática o que essas palavras querem dizer. :: Caderno Amigo, p. 6
+? 3 Qual parte do Voto dá nome ao livro? :: Servo de Deus e amigo de todos | Serei puro, bondoso e leal | Guardarei a Lei do Desbravador | Pela graça de Deus :: Léo descobre na prática o que essas palavras querem dizer. :: Caderno Amigo, p. 6

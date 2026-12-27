@@ -103,7 +103,7 @@ A Dormir :: Cada saco de dormir indica a temperatura para a qual foi feito. Comp
 P 2 Ligue a camada à função. :: De baixo = Tira o suor da pele | Do meio = Esquenta | De fora = Corta vento e chuva :: Vista e tire conforme o clima.
 ? 2 Como escolher o saco de dormir? :: Pela temperatura indicada na etiqueta | Pela cor que combina com a barraca | Pelo preço, sempre o mais caro | Pelo tamanho, sempre o mais curto :: Compare com a previsão da noite.
 ? 2 Que calçado é melhor para trilha? :: Fechado, firme e já amaciado | Novo, usado pela primeira vez | Aberto, como um chinelo leve | Bonito, de sola bem lisa :: Calçado novo faz bolha.
-? 3 Você começou a caminhada com três blusas e está suando. O que fazer? :: Tirar uma camada antes de encharcar | Esperar secar no corpo | Beber menos água | Correr :: Roupa suada vira frio na primeira parada.
+? 3 Você começou a caminhada com três blusas e está suando. O que fazer? :: Tirar uma camada antes de encharcar | Esperar a roupa secar no corpo | Beber menos água, para suar menos | Correr, para o vento secar o suor :: Roupa suada vira frio na primeira parada.
 
 L cardapio | Comida de trilha | AV.9 e 11 | Caderno Companheiro, p. 54–55; Enciclopédia, 15.12
 A Boa comida de mochila :: Leve, que não estraga e que dá energia: aveia, arroz, macarrão, lentilha, castanhas, frutas secas, pão.
@@ -142,7 +142,7 @@ P 2 Ligue a família ao nó. :: Ponta = Oito | União = Escota | Alça = Lais de
 ? 2 Que nó encurta a corda sem cortar? :: Catau | Fateixa | Escota | Oito :: Também isola um pedaço gasto.
 ? 2 Que nó aperta um feixe de gravetos com força? :: Constritor | Lais de guia | Oito | Borboleta alpina :: E pode ser bem difícil de desfazer.
 ? 2 Que nó é uma união de dois cordões parecidos? :: Pescador | Fateixa | Catau | Volta da ribeira :: Um nó corre contra o outro.
-? 3 Para arrastar um tronco leve, qual nó? :: Volta da ribeira | Escota | Oito | Catau :: Ela aperta em torno do tronco quando a corda é puxada.
+? 3 Para arrastar um tronco leve, qual nó? :: Volta da ribeira | Nó de escota | Nó de oito | Nó catau :: Ela aperta em torno do tronco quando a corda é puxada.
 ? 3 Que nome técnico tem a ponta livre da corda? :: Chicote | Seio | Alça | Falcaça :: Seio é a curva em U. Falcaça protege a ponta de desfiar.
 
 L avesnativas | Aves nativas | AV.7 | Caderno Companheiro, p. 51; Enciclopédia, 15.9

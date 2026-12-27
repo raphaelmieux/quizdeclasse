@@ -192,6 +192,18 @@ export function montarCorrecao(classes, estado) {
   return qs.map((q) => ({ ...q, volta: true }));
 }
 
+// ---------- para o instrutor: em que lições a criança mais errou ----------
+export const gabarito = (q) => q.itens ? q.itens.join(' > ') : q.pares ? q.pares.map((p) => p.join(': ')).join('; ') : typeof q.certa === 'boolean' ? (q.certa ? 'Certo' : 'Errado') : q.certa;
+// só entra o que ainda não foi dominado; quem acerta em dois dias diferentes sai da lista
+export function paraReforcar(classe, estado) {
+  const licoes = classe.trechos.flatMap((t) => t.licoes.map((l) => {
+    const qs = l.questoes.filter((q) => estado.itens[q.id]?.e > 0 && !dominado(estado.itens[q.id]));
+    qs.sort((a, b) => estado.itens[b.id].e - estado.itens[a.id].e);
+    return { licao: l, trecho: t, questoes: qs, erros: qs.reduce((n, q) => n + estado.itens[q.id].e, 0) };
+  }));
+  return licoes.filter((x) => x.questoes.length).sort((a, b) => b.questoes.length - a.questoes.length || b.erros - a.erros);
+}
+
 // ---------- combo: acertos seguidos comemorados em degraus ----------
 export const COMBOS = [[3, 'Boa sequência!'], [5, 'Que garra!'], [8, 'Rugido de tigre!'], [10, 'Imparável!'], [15, 'Mestre da trilha!'], [20, 'Lendário!']];
 export function combo(n) {

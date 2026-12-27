@@ -11,7 +11,7 @@ A Graça vem primeiro :: O Voto começa com a graça de Deus. Errou? Peça perd�
 P 2 Ligue a parte do Voto ao desenho que a mostra melhor. :: Bondoso = Mãos entregando um agasalho | Leal = Dois amigos juntos na chuva | Servo de Deus = Criança orando antes de ajudar | Amigo de todos = Roda com pessoas diferentes :: O caderno pede que você ilustre o Voto. Já tem ideias!
 V 1 O Voto termina com “amigo de todos”. :: V :: “Serei servo de Deus e amigo de todos.”
 ? 3 Você prometeu guardar segredo, mas o amigo contou que está em perigo. O que é mais leal? :: Procurar um adulto de confiança | Guardar o segredo mesmo assim | Contar na internet | Fingir que não ouviu :: Lealdade de verdade protege. Segredo que põe alguém em risco deve chegar a um adulto. :: Enciclopédia, itens IDE-01 e SOC-02
-? 3 Você falhou no Voto hoje. Qual é o melhor passo? :: Pedir perdão e recomeçar com Deus | Desistir do Voto | Esconder o erro | Esperar o ano que vem :: Por isso o Voto começa com “Pela graça de Deus”.
+? 3 Você falhou no Voto hoje. Qual é o melhor passo? :: Pedir perdão e recomeçar com Deus | Desistir do Voto e sair do clube | Esconder o erro para ninguém saber | Esperar o ano que vem para tentar :: Por isso o Voto começa com “Pela graça de Deus”.
 
 L dez1 | Mandamentos 1 a 4 | II.1 | Êxodo 20:3–11; Caderno Companheiro, p. 7–8
 A Dez palavras de Deus :: No monte Sinai, Deus deu dez mandamentos. Os quatro primeiros falam do nosso amor a Deus.
@@ -37,7 +37,7 @@ P 2 Ligue o mandamento ao que ele protege. :: Quinto = A família | Sexto = A vi
 O 2 Coloque estes mandamentos em ordem, do 5º ao 10º. {id:76995b} :: Honrar pai e mãe > Não matar > Não adulterar > Não furtar > Não dar falso testemunho > Não cobiçar :: Família, vida, casamento, bens, verdade e pensamentos.
 ? 2 Espalhar uma mentira sobre um colega quebra qual mandamento? :: O nono | O quinto | O oitavo | O segundo :: Falso testemunho é mentir sobre alguém.
 ? 2 Qual mandamento acontece primeiro dentro do coração? :: Não cobiçar | Não furtar | Não matar | Lembrar do sábado :: Ninguém vê a cobiça, mas Deus conhece o coração.
-? 3 Qual a diferença entre cobiçar e admirar? :: Quem cobiça quer tomar o que é do outro | Quem cobiça só acha bonito | Não existe diferença | Quem admira sente inveja :: Você pode achar a bicicleta do amigo linda e ficar feliz por ele.
+? 3 Qual a diferença entre cobiçar e admirar? :: Quem cobiça quer tomar o que é do outro | Quem cobiça só acha bonito o que vê | Não existe diferença entre os dois | Quem admira sente inveja e tristeza :: Você pode achar a bicicleta do amigo linda e ficar feliz por ele.
 
 L dez3 | A Lei e o amor | II.1 | Êxodo 20; Caderno Companheiro, p. 8–9
 A Duas partes :: Mandamentos 1 a 4: amor a Deus. Mandamentos 5 a 10: amor ao próximo.
@@ -114,7 +114,7 @@ N 1 João 1:9 :: Se confessarmos os nossos pecados, ele é fiel e justo para per
 N Salmos 8:9 :: Ó SENHOR, Senhor nosso, como é majestoso o teu nome em toda a terra!
 ? 1 O que Deus faz quando confessamos os pecados? :: Perdoa e purifica | Castiga mais | Finge que não viu | Conta para todos :: Ele é fiel e justo para perdoar. :: 1 João 1:9
 ? 1 O que Davi contempla no Salmo 8? :: Os céus, a lua e as estrelas | O mar e os navios | A cidade e o palácio | O templo e o altar :: O céu fez Davi pensar no tamanho do Criador. :: Salmos 8:3
-? 2 O que quer dizer confessar? :: Contar a Deus com sinceridade o que fez | Prometer nunca mais errar | Culpar outra pessoa | Pagar uma multa :: Deus já sabe. Confessar abre o nosso coração. :: 1 João 1:9
+? 2 O que quer dizer confessar? :: Contar a Deus com sinceridade o que fez | Prometer que nunca mais vai errar | Explicar que a culpa foi de outra pessoa | Pagar uma multa pelo que aconteceu :: Deus já sabe. Confessar abre o nosso coração. :: 1 João 1:9
 ? 2 Que pergunta o Salmo 8 faz? :: Por que Deus Se importa com o ser humano? | Por que existem tantas estrelas no céu? | Por que o mar é tão fundo e salgado? | Por que os maus parecem vencer? :: E a resposta é linda: Deus nos coroou de glória e honra. :: Salmos 8:4–5
 ? 2 Complete: “como é ____ o teu nome em toda a terra!” :: majestoso | pequeno | antigo | secreto :: O Salmo 8 começa e termina com esse louvor. :: Salmos 8:9 {NVI}
 V 2 O Salmo 8 diz que o ser humano não tem valor para Deus. :: F :: Diz o contrário: Deus nos coroou com glória e honra. :: Salmos 8:5
@@ -166,7 +166,7 @@ A A prova das varas :: Cada tribo entregou uma vara. No dia seguinte, só a de A
 ? 1 O que aconteceu com os líderes da rebelião? :: A terra se abriu e os engoliu | Viraram reis | Fugiram para o Egito | Foram perdoados na hora :: Foi um aviso muito sério contra a revolta. :: Números 16
 ? 1 De quem era a vara que floresceu? :: Arão | Moisés | Josué | Corá :: Deus confirmou o sacerdócio dele. :: Números 17
 ? 2 Que fruto a vara de Arão deu? :: Amêndoas | Uvas | Figos | Romãs :: Botões, flores e amêndoas, tudo numa noite. :: Números 17:8
-? 2 O que a vara florida provou? :: Quem Deus tinha escolhido como sacerdote | Que era tempo de colheita | Que a madeira era mágica | Que o deserto acabou :: Vara seca não floresce sozinha: foi sinal de Deus. :: Números 17
+? 2 O que a vara florida provou? :: Quem Deus tinha escolhido como sacerdote | Que já era tempo de fazer a colheita | Que aquela madeira tinha poder mágico | Que a viagem no deserto tinha acabado :: Vara seca não floresce sozinha: foi sinal de Deus. :: Números 17
 ? 2 Enquanto o povo sofria a praga, o que Arão fez? :: Ficou entre os mortos e os vivos, pedindo por eles | Escondeu-se na tenda até a praga passar | Subiu ao monte para ficar longe do povo | Disse que a culpa era toda de Moisés :: Ele correu para ajudar quem tinha falado mal dele. :: Números 16:46–48
 ? 3 Qual era o problema no coração de Corá? :: Inveja do lugar que Deus deu a outro | Medo dos gigantes de Canaã | Saudade da família no Egito | Cansaço de carregar o tabernáculo :: Inveja faz a gente esquecer a própria missão: Corá já servia no tabernáculo! :: Números 16:8–10
 
@@ -179,7 +179,7 @@ A A serpente de bronze :: Serpentes picaram o povo. Moisés ergueu uma serpente 
 ? 2 Qual foi a consequência do erro de Moisés? :: Não entrou na terra prometida | Voltou sozinho para o Egito | Perdeu a voz por sete dias | Deixou de falar com Deus :: Até líderes queridos de Deus colhem consequências. :: Números 20:12
 ? 2 Quem ficou no lugar de Arão como sacerdote? :: Eleazar | Josué | Calebe | Fineias :: Eleazar era filho de Arão. :: Números 20:22–29
 P 2 Ligue a pessoa ao acontecimento. :: Miriã = Morre em Cades | Arão = Morre no monte Hor | Moisés = Bate na rocha | Eleazar = Veste as roupas do sacerdote :: Uma geração se despede. :: Números 20
-? 3 O que a serpente de bronze ensina sobre Jesus? :: Quem olha para Ele com fé recebe vida | Ele tinha medo de cobras | Metal tem poder de cura | Basta ser forte :: Em João 3:14, Jesus Se compara com ela. :: João 3:14–15; Números 21
+? 3 O que a serpente de bronze ensina sobre Jesus? :: Quem olha para Ele com fé recebe vida | Ele também teve medo no deserto | O metal pode curar qualquer doença | Basta ser forte para vencer o mal :: Em João 3:14, Jesus Se compara com ela. :: João 3:14–15; Números 21
 ? 3 Moisés errou por qual motivo? :: Deixou a raiva falar mais alto | Não ouviu a ordem | Tinha perdido a vara | Estava com pressa para dormir :: Mansidão também se treina. :: Números 20:10–12
 O 3 Israel está perto do fim da viagem no deserto. Coloque a história em ordem. {id:739c38} :: Miriã morre > Moisés bate na rocha > Arão morre no monte Hor > Moisés ergue a serpente de bronze :: Tudo em Números 20 e 21. :: Números 20–21
 

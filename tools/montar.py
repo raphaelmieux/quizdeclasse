@@ -59,6 +59,8 @@ def questao(linha, onde, lic):
         q["certa"], q["erradas"] = ops[0], ops[1:]
         if len(ops) != 4: falha(f"{len(ops)} alternativas (são 4)")
         if len({o.lower() for o in ops}) != len(ops): falha("alternativa repetida")
+        maior = max(map(len, ops[1:]), default=0)
+        if len(ops[0]) > 18 and len(ops[0]) > 1.45 * maior or len(ops[0]) > 1.6 * maior and len(ops[0]) - maior >= 10: falha("a certa é bem mais comprida que as outras: o tamanho entrega a resposta")
     elif tipo == "vf":
         if c[1] not in ("V", "F"): falha("gabarito deve ser V ou F")
         q["certa"] = c[1] == "V"

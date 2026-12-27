@@ -28,6 +28,8 @@ Todas as doze classes estão prontas.
 - Cada lição acontece na mesma paisagem do mapa.
 - As respostas erradas voltam no fim da fase, e ninguém sai sem corrigir. Se a página fechar antes, a correção espera na próxima vez.
 - Acertos seguidos formam um combo, comemorado em 3, 5, 8, 10, 15 e 20, e depois a cada 10.
+- O botão com o alto-falante lê a pergunta, as respostas e a explicação com a voz do próprio aparelho. No desafio, o relógio espera a leitura.
+- Em Ajustes, a página do instrutor mostra as lições que mais precisam de reforço. Os dados não saem do aparelho.
 - O progresso fica no navegador. O backup no Google é opcional: veja [docs/backup-google.md](docs/backup-google.md).
 
 ## Publicar no GitHub Pages
