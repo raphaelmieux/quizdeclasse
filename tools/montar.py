@@ -8,7 +8,9 @@ import hashlib, json, pathlib, re, sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CLASSES = [("amigo", ["amigo-1.txt", "amigo-2.txt", "amigo-3.txt"]),
-           ("amigo-da-natureza", ["amigo-da-natureza.txt"])]
+           ("amigo-da-natureza", ["amigo-da-natureza.txt"]),
+           ("companheiro", ["companheiro-1.txt", "companheiro-2.txt", "companheiro-3.txt"]),
+           ("companheiro-de-excursionismo", ["companheiro-de-excursionismo.txt"])]
 PAISAGENS = {"campo", "floresta", "deserto", "mar", "montanha", "praia", "noite", "cidade", "rio"}
 LIMITE_NVI = 500
 erros, versos_nvi = [], set()

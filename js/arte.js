@@ -79,6 +79,8 @@ const I = {
   vaso: '<path d="M-7-14H7v4c0 3 7 5 7 12c0 7-5 12-9 12H-5c-4 0-9-5-9-12c0-7 7-9 7-12z" fill="currentColor"/>',
   caiaque: '<path d="M-16-2Q0 6 16-2Q12 9 0 9T-16-2z" fill="currentColor"/><path d="M-8-13L9 4" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>',
   coroa: '<path d="M-14 11V-9l8 8L0-13L6-1l8-8v20z" fill="currentColor"/>',
+  bussola: '<circle r="13" fill="none" stroke="currentColor" stroke-width="4"/><path d="M7-7L3 3L-7 7L-3-3z" fill="currentColor"/>',
+  bandeira: '<path d="M-11 15V-14" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M-8-13q6-3 11 0t11 0V3q-6 3-11 0t-11 0z" fill="currentColor"/>',
   flor: '<circle cx="-7" cy="0" r="6" fill="currentColor"/><circle cx="7" cy="0" r="6" fill="currentColor"/><circle cy="-7" r="6" fill="currentColor"/><circle cy="7" r="6" fill="currentColor"/>',
 };
 export const icone = (n, t = 28) => `<svg class="ic" viewBox="-18 -18 36 36" width="${t}" height="${t}" aria-hidden="true">${I[n]}</svg>`;

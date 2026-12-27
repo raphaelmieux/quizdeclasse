@@ -1,8 +1,9 @@
 // Guarda o app no aparelho para funcionar sem internet.
 // Entrega a cópia guardada na hora e busca a versão nova para a próxima visita.
-const CACHE = 'quizdeclasse-v1';
+const CACHE = 'quizdeclasse-v2';
 const ARQUIVOS = ['./', 'css/app.css', 'js/app.js', 'js/config.js', 'js/motor.js', 'js/arte.js', 'js/som.js', 'js/backup.js',
-  'data/amigo.json', 'data/amigo-da-natureza.json', 'fonts/lilita.woff2', 'fonts/knewave.woff2', 'fonts/nunito.woff2',
+  'data/amigo.json', 'data/amigo-da-natureza.json',
+  'data/companheiro.json', 'data/companheiro-de-excursionismo.json', 'fonts/lilita.woff2', 'fonts/knewave.woff2', 'fonts/nunito.woff2',
   'manifest.webmanifest', 'icons/icone.svg', 'icons/icone-192.png'];
 
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARQUIVOS)).then(() => self.skipWaiting())));
