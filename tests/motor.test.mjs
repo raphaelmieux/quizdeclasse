@@ -5,7 +5,7 @@ import * as M from '../js/motor.js';
 
 const ler = (id) => M.indexar(JSON.parse(readFileSync(new URL(`../data/${id}.json`, import.meta.url))));
 const classe = ler('amigo'), natureza = ler('amigo-da-natureza');
-const todas = [classe, natureza, ler('companheiro'), ler('companheiro-de-excursionismo'), ler('pesquisador'), ler('pesquisador-de-campo-e-bosque'), ler('pioneiro')];
+const todas = [classe, natureza, ler('companheiro'), ler('companheiro-de-excursionismo'), ler('pesquisador'), ler('pesquisador-de-campo-e-bosque'), ler('pioneiro'), ler('pioneiro-de-novas-fronteiras')];
 
 test('acerto sobe os intervalos 3, 7, 14, 30, 60', () => {
   const e = M.estadoNovo();
