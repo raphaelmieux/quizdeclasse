@@ -3,12 +3,12 @@ L mt12 | Uma família em fuga | II.6 | Caderno Pioneiro, p. 20; Mateus 1–2
 A Emanuel :: Mateus conta que Jesus é o prometido. Emanuel quer dizer “Deus conosco”.
 A Os magos :: Vieram do Oriente seguindo uma estrela. A Bíblia fala de três presentes, mas não diz quantos eram os magos.
 ? 1 O que quer dizer “Emanuel”? :: Deus conosco | Rei forte | Luz do dia | Filho do mar :: Deus veio morar perto. :: Mateus 1:23
-? 1 Quais presentes os magos levaram? :: Ouro, incenso e mirra | Prata, pão e vinho | Ouro, seda e mel | Incenso, trigo e sal :: Presentes para um rei. :: Mateus 2:11
-V 1 A Bíblia diz que os magos eram três. :: F :: Ela só conta três presentes. O número de magos ninguém sabe. :: Mateus 2:1–11
-? 2 Para onde José levou a família para escapar de Herodes? :: Egito | Síria | Roma | Galileia :: Um anjo avisou José em sonho. :: Mateus 2:13–14
-? 2 Por que o bebê devia se chamar Jesus? :: Ele salvaria o povo dos pecados | Era o nome do avô de Maria | Os magos pediram esse nome | Herodes mandou por carta :: Jesus quer dizer “o Senhor salva”. :: Mateus 1:21
+? 1 Quais presentes os magos levaram para o menino Jesus? {id:3c1d7a} :: Ouro, incenso e mirra | Prata, pão e vinho | Ouro, seda e mel | Incenso, trigo e sal :: Presentes para um rei. :: Mateus 2:11
+V 1 A Bíblia diz que os magos que visitaram Jesus eram três. {id:411c2f} :: F :: Ela só conta três presentes. O número de magos ninguém sabe. :: Mateus 2:1–11
+? 2 Para onde José levou Maria e o menino Jesus para escapar de Herodes? {id:9bb7cb} :: Egito | Síria | Roma | Galileia :: Um anjo avisou José em sonho. :: Mateus 2:13–14
+? 2 O anjo disse a José que o bebê devia se chamar Jesus. Por quê? {id:aa605a} :: Ele salvaria o povo dos pecados | Era o nome do avô de Maria | Os magos pediram esse nome | Herodes mandou por carta :: Jesus quer dizer “o Senhor salva”. :: Mateus 1:21
 O 1 Coloque em ordem os primeiros anos da vida de Jesus. {id:3f163e} :: Jesus nasce em Belém > Os magos O adoram > A família foge para o Egito > A família vai morar em Nazaré :: Muitos quilômetros para um bebê. :: Mateus 2
-? 2 Como os magos voltaram para casa? :: Por outro caminho | De navio | Com os soldados | Passando por Herodes :: Foram avisados em sonho. :: Mateus 2:12
+? 2 Depois de visitar o menino Jesus, como os magos voltaram para casa? {id:4fe296} :: Por outro caminho | De navio | Com os soldados | Passando por Herodes :: Foram avisados em sonho. :: Mateus 2:12
 ? 3 Jesus foi refugiado quando bebê. O que isso diz sobre quem chega de outro país? :: Merece acolhida e respeito | Precisa provar que é bom | Deve ficar longe | Tem que voltar logo :: Jesus sabe o que é ser estrangeiro.
 
 L mt34 | Água, deserto e redes | II.6 | Caderno Pioneiro, p. 20; Mateus 3–4
@@ -16,137 +16,137 @@ A Batismo no Jordão :: João batizou Jesus. O Espírito desceu como pomba, e o 
 A “Está escrito” :: Tentado no deserto, Jesus respondeu três vezes com a Bíblia.
 ? 1 Quem batizou Jesus? :: João Batista | Pedro | André | Simeão :: João achou que devia ser o contrário! :: Mateus 3:13–15
 ? 1 Quantos dias Jesus jejuou no deserto? :: Quarenta | Sete | Dez | Trinta e três :: E teve fome. :: Mateus 4:2
-? 2 Como Jesus venceu cada tentação? :: Citando a Bíblia | Fazendo um milagre | Fugindo do deserto | Chamando anjos :: Texto guardado na memória é escudo pronto. :: Mateus 4:4, 7, 10
-P 2 Ligue a tentação à resposta. :: Pedras em pães = Não só de pão vive o homem | Pular do Templo = Não ponha Deus à prova | Reinos do mundo = Adore só ao Senhor :: As três respostas vêm de Deuteronômio. :: Mateus 4:1–10
-? 2 Qual era o trabalho de Pedro e André quando Jesus os chamou? :: Pescadores | Carpinteiros | Cobradores | Pastores :: Deixaram as redes na mesma hora. :: Mateus 4:18–20
-? 2 Pedro e André eram pescadores. O que Jesus disse que eles pescariam? {id:d60646} :: Gente | Pérolas | Baleias | Nada :: “Pescadores de homens.” :: Mateus 4:19
-? 2 O que a voz do céu disse no batismo? :: “Este é o meu Filho amado” | “Este é o novo rei de Roma” | “Voltem para casa” | “Subam ao monte” :: Pai, Filho e Espírito na mesma cena. :: Mateus 3:16–17
-? 3 O tentador também citou a Bíblia. O que isso ensina? :: Conhecer o contexto do texto | Desconfiar da Bíblia toda | Decorar sem entender | Evitar ler em voz alta :: Jesus respondeu com outro texto que completava o sentido. :: Mateus 4:6–7
+? 2 Como Jesus venceu cada tentação no deserto? {id:9dbdb1} :: Citando a Bíblia | Fazendo um milagre | Fugindo do deserto | Chamando anjos :: Texto guardado na memória é escudo pronto. :: Mateus 4:4, 7, 10
+P 2 Ligue cada tentação de Jesus à resposta que Ele deu. {id:9739a5} :: Pedras em pães = Não só de pão vive o homem | Pular do Templo = Não ponha Deus à prova | Reinos do mundo = Adore só ao Senhor :: As três respostas vêm de Deuteronômio. :: Mateus 4:1–10
+? 2 O que Pedro e André faziam junto ao mar quando Jesus os chamou? Eles eram: {id:cd7cfd} :: Pescadores | Carpinteiros | Cobradores | Pastores :: Deixaram as redes na mesma hora. :: Mateus 4:18–20
+? 2 Jesus chamou Pedro e André para seguir com Ele. O que disse que eles pescariam? {id:d60646} :: Gente | Pérolas | Baleias | Nada :: “Pescadores de homens.” :: Mateus 4:19
+? 2 O que a voz do céu disse no batismo de Jesus? {id:b97dfd} :: “Este é o meu Filho amado” | “Este é o novo rei de Roma” | “Voltem para casa” | “Subam ao monte” :: Pai, Filho e Espírito na mesma cena. :: Mateus 3:16–17
+? 3 No deserto, o tentador também citou a Bíblia. O que isso ensina? {id:6974b9} :: Conhecer o contexto do texto | Desconfiar da Bíblia toda | Decorar sem entender | Evitar ler em voz alta :: Jesus respondeu com outro texto que completava o sentido. :: Mateus 4:6–7
 
 L mt5 | Sal, luz e coração | II.6 | Caderno Pioneiro, p. 20; Mateus 5
 A Mais fundo do que a regra :: Jesus não aboliu a Lei. Mostrou que ela começa no coração.
 A O amor difícil :: Amar quem nos ama é fácil. Jesus pediu mais.
-? 1 Além de luz, o que Jesus disse que somos? :: Sal da terra | Rei da terra | Areia do mar | Vento do norte :: Sal dá sabor e conserva. :: Mateus 5:13
-? 1 O que Jesus veio fazer com a Lei? :: Cumprir | Apagar | Trocar | Esconder :: Nem a menor letra passaria. :: Mateus 5:17–18
-? 2 No sermão, com o que Jesus compara a raiva que insulta? :: Com matar | Com furtar | Com mentir | Com cobiçar :: O mandamento alcança também o coração. :: Mateus 5:21–22
+? 1 Em Mateus 5, Jesus chama os discípulos de luz e também de: {id:c29943} :: Sal da terra | Rei da terra | Areia do mar | Vento do norte :: Sal dá sabor e conserva. :: Mateus 5:13
+? 1 Em Mateus 5, o que Jesus diz que veio fazer com a Lei? {id:23bffe} :: Cumprir | Apagar | Trocar | Esconder :: Nem a menor letra passaria. :: Mateus 5:17–18
+? 2 No Sermão do Monte, com o que Jesus compara a raiva que insulta? {id:57ce17} :: Com matar | Com furtar | Com mentir | Com cobiçar :: O mandamento alcança também o coração. :: Mateus 5:21–22
 ? 2 Você vai adorar e lembra que um irmão está magoado com você. O que fazer primeiro? :: Ir fazer as pazes | Cantar mais alto | Dar uma oferta maior | Esperar ele vir :: Depois, volte e apresente a oferta. :: Mateus 5:23–24
-? 2 “Seja o seu sim, sim, e o seu não, não” fala de: :: ser verdadeiro | falar pouco | decidir rápido | obedecer ao chefe :: Quem fala a verdade não precisa jurar. :: Mateus 5:37
-? 2 O que Jesus manda fazer pelos que nos perseguem? :: Orar por eles | Fugir deles | Pagar a eles | Vigiar todos eles :: Assim parecemos com o Pai, que manda sol para todos. :: Mateus 5:44–45
-V 1 Jesus disse que ninguém acende uma lâmpada para esconder. :: V :: Ela vai para um lugar alto e ilumina a casa toda. :: Mateus 5:15
+? 2 “Seja o seu sim, sim, e o seu não, não.” Esse ensino de Jesus fala de: {id:b0180b} :: ser verdadeiro | falar pouco | decidir rápido | obedecer ao chefe :: Quem fala a verdade não precisa jurar. :: Mateus 5:37
+? 2 Em Mateus 5, o que Jesus manda fazer pelos que nos perseguem? {id:a8b415} :: Orar por eles | Fugir deles | Pagar a eles | Vigiar todos eles :: Assim parecemos com o Pai, que manda sol para todos. :: Mateus 5:44–45
+? 2 Segundo Mateus 5, por que deixar brilhar a nossa luz com boas ações? :: Para as pessoas louvarem a Deus | Para o clube ganhar mais pontos | Para sermos famosos na cidade | Para ninguém ver nossos erros :: As boas obras apontam para o Pai, não para nós. :: Mateus 5:16
 ? 3 Um colega espalhou mentira sobre você. Que passo segue Mateus 5? :: Orar por ele e conversar | Espalhar uma sobre ele | Bloquear a turma inteira | Combinar uma vingança :: E, se continuar, peça ajuda a um adulto.
 
 L mt67 | Orar, confiar, construir | II.6 | Caderno Pioneiro, p. 20; Mateus 6–7
 A Sem plateia :: Dar, orar e jejuar não são espetáculo. O Pai vê em secreto.
 A Rocha ou areia :: O sermão termina com duas casas e uma tempestade.
 N Mateus 7:24 :: Portanto, quem ouve estas minhas palavras e as pratica é como o homem prudente que construiu a sua casa sobre a rocha.
-? 1 Qual oração Jesus ensinou em Mateus 6? :: O Pai Nosso | O Salmo 23 | O cântico de Maria | A bênção de Arão :: Curta e completa. :: Mateus 6:9–13
-? 1 Onde o homem prudente construiu a casa? :: Sobre a rocha | Sobre a areia | Perto do rio | No alto da torre :: A tempestade vem para as duas casas. :: Mateus 7:24–25
-? 2 O que é construir sobre a rocha? :: Ouvir Jesus e praticar | Ouvir e decorar | Ler sem parar | Morar na montanha :: Ouvir as duas casas ouviram. Praticar é que faz diferença. :: Mateus 7:24
-? 2 Que aves e plantas Jesus usou para falar de confiança? :: Aves do céu e lírios do campo | Águias da serra e cedros altos | Corujas da noite e figueiras | Galinhas do sítio e trigais :: Se Deus cuida delas, cuida de você. :: Mateus 6:26–30
-? 2 O que devemos buscar em primeiro lugar? :: O reino de Deus | Uma boa nota | Muitos amigos | Um lugar de honra :: O resto entra na ordem certa. :: Mateus 6:33
+? 2 No Pai Nosso, qual pedido vem com uma condição para nós? :: Perdoar as nossas dívidas | Dar o pão de cada dia | Livrar do mal | Vir o reino de Deus :: “Assim como perdoamos aos nossos devedores”: quem pede perdão também perdoa. :: Mateus 6:12
+? 2 O que aconteceu com a casa construída na areia quando vieram a chuva e o vento? :: Caiu, e foi grande a queda | Ficou de pé, sem telhado | Boiou até a outra margem | Afundou só um pouquinho :: A tempestade chegou às duas casas. A diferença estava no alicerce. :: Mateus 7:26–27
+V 2 Na parábola das duas casas, quem constrói sobre a rocha nunca enfrenta tempestade. :: F :: A chuva caiu sobre as duas. Quem ouve Jesus e pratica fica firme no meio da tempestade. :: Mateus 7:24–25
+? 2 Em Mateus 6, que aves e plantas Jesus usou para falar de confiança? {id:ff2fb1} :: Aves do céu e lírios do campo | Águias da serra e cedros altos | Corujas da noite e figueiras | Galinhas do sítio e trigais :: Se Deus cuida delas, cuida de você. :: Mateus 6:26–30
+? 2 Segundo Mateus 6:33, o que devemos buscar em primeiro lugar? {id:e6df2d} :: O reino de Deus | Uma boa nota | Muitos amigos | Um lugar de honra :: O resto entra na ordem certa. :: Mateus 6:33
 P 2 Jesus ensinou a pedir com insistência. Ligue cada ordem à promessa. {id:350a66} :: Peçam = E será dado | Busquem = E encontrarão | Batam = E a porta será aberta :: Continue pedindo! :: Mateus 7:7
-? 2 Quem vê o cisco no olho do outro deve primeiro: :: tirar a viga do próprio olho | contar o caso para o grupo | soprar o olho dele com força | fechar os dois olhos :: Olhe no espelho antes de apontar. :: Mateus 7:3–5
+? 2 Jesus disse que quem vê o cisco no olho do outro deve primeiro: {id:b943d8} :: tirar a viga do próprio olho | contar o caso para o grupo | soprar o olho dele com força | fechar os dois olhos :: Olhe no espelho antes de apontar. :: Mateus 7:3–5
 ? 3 Uma pessoa posta foto dando esmola para ganhar curtidas. O que Mateus 6 diria? :: A recompensa dela já foi recebida | Isso vale o dobro | Ela devia dar mais | Só vale se tiver muitas curtidas :: Ajude sem plateia. :: Mateus 6:1–4
 
 T mateus2 | O Mestre em ação | praia | Rede Cheia | onda
 L mt89 | Mãos que curam | II.6 | Caderno Pioneiro, p. 20; Mateus 8–9
 A Um dia cheio :: Leproso, soldado, sogra de Pedro, tempestade, paralítico, cegos. Jesus tinha tempo para todos.
 A O maior milagre :: Ao paralítico, Jesus primeiro perdoou os pecados. Depois, mandou andar.
-? 1 O que Jesus fez com a tempestade? :: Mandou parar | Fugiu dela | Dormiu até o fim | Usou as velas :: “Quem é este, a quem até o vento obedece?” :: Mateus 8:26–27
+? 1 No barco, os discípulos acordaram Jesus com medo. O que Ele fez com a tempestade? {id:cf7b64} :: Mandou parar | Fugiu dela | Dormiu até o fim | Usou as velas :: “Quem é este, a quem até o vento obedece?” :: Mateus 8:26–27
 ? 1 O que Jesus fazia no barco quando a tempestade começou? :: Dormia | Remava | Ensinava | Pescava :: Paz de quem confia no Pai. :: Mateus 8:24
-? 2 O que o centurião disse que bastava para curar o servo? :: Uma palavra de Jesus | Um remédio forte | Uma longa viagem | Um sacrifício :: Jesus Se admirou com a fé dele. :: Mateus 8:8–10
-? 2 Que trabalho Mateus fazia quando foi chamado? :: Cobrava impostos | Pescava | Fazia tendas | Curava doentes :: Levantou e seguiu Jesus. :: Mateus 9:9
-? 2 O que a mulher doente tocou em Jesus? :: A borda do manto | A mão direita | O cajado | As sandálias :: Ela estava doente havia doze anos. :: Mateus 9:20–22
-? 2 “A colheita é grande, mas os trabalhadores são poucos.” O que pedir a Deus? :: Mais trabalhadores | Menos trabalho | Mais chuva | Uma colheita menor :: E, quem sabe, a resposta seja você. :: Mateus 9:37–38
-P 2 Ligue a pessoa ao que Jesus fez. :: Leproso = Tocou nele e o curou | Paralítico = Perdoou e mandou andar | Filha do chefe = Segurou a mão e ela se levantou | Sogra de Pedro = Curou da febre :: Ninguém era pequeno demais para Ele. :: Mateus 8–9
-Q 2 Quem sou eu? :: Trabalhava sentado numa coletoria / Muita gente não gostava de mim / Escrevi um dos Evangelhos :: Mateus | Pedro | Lucas | Tomé :: Jesus viu nele um discípulo. :: Mateus 9:9
+? 2 Um centurião pediu a cura de seu servo. O que ele disse a Jesus que bastava? {id:2ea07f} :: Uma palavra de Jesus | Um remédio forte | Uma longa viagem | Um sacrifício :: Jesus Se admirou com a fé dele. :: Mateus 8:8–10
+? 2 Que trabalho Mateus fazia quando Jesus o chamou? {id:98811d} :: Cobrava impostos | Pescava | Fazia tendas | Curava doentes :: Levantou e seguiu Jesus. :: Mateus 9:9
+? 2 Uma mulher doente havia doze anos chegou por trás de Jesus. O que ela tocou? {id:1849cb} :: A borda do manto | A mão direita | O cajado | As sandálias :: Ela estava doente havia doze anos. :: Mateus 9:20–22
+? 2 Jesus disse: “A colheita é grande, mas os trabalhadores são poucos.” O que Ele mandou pedir a Deus? {id:35ef0c} :: Mais trabalhadores | Menos trabalho | Mais chuva | Uma colheita menor :: E, quem sabe, a resposta seja você. :: Mateus 9:37–38
+P 2 Ligue cada pessoa de Mateus 8 e 9 ao que Jesus fez. {id:d41ce6} :: Leproso = Tocou nele e o curou | Paralítico = Perdoou e mandou andar | Filha do chefe = Segurou a mão e ela se levantou | Sogra de Pedro = Curou da febre :: Ninguém era pequeno demais para Ele. :: Mateus 8–9
+Q 2 Que discípulo de Jesus sou eu? {id:1944c7} :: Trabalhava sentado numa coletoria / Muita gente não gostava de mim / Escrevi um dos Evangelhos :: Mateus | Pedro | Lucas | Tomé :: Jesus viu nele um discípulo. :: Mateus 9:9
 ? 3 Ninguém tocava num leproso. Jesus tocou. Quem é o “intocável” hoje? :: Quem todo mundo deixa sozinho | Quem é muito famoso | Quem ganha sempre | Quem mora no palácio :: Senta do lado, chama pelo nome.
 
 L mt1012 | Enviados e descansados | II.6 | Caderno Pioneiro, p. 20; Mateus 10–12
 A Doze mensageiros :: Jesus enviou os discípulos para curar e anunciar o reino.
 A Senhor do sábado :: Jesus fez o bem no sábado e disse que Deus quer misericórdia.
 N Mateus 11:28 :: Venham a mim todos os que estão cansados e sobrecarregados, e eu darei descanso a vocês.
-? 1 O que Jesus promete a quem está cansado? :: Descanso | Riqueza | Férias | Fama :: O convite é para todos. :: Mateus 11:28 {NVI}
+? 1 Em Mateus 11, o que Jesus promete a quem está cansado? {id:8ec9b0} :: Descanso | Riqueza | Férias | Fama :: O convite é para todos. :: Mateus 11:28 {NVI}
 ? 1 Quantos discípulos Jesus enviou em Mateus 10? :: Doze | Três | Sete | Setenta :: Dois a dois na lista. :: Mateus 10:1–5
-? 2 Os enviados deviam ser espertos como serpentes e simples como: :: pombas | ovelhas | formigas | crianças :: Cabeça atenta e coração limpo. :: Mateus 10:16
-? 2 O que Jesus mandou contar a João Batista, na prisão? :: O que Ele estava fazendo | O dia da soltura | O nome dos guardas | Uma parábola nova :: Cegos veem, surdos ouvem, pobres recebem boas notícias. :: Mateus 11:4–5
+? 2 Jesus mandou os discípulos serem espertos como serpentes e simples como: {id:fc045b} :: pombas | ovelhas | formigas | crianças :: Cabeça atenta e coração limpo. :: Mateus 10:16
+? 2 João Batista, preso, mandou perguntar se Jesus era o Messias. O que Jesus mandou contar a ele? {id:b98e73} :: O que Ele estava fazendo | O dia da soltura | O nome dos guardas | Uma parábola nova :: Cegos veem, surdos ouvem, pobres recebem boas notícias. :: Mateus 11:4–5
 ? 2 O que Jesus curou num sábado, dentro da sinagoga? :: Uma mão atrofiada | Um olho cego | Uma perna quebrada | Uma febre :: É permitido fazer o bem no sábado. :: Mateus 12:9–13
-? 2 Jesus disse que se conhece a árvore por quê? :: Pelo fruto | Pela altura | Pela sombra | Pela folha :: Palavras e ações mostram o coração. :: Mateus 12:33
+? 2 Jesus comparou as pessoas a árvores. Pelo que se conhece cada uma? {id:ac407a} :: Pelo fruto | Pela altura | Pela sombra | Pela folha :: Palavras e ações mostram o coração. :: Mateus 12:33
 V 1 Jesus ensinou que ajudar alguém no sábado é errado. :: F :: Ele perguntou quem não tiraria uma ovelha do buraco no sábado. :: Mateus 12:11–12
-? 3 Que sinal Jesus deu, comparando com três dias e três noites? :: O de Jonas | O de Moisés | O de Noé | O de Elias :: Como Jonas no peixe, Jesus ficaria na sepultura e ressuscitaria. :: Mateus 12:39–40
+? 3 Os fariseus pediram um sinal, e Jesus falou em três dias e três noites. Que sinal era esse? {id:2285e2} :: O de Jonas | O de Moisés | O de Noé | O de Elias :: Como Jonas no peixe, Jesus ficaria na sepultura e ressuscitaria. :: Mateus 12:39–40
 
 L mt13 | Sementes e tesouros | II.6 | Caderno Pioneiro, p. 20; Mateus 13
 A Histórias com chave :: Parábola é história do dia a dia que explica o reino de Deus.
 A O semeador :: A semente é a mesma. O que muda é o solo.
-P 1 Ligue o solo ao que acontece com a semente. :: Beira do caminho = As aves comem | Pedras = Nasce e seca | Espinhos = É sufocada | Boa terra = Dá muito fruto :: Que solo você tem sido? :: Mateus 13:3–8
-? 1 O que é a semente na parábola do semeador? :: A mensagem do reino | O dinheiro do dono | A chuva da estação | O trabalho do campo :: Quem ouve e entende dá fruto. :: Mateus 13:19
-? 2 O que os espinhos representam? :: Preocupações e riquezas | Inimigos de guerra | Dias sem chuva | Falta de sono :: Coisas demais sufocam a fé. :: Mateus 13:22
-? 2 O que o inimigo plantou no meio do trigo? :: Joio | Milho | Cevada | Uva :: Um mato bem parecido com trigo. :: Mateus 13:25
-? 2 Quando o joio será separado do trigo? :: Na colheita | Na plantação | Na primeira chuva | Quando alguém quiser :: A colheita é o fim dos tempos, e quem separa são os anjos. :: Mateus 13:30, 39
-? 1 Qual sementinha vira uma planta onde as aves pousam? :: Mostarda | Trigo | Figo | Uva :: O reino começa pequeno. :: Mateus 13:31–32
-? 2 O que o homem fez para ficar com o tesouro escondido? :: Vendeu tudo e comprou o campo | Cavou de noite e fugiu | Dividiu com o dono | Esperou o dono morrer :: O reino vale mais do que tudo. :: Mateus 13:44
-Q 2 Que parábola é esta? :: Tem um campo / Tem um inimigo na noite / Tem que esperar a colheita :: Joio e trigo | Pérola | Fermento | Rede :: Deus é paciente. :: Mateus 13:24–30
-? 3 Você ouviu um sermão ótimo e na segunda esqueceu. O que ajuda a ser boa terra? :: Anotar e praticar uma coisa | Ouvir mais dez sermões | Culpar o pregador | Sentar mais na frente :: Fruto vem de ouvir, entender e viver. :: Mateus 13:23
+P 1 Na parábola do semeador, ligue cada solo ao que acontece com a semente. {id:73a9a5} :: Beira do caminho = As aves comem | Pedras = Nasce e seca | Espinhos = É sufocada | Boa terra = Dá muito fruto :: Que solo você tem sido? :: Mateus 13:3–8
+? 2 Na parábola do semeador, o que representa a semente que caiu nas pedras? :: Quem se alegra e logo desiste | Quem ouve e dá muito fruto | Quem nunca ouviu falar de Deus | Quem só pensa em riqueza :: Sem raiz, a pessoa abandona a fé quando vêm os problemas. :: Mateus 13:20–21
+? 2 Na parábola do semeador, o que os espinhos representam? {id:bd12bb} :: Preocupações e riquezas | Inimigos de guerra | Dias sem chuva | Falta de sono :: Coisas demais sufocam a fé. :: Mateus 13:22
+? 2 Numa parábola de Mateus 13, o que o inimigo plantou no meio do trigo? {id:f61b98} :: Joio | Milho | Cevada | Uva :: Um mato bem parecido com trigo. :: Mateus 13:25
+? 2 Na parábola do campo de trigo, quando a planta ruim será separada? {id:f2c1a0} :: Na colheita | Na plantação | Na primeira chuva | Quando alguém quiser :: A colheita é o fim dos tempos, e quem separa são os anjos. :: Mateus 13:30, 39
+? 1 Jesus comparou o reino a uma sementinha que vira planta onde as aves pousam. Qual? {id:b58812} :: Mostarda | Trigo | Figo | Uva :: O reino começa pequeno. :: Mateus 13:31–32
+? 2 Numa parábola de Jesus, um homem achou um tesouro num campo. O que fez para ficar com ele? {id:91c084} :: Vendeu tudo e comprou o campo | Cavou de noite e fugiu | Dividiu com o dono | Esperou o dono morrer :: O reino vale mais do que tudo. :: Mateus 13:44
+Q 2 Que parábola de Mateus 13 sou eu? {id:c7883c} :: Tem um campo / Tem um inimigo na noite / Tem que esperar a colheita :: Joio e trigo | Pérola | Fermento | Rede :: Deus é paciente. :: Mateus 13:24–30
+? 3 Você ouviu um sermão ótimo e na segunda esqueceu. O que ajuda a ser a “boa terra” da parábola? {id:315e53} :: Anotar e praticar uma coisa | Ouvir mais dez sermões | Culpar o pregador | Sentar mais na frente :: Fruto vem de ouvir, entender e viver. :: Mateus 13:23
 
 L mt1415 | Pão, mar e coração | II.6 | Caderno Pioneiro, p. 20; Mateus 14–15
 A Cinco e dois :: Cinco pães e dois peixes alimentaram uma multidão.
 A De dentro para fora :: O que suja a pessoa é a maldade que sai do coração.
-? 1 Quantos pães e peixes alimentaram a multidão em Mateus 14? :: 5 pães e 2 peixes | 2 pães e 5 peixes | 7 pães e 3 peixes | 12 pães e 1 peixe :: E sobraram doze cestos! :: Mateus 14:17–20
-? 1 Por que Pedro começou a afundar? :: Olhou para o vento e teve medo | Estava de sandálias pesadas | O barco bateu nele | Não sabia nadar bem :: Jesus estendeu a mão na mesma hora. :: Mateus 14:30–31
+? 2 Depois de alimentar a multidão com cinco pães e dois peixes, quanto sobrou? :: Doze cestos cheios | Um cesto pela metade | Nada, só migalhas | Cinco pães inteiros :: Todos comeram, ficaram satisfeitos e ainda sobrou. :: Mateus 14:20
+? 2 Pedro começou a afundar no mar. O que ele fez na hora? :: Gritou: “Senhor, salva-me!” | Nadou de volta para o barco | Culpou os outros discípulos | Fechou os olhos e esperou :: E Jesus estendeu a mão imediatamente. É uma oração curta que Deus ouve. :: Mateus 14:30–31
 ? 2 Quem mandou matar João Batista? :: Herodes | Pilatos | César | Caifás :: Por causa de uma promessa numa festa. :: Mateus 14:6–10
-? 2 O que Jesus fez antes de andar sobre o mar? :: Orou sozinho no monte | Dormiu na praia | Consertou o barco | Jantou com Herodes :: Depois de um dia cheio, tempo com o Pai. :: Mateus 14:23
-? 2 De onde sai o que contamina a pessoa? :: Do coração | Das mãos sujas | Da rua | Do prato :: Lavar as mãos é bom. Limpar o coração é essencial. :: Mateus 15:18–20
+? 2 Em Mateus 14, o que Jesus fez antes de andar sobre o mar? {id:f69629} :: Orou sozinho no monte | Dormiu na praia | Consertou o barco | Jantou com Herodes :: Depois de um dia cheio, tempo com o Pai. :: Mateus 14:23
+? 2 Em Mateus 15, Jesus falou do que deixa a pessoa impura. De onde sai? {id:8b45c4} :: Do coração | Das mãos sujas | Da rua | Do prato :: Lavar as mãos é bom. Limpar o coração é essencial. :: Mateus 15:18–20
 ? 2 O que a mulher cananeia pediu a Jesus? :: Cura para a filha | Pão para a casa | Água do poço | Um lugar no barco :: Ela insistiu, e Jesus elogiou a sua fé. :: Mateus 15:22–28
-? 2 Na segunda multiplicação, quantos cestos sobraram? :: Sete | Doze | Cinco | Dois :: Sete pães, sete cestos. :: Mateus 15:36–37
-? 3 Você tem só um lanche e três colegas sem nada. O que a história sugere? :: Oferecer o pouco que tenho | Esperar que façam milagre | Comer escondido | Explicar que é pouco :: Na mão de Jesus, pouco vira começo.
+? 2 Em Mateus 15, Jesus alimentou outra multidão. Quantos cestos sobraram dessa vez? {id:790710} :: Sete | Doze | Cinco | Dois :: Sete pães, sete cestos. :: Mateus 15:36–37
+? 3 Você tem um lanche, e três colegas não têm nada. O que a multiplicação dos pães sugere? {id:51d9f5} :: Oferecer o pouco que tenho | Esperar que façam milagre | Comer escondido | Explicar que é pouco :: Na mão de Jesus, pouco vira começo.
 
 T mateus3 | A caminho da cruz | montanha | Passo Firme | coroa
 L mt1617 | Quem Ele é? | II.6 | Caderno Pioneiro, p. 20; Mateus 16–17
 A A pergunta principal :: “E vocês, quem dizem que eu sou?” Pedro respondeu.
 A No alto do monte :: Três discípulos viram Jesus brilhar como o sol.
-? 1 O que Pedro respondeu sobre Jesus? :: Que Ele é o Cristo, o Filho de Deus | Que Ele é João Batista outra vez | Que Ele é um bom carpinteiro | Que Ele é o rei de Roma :: Foi o Pai quem revelou isso a Pedro. :: Mateus 16:16–17
+? 1 Jesus perguntou aos discípulos quem Ele era. O que Pedro respondeu? {id:dd5064} :: Que Ele é o Cristo, o Filho de Deus | Que Ele é João Batista outra vez | Que Ele é um bom carpinteiro | Que Ele é o rei de Roma :: Foi o Pai quem revelou isso a Pedro. :: Mateus 16:16–17
 ? 1 Quem conversou com Jesus na transfiguração? :: Moisés e Elias | Davi e Salomão | Noé e Abraão | Daniel e Jonas :: Um passou pela morte, e o outro foi levado vivo ao céu. :: Mateus 17:3
-? 2 Quais discípulos subiram o monte? :: Pedro, Tiago e João | André, Filipe e Tomé | Mateus, Judas e Simão | Pedro, André e Mateus :: Os três viram a glória de Jesus. :: Mateus 17:1–2
-? 2 Quem quer seguir Jesus deve negar a si mesmo e: :: tomar a sua cruz | vender a sua casa | subir ao monte | mudar de nome :: Seguir Jesus custa, e vale. :: Mateus 16:24
+? 2 Quais discípulos subiram o monte com Jesus na transfiguração? {id:8bc6ed} :: Pedro, Tiago e João | André, Filipe e Tomé | Mateus, Judas e Simão | Pedro, André e Mateus :: Os três viram a glória de Jesus. :: Mateus 17:1–2
+? 2 Jesus disse que quem quer segui-Lo deve negar a si mesmo e: {id:c6c569} :: tomar a sua cruz | vender a sua casa | subir ao monte | mudar de nome :: Seguir Jesus custa, e vale. :: Mateus 16:24
 ? 2 Do tamanho de que semente a fé já move montanhas? :: Mostarda | Abacate | Pêssego | Tâmara :: Não é o tamanho da fé: é em quem ela confia. :: Mateus 17:20
-? 2 Onde Pedro achou a moeda do imposto? :: Na boca de um peixe | Debaixo de uma pedra | No fundo do barco | Na bolsa de Judas :: Foi pescar e voltou com o imposto pago. :: Mateus 17:27
+? 2 Pedro precisava pagar o imposto do Templo. Onde achou a moeda? {id:dc833b} :: Na boca de um peixe | Debaixo de uma pedra | No fundo do barco | Na bolsa de Judas :: Foi pescar e voltou com o imposto pago. :: Mateus 17:27
 V 2 Depois que Jesus anunciou a Sua morte, Pedro concordou na hora. :: F :: Pedro O repreendeu. Ele ainda não entendia a missão. :: Mateus 16:21–23
-? 3 “E você, quem diz que eu sou?” O que torna a resposta verdadeira? :: Viver de acordo com ela | Falar com voz bonita | Copiar a de Pedro | Dizer só na igreja :: A resposta é com a vida.
+? 3 Jesus pergunta: “E você, quem diz que eu sou?” O que torna a sua resposta verdadeira? {id:2a177f} :: Viver de acordo com ela | Falar com voz bonita | Copiar a de Pedro | Dizer só na igreja :: A resposta é com a vida.
 
 L mt1820 | Grandes e pequenos | II.6 | Caderno Pioneiro, p. 20; Mateus 18–20
 A Quem é o maior? :: Jesus colocou uma criança no meio e disse: sejam assim.
 A Perdão sem conta :: Pedro queria um limite. Jesus mudou a conta.
-? 1 Quem Jesus chamou para responder “quem é o maior”? :: Uma criança | Um rei | Um soldado | Um sacerdote :: Humildade é grandeza no reino. :: Mateus 18:2–4
-? 1 Quantas ovelhas ficaram enquanto o pastor buscava uma? :: 99 | 100 | 10 | 50 :: Uma faz falta. :: Mateus 18:12
-? 2 Quantas vezes Pedro sugeriu perdoar? :: Sete | Três | Dez | Setenta :: Jesus respondeu com um número muito maior. :: Mateus 18:21–22
+? 1 Os discípulos queriam saber quem é o maior no reino. Quem Jesus chamou para responder? {id:5be351} :: Uma criança | Um rei | Um soldado | Um sacerdote :: Humildade é grandeza no reino. :: Mateus 18:2–4
+? 2 O que a parábola da ovelha perdida, em Mateus 18, diz sobre os “pequeninos”? :: Deus não quer perder nenhum | Deus prefere os mais fortes | Só importa quem fica no grupo | Quem se perde volta sozinho :: O Pai do Céu não quer que nenhum deles se perca. :: Mateus 18:14
+? 2 Pedro perguntou a Jesus quantas vezes perdoar o irmão. Que número sugeriu? {id:8bf9bd} :: Sete | Três | Dez | Setenta :: Jesus respondeu com um número muito maior. :: Mateus 18:21–22
 O 2 Seu irmão errou contra você. Coloque os passos de Mateus 18 em ordem. :: Falar a sós com ele > Levar uma ou duas pessoas > Contar à igreja :: Começa pequeno e discreto. :: Mateus 18:15–17
-? 2 O que faltou ao servo impiedoso? :: Perdoar como foi perdoado | Pagar o imposto do rei | Fechar a porta da casa | Contar todas as moedas :: Teve uma dívida enorme perdoada e cobrou uma pequena. :: Mateus 18:23–35
-? 2 Por que o jovem rico foi embora triste? :: Tinha muitas riquezas | Estava doente | Não achou Jesus | Perdeu os amigos :: O tesouro dele estava no lugar errado. :: Mateus 19:21–22
-? 2 Quanto receberam os que trabalharam só uma hora na vinha? :: O mesmo que os outros | A metade dos outros | Um décimo do valor | Nada, só um obrigado :: Graça é assim: generosidade do dono. :: Mateus 20:9–15
+? 2 Na parábola de Mateus 18, um servo foi perdoado de uma dívida enorme. O que faltou a ele? {id:f8a6ad} :: Perdoar como foi perdoado | Pagar o imposto do rei | Fechar a porta da casa | Contar todas as moedas :: Teve uma dívida enorme perdoada e cobrou uma pequena. :: Mateus 18:23–35
+? 2 Jesus falou de um camelo passando pelo fundo de uma agulha. O que queria mostrar? :: É difícil para quem confia na riqueza | Os camelos são animais impuros | Os ricos não podem ter camelos | A costura é um trabalho difícil :: Para as pessoas é impossível, mas para Deus tudo é possível. :: Mateus 19:23–26
+? 2 Na parábola dos trabalhadores da vinha, quanto receberam os que trabalharam só uma hora? {id:ae0a78} :: O mesmo que os outros | A metade dos outros | Um décimo do valor | Nada, só um obrigado :: Graça é assim: generosidade do dono. :: Mateus 20:9–15
 ? 3 Quem quer ser líder no clube, segundo Mateus 20, deve: :: servir | mandar mais alto | ficar na frente | ter mais especialidades :: Jesus veio para servir, não para ser servido. :: Mateus 20:26–28
 
 L mt2122 | Jerusalém agitada | II.6 | Caderno Pioneiro, p. 20; Mateus 21–22
 A O Rei do jumentinho :: Jesus entrou em Jerusalém montado num jumento, e o povo espalhou ramos.
 A Perguntas de armadilha :: Impostos, ressurreição, mandamentos. Jesus respondeu a todas.
-? 1 Em que animal Jesus entrou em Jerusalém? :: Jumento | Cavalo | Camelo | Boi :: Um Rei de paz. :: Mateus 21:5–7
-? 1 O que o povo gritava? :: Hosana | Socorro | Fogo | Silêncio :: Era um pedido de salvação que virou louvor. :: Mateus 21:9
+? 2 Jesus entrou em Jerusalém num jumento, e não num cavalo de guerra. O que isso mostrava? :: Um rei humilde e de paz | Um rei pobre e derrotado | Um soldado em viagem | Um pastor com pressa :: O profeta Zacarias tinha anunciado um rei humilde, montado num jumento. :: Mateus 21:5
+? 1 O que o povo gritava quando Jesus entrou em Jerusalém? {id:495aba} :: Hosana | Socorro | Fogo | Silêncio :: Era um pedido de salvação que virou louvor. :: Mateus 21:9
 ? 2 O que Jesus disse que o Templo devia ser? :: Casa de oração | Mercado do povo | Palácio do rei | Sala de festas :: Por isso virou as mesas dos cambistas. :: Mateus 21:12–13
-? 2 Dois filhos: um disse “não” e foi; o outro disse “sim” e não foi. Quem obedeceu? :: O que disse “não” e foi | O que disse “sim” | Os dois | Nenhum dos dois :: Fazer vale mais do que falar. :: Mateus 21:28–31
-? 2 De quem era a imagem na moeda do imposto? :: De César | De Davi | De Herodes | De Moisés :: Dê a César o que é de César, e a Deus o que é de Deus. :: Mateus 22:19–21
-? 2 Na parábola do casamento, quem veio depois que os convidados recusaram? :: Gente achada pelas ruas | Os parentes do rei | Os soldados | Ninguém :: O convite se abriu para todos. :: Mateus 22:9–10
-V 2 No fim, os fariseus venceram Jesus no debate. :: F :: Ninguém conseguiu responder, e pararam de fazer perguntas. :: Mateus 22:46
-? 3 “Deem a Deus o que é de Deus.” Se a moeda tem a imagem de César, onde está a imagem de Deus? :: Em nós | Nas nuvens | No Templo | Nas moedas de ouro :: Fomos criados à imagem dEle. A Ele damos a vida. :: Mateus 22:21; Gênesis 1:27
+? 2 Jesus contou de dois filhos: um disse “não” e foi; o outro disse “sim” e não foi. Quem obedeceu? {id:c476cb} :: O que disse “não” e foi | O que disse “sim” | Os dois | Nenhum dos dois :: Fazer vale mais do que falar. :: Mateus 21:28–31
+? 2 Os fariseus mostraram a Jesus a moeda do imposto. De quem era a imagem nela? {id:490010} :: De César | De Davi | De Herodes | De Moisés :: Dê a César o que é de César, e a Deus o que é de Deus. :: Mateus 22:19–21
+? 2 Na parábola da festa de casamento, os convidados recusaram. Quem veio no lugar deles? {id:7e0d3b} :: Gente achada pelas ruas | Os parentes do rei | Os soldados | Ninguém :: O convite se abriu para todos. :: Mateus 22:9–10
+V 2 Em Mateus 22, os fariseus conseguiram vencer Jesus no debate. {id:faa288} :: F :: Ninguém conseguiu responder, e pararam de fazer perguntas. :: Mateus 22:46
+? 3 Jesus disse: “Deem a Deus o que é de Deus.” A moeda tem a imagem do rei. Onde está a imagem de Deus? {id:765e01} :: Em nós | Nas nuvens | No Templo | Nas moedas de ouro :: Fomos criados à imagem dEle. A Ele damos a vida. :: Mateus 22:21; Gênesis 1:27
 
 L mt23 | Por fora e por dentro | II.6 | Caderno Pioneiro, p. 20; Mateus 23
 A “Ai de vocês” :: Jesus foi duro com líderes que mandavam e não faziam.
 A Coração de mãe :: E terminou chorando por Jerusalém, como a galinha que quer juntar os pintinhos.
-? 1 O que é ser hipócrita? :: Fingir ser o que não é | Falar muito alto | Estudar demais | Ter poucos amigos :: A palavra vem do teatro grego: ator de máscara.
-? 1 A que ave Jesus Se comparou? :: Uma galinha com pintinhos | Uma águia no penhasco | Uma pomba branca | Uma coruja à noite :: Ele quer juntar e proteger. :: Mateus 23:37
-? 2 A que Jesus comparou os líderes bonitos por fora? :: Túmulos pintados de branco | Casas de madeira pintada | Moedas de ouro polidas | Barcos novos e furados :: Lindos por fora, mortos por dentro. :: Mateus 23:27
+? 1 Jesus chamou alguns líderes de hipócritas. O que é ser hipócrita? {id:bfe45b} :: Fingir ser o que não é | Falar muito alto | Estudar demais | Ter poucos amigos :: A palavra vem do teatro grego: ator de máscara.
+? 1 Jesus queria proteger Jerusalém. A que ave Se comparou? {id:5bc6d8} :: Uma galinha com pintinhos | Uma águia no penhasco | Uma pomba branca | Uma coruja à noite :: Ele quer juntar e proteger. :: Mateus 23:37
+? 2 A que Jesus comparou os líderes bonitos por fora e ruins por dentro? {id:95d5f6} :: Túmulos pintados de branco | Casas de madeira pintada | Moedas de ouro polidas | Barcos novos e furados :: Lindos por fora, mortos por dentro. :: Mateus 23:27
 ? 2 Jesus disse que os líderes religiosos limpavam só por fora. Limpavam o quê? {id:11a655} :: O copo e o prato | A porta e a janela | O manto e a sandália | O barco e a rede :: Limpe por dentro, e o lado de fora também fica limpo. :: Mateus 23:25–26
-? 2 Os líderes davam dízimo até dos temperos, mas esqueciam o quê? {id:d35363} :: Justiça, misericórdia e fidelidade | Hortelã, endro e cominho | Festas, cantos e danças | Ouro, prata e bronze :: Jesus disse para fazer uma coisa sem deixar a outra. :: Mateus 23:23
-? 2 “Coar um mosquito e engolir um camelo” é: :: ligar para o pequeno e esquecer o grande | comer depressa demais e passar mal depois | cozinhar sem cuidado e estragar a sopa | ter medo de insetos e gostar de animais :: Uma piada séria de Jesus! :: Mateus 23:24
-V 1 Jesus mandou imitar tudo o que aqueles líderes faziam. :: F :: Eles diziam e não faziam. :: Mateus 23:3
+? 2 Em Mateus 23, os líderes davam dízimo até dos temperos, mas esqueciam o quê? {id:d35363} :: Justiça, misericórdia e fidelidade | Hortelã, endro e cominho | Festas, cantos e danças | Ouro, prata e bronze :: Jesus disse para fazer uma coisa sem deixar a outra. :: Mateus 23:23
+? 2 Jesus falou de quem coa um mosquito e engole um camelo. Isso é: {id:0e718c} :: ligar para o pequeno e esquecer o grande | comer depressa demais e passar mal depois | cozinhar sem cuidado e estragar a sopa | ter medo de insetos e gostar de animais :: Uma piada séria de Jesus! :: Mateus 23:24
+V 1 Em Mateus 23, Jesus mandou imitar tudo o que os líderes hipócritas faziam. {id:aee356} :: F :: Eles diziam e não faziam. :: Mateus 23:3
 ? 3 Você é gentil no clube e grosso em casa. Que conselho de Mateus 23 serve? :: Limpar primeiro o lado de dentro | Ser grosso nos dois lugares | Sair menos de casa | Caprichar mais no uniforme :: Quem somos em casa é quem somos.
 
 T historiavida | A História da Vida | floresta | Mente Curiosa | livro
@@ -154,21 +154,21 @@ L vida1 | Perguntas na praia | I.5 | A História da Vida, introdução e cap. 1�
 A O autor :: Michelson Borges é jornalista. Quando jovem, acreditava na evolução. Depois de pesquisar por mais de dois anos, tornou-se criacionista.
 A Óculos para ver o mundo :: Cosmovisão é o jeito de enxergar tudo. O livro compara duas: a que deixa Deus de fora e a que começa com o Criador.
 ? 1 Qual é a profissão do autor de A História da Vida? :: Jornalista | Médico | Geólogo | Astrônomo :: Ele mesmo avisa isso na introdução. :: A História da Vida, introdução
-? 1 Onde o autor estava quando se encheu de perguntas sobre a vida? :: Na praia, olhando o céu | No laboratório da escola | No topo de um vulcão | Dentro de um museu :: Era a praia do Rincão, em Santa Catarina. :: A História da Vida, introdução
-? 2 Quem falou de criacionismo com o autor pela primeira vez? {id:19484e} :: Um colega do curso de química | O professor de História | Um pastor na rádio | Um astronauta :: Uma boa conversa de colega pode mudar uma vida. :: A História da Vida, introdução
+? 1 Onde o autor de A História da Vida estava quando se encheu de perguntas? {id:801e8b} :: Na praia, olhando o céu | No laboratório da escola | No topo de um vulcão | Dentro de um museu :: Era a praia do Rincão, em Santa Catarina. :: A História da Vida, introdução
+? 2 Quem falou de criacionismo pela primeira vez com o autor de A História da Vida? {id:19484e} :: Um colega do curso de química | O professor de História | Um pastor na rádio | Um astronauta :: Uma boa conversa de colega pode mudar uma vida. :: A História da Vida, introdução
 ? 2 O que é cosmovisão? :: O jeito de enxergar o mundo | Um telescópio novo | A visão de um pássaro | Um mapa das estrelas :: Todo mundo tem uma, mesmo sem perceber. :: A História da Vida, cap. 1
 ? 1 O que o criacionismo afirma? :: Deus criou a vida | A vida veio de outro planeta | Tudo sempre existiu igual | Os animais criaram o homem :: É o que lemos em Gênesis 1. :: Gênesis 1:1
 ? 2 Que cientista mostrou que micróbios não nascem do nada? :: Louis Pasteur | Isaac Newton | Galileu Galilei | Alexandre Pope :: Vida vem de vida. Foi no século 19. :: A História da Vida, cap. 2
-? 2 Que texto do Apocalipse, sobre adorar o Criador, marcou o autor? :: Apocalipse 14:6–7 | Apocalipse 1:3 | Apocalipse 3:20 | Apocalipse 21:4 :: “Adorem aquele que fez os céus e a terra”: parece o quarto mandamento! :: A História da Vida, introdução
+? 2 Que texto do Apocalipse, sobre adorar o Criador, marcou o autor de A História da Vida? {id:4fadfb} :: Apocalipse 14:6–7 | Apocalipse 1:3 | Apocalipse 3:20 | Apocalipse 21:4 :: “Adorem aquele que fez os céus e a terra”: parece o quarto mandamento! :: A História da Vida, introdução
 ? 3 Um colega zomba da sua fé na criação. Qual é a melhor atitude? :: Explicar com calma e respeito | Zombar da ideia dele | Dizer que não sabe ler | Nunca mais falar com ele :: Mansidão e respeito, como pede 1 Pedro 3:15. :: 1 Pedro 3:15
 
 L vida2 | Olhos, asas e fraudes | I.5 | A História da Vida, cap. 2–3
 A Trilobitas :: Animais do mar, já extintos, com olhos compostos incríveis. Para o autor, tanta complexidade aponta para um projeto.
 A Da lagarta à borboleta :: Dentro da crisálida, a lagarta se transforma por completo.
 ? 1 O que era um trilobita? :: Um animal marinho já extinto | Uma planta com três folhas | Um dinossauro com asas | Uma pedra de três cores :: Era um artrópode, parente distante de caranguejos e insetos. :: A História da Vida, cap. 2
-? 2 O que o autor destaca no trilobita? :: O olho, cheio de lentes | As penas coloridas | O canto noturno | As garras de urso :: Olho simples? Nada disso. :: A História da Vida, cap. 2
+? 2 O que o livro A História da Vida destaca no trilobita? {id:d6cf0e} :: O olho, cheio de lentes | As penas coloridas | O canto noturno | As garras de urso :: Olho simples? Nada disso. :: A História da Vida, cap. 2
 O 1 Coloque a vida da borboleta-monarca em ordem. :: Ovo > Lagarta > Crisálida > Borboleta :: O nome disso é metamorfose. :: A História da Vida, cap. 3
-? 2 Que pergunta o autor faz sobre a metamorfose? :: Como isso surgiria aos pouquinhos? | Por que ela é tão pequena? | Quanto pesa uma asa? | Onde ela dorme? :: Para ele, a transformação precisa funcionar inteira. :: A História da Vida, cap. 3
+? 2 Que pergunta A História da Vida faz sobre a metamorfose da borboleta? {id:5873fb} :: Como isso surgiria aos pouquinhos? | Por que ela é tão pequena? | Quanto pesa uma asa? | Onde ela dorme? :: Para ele, a transformação precisa funcionar inteira. :: A História da Vida, cap. 3
 ? 2 O fóssil Archaeoraptor, famoso em 1999, era: :: uma montagem de animais diferentes | o maior dinossauro do mundo | um peixe que ainda vive | uma borboleta em âmbar :: Cauda de um dinossauro pequeno colada num corpo de ave. Cientistas descobriram com tomografia. :: A História da Vida, cap. 3
 ? 2 O que a história do Archaeoraptor ensina? :: Conferir antes de acreditar | Que todo fóssil é falso | Que museus mentem | Que tomografia não serve :: Um caso de fraude não torna os outros falsos. Mas checar é sempre bom.
 V 2 Na crisálida, a lagarta só ganha asas e o resto do corpo fica igual. :: F :: O corpo se reorganiza quase todo. :: A História da Vida, cap. 3
@@ -183,42 +183,42 @@ P 2 Ligue o cientista ao que ele fez. :: Copérnico = Pôs o Sol no centro do si
 ? 1 No exemplo de Paley, um relógio faz pensar em: :: um relojoeiro | um trem | um sino | um rio :: Projeto aponta para projetista. :: A História da Vida, cap. 8
 ? 3 O que o argumento do projeto conclui? :: A ordem na natureza aponta para um Autor | Relógios podem nascer sozinhos na areia | Só as máquinas têm partes organizadas | Tudo o que existe é obra do acaso :: É chamado de argumento teleológico. :: A História da Vida, cap. 8
 ? 2 Para Galileu, como conhecer o mundo que Deus fez? :: Saindo para observar | Adivinhando em casa | Votando | Copiando os antigos :: Observar é parte do método científico. :: A História da Vida, cap. 7
-V 1 Segundo o livro, quem crê em Deus não pode ser bom cientista. :: F :: O capítulo 7 mostra vários que foram as duas coisas. :: A História da Vida, cap. 7
+V 1 Segundo A História da Vida, quem crê em Deus não pode ser bom cientista. {id:b770e3} :: F :: O capítulo 7 mostra vários que foram as duas coisas. :: A História da Vida, cap. 7
 ? 3 O que combina mais com um desbravador curioso? :: Estudar ciência e a Bíblia | Fugir das aulas de ciências | Ler só o que já concorda | Aceitar tudo da internet :: Deus é o Autor dos dois livros: a Bíblia e a natureza.
 
 L vida4 | A arca e os pergaminhos | I.5 | A História da Vida, cap. 4, 9–10
 A A arca :: Gênesis dá as medidas: 300 côvados de comprimento, 50 de largura e 30 de altura.
 A Mar Morto :: Em 1947 acharam rolos muito antigos em cavernas de Qumran. Entre eles, o livro de Isaías.
-? 1 O formato da arca, segundo o livro, parecia mais com: :: uma caixa comprida | uma banana | uma bola | um cisne :: Feita para flutuar firme, não para correr. :: A História da Vida, cap. 4
-? 2 A arca era quantas vezes mais comprida do que larga? :: Seis | Duas | Dez | Três :: 300 dividido por 50. Uma proporção bem estável. :: Gênesis 6:15; A História da Vida, cap. 4
-? 1 Quantos andares tinha a arca? :: Três | Um | Dois | Sete :: Está em Gênesis 6:16. :: Gênesis 6:16
-? 2 O que é um côvado? :: A medida do cotovelo à ponta dos dedos | O tamanho de um passo largo | A altura de um homem adulto | O peso de um saco de trigo :: Meça o seu! :: A História da Vida, cap. 4
+? 1 Segundo A História da Vida, o formato da arca de Noé parecia mais com: {id:3331c2} :: uma caixa comprida | uma banana | uma bola | um cisne :: Feita para flutuar firme, não para correr. :: A História da Vida, cap. 4
+? 2 A arca de Noé era quantas vezes mais comprida do que larga? {id:f845e7} :: Seis | Duas | Dez | Três :: 300 dividido por 50. Uma proporção bem estável. :: Gênesis 6:15; A História da Vida, cap. 4
+? 1 Quantos andares tinha a arca de Noé? {id:48e585} :: Três | Um | Dois | Sete :: Está em Gênesis 6:16. :: Gênesis 6:16
+? 2 A arca de Noé foi medida em côvados. O que é um côvado? {id:bb9214} :: A medida do cotovelo à ponta dos dedos | O tamanho de um passo largo | A altura de um homem adulto | O peso de um saco de trigo :: Meça o seu! :: A História da Vida, cap. 4
 ? 2 O que foi encontrado nas cavernas perto do Mar Morto? :: Cópias antigas da Bíblia | Ossos de dinossauro | Pedaços da arca | Moedas do Brasil :: Escondidas por uns dois mil anos. :: A História da Vida, cap. 9
-? 2 Por que o Rolo de Isaías é tão importante? :: Mostra que o texto foi bem conservado | Traz desenhos coloridos dos profetas | Foi escrito por Paulo na prisão | Conta em detalhes o fim de Roma :: Cerca de mil anos mais velho que a cópia hebraica usada até então, e muito parecido com ela. :: A História da Vida, cap. 9
-? 2 O livro termina falando de qual esperança? :: A volta de Jesus | A viagem a Marte | O fim da ciência | Uma nova arca :: E convida o leitor a se preparar. :: A História da Vida, cap. 10
-? 3 Muitos povos contam histórias de uma grande enchente. O que o autor conclui? :: Guardaram a lembrança do mesmo fato | Copiaram de um filme antigo | Gostavam de barcos | Moravam todos à beira do mar :: Em muitas delas há um barco e uma família salva. :: A História da Vida, cap. 4
+? 2 Por que o Rolo de Isaías, achado perto do Mar Morto, é tão importante? {id:64f119} :: Mostra que o texto foi bem conservado | Traz desenhos coloridos dos profetas | Foi escrito por Paulo na prisão | Conta em detalhes o fim de Roma :: Cerca de mil anos mais velho que a cópia hebraica usada até então, e muito parecido com ela. :: A História da Vida, cap. 9
+? 2 O livro A História da Vida termina falando de qual esperança? {id:75be39} :: A volta de Jesus | A viagem a Marte | O fim da ciência | Uma nova arca :: E convida o leitor a se preparar. :: A História da Vida, cap. 10
+? 3 Muitos povos contam histórias de uma grande enchente. O que A História da Vida conclui? {id:f8c8da} :: Guardaram a lembrança do mesmo fato | Copiaram de um filme antigo | Gostavam de barcos | Moravam todos à beira do mar :: Em muitas delas há um barco e uma família salva. :: A História da Vida, cap. 4
 
 L galapagos | Aventura em Galápagos | I.5 | Expedição Galápagos
 A Leitura de apoio :: Thiago viaja com o pai às ilhas Galápagos, do Equador. É um livro curto e divertido, do mesmo autor.
 A Olhe e não toque :: Lá os animais quase não têm medo de gente. Por isso, os visitantes ficam a dois metros deles.
 ? 1 A que país pertencem as ilhas Galápagos? :: Equador | Peru | Chile | Brasil :: Ficam no Oceano Pacífico. :: Expedição Galápagos, cap. 1
-? 1 O arquipélago tem o nome por causa de que animal? :: A tartaruga gigante | A iguana | O pinguim | O leão-marinho :: O casco lembra um tipo de sela, chamada “galápago”. :: Expedição Galápagos, cap. 1
-? 2 Como as ilhas se formaram? :: Por vulcões | Por castores | Por geleiras | Por corais :: Thiago caminhou na borda do Sierra Negra. :: Expedição Galápagos, cap. 2
+? 1 De que animal vem o nome das ilhas Galápagos? {id:22d5f2} :: A tartaruga gigante | A iguana | O pinguim | O leão-marinho :: O casco lembra um tipo de sela, chamada “galápago”. :: Expedição Galápagos, cap. 1
+? 2 Como as ilhas Galápagos se formaram? {id:f5afa1} :: Por vulcões | Por castores | Por geleiras | Por corais :: Thiago caminhou na borda do Sierra Negra. :: Expedição Galápagos, cap. 2
 ? 2 Qual a diferença fácil entre leão-marinho e foca? :: O leão-marinho tem orelhinhas | A foca tem quatro patas | O leão-marinho tem juba | A foca tem bico :: Olhe para o lado da cabeça. :: Expedição Galápagos, cap. 3
-? 2 Qual ave das ilhas tem os pés azuis? :: O atobá | A fragata | O pelicano | A gaivota :: Parece até que pisou na tinta. :: Expedição Galápagos, cap. 3
-? 2 O que a iguana-marinha come? :: Algas | Peixes grandes | Cactos | Ovos :: E nada muito bem. :: Expedição Galápagos, cap. 3
-? 2 Que surpresa Thiago descobre sobre Leo, o leão-marinho? :: Era fêmea e virou mãe | Era uma foca | Falava espanhol | Fugiu do zoológico :: Por isso a barriga estava tão grande! :: Expedição Galápagos
-? 2 Para que os guias pedem dois metros de distância dos animais? :: Para não atrapalhar os bichos | Para a foto sair melhor | Para não gastar a trilha | Para andar mais depressa :: Cheiro de gente nos filhotes pode confundir os pais. :: Expedição Galápagos, cap. 3
-? 3 O pai de Thiago fala em “óculos”. O que eles representam? :: As ideias com que a gente vê o mundo | A idade de cada pessoa que viaja | O preço que custou a viagem | O sol forte que faz nas ilhas :: Duas pessoas olham a mesma iguana e pensam diferente. :: Expedição Galápagos, cap. 1 e 4
+? 2 Qual ave das ilhas Galápagos tem os pés azuis? {id:3876c8} :: O atobá | A fragata | O pelicano | A gaivota :: Parece até que pisou na tinta. :: Expedição Galápagos, cap. 3
+? 2 O que a iguana-marinha das ilhas Galápagos come? {id:512126} :: Algas | Peixes grandes | Cactos | Ovos :: E nada muito bem. :: Expedição Galápagos, cap. 3
+? 2 Em Expedição Galápagos, que surpresa Thiago descobre sobre Leo, o leão-marinho? {id:fddb2c} :: Era fêmea e virou mãe | Era uma foca | Falava espanhol | Fugiu do zoológico :: Por isso a barriga estava tão grande! :: Expedição Galápagos
+? 2 Nas ilhas Galápagos, por que os guias pedem dois metros de distância dos animais? {id:87ee9b} :: Para não atrapalhar os bichos | Para a foto sair melhor | Para não gastar a trilha | Para andar mais depressa :: Cheiro de gente nos filhotes pode confundir os pais. :: Expedição Galápagos, cap. 3
+? 3 Em Expedição Galápagos, o pai de Thiago fala em “óculos”. O que eles representam? {id:54332d} :: As ideias com que a gente vê o mundo | A idade de cada pessoa que viaja | O preço que custou a viagem | O sol forte que faz nas ilhas :: Duas pessoas olham a mesma iguana e pensam diferente. :: Expedição Galápagos, cap. 1 e 4
 
 L ano5 | Léo escolhe um caminho | I.4 | Servo de Deus e Amigo de Todos
 A O livro do ano :: Responda pensando no livro inteiro: título, personagens, escolhas e o que mudou em Léo.
 A Personagem principal :: O caderno pede o nome dele. É Leonardo, mas todo mundo chama de Léo.
 ? 1 Quem é o personagem principal do livro do ano? :: Léo | Diego | Marcos | André :: Leonardo, quando a professora chama. :: Servo de Deus e Amigo de Todos, cap. 1
-? 1 O título do livro lembra qual ideal dos Desbravadores? :: O Voto | O Hino | O Alvo JA | A Lei :: “Serei servo de Deus e amigo de todos.” :: Voto do Desbravador
-? 2 Que instrumento Léo ganhou dos pais? :: Violão | Flauta | Bateria | Piano :: Foi porque melhorou na escola. :: Servo de Deus e Amigo de Todos, cap. 1
-? 2 Quem André usou como exemplo de amigo esquecido na prisão? :: José | Paulo | Daniel | Pedro :: O copeiro esqueceu dele por dois anos. :: Servo de Deus e Amigo de Todos, cap. 1
-? 2 Por que Marina estava no hospital? :: Problema nos rins | Braço quebrado | Febre alta | Dor de dente :: Léo e Diego foram visitá-la. :: Servo de Deus e Amigo de Todos, cap. 5
-? 2 Que decisão Léo toma na cerimônia do lenço? :: Preparar-se para o batismo | Sair do clube | Mudar de escola | Virar músico famoso :: E Daniel resolve ir junto. :: Servo de Deus e Amigo de Todos, cap. 6
-V 2 No fim do livro, Léo já sabe com certeza que profissão vai seguir. :: F :: Ele continua pensando, sem resposta pronta. E tudo bem. :: Servo de Deus e Amigo de Todos, cap. 3 e 5
-? 3 Num resumo de uma página, o que não pode faltar? :: O começo, o problema e a mudança | A cor da capa e o preço | A sua nota da escola | Uma cópia do primeiro capítulo :: Resumo é com as suas palavras.
+? 3 O título do livro do ano diz “Servo de Deus e Amigo de Todos”. Como Léo aprende a ser servo? :: Pensando nos outros antes de si | Ganhando mais pontos no clube | Obedecendo só quando é fácil | Mandando nos mais novos :: Léo começa a história olhando para si e termina visitando, ajudando e pedindo perdão.
+? 2 No livro do ano, o medo do palco levou Léo a fazer o quê? :: Mentir para o amigo Daniel | Vender o violão novo | Sair do clube no mesmo dia | Brigar com a professora :: Ele escondeu o medo com uma mentira, e isso machucou a amizade. :: Servo de Deus e Amigo de Todos, cap. 1
+? 3 O que a história de José, contada por André no livro do ano, leva Léo a perceber? :: Que ele também esqueceu amigos | Que sonhos sempre se cumprem | Que prisão é um lugar seguro | Que o Egito é um país distante :: O copeiro esqueceu José; Léo tinha esquecido de quem precisava dele.
+? 2 No livro do ano, por que Marina estava no hospital? {id:b23826} :: Problema nos rins | Braço quebrado | Febre alta | Dor de dente :: Léo e Diego foram visitá-la. :: Servo de Deus e Amigo de Todos, cap. 5
+? 2 No livro do ano, que decisão Léo toma na cerimônia do lenço? {id:3b035d} :: Preparar-se para o batismo | Sair do clube | Mudar de escola | Virar músico famoso :: E Daniel resolve ir junto. :: Servo de Deus e Amigo de Todos, cap. 6
+V 2 No fim do livro do ano, Léo já sabe com certeza que profissão vai seguir. {id:069fb5} :: F :: Ele continua pensando, sem resposta pronta. E tudo bem. :: Servo de Deus e Amigo de Todos, cap. 3 e 5
+? 3 O cartão pede um resumo de uma página do livro do ano. O que não pode faltar? {id:5e081b} :: O começo, o problema e a mudança | A cor da capa e o preço | A sua nota da escola | Uma cópia do primeiro capítulo :: Resumo é com as suas palavras.

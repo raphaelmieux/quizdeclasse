@@ -5,52 +5,52 @@ L bandeira | A Bandeira Nacional | AV.1 | Caderno Companheiro, p. 41–42; Encic
 A Como é :: Retângulo verde, losango amarelo, círculo azul com estrelas e faixa branca escrita “Ordem e Progresso”.
 A 27 estrelas :: Uma para cada estado, 26, e uma para o Distrito Federal. Elas lembram o céu do Rio de Janeiro.
 A As cores :: O povo costuma dizer: verde das matas, amarelo das riquezas, azul do céu, branco da paz. É uma explicação popular, não a única.
-? 1 O que está escrito na faixa da bandeira? :: Ordem e Progresso | Independência ou Morte | Paz e União | Amor e Ordem :: As letras são verdes sobre o branco.
-? 1 Quantas estrelas tem a bandeira? :: 27 | 26 | 21 | 50 :: 26 estados e o Distrito Federal.
-P 1 Ligue a cor ao significado popular. :: Verde = Matas | Amarelo = Riquezas | Azul = Céu | Branco = Paz :: É assim que o povo costuma explicar.
-? 2 Em que data a bandeira atual foi adotada? :: 19 de novembro de 1889 | 7 de setembro de 1822 | 15 de novembro de 1889 | 22 de abril de 1500 :: Por isso 19 de novembro é o Dia da Bandeira.
+? 1 O que está escrito na faixa da Bandeira do Brasil? {id:6953c8} :: Ordem e Progresso | Independência ou Morte | Paz e União | Amor e Ordem :: As letras são verdes sobre o branco.
+? 1 Quantas estrelas tem a Bandeira do Brasil? {id:9efade} :: 27 | 26 | 21 | 50 :: 26 estados e o Distrito Federal.
+P 1 Ligue cada cor da Bandeira do Brasil ao significado popular. {id:a8feda} :: Verde = Matas | Amarelo = Riquezas | Azul = Céu | Branco = Paz :: É assim que o povo costuma explicar.
+? 2 Em que data a Bandeira do Brasil atual foi adotada? {id:a0f80b} :: 19 de novembro de 1889 | 7 de setembro de 1822 | 15 de novembro de 1889 | 22 de abril de 1500 :: Por isso 19 de novembro é o Dia da Bandeira.
 O 2 Monte a Bandeira do Brasil, de fora para dentro. {id:076407} :: Retângulo verde > Losango amarelo > Círculo azul > Faixa branca :: Desenhe nessa ordem que fica fácil!
-? 2 As estrelas representam o céu de qual cidade? :: Rio de Janeiro | Brasília | São Paulo | Salvador :: Era a capital em 1889.
-V 2 Cada estrela fica no lugar em que o estado está no mapa. :: F :: As estrelas mostram o céu, não o mapa.
-? 3 Que constelação da bandeira ajuda a achar o sul? :: Cruzeiro do Sul | Ursa Maior | Leão | Touro :: Ela brilha no centro do círculo azul. :: Enciclopédia, 15.13
+? 2 As estrelas da Bandeira do Brasil representam o céu de qual cidade? {id:d91192} :: Rio de Janeiro | Brasília | São Paulo | Salvador :: Era a capital em 1889.
+V 2 Na Bandeira do Brasil, cada estrela fica no lugar em que o estado está no mapa. {id:dd540a} :: F :: As estrelas mostram o céu, não o mapa.
+? 2 O que cada estrela da Bandeira do Brasil representa? :: Um estado ou o Distrito Federal | Uma capital do litoral | Um presidente do país | Uma região do mapa :: São 26 estados mais o Distrito Federal: 27 estrelas. :: Lei 5.700/1971
 
 L usobandeira | Respeito à bandeira | AV.1 | Caderno Companheiro, p. 42
 A Uso certo :: Em desfile, aberta ou no mastro, à frente das outras. Em fila de mastros, no centro ou o mais perto dele.
 A Uso errado :: Hasteada rasgada, usada como toalha de mesa ou arrastada no chão.
 A Em funeral :: Pode cobrir o caixão de uma autoridade, como homenagem.
-V 1 Pode-se usar a bandeira como toalha de mesa. :: F :: Ela é símbolo da pátria, não enfeite de mesa.
-V 1 A bandeira pode ser hasteada rasgada. :: F :: Bandeira estragada deve ser trocada.
+V 1 Pode-se usar a Bandeira Nacional como toalha de mesa. {id:d11a40} :: F :: Ela é símbolo da pátria, não enfeite de mesa.
+V 1 A Bandeira Nacional pode ser hasteada rasgada. {id:156ea4} :: F :: Bandeira estragada deve ser trocada.
 ? 1 Em desfile cívico, onde vai a Bandeira Nacional? :: À frente das demais | No fim | Dobrada na bolsa | Embaixo das outras :: Aberta ou no mastro, em destaque.
-? 2 Há três mastros. Onde fica a Bandeira Nacional? :: No do centro | No da direita, sempre | No mais baixo | Em qualquer um :: É o lugar de honra.
-? 2 Em qual situação a bandeira pode cobrir um caixão? :: Na homenagem a uma autoridade que morreu | Em qualquer festa de aniversário da cidade | Quando chove e falta outra cobertura | Quando a bandeira já está rasgada :: Está entre os usos corretos do caderno.
+? 2 Há três mastros com três bandeiras. Onde fica a Bandeira Nacional? {id:d4ff1b} :: No do centro | No da direita, sempre | No mais baixo | Em qualquer um :: É o lugar de honra.
+? 2 Em qual situação a Bandeira Nacional pode cobrir um caixão? {id:c66119} :: Na homenagem a uma autoridade que morreu | Em qualquer festa de aniversário da cidade | Quando chove e falta outra cobertura | Quando a bandeira já está rasgada :: Está entre os usos corretos do caderno.
 ? 2 Qual postura mostra respeito no hasteamento? :: Em pé, em silêncio e atento | Sentado conversando | Comendo | Mexendo no celular :: No clube, siga também a ordem do líder.
-? 3 Um colega vai limpar o banco com uma bandeira de papel. O que fazer? :: Explicar o respeito e oferecer um pano | Ajudar, porque ela é só de papel | Rir e continuar conversando | Pegar outra bandeira para ir mais rápido :: Civismo também se ensina com gentileza.
+? 3 Um colega vai limpar o banco com uma bandeirinha do Brasil. O que fazer? {id:b709f6} :: Explicar o respeito e oferecer um pano | Ajudar, porque ela é só de papel | Rir e continuar conversando | Pegar outra bandeira para ir mais rápido :: Civismo também se ensina com gentileza.
 
 L visao1 | A primeira visão | AV.2 | Primeiros Escritos, p. 13–20; Caderno Companheiro, p. 43–45
 A Dezembro de 1844 :: Dois meses depois do grande desapontamento, a jovem Ellen orava com quatro amigas quando teve sua primeira visão.
 A O caminho estreito :: Ela viu o povo do advento num caminho alto rumo à Cidade Santa. Atrás, uma luz. À frente, Jesus guiando.
 A A luz de trás :: Um anjo disse que era o “clamor da meia-noite”: a mensagem de 1844 que anunciava a vinda do Noivo, da parábola das dez virgens.
-? 1 Quem estava à frente do povo no caminho? :: Jesus | Moisés | Um anjo | Pedro :: Quem olhava para Ele estava seguro.
-? 1 Para onde levava o caminho? :: Para a Cidade Santa | Para o Egito | Para o mar | Para um deserto :: É a viagem do povo de Deus.
-? 2 Em que mês e ano foi a visão? :: Dezembro de 1844 | Outubro de 1844 | Janeiro de 1863 | Maio de 1888 :: O desapontamento tinha sido em 22 de outubro. :: Primeiros Escritos; Vaso de Barro
-? 2 O que era a luz atrás do povo? :: O clamor da meia-noite | O sol nascendo | Uma fogueira | Uma estrela cadente :: Ela iluminava todo o caminho.
-? 2 O que acontecia com quem negava a luz? :: Tropeçava e caía do caminho | Chegava antes dos outros | Virava guia do povo | Voltava ao começo da estrada :: Perdiam de vista Jesus.
-? 2 De que parábola vem a expressão “clamor da meia-noite”? :: Das dez virgens | Do semeador | Da ovelha perdida | Do rico insensato :: À meia-noite se ouviu: o noivo vem! :: Mateus 25:6
-? 3 Alguns cansaram e disseram que a cidade estava longe. O que Jesus fez? :: Animou-os erguendo o braço cheio de luz | Mandou que voltassem para casa | Mostrou um atalho bem mais curto | Ficou bravo e parou de guiar :: Quando você cansar, olhe para Ele.
+? 1 Na primeira visão de Ellen White, como era o caminho por onde o povo andava? :: Reto e estreito, bem alto | Largo, no meio da cidade | Escondido debaixo da terra | Feito de água e areia :: O povo do advento andava num caminho reto e estreito, muito acima do mundo.
+? 1 Na primeira visão de Ellen White, para onde levava o caminho? {id:fe0004} :: Para a Cidade Santa | Para o Egito | Para o mar | Para um deserto :: É a viagem do povo de Deus.
+? 2 Em que mês e ano Ellen White teve a primeira visão? {id:ee7b9c} :: Dezembro de 1844 | Outubro de 1844 | Janeiro de 1863 | Maio de 1888 :: O desapontamento tinha sido em 22 de outubro. :: Primeiros Escritos; Vaso de Barro
+? 2 Na primeira visão de Ellen White, havia uma luz atrás do povo. O que era ela? {id:fe6d40} :: O clamor da meia-noite | O sol nascendo | Uma fogueira | Uma estrela cadente :: Ela iluminava todo o caminho.
+? 2 Na primeira visão de Ellen White, o que acontecia com quem negava a luz do caminho? {id:1fa851} :: Tropeçava e caía do caminho | Chegava antes dos outros | Virava guia do povo | Voltava ao começo da estrada :: Perdiam de vista Jesus.
+? 2 De que parábola vem a expressão “clamor da meia-noite”, usada pelos pioneiros do advento? {id:31e204} :: Das dez virgens | Do semeador | Da ovelha perdida | Do rico insensato :: À meia-noite se ouviu: o noivo vem! :: Mateus 25:6
+? 3 Na primeira visão de Ellen White, alguns cansaram de andar para a cidade. O que Jesus fez? {id:7c7894} :: Animou-os erguendo o braço cheio de luz | Mandou que voltassem para casa | Mostrou um atalho bem mais curto | Ficou bravo e parou de guiar :: Quando você cansar, olhe para Ele.
 
 L visao2 | A Cidade Santa | AV.2 | Primeiros Escritos, p. 13–20; Caderno Companheiro, p. 43–45
 A Jesus volta :: Na visão, aparece uma nuvenzinha no oriente, que cresce e fica branca e brilhante. Os que dormiam em Cristo ressuscitam.
 A Coroas e árvore da vida :: Jesus põe coroas, dá harpas e palmas. Dentro da cidade há o rio e a árvore da vida.
 A Fitch e Stockman :: Dois pregadores do advento que tinham morrido antes do desapontamento. Na visão, eles estavam salvos.
 A Vontade de ficar :: Ellen pediu para comer do fruto. Jesus disse que ainda não: ela devia voltar e contar o que viu.
-? 1 O que Jesus colocou na cabeça dos salvos? :: Coroas | Lenços | Flores | Capacetes :: E deu harpas de ouro e palmas de vitória.
-? 1 Que árvore Ellen viu na cidade? :: A árvore da vida | Uma figueira seca | Um cedro | Um ipê :: O tronco ficava dos dois lados do rio.
-? 2 Quem eram Fitch e Stockman? :: Pregadores do advento que já tinham morrido | Irmãos de Ellen que moravam muito longe | Anjos que guiavam o povo pelo caminho | Reis que receberam coroas mais bonitas :: Por isso não viram o desapontamento de 1844.
-? 2 Como estavam os animais na Nova Terra? :: Juntos e em paz | Presos | Brigando | Dormindo :: Leão, cordeiro, leopardo e lobo, todos juntos.
-? 2 O que os salvos faziam fora da cidade? :: Cuidavam do campo e colhiam flores que não murcham | Dormiam o dia inteiro debaixo da árvore da vida | Construíam muros mais altos em volta da cidade | Vendiam as coroas para comprar casas maiores :: Na Nova Terra há trabalho feliz, louvor e natureza.
+? 1 Na visão de Ellen White, o que Jesus colocou na cabeça dos salvos? {id:655e2a} :: Coroas | Lenços | Flores | Capacetes :: E deu harpas de ouro e palmas de vitória.
+? 1 Que árvore Ellen White viu na Cidade Santa? {id:63e429} :: A árvore da vida | Uma figueira seca | Um cedro | Um ipê :: O tronco ficava dos dois lados do rio.
+? 2 Ellen White viu na Cidade Santa dois conhecidos, Fitch e Stockman. Quem eram eles? {id:5906b3} :: Pregadores do advento que já tinham morrido | Irmãos de Ellen que moravam muito longe | Anjos que guiavam o povo pelo caminho | Reis que receberam coroas mais bonitas :: Por isso não viram o desapontamento de 1844.
+? 2 Na visão de Ellen White, como estavam os animais na Nova Terra? {id:4f7509} :: Juntos e em paz | Presos | Brigando | Dormindo :: Leão, cordeiro, leopardo e lobo, todos juntos.
+? 2 Na visão de Ellen White, o que os salvos faziam fora da Cidade Santa? {id:a1522f} :: Cuidavam do campo e colhiam flores que não murcham | Dormiam o dia inteiro debaixo da árvore da vida | Construíam muros mais altos em volta da cidade | Vendiam as coroas para comprar casas maiores :: Na Nova Terra há trabalho feliz, louvor e natureza.
 O 2 O que Ellen White viu em sua primeira visão? Coloque em ordem. {id:c3641b} :: Caminho estreito > Nuvem no oriente > Mortos em Cristo ressuscitam > Mar de vidro e coroas > Entrada na cidade :: Do caminho difícil à festa.
-? 2 Como Ellen se sentiu quando a visão terminou? :: Triste, com saudade daquele lugar | Com raiva por ter acordado | Sem lembrar de quase nada | Com medo de contar o que viu :: A Terra pareceu escura depois de ver o Céu.
-? 3 Quando lembraram das provações, os salvos disseram: :: Que era fácil alcançar o Céu | Que não valeu a pena | Que queriam voltar | Que esqueceram Jesus :: Perto da glória, as dificuldades ficaram pequenas.
+? 2 Como Ellen White se sentiu quando a primeira visão terminou? {id:548bb7} :: Triste, com saudade daquele lugar | Com raiva por ter acordado | Sem lembrar de quase nada | Com medo de contar o que viu :: A Terra pareceu escura depois de ver o Céu.
+? 3 Na visão de Ellen White, os salvos lembraram das provações da Terra. O que disseram? {id:92ff7f} :: Que era fácil alcançar o Céu | Que não valeu a pena | Que queriam voltar | Que esqueceram Jesus :: Perto da glória, as dificuldades ficaram pequenas.
 
 L profetas | Como Deus usa profetas | AV.2 | Caderno Companheiro, p. 46; Enciclopédia, 15
 A Mensageiros :: Profeta é alguém que Deus escolhe para dar Suas mensagens. Pode ser homem ou mulher, jovem ou velho.
@@ -61,8 +61,8 @@ N 1 João 4:1 :: Amados, não creiam em qualquer espírito, mas examinem os esp�
 ? 1 A quem Deus revela Seus planos, segundo Amós 3:7? :: Aos Seus servos, os profetas | Aos reis e aos generais | Aos que leem as estrelas | Aos mais ricos do povo :: Deus não deixa o povo sem aviso. :: Amós 3:7
 ? 1 O que 1 João 4:1 manda fazer com quem diz falar por Deus? :: Examinar | Acreditar logo | Rir | Fugir :: Fé não é acreditar em tudo. :: 1 João 4:1
 ? 2 Qual é o primeiro teste de um profeta? :: Concordar com a Bíblia | Ser famoso e ter fãs | Falar bonito e bem alto | Fazer coisas incríveis :: A Bíblia é a regra que mede todas as outras mensagens.
-? 2 O que o falso espírito nega, em 1 João 4? :: Que Jesus veio como ser humano | Que Davi foi rei de Israel | Que Moisés recebeu a Lei | Que Paulo escreveu cartas :: O profeta verdadeiro exalta a Jesus. :: 1 João 4:2–3
-P 2 Ligue o profeta à missão. :: Samuel = Ungiu Davi | Natã = Mostrou o pecado de Davi | Moisés = Guiou Israel | Joel = Anunciou sonhos e visões no fim :: O caderno pede três textos do passado e um do futuro. :: 1 Samuel 16; 2 Samuel 12; Joel 2:28
+? 2 Em 1 João 4, o que o espírito que não vem de Deus nega? {id:db8538} :: Que Jesus veio como ser humano | Que Davi foi rei de Israel | Que Moisés recebeu a Lei | Que Paulo escreveu cartas :: O profeta verdadeiro exalta a Jesus. :: 1 João 4:2–3
+P 2 Ligue cada profeta à sua missão. {id:746990} :: Samuel = Ungiu Davi | Natã = Mostrou o pecado de Davi | Moisés = Guiou Israel | Joel = Anunciou sonhos e visões no fim :: O caderno pede três textos do passado e um do futuro. :: 1 Samuel 16; 2 Samuel 12; Joel 2:28
 ? 2 Joel 2:28 diz que quem profetizará? :: Filhos e filhas | Só os velhos | Só os reis | Ninguém :: Deus promete derramar o Espírito sobre todos. :: Joel 2:28
 ? 3 Um vídeo diz que um “profeta” marcou o dia da volta de Jesus. Você: :: Compara com a Bíblia, que diz que ninguém sabe | Compartilha logo, para avisar todos os amigos | Para de estudar e fica esperando esse dia | Acredita, porque o vídeo tem muitas curtidas :: Mateus 24:36 já responde. :: 1 João 4:1; Mateus 24:36
 V 2 Para os adventistas, os livros de Ellen White substituem a Bíblia. :: F :: Eles apontam para a Bíblia, que é a regra da fé.
@@ -73,11 +73,11 @@ A Honrar os pais :: O requisito pede uma lista de como seus pais ou responsávei
 A Convide um amigo :: Leve um amigo para uma atividade missionária ou comunitária. Servir junto é divertido.
 A Cerimônias :: Admissão em lenço: a entrada oficial no clube. Investidura: entrega das insígnias de quem cumpriu os requisitos. Dia do Desbravador: festa e testemunho.
 N Êxodo 20:12 :: Honre o seu pai e a sua mãe, a fim de que você tenha vida longa na terra que o SENHOR, o seu Deus, lhe dá.
-? 1 Complete: “Honre o seu pai e a sua ____”. :: mãe | casa | igreja | cidade :: É o quinto mandamento. :: Êxodo 20:12 {NVI}
+? 1 Complete o quinto mandamento: “Honre o seu pai e a sua ____”. {id:066716} :: mãe | casa | igreja | cidade :: É o quinto mandamento. :: Êxodo 20:12 {NVI}
 ? 1 Em qual cerimônia o desbravador entra oficialmente no clube? :: Admissão em lenço | Investidura | Ceia | Formatura :: É quando ele recebe o lenço.
 ? 1 O que a investidura reconhece? :: Requisitos concluídos | O aniversário | O tamanho do clube | A melhor barraca :: É o dia de receber o distintivo da classe.
-? 2 Qual destas é uma boa atitude nova para a lista? :: Arrumar a cama sem ninguém pedir | Responder “já vou” e não ir | Esconder o boletim | Reclamar baixinho :: Respeito aparece em coisas pequenas.
-P 2 Ligue a cerimônia à ideia. :: Admissão em lenço = Entrada no clube | Investidura = Classe concluída | Dia do Desbravador = Festa e testemunho :: Cada uma tem o seu motivo.
+? 2 O cartão pede uma lista de atitudes novas para ajudar em casa. Qual destas serve? {id:cdb755} :: Arrumar a cama sem ninguém pedir | Responder “já vou” e não ir | Esconder o boletim | Reclamar baixinho :: Respeito aparece em coisas pequenas.
+P 2 Ligue cada cerimônia do clube à sua ideia. {id:e0a30d} :: Admissão em lenço = Entrada no clube | Investidura = Classe concluída | Dia do Desbravador = Festa e testemunho :: Cada uma tem o seu motivo.
 ? 3 Sua mãe chegou cansada do trabalho. Como honrá-la? :: Ajudar no jantar e ouvir como foi o dia | Pedir um lanche e voltar para o jogo | Aumentar a música para animar a casa | Lembrar que ela chegou atrasada :: Honrar é perceber o outro.
 ? 2 Como melhorar uma cerimônia do clube? :: Sugerindo ideias criativas com respeito | Reclamando depois que tudo acabou | Conversando durante os discursos | Chegando só na hora da foto :: O caderno pede justamente suas ideias.
 
@@ -85,10 +85,10 @@ L mochila2 | Arrumar a mochila | AV.11 | Caderno Companheiro, p. 55–56; Encicl
 A O lema :: Da natureza só se tiram fotos, só se deixam pegadas e só se mata o tempo.
 A Onde vai cada coisa :: Pesado: perto das costas, na altura do meio. Leve: mais longe. O que se usa na emergência: fácil de pegar.
 A Escolher bem :: Olhe o tamanho, as alças acolchoadas e a barrigueira, que passa o peso para o quadril. O peso certo depende de você e do caminho: peça ajuda ao líder.
-? 1 No lema, o que se deixa na trilha? :: Pegadas | Lixo | Placas | Fogueiras :: Nada além de pegadas.
-? 1 No lema, o que se tira da natureza? :: Fotos | Flores | Pedras | Conchas :: A lembrança vai na câmera e na memória.
+? 2 Por que o bom excursionista anda só na trilha, sem abrir atalhos? :: Para não estragar as plantas e o solo | Para gastar mais tempo no passeio | Para deixar a mochila mais leve | Para não precisar de um guia :: Atalhos pisoteiam plantas, fazem a terra escorrer na chuva e confundem quem vem depois.
+? 1 No lema do excursionista, o que se pode tirar da natureza? {id:b5eaf0} :: Fotos | Flores | Pedras | Conchas :: A lembrança vai na câmera e na memória.
 ? 2 Para que serve a barrigueira da mochila? :: Passar o peso para o quadril | Guardar a garrafa de água | Deixar a mochila mais bonita | Prender o boné e o casaco :: Os ombros agradecem.
-? 2 O que deve ficar fácil de pegar? :: Capa de chuva, água e primeiros socorros | Pijama, travesseiro e livro de histórias | Comida do último dia e panelas | Saco de dormir e roupa de sábado :: Você pode precisar deles na trilha.
+? 2 Na mochila, o que deve ficar fácil de pegar durante a caminhada? {id:20a0ad} :: Capa de chuva, água e primeiros socorros | Pijama, travesseiro e livro de histórias | Comida do último dia e panelas | Saco de dormir e roupa de sábado :: Você pode precisar deles na trilha.
 O 2 Como preparar a mochila para uma caminhada? Coloque em ordem. {id:d039e7} :: Fazer a lista > Separar o que é necessário > Embalar em sacos que não molham > Pôr o pesado perto das costas > Ajustar as alças :: Mochila boa começa na lista.
 ? 3 A mochila puxa você para trás. O que fazer? :: Trazer o peso para perto das costas | Pendurar mais coisas fora | Andar mais rápido | Soltar as alças :: Peso longe do corpo desequilibra.
 ? 2 Qual é o jeito mais seguro de pôr uma mochila pesada? :: Dobrar os joelhos ou pedir ajuda a um companheiro | Jogar nas costas de uma vez, bem depressa | Puxar por uma alça só, girando o corpo | Dobrar as costas e deixar as pernas retas :: Assim você protege as costas.
@@ -97,11 +97,11 @@ L clima | Roupa e saco de dormir | AV.11 | Caderno Companheiro, p. 55; Enciclop�
 A Em camadas :: A de baixo tira o suor, a do meio esquenta, a de fora corta vento e chuva.
 A Cada clima :: Chuva: capa e roupa seca de reserva. Calor: roupa leve, boné, protetor e muita água. Frio: camadas, gorro e luvas.
 A Dormir :: Cada saco de dormir indica a temperatura para a qual foi feito. Compare com a noite mais fria prevista.
-? 1 O que levar numa excursão com chuva? :: Capa e roupa seca de reserva | Só chinelo | Guarda-sol | Casaco de algodão grosso :: Guarde a roupa seca em saco impermeável.
+? 1 Que roupa levar numa excursão com previsão de chuva? {id:2c3276} :: Capa e roupa seca de reserva | Só chinelo | Guarda-sol | Casaco de algodão grosso :: Guarde a roupa seca em saco impermeável.
 ? 1 No calor forte, o que é indispensável? :: Água, boné e protetor solar | Luvas, gorro e cachecol | Cobertor e casaco grosso | Botas de neve e capa :: E pausas na sombra.
 ? 2 Por que evitar algodão no frio com chuva? :: Molhado, ele perde o calor | Ele é caro | Ele rasga | Ele encolhe na hora :: Prefira tecidos que secam rápido.
-P 2 Ligue a camada à função. :: De baixo = Tira o suor da pele | Do meio = Esquenta | De fora = Corta vento e chuva :: Vista e tire conforme o clima.
-? 2 Como escolher o saco de dormir? :: Pela temperatura indicada na etiqueta | Pela cor que combina com a barraca | Pelo preço, sempre o mais caro | Pelo tamanho, sempre o mais curto :: Compare com a previsão da noite.
+P 2 Ligue cada camada de roupa para o frio à sua função. {id:7f5fb3} :: De baixo = Tira o suor da pele | Do meio = Esquenta | De fora = Corta vento e chuva :: Vista e tire conforme o clima.
+? 2 Como saber se um saco de dormir serve para o frio do lugar? {id:391c0d} :: Pela temperatura indicada na etiqueta | Pela cor que combina com a barraca | Pelo preço, sempre o mais caro | Pelo tamanho, sempre o mais curto :: Compare com a previsão da noite.
 ? 2 Que calçado é melhor para trilha? :: Fechado, firme e já amaciado | Novo, usado pela primeira vez | Aberto, como um chinelo leve | Bonito, de sola bem lisa :: Calçado novo faz bolha.
 ? 3 Você começou a caminhada com três blusas e está suando. O que fazer? :: Tirar uma camada antes de encharcar | Esperar a roupa secar no corpo | Beber menos água, para suar menos | Correr, para o vento secar o suor :: Roupa suada vira frio na primeira parada.
 
@@ -111,8 +111,8 @@ A Menos volume :: Tire das caixas, separe por refeição em saquinhos e etiquete
 A Sem panela :: O caderno pede 20 alimentos que dá para preparar sem utensílios. Pão no espeto, batata assada, milho e banana na brasa são exemplos.
 ? 1 Qual destes é bom para o lanche da trilha? :: Castanhas e frutas secas | Sorvete de chocolate | Bolo com creme e morango | Sopa quente na tigela :: Leve e cheio de energia.
 ? 1 O que dá para assar na brasa sem panela? :: Milho na palha | Arroz | Sopa | Mingau :: Batata e banana também.
-? 2 Como ocupar menos espaço com comida? :: Separar por refeição, sem as caixas | Levar tudo em latas grandes | Levar os vidros | Não levar comida :: E escreva o nome em cada saquinho.
-? 2 Qual cardápio serve para 2 dias sem geladeira? :: Aveia, macarrão, lentilha e frutas | Leite aberto e queijo fresco | Maionese e salada | Iogurte e creme :: Alimentos secos aguentam a viagem.
+? 2 Como a comida ocupa menos espaço na mochila? {id:c41c84} :: Separar por refeição, sem as caixas | Levar tudo em latas grandes | Levar os vidros | Não levar comida :: E escreva o nome em cada saquinho.
+? 2 Qual cardápio serve para uma excursão de 2 dias sem geladeira? {id:9faf1a} :: Aveia, macarrão, lentilha e frutas | Leite aberto e queijo fresco | Maionese e salada | Iogurte e creme :: Alimentos secos aguentam a viagem.
 ? 2 Com quem e quando se cozinha no fogo? :: Com um adulto, onde é permitido | Sozinho, dentro da barraca | Perto do mato seco | Em qualquer lugar :: Fogo é ferramenta, não brinquedo.
 O 2 Hora de cozinhar na trilha. Coloque em ordem. {id:924ce9} :: Lavar as mãos > Preparar com água segura > Cozinhar bem > Comer > Guardar todo o lixo :: Barriga boa, caminhada boa.
 ? 3 Para a excursão, por que escolher alimentos de supermercado simples? :: São fáceis de achar e baratos | São os que mais pesam na mochila | São os que estragam mais rápido | São os únicos que têm sabor :: Não precisa de comida especial para acampar bem.
@@ -127,44 +127,44 @@ A Cobra :: Repouso, tirar anéis e pulseiras e ir logo ao hospital. Nunca cortar
 ? 2 Um amigo está muito quente e confuso depois de horas no sol. O que é? :: Possível insolação: emergência | Sono normal depois do almoço | Fome: basta dar um lanche | Cãibra: basta alongar a perna :: Chame um adulto e o 192, leve para a sombra e ajude a resfriar.
 ? 2 Tremores, fala enrolada e lentidão no frio podem ser: :: Hipotermia | Insolação | Bolha | Alergia :: Tire do vento, troque a roupa molhada, aqueça aos poucos e peça ajuda.
 ? 2 O que fazer com uma bolha no pé? :: Proteger e não estourar | Estourar com espinho | Continuar sem meia | Passar areia :: Bolha aberta pode infeccionar.
-? 2 Queimadura de sol: o que ajuda? :: Sair do sol e resfriar com água fresca | Passar manteiga ou pasta de dente | Esfregar gelo direto na pele | Continuar no sol para acostumar :: Melhor ainda é prevenir com protetor e boné.
+? 2 Um amigo está com queimadura de sol. O que ajuda? {id:44d62e} :: Sair do sol e resfriar com água fresca | Passar manteiga ou pasta de dente | Esfregar gelo direto na pele | Continuar no sol para acostumar :: Melhor ainda é prevenir com protetor e boné.
 ? 2 Quais são sinais de desidratação? :: Sede, fraqueza e tontura | Fome, alegria e risada | Coceira e espirro | Soluço e sono leve :: Beba água aos poucos durante todo o caminho.
-? 3 No caminho, alguém está desmaiado. Você pode dar água para ele beber? :: Não, ele pode se engasgar | Sim, bastante e bem rápido | Sim, com um pouco de açúcar | Sim, desde que esteja gelada :: Quem está inconsciente não pode engolir. Chame ajuda.
+? 3 No caminho, alguém está desmaiado. Pode dar água para a pessoa beber? {id:6238a3} :: Não, ele pode se engasgar | Sim, bastante e bem rápido | Sim, com um pouco de açúcar | Sim, desde que esteja gelada :: Quem está inconsciente não pode engolir. Chame ajuda.
 
 T mestre15 | Mestre dos nós e da mata | floresta | Guardião Nativo | folha
 L quinze | Quadro de 15 nós | AV.10 | Caderno Companheiro, p. 54; Enciclopédia, 15.11
 A Seu quadro :: Escolha 15 nós, faça com cordas iguais, prenda numa tábua e escreva o nome e o uso de cada um.
 A Famílias de nós :: De ponta: simples, oito. De união: direito, escota, pescador. De alça: lais de guia. De fixação: fiel, ribeira, fateixa. De encurtar: catau.
 A Nós raros :: Borboleta alpina: alça no meio da corda. Constritor: aperta um feixe com força. Prússico: agarra outra corda quando puxado.
-? 1 Quantos nós o quadro precisa ter? :: 15 | 9 | 10 | 27 :: Um a um, com calma.
-P 2 Ligue a família ao nó. :: Ponta = Oito | União = Escota | Alça = Lais de guia | Fixação = Volta do fiel :: Agrupar ajuda a lembrar.
+? 1 Quantos nós precisa ter o quadro de nós de Companheiro de Excursionismo? {id:d0461e} :: 15 | 9 | 10 | 27 :: Um a um, com calma.
+P 2 Ligue cada família de nós a um exemplo. {id:b62eea} :: Ponta = Oito | União = Escota | Alça = Lais de guia | Fixação = Volta do fiel :: Agrupar ajuda a lembrar.
 ? 2 Que nó faz uma alça no meio da corda? :: Borboleta alpina | Simples | Direito | Catau :: Ele não precisa das pontas.
-? 2 Que nó encurta a corda sem cortar? :: Catau | Fateixa | Escota | Oito :: Também isola um pedaço gasto.
+? 2 Uma corda tem um trecho gasto no meio, e você não quer cortá-la. Como o catau ajuda? :: Encurta a corda e poupa a parte gasta | Costura de novo os fios rompidos | Deixa a corda inteira mais grossa | Une a corda a outra mais nova :: No catau, o trecho gasto fica no meio das voltas, sem receber a força. Mesmo assim, troque a corda logo.
 ? 2 Que nó aperta um feixe de gravetos com força? :: Constritor | Lais de guia | Oito | Borboleta alpina :: E pode ser bem difícil de desfazer.
 ? 2 Que nó é uma união de dois cordões parecidos? :: Pescador | Fateixa | Catau | Volta da ribeira :: Um nó corre contra o outro.
-? 3 Para arrastar um tronco leve, qual nó? :: Volta da ribeira | Nó de escota | Nó de oito | Nó catau :: Ela aperta em torno do tronco quando a corda é puxada.
-? 3 Que nome técnico tem a ponta livre da corda? :: Chicote | Seio | Alça | Falcaça :: Seio é a curva em U. Falcaça protege a ponta de desfiar.
+? 3 Para arrastar um tronco leve, qual nó se usa? {id:945953} :: Volta da ribeira | Nó de escota | Nó de oito | Nó catau :: Ela aperta em torno do tronco quando a corda é puxada.
+? 1 O que acontece com o chicote, a ponta livre da corda, se ele não receber acabamento? :: Desfia | Encolhe | Endurece | Muda de cor :: Uma falcaça ou um nó de ponta impede que os fios se soltem.
 
 L avesnativas | Aves nativas | AV.7 | Caderno Companheiro, p. 51; Enciclopédia, 15.9
 A Nativa :: É a espécie que já vivia aqui, não foi trazida de fora. O pardal, por exemplo, veio de outros lugares.
 A Fáceis de reconhecer :: João-de-barro faz ninho em forma de forno. Quero-quero dá alarme. Tucano-toco tem bico laranja enorme.
 A Mais algumas :: Arara-canindé: azul e amarela. Seriema: pernas longas e canto forte. Biguá: abre as asas para secar.
-Q 1 Que ave sou eu? :: Construo com barro / Minha casa parece um forno / Sou marrom :: João-de-barro | Quero-quero | Biguá | Carcará :: Um pequeno pedreiro!
-Q 2 Que ave sou eu? :: Mergulho para pescar / Sou preta / Abro as asas para secar :: Biguá | Garça | Seriema | Tucano-toco :: Fica parecendo um varal.
+Q 1 Que ave construtora do Brasil sou eu? {id:714ae9} :: Construo com barro / Minha casa parece um forno / Sou marrom :: João-de-barro | Quero-quero | Biguá | Carcará :: Um pequeno pedreiro!
+Q 2 Que ave das águas do Brasil sou eu? {id:306329} :: Mergulho para pescar / Sou preta / Abro as asas para secar :: Biguá | Garça | Seriema | Tucano-toco :: Fica parecendo um varal.
 ? 1 Qual destas aves NÃO é nativa do Brasil? :: Pardal | Sabiá-laranjeira | Tucano-toco | Seriema :: O pardal foi trazido de fora.
-P 2 Ligue a ave à marca. :: Arara-canindé = Azul e amarela | Sabiá-laranjeira = Barriga alaranjada | Coruja-buraqueira = Vive perto de tocas | Quero-quero = Penacho e grito de alarme :: Observe com calma e anote.
+P 2 Ligue cada ave do Brasil à sua marca. {id:b787da} :: Arara-canindé = Azul e amarela | Sabiá-laranjeira = Barriga alaranjada | Coruja-buraqueira = Vive perto de tocas | Quero-quero = Penacho e grito de alarme :: Observe com calma e anote.
 ? 2 Que ave de pernas longas tem canto muito forte no campo? :: Seriema | Beija-flor | Coleirinho | Rolinha :: Dá para ouvir de longe.
-? 2 Que ave grande não voa e corre pelos campos? :: Ema | Carcará | Urubu | Garça :: É a maior ave do Brasil. :: Enciclopédia, 15.9
+? 2 Que ave grande do Brasil não voa e corre pelos campos? {id:1b268d} :: Ema | Carcará | Urubu | Garça :: É a maior ave do Brasil. :: Enciclopédia, 15.9
 ? 3 Qual o jeito certo de observar aves? :: Em silêncio, de longe, anotando | De perto, tocando nos ninhos | Em grupo, falando bem alto | Jogando pedrinhas para voarem :: Quem respeita vê mais.
 
 L arvoresnativas | Árvores nativas | AV.7 | Caderno Companheiro, p. 51; Enciclopédia, 15.9
 A Copas famosas :: Araucária: copa em forma de candelabro e pinhões. Ipê-amarelo: fica sem folhas e coberto de flores.
 A Frutas daqui :: Jabuticaba nasce no tronco. Pitanga tem gominhos vermelhos. Pequi tem caroço com espinhos.
 A Casa da mata :: Embaúba cresce rápido onde a mata foi derrubada. Mangue-vermelho tem raízes que parecem escoras.
-Q 1 Que árvore sou eu? :: Minha copa parece um candelabro / Dou pinhões / Gosto de frio :: Araucária | Buriti | Ipê | Pequi :: É o símbolo do Paraná.
-? 1 Que árvore dá frutos grudados no tronco? :: Jabuticabeira | Pitangueira | Ipê-amarelo | Embaúba :: As bolinhas pretas cobrem o tronco.
-? 2 Que fruto exige cuidado por causa dos espinhos do caroço? :: Pequi | Pitanga | Jabuticaba | Ingá :: Roa de leve, nunca morda o caroço.
-P 2 Ligue a árvore à marca. :: Mangue-vermelho = Raízes como escoras | Ingá = Vagem comprida com polpa branca | Jatobá = Fruto de casca bem dura | Ipê-amarelo = Coberto de flores amarelas :: Doze árvores nativas? Já são quase!
+Q 1 Que árvore do Sul do Brasil sou eu? {id:9ed81c} :: Minha copa parece um candelabro / Dou pinhões / Gosto de frio :: Araucária | Buriti | Ipê | Pequi :: É o símbolo do Paraná.
+? 1 Que árvore do Brasil dá frutos grudados no tronco? {id:09afcb} :: Jabuticabeira | Pitangueira | Ipê-amarelo | Embaúba :: As bolinhas pretas cobrem o tronco.
+? 2 Que fruto do Cerrado exige cuidado por causa dos espinhos do caroço? {id:522288} :: Pequi | Pitanga | Jabuticaba | Ingá :: Roa de leve, nunca morda o caroço.
+P 2 Ligue cada árvore do Brasil à sua marca. {id:f03f8e} :: Mangue-vermelho = Raízes como escoras | Ingá = Vagem comprida com polpa branca | Jatobá = Fruto de casca bem dura | Ipê-amarelo = Coberto de flores amarelas :: Doze árvores nativas? Já são quase!
 ? 2 Que árvore é uma das primeiras a crescer onde a mata caiu? :: Embaúba | Araucária | Jequitibá | Pau-brasil :: Ela faz sombra para as outras voltarem.
 ? 2 Que palmeira indica lugar com água? :: Buriti | Baru | Angico | Aroeira :: Cresce nas veredas.
-? 3 Quer mostrar uma árvore no caderno. O que é melhor? :: Fotografar e recolher só folhas caídas, com autorização | Arrancar um galho bem bonito e cheio de flores | Descascar um pedaço do tronco para colar no caderno | Gravar o nome da árvore na casca com canivete :: Lembre-se do lema: só fotos, só pegadas.
+? 3 Você quer mostrar uma árvore da mata no seu caderno. O que é melhor? {id:4e4077} :: Fotografar e recolher só folhas caídas, com autorização | Arrancar um galho bem bonito e cheio de flores | Descascar um pedaço do tronco para colar no caderno | Gravar o nome da árvore na casca com canivete :: Lembre-se do lema: só fotos, só pegadas.

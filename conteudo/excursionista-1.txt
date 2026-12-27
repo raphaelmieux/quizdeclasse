@@ -5,11 +5,11 @@ L objetivoja | O Objetivo JA | I.3 | Caderno Excursionista, p. 6
 A O objetivo :: Salvar do pecado e guiar no serviço.
 A Dois verbos :: Salvar vem primeiro. Quem foi salvo por Jesus quer servir. Um não anda sem o outro.
 ? 1 Complete o Objetivo JA: “Salvar do ____ e guiar no serviço”. :: pecado | perigo | medo | atraso :: Só Jesus salva. A gente leva as pessoas até Ele.
-? 1 Qual é a segunda parte do Objetivo JA? :: Guiar no serviço | Vencer no esporte | Viajar em grupo | Crescer em número :: Fé que não serve ninguém está pela metade.
-? 2 Por que “salvar” vem antes de “guiar no serviço”? :: Servimos porque Jesus nos amou primeiro | Servir é menos importante para Deus | Só quem já é adulto pode servir | A frase ficou mais bonita assim :: Serviço é resposta de amor, não pagamento.
+? 2 O Objetivo JA fala em “guiar no serviço”. O que é guiar alguém no serviço? :: Servir junto e mostrar o caminho | Mandar e ficar olhando de longe | Fazer tudo no lugar da pessoa | Dar nota para quem trabalha :: O jovem que Jesus salvou aprende a servir com quem já serve.
+? 2 No Objetivo JA, por que “salvar” vem antes de “guiar no serviço”? {id:d607f0} :: Servimos porque Jesus nos amou primeiro | Servir é menos importante para Deus | Só quem já é adulto pode servir | A frase ficou mais bonita assim :: Serviço é resposta de amor, não pagamento.
 V 2 Quem ajuda bastante gente ganha a salvação pelo esforço. :: F :: A salvação é presente de Deus. As boas obras vêm depois. :: Efésios 2:8–10
 P 2 Ligue cada ideal JA à sua frase. :: Alvo = O advento a todo o mundo em minha geração | Lema = O amor de Cristo me motiva | Objetivo = Salvar do pecado e guiar no serviço :: Aonde ir, por que ir e o que fazer.
-? 2 Qual destas ações mostra as duas partes do objetivo? :: Orar com um amigo e chamá-lo para servir | Decorar o objetivo e recitar mais rápido | Usar o uniforme completo todo domingo | Ganhar a gincana entre as unidades :: Leva a Jesus e envolve no serviço.
+? 2 Qual destas ações mostra as duas partes do Objetivo JA? {id:798f8b} :: Orar com um amigo e chamá-lo para servir | Decorar o objetivo e recitar mais rápido | Usar o uniforme completo todo domingo | Ganhar a gincana entre as unidades :: Leva a Jesus e envolve no serviço.
 ? 3 Sua unidade só pensa em passeio. Que ideia combina com o Objetivo JA? :: Unir o passeio a uma visita que ajude alguém | Cancelar todos os passeios até o ano que vem | Fazer o dobro de passeios durante o mês | Deixar que só os líderes façam o serviço :: Aventura e serviço combinam muito bem!
 
 L apostolos | Doze nomes | II.1 | Caderno Excursionista, p. 9; Marcos 3:13–19
@@ -19,22 +19,22 @@ A Os outros oito :: Filipe, Bartolomeu, Mateus, Tomé, Tiago filho de Alfeu, Tad
 ? 1 Quantos apóstolos Jesus escolheu? :: Doze | Sete | Dez | Setenta :: O mesmo número das tribos de Israel. :: Marcos 3:14
 ? 1 Que nome Jesus deu a Simão? :: Pedro | Paulo | Tadeu | Tomé :: Quer dizer “pedra”. :: Marcos 3:16
 ? 2 Quem Jesus chamou de “filhos do trovão”? :: Tiago e João | Pedro e André | Filipe e Tomé | Mateus e Tadeu :: Filhos de Zebedeu, e bem esquentados! :: Marcos 3:17
-? 2 Qual apóstolo cobrava impostos? :: Mateus | Bartolomeu | André | Tiago :: Jesus o chamou na mesa de trabalho. :: Mateus 9:9
-? 2 Onde Jesus estava quando escolheu os doze? :: Num monte | Num barco | No Templo | Num jardim :: Antes de escolher, passou a noite orando. :: Marcos 3:13; Lucas 6:12
-P 2 Ligue o apóstolo à dica. :: André = Irmão de Pedro | João = Irmão de Tiago | Tomé = Quis ver as marcas para crer | Judas Iscariotes = Traiu Jesus :: Cada um com seu jeito e sua história.
-V 2 Paulo era um dos doze apóstolos que andaram com Jesus. :: F :: Paulo encontrou Jesus depois, na estrada de Damasco. :: Atos 9
-? 2 Quem ocupou o lugar de Judas? :: Matias | Barnabé | Estêvão | Timóteo :: Os discípulos oraram antes de escolher. :: Atos 1:24–26
-? 3 O grupo tinha um cobrador de impostos e um zelote, que odiava Roma. O que isso ensina? :: Jesus une pessoas bem diferentes | Só vale andar com gente igual a mim | Mateus devia ter sido expulso | Pessoas opostas nunca se entendem :: No clube também é assim. :: Marcos 3:18
+? 2 Qual dos apóstolos de Jesus cobrava impostos? {id:617f4f} :: Mateus | Bartolomeu | André | Tiago :: Jesus o chamou na mesa de trabalho. :: Mateus 9:9
+? 2 Onde Jesus estava quando escolheu os apóstolos? {id:d30cbf} :: Num monte | Num barco | No Templo | Num jardim :: Antes de escolher, passou a noite orando. :: Marcos 3:13; Lucas 6:12
+P 2 Ligue cada apóstolo à sua dica. {id:6f6726} :: André = Irmão de Pedro | João = Irmão de Tiago | Tomé = Quis ver as marcas para crer | Judas Iscariotes = Traiu Jesus :: Cada um com seu jeito e sua história.
+V 2 Paulo era um dos apóstolos que andaram com Jesus pela Galileia. {id:fbd022} :: F :: Paulo encontrou Jesus depois, na estrada de Damasco. :: Atos 9
+? 2 Quem ocupou o lugar de Judas entre os apóstolos? {id:63c2d3} :: Matias | Barnabé | Estêvão | Timóteo :: Os discípulos oraram antes de escolher. :: Atos 1:24–26
+? 3 Entre os apóstolos havia um cobrador de impostos e um zelote, que odiava Roma. O que isso ensina? {id:209f84} :: Jesus une pessoas bem diferentes | Só vale andar com gente igual a mim | Mateus devia ter sido expulso | Pessoas opostas nunca se entendem :: No clube também é assim. :: Marcos 3:18
 
 L frutoesp | Um fruto, nove sabores | II.1 | Caderno Excursionista, p. 9; Gálatas 5:16–26
 A O fruto :: Amor, alegria, paz, paciência, amabilidade, bondade, fidelidade, mansidão e domínio próprio.
 A Fruto cresce :: Ninguém cola uma maçã no galho. Ela cresce porque o galho está ligado na árvore.
 N João 15:5 :: Eu sou a videira, e vocês, os ramos. Se alguém permanecer em mim, e eu permanecer nele, esse dará muito fruto, pois sem mim vocês não podem fazer nada.
-? 1 Qual é a primeira qualidade do fruto do Espírito? :: Amor | Coragem | Força | Alegria :: As outras nascem dela. :: Gálatas 5:22
-? 1 Qual destas NÃO está na lista de Gálatas 5? :: Riqueza | Paciência | Bondade | Paz :: O fruto é caráter, não é coisa. :: Gálatas 5:22–23
-? 1 Complete: “Eu sou a videira, e vocês, os ____”. :: ramos | frutos | servos | troncos :: Ramo solto seca. :: João 15:5 {NVI}
-? 2 O que é domínio próprio? :: Governar as minhas vontades | Mandar nos meus colegas | Ser dono do meu dinheiro | Nunca sentir nenhuma raiva :: É a última da lista e uma das mais treinadas! :: Gálatas 5:23
-P 2 Ligue a qualidade à cena. :: Paciência = Esperar o irmão mais novo terminar | Fidelidade = Cumprir o que prometeu | Mansidão = Responder sem agredir | Alegria = Louvar até em dia difícil :: O fruto aparece nas cenas pequenas.
+? 2 Gálatas 5 fala em “o fruto”, no singular, com nove qualidades. O que isso mostra? :: Elas crescem juntas em nós | Só uma delas é importante | Cada pessoa escolhe uma só | Uma nasce quando a outra morre :: Não dá para escolher só paciência e deixar o amor de lado. É um caráter inteiro. :: Gálatas 5:22–23
+? 1 Qual destas NÃO faz parte do fruto do Espírito, em Gálatas 5? {id:df30ae} :: Riqueza | Paciência | Bondade | Paz :: O fruto é caráter, não é coisa. :: Gálatas 5:22–23
+? 1 Complete o que Jesus disse em João 15: “Eu sou a videira, e vocês, os ____”. {id:38c5ae} :: ramos | frutos | servos | troncos :: Ramo solto seca. :: João 15:5 {NVI}
+? 2 O domínio próprio faz parte do fruto do Espírito. O que é ele? {id:16db9b} :: Governar as minhas vontades | Mandar nos meus colegas | Ser dono do meu dinheiro | Nunca sentir nenhuma raiva :: É a última da lista e uma das mais treinadas! :: Gálatas 5:23
+P 2 Ligue cada qualidade do fruto do Espírito à cena. {id:9894ac} :: Paciência = Esperar o irmão mais novo terminar | Fidelidade = Cumprir o que prometeu | Mansidão = Responder sem agredir | Alegria = Louvar até em dia difícil :: O fruto aparece nas cenas pequenas.
 ? 2 Qual a diferença entre fruto e dons do Espírito? :: Fruto é caráter, dom é capacidade para servir | Fruto é para adultos, dom é para crianças | Fruto se compra, dom se aprende na escola | Fruto é raro, dom todo mundo tem igual :: Cada um tem dons diferentes. O fruto é para todos. :: 1 Coríntios 12; Gálatas 5
 V 2 Para ter o fruto do Espírito, basta se esforçar sozinho. :: F :: Jesus disse: sem mim vocês não podem fazer nada. :: João 15:5
 ? 3 Você perdeu a paciência de novo. Qual é o melhor passo? :: Pedir perdão e a ajuda do Espírito Santo | Decidir que nasceu assim e pronto | Dizer que a culpa foi de quem provocou | Fingir calma e guardar a mágoa :: Fruto leva tempo. Continue ligado na videira.
@@ -42,13 +42,13 @@ V 2 Para ter o fruto do Espírito, basta se esforçar sozinho. :: F :: Jesus dis
 L ano6 | Léo olha para trás | I.4 | Servo de Deus e Amigo de Todos
 A Leitor experiente :: Aos 14, leia pensando nos motivos: por que cada personagem fez o que fez?
 A Tempo contado :: A mãe de Léo lembra que um dia tem 1.440 minutos. O que ele faz com os dele?
-? 1 Quantos minutos tem um dia, como diz a mãe de Léo? :: 1.440 | 1.240 | 2.400 | 360 :: São 24 horas vezes 60. :: Servo de Deus e Amigo de Todos, cap. 1
-? 2 Qual era o motivo verdadeiro de Léo não querer tocar na competição? :: Medo do palco | Violão quebrado | Falta de tempo | Raiva de Daniel :: Ele deu outra desculpa, e a amizade sofreu. :: Servo de Deus e Amigo de Todos, cap. 1
-? 2 O acidente de carro no capítulo “Viagem” foi: :: um sonho | uma notícia | um filme | uma lembrança :: E fez Léo pensar em riscos e escolhas. :: Servo de Deus e Amigo de Todos, cap. 2
-? 2 Que assunto Léo e Daniel conversam perto da água? :: Sofrimento e fé | Notas e provas | Música e fama | Barcos e pesca :: A mãe de Daniel tinha dores havia dez anos. :: Servo de Deus e Amigo de Todos, cap. 3
-? 2 Para onde Léo foi de bicicleta quando quis pensar? :: À represa | Ao mercado | À escola | Ao estádio :: Ar livre ajuda a organizar as ideias. :: Servo de Deus e Amigo de Todos, cap. 5
-? 2 Em que cerimônia Léo decide se preparar para o batismo? :: Admissão em lenço | Investidura | Casamento | Formatura :: A mensagem falou de Timóteo e Paulo. :: Servo de Deus e Amigo de Todos, cap. 6
-? 3 Se Léo tivesse contado o medo para Daniel, o que podia mudar? :: Daniel podia ajudar, e a amizade não quebrava | Daniel contaria o segredo para a escola inteira | Léo perderia o violão que ganhou dos pais | A competição seria cancelada pela diretora :: Verdade dita cedo evita meses de silêncio.
+? 3 No livro do ano, a mãe de Léo lembra quantos minutos tem um dia. O que ela quer ensinar? :: Que há tempo para o que importa | Que o dia é curto demais para orar | Que só o relógio manda na gente | Que dormir é perder tempo :: São 1.440 minutos. A questão é escolher bem o que fazer com eles.
+? 2 No livro do ano, qual era o motivo verdadeiro de Léo não querer tocar na competição? {id:8a70df} :: Medo do palco | Violão quebrado | Falta de tempo | Raiva de Daniel :: Ele deu outra desculpa, e a amizade sofreu. :: Servo de Deus e Amigo de Todos, cap. 1
+? 2 No capítulo “Viagem” do livro do ano, o acidente de carro foi: {id:8fa989} :: um sonho | uma notícia | um filme | uma lembrança :: E fez Léo pensar em riscos e escolhas. :: Servo de Deus e Amigo de Todos, cap. 2
+? 2 No livro do ano, que assunto Léo e Daniel conversam perto da água? {id:7f4f46} :: Sofrimento e fé | Notas e provas | Música e fama | Barcos e pesca :: A mãe de Daniel tinha dores havia dez anos. :: Servo de Deus e Amigo de Todos, cap. 3
+? 2 No livro do ano, para onde Léo foi de bicicleta quando quis pensar? {id:6e0aef} :: À represa | Ao mercado | À escola | Ao estádio :: Ar livre ajuda a organizar as ideias. :: Servo de Deus e Amigo de Todos, cap. 5
+? 2 No livro do ano, Léo decide se preparar para o batismo. Preparar-se quer dizer: :: conhecer mais a Jesus e a Bíblia | ficar perfeito antes de começar | esperar até ficar bem adulto | decorar o nome de todos do clube :: O batismo é uma entrega a Jesus. O estudo ajuda a entender essa decisão.
+? 3 No livro do ano, e se Léo tivesse contado o medo para Daniel? O que podia mudar? {id:489f93} :: Daniel podia ajudar, e a amizade não quebrava | Daniel contaria o segredo para a escola inteira | Léo perderia o violão que ganhou dos pais | A competição seria cancelada pela diretora :: Verdade dita cedo evita meses de silêncio.
 
 T guardar | Guardados no coração | montanha | Memória Viva | livro
 L versos8 | Deus no comando | II.2 | Caderno Excursionista, p. 10–11
@@ -56,12 +56,12 @@ A Três textos fortes :: Romanos 8:28, 2 Crônicas 20:30 e o Salmo 46. Todos fal
 N Romanos 8:28 :: Sabemos que todas as coisas contribuem juntamente para o bem de todos aqueles que amam a Deus, dos que foram chamados de acordo com o seu propósito.
 N 2 Crônicas 20:30 :: O reino de Josafá manteve-se em paz, pois o seu Deus lhe concedeu paz em todas as suas fronteiras.
 N Salmos 46:10 :: “Parem de lutar e saibam que eu sou Deus! Serei exaltado entre as nações, serei exaltado na terra.”
-? 1 Complete: “todas as coisas contribuem juntamente para o ____ de todos aqueles que amam a Deus”. :: bem | fim | sucesso | descanso :: Deus sabe usar até o dia ruim. :: Romanos 8:28 {NVI}
-? 1 Qual rei teve paz em todas as fronteiras? :: Josafá | Saul | Acabe | Herodes :: Rei de Judá, filho de Asa. :: 2 Crônicas 20:30
+? 1 Complete Romanos 8:28: “todas as coisas contribuem juntamente para o ____ de todos aqueles que amam a Deus”. {id:cc7bc4} :: bem | fim | sucesso | descanso :: Deus sabe usar até o dia ruim. :: Romanos 8:28 {NVI}
+? 1 Depois que Deus venceu a batalha de 2 Crônicas 20, qual rei teve paz em todas as fronteiras? {id:fea13d} :: Josafá | Saul | Acabe | Herodes :: Rei de Judá, filho de Asa. :: 2 Crônicas 20:30
 ? 2 Romanos 8:28 quer dizer que: :: Deus tira algo bom até das dificuldades | nada de ruim acontece com quem crê | todo problema é um castigo de Deus | a gente deve gostar de sofrer :: O texto não diz que tudo é bom. Diz que Deus age em tudo.
-? 2 Quem ia à frente do exército de Josafá? :: Cantores louvando a Deus | Arqueiros a cavalo | O rei em seu carro | Gigantes armados :: E Deus cuidou da batalha. :: 2 Crônicas 20:21–22
+? 2 Em 2 Crônicas 20, quem ia à frente do exército de Judá? {id:d377cb} :: Cantores louvando a Deus | Arqueiros a cavalo | O rei em seu carro | Gigantes armados :: E Deus cuidou da batalha. :: 2 Crônicas 20:21–22
 ? 2 O que o Salmo 46 diz que muda, sem que o povo de Deus precise temer? :: A terra e os montes | O nome de Deus | A lei de Deus | O dia do sábado :: Montes podem cair no mar. Deus continua firme. :: Salmo 46:2–3
-O 2 A história de Josafá em ordem. :: Inimigos se aproximam > O rei convoca um jejum > Todo o povo ora > Os cantores vão à frente > Vem a paz :: Oração primeiro, vitória depois. :: 2 Crônicas 20
+O 2 Coloque em ordem a história da batalha de 2 Crônicas 20. {id:18c800} :: Inimigos se aproximam > O rei convoca um jejum > Todo o povo ora > Os cantores vão à frente > Vem a paz :: Oração primeiro, vitória depois. :: 2 Crônicas 20
 ? 3 Um amigo repetiu de ano e está arrasado. Como usar Romanos 8:28 com cuidado? :: Ouvir primeiro e lembrar que Deus não desistiu dele | Dizer que foi ótimo repetir e mudar logo de assunto | Explicar que Deus quis castigar a preguiça dele | Mandar o versículo e não falar mais com ele :: Versículo com abraço vale mais que versículo sozinho.
 
 L versos9 | Palavra e vitória | II.2 | Caderno Excursionista, p. 10–11
@@ -69,13 +69,13 @@ A Mais três textos :: Apocalipse 21:1–3, 2 Pedro 1:20–21 e 1 João 2:14.
 A O que dizem :: Um novo lar com Deus, uma Bíblia que veio dEle e jovens fortes por causa da Palavra.
 N Apocalipse 21:4 :: Ele enxugará dos seus olhos toda lágrima. Não haverá mais morte, nem aflição, nem choro, nem dor, pois as coisas antigas já passaram.
 ? 1 O que João viu em Apocalipse 21? :: Novo céu e nova terra | Um navio no mar | Um rei no deserto | Uma torre bem alta :: E a cidade santa descendo do Céu. :: Apocalipse 21:1–2
-? 1 Complete: “Ele enxugará dos seus olhos toda ____”. :: lágrima | poeira | tristeza | sombra :: Deus mesmo faz isso. :: Apocalipse 21:4 {NVI}
+? 1 Complete a promessa de Apocalipse 21:4: “Ele enxugará dos seus olhos toda ____”. {id:0528de} :: lágrima | poeira | tristeza | sombra :: Deus mesmo faz isso. :: Apocalipse 21:4 {NVI}
 ? 2 Que cidade desce do Céu no Apocalipse? :: A nova Jerusalém | A nova Roma | A nova Babilônia | A nova Antioquia :: Bonita como noiva no dia do casamento. :: Apocalipse 21:2
 ? 2 Segundo 2 Pedro 1:21, como falaram os profetas? :: Movidos pelo Espírito Santo | Por vontade deles mesmos | Pagos pelos reis | Copiando outros povos :: Por isso a Bíblia merece confiança. :: 2 Pedro 1:20–21
-? 2 Por que João diz que os jovens são fortes? :: A palavra de Deus permanece neles | Eles treinam todos os dias | Eles são muitos e unidos | Eles não têm nenhum medo :: Força que vem de dentro. :: 1 João 2:14
-P 2 Ligue a referência ao assunto. :: Apocalipse 21:1–3 = Nova terra | 2 Pedro 1:20–21 = Origem da Bíblia | 1 João 2:14 = Jovens fortes | Salmo 46 = Deus é refúgio :: Quatro textos, quatro âncoras.
+? 2 Em 1 João 2, por que João diz que os jovens são fortes? {id:dc9e89} :: A palavra de Deus permanece neles | Eles treinam todos os dias | Eles são muitos e unidos | Eles não têm nenhum medo :: Força que vem de dentro. :: 1 João 2:14
+P 2 Ligue cada texto da lista de Excursionista ao seu assunto. {id:236f84} :: Apocalipse 21:1–3 = Nova terra | 2 Pedro 1:20–21 = Origem da Bíblia | 1 João 2:14 = Jovens fortes | Salmo 46 = Deus é refúgio :: Quatro textos, quatro âncoras.
 V 1 Na nova terra, Deus vai morar com o Seu povo. :: V :: Essa é a melhor parte da promessa. :: Apocalipse 21:3
-? 3 Uma amiga perdeu a avó. Qual destes textos pode consolar? :: Apocalipse 21:4 | 1 João 2:14 | 2 Pedro 1:20 | Marcos 3:14 :: Não haverá mais morte. Esteja perto dela também.
+? 3 Uma amiga perdeu a avó. Qual destes textos da Bíblia pode consolar? {id:0c8d24} :: Apocalipse 21:4 | 1 João 2:14 | 2 Pedro 1:20 | Marcos 3:14 :: Não haverá mais morte. Esteja perto dela também.
 
 L espirito1 | Quem é o Espírito Santo | II.3 | Caderno Excursionista, p. 12; João 14 e 16
 A Alguém, não alguma coisa :: O Espírito Santo é uma Pessoa da Divindade. Ele fala, ensina, guia e se entristece.
@@ -83,11 +83,11 @@ A No lugar de Jesus :: Jesus prometeu outro Conselheiro. Pelo Espírito, Cristo 
 N João 14:27 :: Deixo com vocês a paz; a minha paz dou a vocês. Não a dou como o mundo a dá. Não se perturbe o coração de vocês nem tenham medo.
 ? 1 O Espírito Santo é: :: uma Pessoa da Divindade | uma força da natureza | um anjo importante | um sentimento bom :: Pai, Filho e Espírito Santo. :: Mateus 28:19
 ? 1 Quem prometeu enviar o Espírito Santo aos discípulos? :: Jesus | Moisés | Pedro | João Batista :: Na noite antes da cruz. :: João 14:16–17
-? 2 Por que o Espírito pode ser chamado de representante de Cristo? :: Traz a presença de Jesus a todos | Tem o mesmo corpo de Jesus | Foi um dos doze apóstolos | Ficou no lugar de Judas :: Assim Jesus está acessível no mundo inteiro.
+? 2 Por que o Espírito Santo pode ser chamado de representante de Cristo? {id:fdc389} :: Traz a presença de Jesus a todos | Tem o mesmo corpo de Jesus | Foi um dos doze apóstolos | Ficou no lugar de Judas :: Assim Jesus está acessível no mundo inteiro.
 V 2 Nós usamos o Espírito Santo como uma ferramenta. :: F :: É o contrário. Ele é quem trabalha em nós e por meio de nós. :: Filipenses 2:13
 ? 2 Segundo Efésios 4:30, o que podemos fazer com o Espírito Santo se vivermos no pecado? :: Entristecê-Lo | Enfraquecê-Lo | Assustá-Lo | Substituí-Lo :: Só uma Pessoa se entristece. :: Efésios 4:30
-? 2 Segundo Paulo, o corpo do cristão é: :: templo do Espírito Santo | casa sem dono | prisão da alma | máquina de trabalho :: Por isso cuidamos dele. :: 1 Coríntios 6:19
-? 2 Que tipo de paz Jesus deixou aos discípulos? :: A paz dEle, diferente da do mundo | A paz de quem não tem tarefas | A paz que o dinheiro compra | A paz depois de vencer a guerra :: Ela fica até no meio do problema. :: João 14:27
+? 2 O corpo do cristão é templo do Espírito Santo. O que isso muda no dia a dia? :: Cuido do corpo com respeito | Não preciso mais dormir | Só oro dentro da igreja | Escondo o corpo do médico :: Num templo, tudo honra a Deus: o que como, o que vejo e como descanso. :: 1 Coríntios 6:19–20
+? 2 Ao prometer o Espírito Santo, que tipo de paz Jesus deixou aos discípulos? {id:46d72e} :: A paz dEle, diferente da do mundo | A paz de quem não tem tarefas | A paz que o dinheiro compra | A paz depois de vencer a guerra :: Ela fica até no meio do problema. :: João 14:27
 ? 3 Um colega diz: “O Espírito Santo é uma energia”. Qual resposta tem base bíblica? :: “Ele ensina, guia e ama: é uma Pessoa” | “É energia, mas só dentro da igreja” | “Isso ninguém consegue saber hoje” | “Ele só existiu no tempo dos apóstolos” :: Fale com respeito e mostre João 14 a 16.
 
 L espirito2 | O que o Espírito faz | II.3 | Caderno Excursionista, p. 12–13; João 16
@@ -95,13 +95,13 @@ A Primeiro, convence :: Ele mostra o pecado sem humilhar e aponta para Jesus.
 A Depois, transforma :: Dá vontade de fazer o certo e força para conseguir. Isso se chama regeneração: nascer de novo.
 N João 16:8 :: Quando ele vier, convencerá o mundo do pecado, da justiça e do juízo.
 N Filipenses 2:13 :: pois é Deus quem produz em vocês tanto o querer quanto o realizar, de acordo com a boa vontade dele.
-? 1 Complete: “convencerá o mundo do pecado, da ____ e do juízo”. :: justiça | saudade | verdade | tristeza :: Três trabalhos do Espírito. :: João 16:8 {NVI}
+? 1 Complete o que Jesus disse do Espírito: “convencerá o mundo do pecado, da ____ e do juízo”. {id:fac823} :: justiça | saudade | verdade | tristeza :: Três trabalhos do Espírito. :: João 16:8 {NVI}
 ? 1 Aquela voz mansa que incomoda quando erramos pode ser: :: o Espírito nos convencendo | a opinião dos colegas | falta de sono e de comida | um sinal de que Deus desistiu :: Se Ele fala, é porque ainda ama você.
 ? 2 Segundo Filipenses 2:13, Deus produz em nós: :: o querer e o realizar | o ter e o gastar | o medo e a culpa | o saber e o esquecer :: Ele dá a vontade e a força. :: Filipenses 2:13
-? 2 O que é regeneração? :: Nascer de novo, com vida nova | Ficar mais velho e mais sábio | Voltar para a infância | Trocar de cidade e de nome :: É obra do Espírito Santo. :: João 3:5–8
+? 2 O Espírito Santo opera em nós a regeneração. O que é isso? {id:f6a022} :: Nascer de novo, com vida nova | Ficar mais velho e mais sábio | Voltar para a infância | Trocar de cidade e de nome :: É obra do Espírito Santo. :: João 3:5–8
 O 2 Coloque em ordem o trabalho do Espírito numa pessoa. :: Mostra o erro > A pessoa se arrepende > Recebe o perdão > Vive uma vida nova > Serve aos outros :: E Ele fica junto em cada passo.
-V 2 Sentir tristeza pelo erro e voltar para Jesus é bom sinal. :: V :: É assim que o Espírito trabalha. :: 2 Coríntios 7:10
-? 2 Além de convencer, João 16:13 diz que o Espírito: :: guia em toda a verdade | adivinha a sorte | escreve as nossas provas | escolhe por nós :: Ele guia. Quem decide seguir é você. :: João 16:13
+V 2 Sentir tristeza pelo erro e voltar para Jesus é sinal de que o Espírito está agindo em mim. {id:5d33e2} :: V :: É assim que o Espírito trabalha. :: 2 Coríntios 7:10
+? 2 Além de convencer do pecado, João 16:13 diz que o Espírito: {id:3609a0} :: guia em toda a verdade | adivinha a sorte | escreve as nossas provas | escolhe por nós :: Ele guia. Quem decide seguir é você. :: João 16:13
 ? 3 Você sente que deve pedir perdão ao seu pai, mas tem vergonha. O que fazer? :: Orar pedindo coragem e ir falar com ele | Esperar até a vontade ir embora sozinha | Mandar o irmão pedir perdão no seu lugar | Fazer um favor e nunca tocar no assunto :: Deus dá o querer e também o realizar.
 
 T esperancaex | Olhos na esperança | noite | Sentinela | estrela
@@ -109,23 +109,23 @@ L fim1 | Confiar no tempo difícil | II.4 | Caderno Excursionista, p. 13–14
 A Fidelidade testada :: Os adventistas creem que, antes da volta de Jesus, a adoração e o quarto mandamento serão motivo de prova.
 A Deus cuida :: Ele alimentou Elias com corvos e Israel com maná. Pão e água não vão faltar ao povo dEle.
 A Sem pânico :: O caderno não manda estocar comida nem ter medo. Manda conhecer Jesus hoje.
-? 1 Qual mandamento fala do sábado? :: O quarto | O primeiro | O sétimo | O décimo :: “Lembre-se do dia de sábado”. :: Êxodo 20:8–11
-? 1 Quem Deus alimentou por meio de corvos? :: Elias | Davi | Jonas | Noé :: Junto ao riacho de Querite. :: 1 Reis 17:4–6
+? 2 Para os adventistas, a crise final terá a ver com adoração. A quem Apocalipse 14:7 manda adorar? :: Aquele que fez o céu e a terra | O anjo que traz a mensagem | O governo mais forte do mundo | A igreja com mais membros :: As palavras lembram o quarto mandamento: o sábado aponta para o Criador. :: Apocalipse 14:7; Êxodo 20:11
+? 1 Deus cuida dos fiéis em tempos difíceis. Quem Ele alimentou por meio de corvos? {id:0b9319} :: Elias | Davi | Jonas | Noé :: Junto ao riacho de Querite. :: 1 Reis 17:4–6
 ? 2 Haverá um tempo difícil antes da volta de Jesus. O que Deus promete dar aos fiéis? {id:98d012} :: Pão e água | Ouro e prata | Armas e cavalos | Casas e carros :: O básico, na hora certa. :: Isaías 33:16
 ? 2 Por que não adianta guardar comida em casa para o fim dos tempos? :: A nossa segurança está em Deus | A comida enlatada estraga logo | O governo não permite guardar | O armário fica pequeno demais :: Quem cuidou de Israel no deserto cuida hoje.
 V 2 Estudar os eventos finais serve para a gente viver com medo. :: F :: Serve para confiar. Jesus já venceu! :: João 16:33
-? 2 Em Daniel 3, três jovens passaram por um teste de adoração. O que fizeram? :: Ficaram fiéis a Deus | Fugiram para o Egito | Lutaram contra os guardas | Fingiram se ajoelhar :: E não ficaram sozinhos no fogo. :: Daniel 3:16–25
-? 2 Qual é o melhor preparo para dias difíceis? :: Andar com Jesus nos dias fáceis | Assistir a vídeos assustadores | Descobrir a data exata | Morar longe de todo mundo :: Confiança se treina todo dia.
+? 2 Em Daniel 3, três jovens passaram por um teste de adoração. Como isso ajuda a entender o fim dos tempos? Eles: {id:bfd2da} :: Ficaram fiéis a Deus | Fugiram para o Egito | Lutaram contra os guardas | Fingiram se ajoelhar :: E não ficaram sozinhos no fogo. :: Daniel 3:16–25
+? 2 Qual é o melhor preparo para os dias difíceis antes da volta de Jesus? {id:96c3f9} :: Andar com Jesus nos dias fáceis | Assistir a vídeos assustadores | Descobrir a data exata | Morar longe de todo mundo :: Confiança se treina todo dia.
 ? 3 Mandaram no grupo um vídeo dizendo que o mundo acaba em maio. O que você faz? :: Não espalha e lembra Mateus 24:36 | Repassa para todos se prepararem | Falta à prova, já que não vai valer | Briga com quem mandou o vídeo :: Só o Pai sabe o dia e a hora.
 
 L fim2 | A nuvem no Oriente | II.4 | Caderno Excursionista, p. 14–15; Mateus 24
 A Primeiro, pequena :: Ellen White descreve uma nuvem no Oriente, com cerca de metade do tamanho da mão de um homem.
 A Depois, gloriosa :: Ela se aproxima, fica branca e brilhante, com um arco-íris em cima e milhares de anjos em volta.
 N Atos 1:11 :: Galileus, por que vocês estão olhando para o céu? Este mesmo Jesus, que dentre vocês foi elevado aos céus, voltará da mesma forma que o viram subir.
-? 1 Ellen White descreve uma nuvem que traz Jesus. De que direção ela vem? {id:e872a3} :: Oriente | Ocidente | Norte | Sul :: O lado onde o Sol nasce. :: Caderno Excursionista, p. 15
-? 2 Que tamanho a nuvem parece ter no começo? :: Metade da mão de um homem | Uma montanha bem alta | O dobro da Lua cheia | Um grão de areia :: E vai crescendo ao chegar perto. :: Caderno Excursionista, p. 15
-? 1 Complete: “Este mesmo ____, que dentre vocês foi elevado aos céus, voltará”. :: Jesus | anjo | profeta | rei :: É Ele mesmo, não outro no lugar. :: Atos 1:11 {NVI}
-? 2 O que aparece sobre a nuvem? :: Um arco-íris | Uma estrela | Uma bandeira | Uma espada :: O sinal da promessa. :: Caderno Excursionista, p. 15
+? 1 Ellen White descreve a nuvem que traz Jesus na segunda vinda. De que direção ela vem? {id:e872a3} :: Oriente | Ocidente | Norte | Sul :: O lado onde o Sol nasce. :: Caderno Excursionista, p. 15
+? 2 Na descrição de Ellen White, que tamanho parece ter no começo a nuvem que traz Jesus? {id:3a195e} :: Metade da mão de um homem | Uma montanha bem alta | O dobro da Lua cheia | Um grão de areia :: E vai crescendo ao chegar perto. :: Caderno Excursionista, p. 15
+? 1 Complete o que os anjos disseram em Atos 1:11: “Este mesmo ____, que dentre vocês foi elevado aos céus, voltará”. {id:f0d0ba} :: Jesus | anjo | profeta | rei :: É Ele mesmo, não outro no lugar. :: Atos 1:11 {NVI}
+? 2 Na descrição de Ellen White, o que aparece sobre a nuvem que traz Jesus? {id:4a3f0d} :: Um arco-íris | Uma estrela | Uma bandeira | Uma espada :: O sinal da promessa. :: Caderno Excursionista, p. 15
 O 2 Como Ellen White descreve a volta de Jesus? Coloque em ordem. {id:5b7e5d} :: Surge uma nuvem pequena > Ela se aproxima da Terra > Fica branca e gloriosa > Todos veem Jesus :: Que dia vai ser esse!
 ? 2 Quem falou com os discípulos quando Jesus subiu ao Céu? :: Dois homens de branco | Um grupo de soldados | Os sacerdotes | Uma multidão :: Eram anjos com a promessa. :: Atos 1:10–11
 V 2 A volta de Jesus será escondida, num lugar secreto. :: F :: Jesus a comparou ao relâmpago que se vê de um lado ao outro. :: Mateus 24:26–27
@@ -135,25 +135,25 @@ L fim3 | Três textos da volta | II.4 | Caderno Excursionista, p. 15
 A Saber de cor :: O caderno pede três textos sobre a volta de Jesus. Aqui vão boas opções.
 N 1 Tessalonicenses 4:16 :: Porque, dada a ordem, com a voz do arcanjo e o ressoar da trombeta de Deus, o próprio Senhor descerá dos céus, e os mortos em Cristo ressuscitarão primeiro.
 N Apocalipse 1:7 :: Eis que ele vem entre as nuvens, e todo olho o verá
-? 1 Complete: “e todo ____ o verá”. :: olho | povo | rei | anjo :: Ninguém vai perder! :: Apocalipse 1:7 {NVI}
-? 1 Complete: “os mortos em Cristo ressuscitarão ____”. :: primeiro | depois | sozinhos | à noite :: Em seguida, os vivos sobem com eles. :: 1 Tessalonicenses 4:16 {NVI}
-? 2 Que som acompanha a volta, em 1 Tessalonicenses 4? :: Trombeta | Harpa | Tambor | Sino :: É festa que se ouve de longe. :: 1 Tessalonicenses 4:16
-? 2 Para que Paulo escreveu esse texto aos tessalonicenses? :: Consolar quem perdeu alguém | Marcar o dia da volta | Ensinar a tocar trombeta | Pedir dinheiro para a viagem :: “Consolem-se uns aos outros com estas palavras”. :: 1 Tessalonicenses 4:13, 18
-P 2 Ligue a referência à ideia. :: Atos 1:11 = Volta do jeito que subiu | Apocalipse 1:7 = Todos vão ver | Mateus 24:36 = Ninguém sabe a hora | João 14:3 = Vem para nos levar :: Escolha três e treine com um amigo.
+? 1 Complete Apocalipse 1:7, sobre a volta de Jesus: “e todo ____ o verá”. {id:8c4d02} :: olho | povo | rei | anjo :: Ninguém vai perder! :: Apocalipse 1:7 {NVI}
+? 1 Complete 1 Tessalonicenses 4:16: “os mortos em Cristo ressuscitarão ____”. {id:f6806a} :: primeiro | depois | sozinhos | à noite :: Em seguida, os vivos sobem com eles. :: 1 Tessalonicenses 4:16 {NVI}
+? 2 Que som acompanha a volta de Jesus, em 1 Tessalonicenses 4? {id:301555} :: Trombeta | Harpa | Tambor | Sino :: É festa que se ouve de longe. :: 1 Tessalonicenses 4:16
+? 2 Para que Paulo escreveu aos tessalonicenses sobre a volta de Jesus? {id:c8119c} :: Consolar quem perdeu alguém | Marcar o dia da volta | Ensinar a tocar trombeta | Pedir dinheiro para a viagem :: “Consolem-se uns aos outros com estas palavras”. :: 1 Tessalonicenses 4:13, 18
+P 2 Ligue cada texto sobre a volta de Jesus à sua ideia. {id:8cf259} :: Atos 1:11 = Volta do jeito que subiu | Apocalipse 1:7 = Todos vão ver | Mateus 24:36 = Ninguém sabe a hora | João 14:3 = Vem para nos levar :: Escolha três e treine com um amigo.
 ? 2 A Bíblia compara a morte a quê? :: Um sono | Uma viagem | Uma prisão | Um rio :: Jesus é quem acorda. :: João 11:11–14
-V 2 Os vivos sobem para o Céu antes que os mortos ressuscitem. :: F :: Os mortos em Cristo ressuscitam primeiro. :: 1 Tessalonicenses 4:16–17
+? 2 Quando Jesus voltar, o que acontece com os salvos que estiverem vivos? :: Sobem junto com os ressuscitados | Ficam na Terra por mil anos | Sobem sete anos antes dos outros | Voltam para o jardim do Éden :: Todos vão juntos encontrar o Senhor nos ares. :: 1 Tessalonicenses 4:17
 ? 3 Qual é o melhor jeito de guardar um versículo por muito tempo? :: Entender, repetir e contar a alguém | Ler uma vez, bem depressa, à noite | Copiar trinta vezes sem prestar atenção | Tirar uma foto e deixar no celular :: É por isso que este app faz revisões!
 
 L fim4 | O lar que não acaba | II.4 | Apocalipse 20–22; Caderno Excursionista, p. 10, 14
 A Mil anos :: Depois da volta, os salvos ficam com Jesus no Céu durante o milênio.
 A E então :: A cidade santa desce, o mal acaba para sempre e Deus faz nova a Terra.
 N João 11:25 :: Eu sou a ressurreição e a vida. Aquele que crê em mim, ainda que morra, viverá
-? 1 Quanto tempo dura o milênio? :: Mil anos | Cem anos | Sete anos | Um milhão de anos :: “Mil” já está no nome. :: Apocalipse 20:4–6
-? 1 Complete: “Eu sou a ressurreição e a ____”. :: vida | luz | porta | verdade :: Jesus disse isso a Marta. :: João 11:25 {NVI}
+? 2 Segundo os adventistas, como fica a Terra durante o milênio? :: Vazia e em ruínas | Cheia de cidades novas | Coberta de florestas | Governada por Satanás com poder :: Os salvos estão no Céu, os maus estão mortos, e Satanás não tem a quem enganar. :: Apocalipse 20:1–6; Jeremias 4:23–26
+? 1 Complete o que Jesus disse a Marta: “Eu sou a ressurreição e a ____”. {id:09dcc5} :: vida | luz | porta | verdade :: Jesus disse isso a Marta. :: João 11:25 {NVI}
 ? 2 O que corre do trono de Deus, em Apocalipse 22? :: O rio da água da vida | Um rio de fogo e ouro | Um vento muito forte | Uma estrada de prata :: Claro como cristal. :: Apocalipse 22:1
 ? 2 Que árvore do Éden aparece de novo na nova Terra? :: A árvore da vida | A figueira brava | A videira de Noé | O cedro do Líbano :: Dá fruto todos os meses. :: Apocalipse 22:2
-? 2 Por que a cidade não precisa de Sol? :: A glória de Deus a ilumina | Lá nunca é preciso enxergar | O Sol foi para outro lugar | Ela tem milhares de lâmpadas :: E o Cordeiro é a sua lâmpada. :: Apocalipse 21:23
-O 2 Coloque em ordem, como os adventistas entendem. :: Jesus volta > Os salvos vão para o Céu > Passam mil anos > A cidade santa desce > A Terra é feita nova :: E a história boa não acaba mais.
+? 2 Por que a Nova Jerusalém não precisa de Sol? {id:4d79aa} :: A glória de Deus a ilumina | Lá nunca é preciso enxergar | O Sol foi para outro lugar | Ela tem milhares de lâmpadas :: E o Cordeiro é a sua lâmpada. :: Apocalipse 21:23
+O 2 Coloque em ordem o que vem depois da volta de Jesus, como os adventistas entendem. {id:047044} :: Jesus volta > Os salvos vão para o Céu > Passam mil anos > A cidade santa desce > A Terra é feita nova :: E a história boa não acaba mais.
 V 1 Na nova Terra, a morte continua existindo. :: F :: Não haverá mais morte, nem choro, nem dor. :: Apocalipse 21:4
 ? 3 Se a Terra vai ser renovada, vale a pena cuidar dela hoje? :: Sim, Deus nos deu essa tarefa e não a tirou | Não, porque tudo vai ser trocado mesmo | Só se alguém estiver olhando a gente | Só os cientistas precisam pensar nisso :: Quem ama o Criador cuida do que é dEle. :: Gênesis 2:15
 
@@ -162,10 +162,10 @@ L sab1 | Presente e sinal | II.5 | Caderno Excursionista, p. 16
 A Desde a criação :: Deus descansou, abençoou e separou o sétimo dia. Isso foi antes de existir Israel.
 A Sinal :: Como uma aliança no dedo, o sábado lembra de quem a gente é.
 N Ezequiel 20:20 :: Santifiquem os meus sábados, para que eles sejam um sinal entre nós. Então, vocês saberão que eu sou o SENHOR, o seu Deus
-? 1 Em que dia da criação Deus descansou? :: No sétimo | No primeiro | No terceiro | No sexto :: Ele não estava cansado. Estava celebrando! :: Gênesis 2:2–3
-? 1 Complete: “para que eles sejam um ____ entre nós”. :: sinal | peso | segredo | muro :: Sinal de que pertencemos a Deus. :: Ezequiel 20:20 {NVI}
-? 2 O que Deus fez com o sétimo dia, em Gênesis 2? :: Descansou, abençoou e santificou | Criou o Sol, a Lua e as estrelas | Escondeu, mudou e marcou | Deu a Israel e a mais ninguém :: Três ações para um dia só. :: Gênesis 2:2–3
-? 2 Como o maná ensinou Israel sobre o sábado? :: Vinha dobrado no sexto dia | Só caía durante o sábado | Tinha outra cor no sábado | Vinha pela metade na sexta :: E no sábado não caía. :: Êxodo 16:22–26
+? 2 Por que Deus descansou no sétimo dia, se Ele não Se cansa? :: Para celebrar e dar o exemplo | Porque faltava criar as estrelas | Para esperar Adão trabalhar | Porque a noite tinha chegado :: Ele parou para aproveitar a obra pronta com o ser humano, e nos convida a fazer o mesmo. :: Gênesis 2:2–3
+? 1 Complete o que Deus disse dos sábados em Ezequiel 20:12: “para que eles sejam um ____ entre nós”. {id:bf0b08} :: sinal | peso | segredo | muro :: Sinal de que pertencemos a Deus. :: Ezequiel 20:20 {NVI}
+? 2 Em Gênesis 2, Deus fez três coisas com o sétimo dia. Quais? {id:fc0f61} :: Descansou, abençoou e santificou | Criou o Sol, a Lua e as estrelas | Escondeu, mudou e marcou | Deu a Israel e a mais ninguém :: Três ações para um dia só. :: Gênesis 2:2–3
+? 2 No deserto, como o maná ensinou Israel sobre o sábado? {id:61698d} :: Vinha dobrado no sexto dia | Só caía durante o sábado | Tinha outra cor no sábado | Vinha pela metade na sexta :: E no sábado não caía. :: Êxodo 16:22–26
 P 2 Ligue o texto à lição sobre o sábado. :: Gênesis 2:2–3 = Origem na criação | Êxodo 16 = Maná em dobro na sexta | Ezequiel 20:20 = Sinal entre Deus e o povo | Isaías 66:23 = Adoração na nova Terra :: Do começo ao fim da Bíblia.
 V 2 O sábado foi dado pela primeira vez no monte Sinai. :: F :: Já existia na criação, e o maná veio antes do Sinai. :: Gênesis 2:2–3; Êxodo 16
 ? 2 Que razão Êxodo 20:11 dá para guardar o sábado? :: Deus fez o mundo em seis dias | O povo tinha vencido o Egito | O comércio estava fechado | Moisés precisava de folga :: É o aniversário da criação toda semana.
@@ -181,7 +181,7 @@ N Lucas 4:16 :: Ele foi a Nazaré, onde havia sido criado, e no dia de sábado e
 ? 2 O que Paulo fazia aos sábados em Tessalônica? :: Explicava as Escrituras na sinagoga | Fabricava tendas para vender | Descansava longe das pessoas | Cobrava impostos no porto :: Esse era o costume dele também. :: Atos 17:1–3
 V 2 Jesus curou pessoas no sábado. :: V :: Fazer o bem combina com o dia de Deus. :: Mateus 12:12
 O 2 Coloque em ordem o fim de semana em que Jesus morreu e ressuscitou. {id:e1f31d} :: Jesus morre na sexta > As mulheres preparam perfumes > Descansam no sábado > Vão ao túmulo no domingo cedo > Encontram o túmulo vazio :: Até no túmulo, Jesus descansou no sábado. :: Lucas 23:54–24:3
-Q 2 Que cena é esta? :: Um sábado em Nazaré / Um rolo aberto / Uma promessa de Isaías :: Jesus lê na sinagoga | Paulo visita Atenas | Pedro prega no Pentecostes | Moisés recebe a Lei :: “Hoje se cumpriu a Escritura”. :: Lucas 4:16–21
+Q 2 Que cena da vida de Jesus sou eu? {id:2becab} :: Um sábado em Nazaré / Um rolo aberto / Uma promessa de Isaías :: Jesus lê na sinagoga | Paulo visita Atenas | Pedro prega no Pentecostes | Moisés recebe a Lei :: “Hoje se cumpriu a Escritura”. :: Lucas 4:16–21
 ? 3 No sábado, um vizinho idoso cai e precisa de ajuda. O que combina com o exemplo de Jesus? :: Parar tudo e socorrer, avisando um adulto | Ir ao culto primeiro e ajudar mais tarde | Dizer que no sábado não se faz esforço | Esperar o pôr do sol para telefonar :: É permitido fazer o bem no sábado. :: Mateus 12:12
 
 L sab3 | Um dia de alegria | II.5 | Caderno Excursionista, p. 16; Isaías 58; 66
@@ -189,60 +189,60 @@ A De pôr do sol a pôr do sol :: O sábado começa na sexta, quando o Sol se p�
 A Preparar na sexta :: Roupa, comida, casa e tarefa prontas. Assim sobra tempo para Deus e para as pessoas.
 N Isaías 66:23 :: De uma Festa da Lua Nova à outra e de um sábado a outro, toda a humanidade virá e se inclinará diante de mim — diz o SENHOR.
 ? 1 Quando termina o sábado? :: No pôr do sol de sábado | À meia-noite de sábado | No domingo de manhã | Na hora do almoço :: De um pôr do sol ao outro. :: Levítico 23:32
-? 1 Segundo Isaías 58, o sábado deve ser: :: uma alegria | um castigo | um segredo | uma dívida :: Deus quer ver você feliz com Ele. :: Isaías 58:13–14
-? 2 Que tarefa é melhor deixar pronta na sexta? :: Arrumar o quarto e a roupa do culto | Visitar um amigo que está doente | Cantar com a família na sala | Caminhar para ver os pássaros :: As outras combinam com o próprio sábado.
+? 3 Isaías 58 convida a deixar de lado “os seus próprios interesses” no sábado. Qual escolha combina? :: Deixar o jogo e visitar um amigo só | Dormir da manhã até a noite | Fazer a lição para folgar no domingo | Reclamar que o dia não acaba :: O sábado troca a pressa de sempre por tempo com Deus e com as pessoas. :: Isaías 58:13–14
+? 2 Para receber bem o sábado, que tarefa é melhor deixar pronta na sexta? {id:c8c342} :: Arrumar o quarto e a roupa do culto | Visitar um amigo que está doente | Cantar com a família na sala | Caminhar para ver os pássaros :: As outras combinam com o próprio sábado.
 ? 2 O que Isaías 66:23 diz sobre a nova Terra? :: Todos vão adorar de sábado a sábado | O sábado vai ser esquecido | Só haverá um grande sábado | Ninguém vai precisar se encontrar :: O encontro continua para sempre. :: Isaías 66:22–23
 ? 2 No tempo de Jesus, os líderes tinham feito do sábado um peso. Como? :: Criando centenas de regras humanas | Mudando o sábado para outro dia | Proibindo o povo de cantar | Cobrando entrada na sinagoga :: Jesus tirou o peso e deixou a alegria. :: Marcos 2:23–28
 V 2 Guardar o sábado é dormir o dia inteiro. :: F :: Descansar é bom, mas o sábado também é de adorar, conviver e servir.
-P 2 Ligue a atividade ao momento. :: Lavar o tênis = Sexta à tarde | Culto de recepção = Pôr do sol de sexta | Escola Sabatina = Sábado de manhã | Trabalho de escola = Domingo :: Quem planeja aproveita mais.
-? 3 A prova final caiu no sábado. Qual o melhor caminho? :: Conversar cedo com a escola e pedir outra data | Fazer a prova e não contar para ninguém | Faltar sem avisar e reclamar da nota depois | Inventar que estava doente naquele dia :: Fidelidade com respeito e verdade, como Daniel.
+P 2 Ligue cada atividade ao melhor momento, pensando no sábado. {id:212173} :: Lavar o tênis = Sexta à tarde | Culto de recepção = Pôr do sol de sexta | Escola Sabatina = Sábado de manhã | Trabalho de escola = Domingo :: Quem planeja aproveita mais.
+? 3 A prova final da escola caiu no sábado. Qual o melhor caminho? {id:835a08} :: Conversar cedo com a escola e pedir outra data | Fazer a prova e não contar para ninguém | Faltar sem avisar e reclamar da nota depois | Inventar que estava doente naquele dia :: Fidelidade com respeito e verdade, como Daniel.
 
 T mateusfim | A última semana | cidade | Até a Cruz | coroa
 L mt24 | Sinais e vigias | II.6 | Caderno Excursionista, p. 17; Mateus 24
 A A pergunta no monte :: No monte das Oliveiras, os discípulos quiseram saber sobre o Templo e a volta de Jesus.
 A A resposta :: Haveria guerras, fomes, terremotos e falsos cristos. E Jesus deu um conselho: não se assustem, vigiem.
 ? 1 Onde Jesus falou sobre os sinais da Sua volta? :: No monte das Oliveiras | No rio Jordão | Num barco de pesca | No monte Sinai :: De lá se via o Templo. :: Mateus 24:3
-? 2 O que Jesus disse sobre as pedras do Templo? :: Não ficaria uma sobre a outra | Virariam pão no deserto | Seriam levadas para Roma | Durariam para sempre :: Aconteceu no ano 70. :: Mateus 24:2
+? 2 Em Mateus 24, o que Jesus disse sobre as pedras do Templo? {id:9ed859} :: Não ficaria uma sobre a outra | Virariam pão no deserto | Seriam levadas para Roma | Durariam para sempre :: Aconteceu no ano 70. :: Mateus 24:2
 ? 2 Que árvore Jesus usou para falar dos sinais? :: A figueira | A oliveira | O cedro | A videira :: Folhas novas avisam que o verão vem. :: Mateus 24:32–33
-? 2 Os dias antes da volta serão parecidos com os dias de quem? :: Noé | Davi | Jonas | Josué :: O povo vivia distraído e não percebeu. :: Mateus 24:37–39
+? 2 Jesus disse que os dias antes da Sua volta serão parecidos com os dias de quem? {id:d67dc4} :: Noé | Davi | Jonas | Josué :: O povo vivia distraído e não percebeu. :: Mateus 24:37–39
 ? 2 Que notícia será pregada no mundo inteiro antes do fim? :: O evangelho do reino | O nome do novo rei | A lista dos salvos | A data da volta :: Você faz parte disso. :: Mateus 24:14
-V 2 Jesus disse para ficarmos assustados com guerras e rumores. :: F :: Ele disse: não tenham medo. :: Mateus 24:6
-P 2 Ligue a comparação ao ensino. :: Relâmpago = Todos vão ver | Figueira = Reparar nos sinais | Ladrão à noite = Hora que ninguém sabe | Servo fiel = Trabalhar até o dono voltar :: Quatro figuras, um só recado: esteja pronto. :: Mateus 24
-? 3 O que é “vigiar” na vida de um adolescente? :: Manter a amizade com Jesus todo dia | Passar as noites acordado no telhado | Desconfiar de todos os colegas | Ler notícias ruins o tempo inteiro :: Vigiar é estar pronto, não é estar nervoso.
+V 2 Em Mateus 24, Jesus disse para ficarmos assustados com guerras e rumores. {id:c94c49} :: F :: Ele disse: não tenham medo. :: Mateus 24:6
+P 2 Ligue cada comparação de Jesus sobre a Sua volta ao ensino. {id:c236a4} :: Relâmpago = Todos vão ver | Figueira = Reparar nos sinais | Ladrão à noite = Hora que ninguém sabe | Servo fiel = Trabalhar até o dono voltar :: Quatro figuras, um só recado: esteja pronto. :: Mateus 24
+? 3 Jesus pediu para vigiar até a Sua volta. O que é isso na vida de um adolescente? {id:428e33} :: Manter a amizade com Jesus todo dia | Passar as noites acordado no telhado | Desconfiar de todos os colegas | Ler notícias ruins o tempo inteiro :: Vigiar é estar pronto, não é estar nervoso.
 
 L mt25 | Lâmpadas, talentos e ovelhas | II.6 | Caderno Excursionista, p. 17; Mateus 25
 A Três histórias :: Dez moças com lâmpadas, três servos com dinheiro do patrão e um pastor que separa ovelhas de bodes.
 A O mesmo tema :: Como viver enquanto Jesus não volta.
-? 1 Quantas moças levaram óleo de reserva? :: Cinco | Dez | Uma | Sete :: As outras cinco ficaram sem luz. :: Mateus 25:2–4
-? 1 O que o servo do único talento fez? :: Enterrou | Gastou | Multiplicou | Doou :: Ficou com medo e perdeu a chance. :: Mateus 25:18
-? 2 Por que as moças prudentes não dividiram o óleo? :: Faltaria para todas | Eram muito egoístas | O noivo tinha proibido | O óleo era roubado :: Ninguém pode ter fé no lugar do outro. :: Mateus 25:9
-? 2 O que o senhor disse aos servos que multiplicaram os talentos? :: “Muito bem, servo bom e fiel!” | “Agora devolvam em dobro.” | “Vocês tiveram muita sorte.” | “Podiam ter ganhado bem mais.” :: O elogio foi igual para os dois. :: Mateus 25:21, 23
+? 2 Na parábola das dez moças, o que todas fizeram enquanto o noivo demorava? :: Dormiram | Compraram óleo | Foram embora | Começaram a festa :: Todas dormiram. A diferença estava em quem tinha se preparado antes. :: Mateus 25:5
+? 1 Na parábola dos talentos, o que fez o servo que recebeu um só? {id:abd636} :: Enterrou | Gastou | Multiplicou | Doou :: Ficou com medo e perdeu a chance. :: Mateus 25:18
+? 2 Na parábola das dez moças, por que as prudentes não dividiram o óleo? {id:180a00} :: Faltaria para todas | Eram muito egoístas | O noivo tinha proibido | O óleo era roubado :: Ninguém pode ter fé no lugar do outro. :: Mateus 25:9
+? 2 Na parábola, o que o senhor disse aos servos que multiplicaram os talentos? {id:02d90a} :: “Muito bem, servo bom e fiel!” | “Agora devolvam em dobro.” | “Vocês tiveram muita sorte.” | “Podiam ter ganhado bem mais.” :: O elogio foi igual para os dois. :: Mateus 25:21, 23
 ? 2 “Tudo o que vocês fizeram a algum desses meus pequenos irmãos, a mim o fizeram.” Quem fala assim? :: O Rei, no juízo | O noivo, na festa | O servo fiel | O dono do campo :: Jesus Se põe no lugar de quem sofre. :: Mateus 25:40
-P 2 Ligue a parábola à lição. :: Dez moças = Estar preparado | Talentos = Usar o que recebeu | Ovelhas e bodes = Cuidar de quem precisa :: Pronto, ocupado e bondoso. :: Mateus 25
-Q 2 Que parábola é esta? :: Um noivo que demora / Lâmpadas acesas / Uma porta fechada :: Dez moças | Talentos | Ovelhas e bodes | Figueira :: As dez dormiram. A diferença era o óleo. :: Mateus 25:1–13
-? 3 Você toca bem, mas tem vergonha e não conta a ninguém. Que servo parece com você? :: O que enterrou o talento | O que tinha cinco talentos | O que tinha dois talentos | Nenhum, isso é humildade :: Dom foi feito para servir. Comece pequeno!
+P 2 Ligue cada ensino de Mateus 25 à lição. {id:b91eb2} :: Dez moças = Estar preparado | Talentos = Usar o que recebeu | Ovelhas e bodes = Cuidar de quem precisa :: Pronto, ocupado e bondoso. :: Mateus 25
+Q 2 Que parábola de Mateus 25 sou eu? {id:845f6d} :: Um noivo que demora / Lâmpadas acesas / Uma porta fechada :: Dez moças | Talentos | Ovelhas e bodes | Figueira :: As dez dormiram. A diferença era o óleo. :: Mateus 25:1–13
+? 3 Você toca bem, mas tem vergonha e não conta a ninguém. Que servo da parábola dos talentos parece com você? {id:3df4de} :: O que enterrou o talento | O que tinha cinco talentos | O que tinha dois talentos | Nenhum, isso é humildade :: Dom foi feito para servir. Comece pequeno!
 
 L mt26 | A noite mais longa | II.6 | Caderno Excursionista, p. 17; Mateus 26
 A A ceia :: Pão e suco de uva passaram a lembrar o corpo e o sangue de Jesus.
 A O jardim :: No Getsêmani, Jesus orou três vezes: “não seja como eu quero, mas como tu queres”.
 ? 1 Por quantas moedas de prata Judas traiu Jesus? :: Trinta | Doze | Cem | Sete :: Era o preço de um escravo na Lei. :: Mateus 26:15; Êxodo 21:32
-? 1 Onde Jesus foi orar depois da ceia? :: Getsêmani | Belém | Betânia | Jericó :: Um jardim no monte das Oliveiras. :: Mateus 26:36
+? 1 Onde Jesus foi orar depois da última ceia? {id:90e0c4} :: Getsêmani | Belém | Betânia | Jericó :: Um jardim no monte das Oliveiras. :: Mateus 26:36
 ? 2 O que a mulher de Betânia derramou sobre Jesus? :: Um perfume caro | Água do Jordão | Azeite de lâmpada | Leite com mel :: Jesus disse que ela seria lembrada. E é! :: Mateus 26:7–13
-? 2 O que os discípulos fizeram enquanto Jesus orava? :: Dormiram | Cantaram | Pescaram | Vigiaram :: “O espírito está pronto, mas a carne é fraca.” :: Mateus 26:40–41
+? 2 O que os discípulos fizeram enquanto Jesus orava antes de ser preso? {id:07af10} :: Dormiram | Cantaram | Pescaram | Vigiaram :: “O espírito está pronto, mas a carne é fraca.” :: Mateus 26:40–41
 ? 2 Qual foi o sinal de Judas para os guardas? :: Um beijo | Um grito | Uma tocha | Uma pedra :: Um gesto de carinho usado para trair. :: Mateus 26:48–49
 O 2 Coloque em ordem a noite em que Jesus foi preso. {id:c90ded} :: Jesus celebra a ceia > Ora no Getsêmani > Judas chega com os guardas > Pedro nega três vezes > O galo canta :: Pedro chorou amargamente. E foi perdoado depois. :: Mateus 26
-V 2 Jesus mandou Pedro usar a espada para defendê-Lo. :: F :: Mandou guardar a espada. :: Mateus 26:52
+V 2 Na hora de ser preso, Jesus mandou Pedro usar a espada para defendê-Lo. {id:851284} :: F :: Mandou guardar a espada. :: Mateus 26:52
 ? 3 Pedro prometeu nunca negar Jesus, e negou. O que isso ensina a você? :: Preciso orar, não confiar só em mim | Pedro nunca gostou de Jesus de verdade | É melhor não prometer nada a ninguém | Quem falha uma vez não tem mais volta :: Jesus tinha avisado: vigiem e orem.
 
 L mt2728 | Cruz e manhã nova | II.6 | Caderno Excursionista, p. 17; Mateus 27–28
 A A cruz :: Pilatos lavou as mãos. Soldados puseram em Jesus uma coroa de espinhos. Ele morreu por nós.
 A O túmulo vazio :: No primeiro dia da semana, um anjo rolou a pedra e deu a melhor notícia.
 N Mateus 28:6 :: Ele não está aqui; ressuscitou, como tinha dito. Venham e vejam o lugar onde ele jazia.
-? 1 Quem lavou as mãos diante da multidão? :: Pilatos | Caifás | Herodes | Barrabás :: Lavar as mãos não lavou a culpa. :: Mateus 27:24
-? 1 Complete: “Ele não está aqui; ____, como tinha dito”. :: ressuscitou | fugiu | dormiu | partiu :: Três dias depois, tudo mudou. :: Mateus 28:6 {NVI}
+? 1 No julgamento de Jesus, quem lavou as mãos diante da multidão? {id:1dc20a} :: Pilatos | Caifás | Herodes | Barrabás :: Lavar as mãos não lavou a culpa. :: Mateus 27:24
+? 1 Complete o que o anjo disse no túmulo: “Ele não está aqui; ____, como tinha dito”. {id:5d51ba} :: ressuscitou | fugiu | dormiu | partiu :: Três dias depois, tudo mudou. :: Mateus 28:6 {NVI}
 ? 2 Quem ajudou a carregar a cruz de Jesus? :: Simão, de Cirene | José, de Arimateia | Pedro, da Galileia | Lázaro, de Betânia :: Ele vinha de longe e entrou na história. :: Mateus 27:32
 ? 2 O que se rasgou no Templo quando Jesus morreu? :: O véu | O teto | O altar | O livro da Lei :: De alto a baixo. O caminho até Deus estava aberto. :: Mateus 27:51
 ? 2 Quem deu o próprio túmulo para Jesus? :: José de Arimateia | Nicodemos | Simão Pedro | O centurião :: Um homem rico e corajoso. :: Mateus 27:57–60
-? 2 O que o centurião disse ao ver o terremoto? :: “Verdadeiramente, este era o Filho de Deus!” | “Precisamos sair logo desta cidade!” | “Este homem merecia ser castigado!” | “Chamem depressa o governador Pilatos!” :: Um soldado romano enxergou o que muitos não viram. :: Mateus 27:54
+? 2 Quando Jesus morreu, a terra tremeu. O que disse o centurião junto à cruz? {id:572530} :: “Verdadeiramente, este era o Filho de Deus!” | “Precisamos sair logo desta cidade!” | “Este homem merecia ser castigado!” | “Chamem depressa o governador Pilatos!” :: Um soldado romano enxergou o que muitos não viram. :: Mateus 27:54
 ? 2 A quem o anjo deu primeiro a notícia da ressurreição? :: Às mulheres | Aos soldados | Aos sacerdotes | A Pilatos :: E elas correram para contar. :: Mateus 28:1–8
-? 3 Os guardas receberam dinheiro para espalhar uma mentira. O que podemos aprender? :: Checar uma história antes de repetir | Mentira paga não faz mal a ninguém | Toda notícia antiga é falsa | Ninguém pode acreditar em nada :: Notícia falsa não é coisa de hoje. :: Mateus 28:11–15
+? 3 Os guardas do túmulo de Jesus receberam dinheiro para espalhar uma mentira. O que podemos aprender? {id:94ed4f} :: Checar uma história antes de repetir | Mentira paga não faz mal a ninguém | Toda notícia antiga é falsa | Ninguém pode acreditar em nada :: Notícia falsa não é coisa de hoje. :: Mateus 28:11–15

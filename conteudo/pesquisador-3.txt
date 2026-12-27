@@ -3,11 +3,11 @@ L servir2 | Um projeto de verdade | III.1–2 | Caderno Pesquisador, p. 15–17;
 A Começar ouvindo :: Bom projeto nasce de uma necessidade real. Pergunte antes de decidir.
 A Do plano à avaliação :: Objetivo, responsáveis, autorização, prazo, trabalho seguro e, no fim, a conversa sobre o que deu certo.
 A Ministério Pessoal :: É a área da igreja que anima cada membro a falar de Jesus e a servir.
-? 1 Qual é o primeiro passo de um projeto comunitário? :: Descobrir a necessidade | Fazer as camisetas | Tirar fotos para postar | Escolher o lanche :: Quem escuta ajuda melhor.
-? 1 O que faz o Ministério Pessoal? :: Anima todos a falar de Jesus | Cuida só das finanças | Afina os instrumentos | Conserta os carros :: Missão não é só do pastor.
-O 2 A unidade vai ajudar a comunidade. Coloque o projeto em ordem. {id:ac3ceb} :: Ouvir a necessidade > Definir o objetivo > Pedir autorização > Fazer o trabalho > Avaliar o resultado :: Um plano simples evita muita confusão.
+? 2 Sua unidade quer descobrir do que o bairro precisa. O que funciona melhor? :: Conversar com os moradores | Adivinhar pelo tamanho das casas | Copiar o projeto de outro clube | Votar só entre os amigos :: Quem mora ali sabe o que falta. Ouvir vem antes de fazer.
+? 1 Na Igreja Adventista, o que faz o Ministério Pessoal? {id:738117} :: Anima todos a falar de Jesus | Cuida só das finanças | Afina os instrumentos | Conserta os carros :: Missão não é só do pastor.
+O 2 Coloque em ordem um projeto comunitário da unidade, de ouvir até avaliar. {id:ac3ceb} :: Ouvir a necessidade > Definir o objetivo > Pedir autorização > Fazer o trabalho > Avaliar o resultado :: Um plano simples evita muita confusão.
 ? 2 A unidade vai entregar cestas. Como respeitar quem recebe? :: Entregar com discrição | Postar o rosto da família | Pedir que faça discurso | Exigir algo em troca :: Ajuda não pode envergonhar ninguém.
-P 2 Ligue o serviço à ideia. :: ADRA = Ajuda humanitária da igreja | Escola Sabatina = Estudo da Bíblia | Ministério Pessoal = Missão de cada membro | Diaconato = Cuidado e serviço na igreja :: Há lugar para todos servirem.
+P 2 Ligue cada serviço da igreja à sua ideia. {id:69b506} :: ADRA = Ajuda humanitária da igreja | Escola Sabatina = Estudo da Bíblia | Ministério Pessoal = Missão de cada membro | Diaconato = Cuidado e serviço na igreja :: Há lugar para todos servirem.
 ? 2 O projeto terminou. O que ainda falta fazer? :: Avaliar o que deu certo | Esquecer o assunto | Culpar quem se atrasou | Esconder os erros :: O próximo fica melhor.
 ? 2 Qual destas é uma atividade missionária? :: Visitar e orar com um doente | Jogar bola no recreio | Arrumar o próprio quarto | Comprar um tênis novo :: Missão pode ser uma visita curta e carinhosa.
 ? 3 Chegaram muitas roupas rasgadas para doação. O que fazer? :: Separar e doar só as boas | Entregar todas do mesmo jeito | Jogar tudo fora sem olhar | Vender as rasgadas na rua :: Dê o que você teria alegria em receber.
@@ -17,7 +17,7 @@ A Visita com propósito :: O cartão pede conhecer um órgão público da cidade
 A Três poderes :: O Executivo administra, o Legislativo faz leis e fiscaliza, o Judiciário julga.
 ? 1 Quem administra a cidade? :: A prefeitura | A câmara de vereadores | O tribunal | A escola :: A prefeitura é o Executivo do município.
 ? 1 O que os vereadores fazem? :: Leis e fiscalização | Cirurgias e exames | Pontes e casas | Provas e boletins :: Eles são o Legislativo da cidade.
-P 2 Ligue o poder à função. :: Executivo = Administra | Legislativo = Faz leis | Judiciário = Julga :: Um ajuda a equilibrar o outro.
+P 2 Ligue cada poder do governo à sua função. {id:089870} :: Executivo = Administra | Legislativo = Faz leis | Judiciário = Julga :: Um ajuda a equilibrar o outro.
 O 2 Você vai visitar um órgão público da cidade. Coloque em ordem. {id:3a911e} :: Escolher o órgão > Marcar horário > Preparar perguntas > Fazer a visita > Agradecer e contar ao clube :: Quem se prepara aproveita mais.
 ? 2 Qual pergunta é melhor numa visita à prefeitura? :: “Como nosso clube pode ajudar?” | “Quanto o senhor ganha aqui?” | “Falta muito para acabar?” | “Posso mexer no computador?” :: Pergunta boa abre porta para servir.
 V 1 Quem segue a Bíblia não precisa se importar com a cidade. :: F :: Deus pediu que Seu povo buscasse o bem da cidade onde morava. :: Jeremias 29:7
@@ -27,37 +27,37 @@ L pressao | Quando o grupo empurra | IV.1 | Caderno Pesquisador, p. 18–20; Enc
 A Pressão boa e ruim :: Amigos podem puxar para o estudo ou para o erro. Repare para onde o grupo leva você.
 A Três passos :: Diga não com clareza, saia do lugar e conte a um adulto de confiança.
 N Provérbios 1:10 :: Meu filho, se pecadores tentarem seduzi-lo, não ceda!
-? 1 Complete: “se pecadores tentarem seduzi-lo, não ____!” :: ceda | corra | durma | cante :: Curto e fácil de lembrar na hora. :: Provérbios 1:10 {NVI}
+? 1 Complete Provérbios 1:10: “se pecadores tentarem seduzi-lo, não ____!” {id:ce584a} :: ceda | corra | durma | cante :: Curto e fácil de lembrar na hora. :: Provérbios 1:10 {NVI}
 ? 1 Qual destas é pressão positiva? :: “Vamos estudar juntos?” | “Só hoje, ninguém vai ver.” | “Quem não vai é covarde.” | “Pega, o dono não está aqui.” :: Bom amigo empurra para cima.
-O 2 Alguém insiste em algo errado. Coloque em ordem. :: Dizer não com clareza > Sair do lugar > Contar a um adulto :: Não é preciso ganhar a discussão.
+O 2 Um grupo insiste para você fazer algo errado. Coloque em ordem o que fazer. {id:b33289} :: Dizer não com clareza > Sair do lugar > Contar a um adulto :: Não é preciso ganhar a discussão.
 ? 2 Marcaram um jogo na sexta à noite. O que você responde? :: “É sábado para mim. Que tal domingo?” | “Vou, mas não contem aos meus pais.” | “Vocês são errados por jogar.” | “Não sei”, e some do grupo :: Firme, simpático e com outra ideia.
 ? 2 Você viu um colega usando drogas. O que é cuidar dele? :: Procurar um adulto de confiança | Guardar segredo para sempre | Espalhar no grupo da turma | Experimentar para entender :: Pedir ajuda não é traição.
 ? 2 Convidaram você para um filme que não combina com seus valores. O que ajuda a decidir? :: Pensar se ele aproxima de Deus | Ver quantos amigos vão | Olhar o preço da pipoca | Perguntar só ao mais popular :: Dá para sugerir outro programa.
-V 2 Quem diz “não” precisa explicar tudo até o outro concordar. :: F :: “Não, obrigado” já é uma resposta completa.
-? 3 Por que é bom decidir antes do convite chegar? :: Na hora, a pressão atrapalha pensar | Assim ninguém vai convidar você | Porque é feio mudar de ideia | Para poder rir dos outros :: Daniel decidiu no coração antes da mesa ser posta. :: Daniel 1:8
+V 2 Quem diz “não” à pressão do grupo precisa explicar tudo até o outro concordar. {id:010438} :: F :: “Não, obrigado” já é uma resposta completa.
+? 3 Por que é bom decidir o que você não vai fazer antes de alguém convidar? {id:4bb0ce} :: Na hora, a pressão atrapalha pensar | Assim ninguém vai convidar você | Porque é feio mudar de ideia | Para poder rir dos outros :: Daniel decidiu no coração antes da mesa ser posta. :: Daniel 1:8
 
 L herodes | A festa de Herodes | IV.1 | Caderno Pesquisador, p. 18–19; Marcos 6:14–29
 A João Batista falou a verdade :: Ele disse ao rei que era errado viver com a mulher do irmão. Por isso foi preso.
 A Uma promessa boba :: Numa festa, Herodes prometeu à filha de Herodias o que ela quisesse. Ela pediu a morte de João.
 N Marcos 6:26 :: O rei ficou aflito, mas, por causa do juramento e dos convidados, não quis rejeitá-la.
-? 1 Quem estava preso por dizer a verdade? :: João Batista | Pedro | Nicodemos | Zaqueu :: Herodes sabia que ele era justo. :: Marcos 6:17–20
-? 1 Em que ocasião o rei fez a promessa? :: No aniversário dele | No casamento dele | Na volta da guerra | Na festa da Páscoa :: Os chefes da Galileia estavam lá, olhando. :: Marcos 6:21
-? 2 Por que Herodes não voltou atrás? :: Por causa dos convidados | Porque odiava João | Porque a lei mandava | Por falta de soldados :: Ele teve mais medo da opinião dos outros do que de errar. :: Marcos 6:26
-? 2 Quem disse à moça o que pedir? :: Herodias | Herodes | João | Um soldado :: Guardar raiva levou a algo terrível. :: Marcos 6:24
-? 2 O que Herodes sentiu quando ouviu o pedido? :: Aflição | Alegria | Alívio | Orgulho :: A consciência avisou, e ele não escutou. :: Marcos 6:26
-P 2 Ligue a pessoa à atitude. :: João Batista = Falou a verdade | Herodias = Guardou rancor | Herodes = Cedeu ao grupo :: Quem foi livre de verdade? O que estava preso! :: Marcos 6:14–29
+? 1 No tempo do rei Herodes, quem estava preso por dizer a verdade? {id:cded66} :: João Batista | Pedro | Nicodemos | Zaqueu :: Herodes sabia que ele era justo. :: Marcos 6:17–20
+? 1 Em que ocasião o rei Herodes prometeu dar à moça o que ela pedisse? {id:7a743d} :: No aniversário dele | No casamento dele | Na volta da guerra | Na festa da Páscoa :: Os chefes da Galileia estavam lá, olhando. :: Marcos 6:21
+? 2 Herodes fez uma promessa sem pensar. Por que não voltou atrás? {id:545b4b} :: Por causa dos convidados | Porque odiava João | Porque a lei mandava | Por falta de soldados :: Ele teve mais medo da opinião dos outros do que de errar. :: Marcos 6:26
+? 2 Depois da promessa de Herodes, quem disse à moça o que pedir? {id:91b96b} :: Herodias | Herodes | João | Um soldado :: Guardar raiva levou a algo terrível. :: Marcos 6:24
+? 2 O que Herodes sentiu quando ouviu o pedido da moça? {id:1ca74d} :: Aflição | Alegria | Alívio | Orgulho :: A consciência avisou, e ele não escutou. :: Marcos 6:26
+P 2 Ligue cada pessoa de Marcos 6 à sua atitude. {id:84fcd5} :: João Batista = Falou a verdade | Herodias = Guardou rancor | Herodes = Cedeu ao grupo :: Quem foi livre de verdade? O que estava preso! :: Marcos 6:14–29
 V 2 Promessa errada deve ser cumprida só para não passar vergonha. :: F :: É melhor admitir o erro do que fazer um mal maior.
-? 3 Você aceitou um desafio perigoso na frente da turma. O que faz diferente de Herodes? :: Desiste e diz que errou | Cumpre, para não rirem | Manda outro no seu lugar | Faz escondido depois :: Voltar atrás também é coragem.
+? 3 Você aceitou um desafio perigoso na frente da turma. Como fazer diferente do rei Herodes? {id:ff4b90} :: Desiste e diz que errou | Cumpre, para não rirem | Manda outro no seu lugar | Faz escondido depois :: Voltar atrás também é coragem.
 
 L lideranca | À frente do grupo | VI.1–2 | Caderno Pesquisador, p. 24–25; Enciclopédia, 15.14
 A Hora de dirigir :: O cartão pede conduzir uma abertura do clube ou a Escola Sabatina, e ajudar a organizar uma classe bíblica.
 A Ensaiar é respeitar :: Roteiro escrito, horário combinado e cada um sabendo sua parte.
-? 1 O que ajuda a dirigir bem uma abertura? :: Um roteiro escrito | Um bom improviso | Uma voz bem grossa | Uma roupa nova :: Até quem é experiente usa roteiro.
+? 1 O que ajuda a dirigir bem a abertura da reunião do clube? {id:fd371c} :: Um roteiro escrito | Um bom improviso | Uma voz bem grossa | Uma roupa nova :: Até quem é experiente usa roteiro.
 ? 1 O que faz um bom líder? :: Serve e ouve o grupo | Manda e não escuta | Faz tudo sozinho | Escolhe só os amigos :: Jesus lavou os pés dos discípulos. :: João 13:3–15
 O 2 Você vai dirigir uma reunião do clube. Coloque o preparo em ordem. {id:fb48f5} :: Conversar com o conselheiro > Escrever o roteiro > Dividir as partes > Ensaiar > Dirigir :: Deu errado algo? Sorria e continue.
-? 2 Um amigo ficou nervoso e esqueceu o texto. O que o líder faz? :: Ajuda com calma e discrição | Ri para quebrar o gelo | Tira o microfone dele | Reclama na frente de todos :: Líder protege o time.
+? 2 Na reunião, um amigo ficou nervoso e esqueceu o texto. O que o líder faz? {id:59225f} :: Ajuda com calma e discrição | Ri para quebrar o gelo | Tira o microfone dele | Reclama na frente de todos :: Líder protege o time.
 ? 2 Para organizar uma classe bíblica, o que não pode faltar? :: Estudo, horário e convites | Palco, luzes e fumaça | Prêmios caros para todos | Prova difícil no fim :: Simples e constante funciona.
-? 2 O que significa delegar? :: Confiar tarefas aos outros | Fazer todas as tarefas | Fugir das tarefas | Refazer o que fizeram :: Moisés aprendeu isso com Jetro. :: Êxodo 18:17–23
+? 2 Um bom líder sabe delegar. O que isso significa? {id:ba484d} :: Confiar tarefas aos outros | Fazer todas as tarefas | Fugir das tarefas | Refazer o que fizeram :: Moisés aprendeu isso com Jetro. :: Êxodo 18:17–23
 ? 3 Só dois amigos vieram à classe bíblica. O que fazer? :: Fazer o estudo com carinho | Cancelar e ir embora | Reclamar com os dois | Esperar até encher :: Jesus conversou por horas com uma pessoa só. :: João 3
 
 L alcool | Verdades sobre o álcool | V.1 | Caderno Pesquisador, p. 22–24; Enciclopédia, 15.8
@@ -67,7 +67,7 @@ A Só o tempo resolve :: Café, banho frio e ar fresco não tiram o álcool do c
 N Provérbios 20:1 :: O vinho é zombador, e a bebida fermentada provoca brigas; ninguém que se deixa dominar por eles é sábio.
 ? 1 O que o álcool faz com o sistema nervoso? :: Deixa mais lento | Deixa mais forte | Deixa mais esperto | Não faz nada :: Parece animar porque solta o freio do juízo.
 V 1 Café forte deixa a pessoa sóbria mais depressa. :: F :: Ela fica acordada, mas o álcool continua no sangue.
-? 2 Por que beber para esquentar é um erro? :: O calor vai para a pele e se perde | O álcool congela dentro do corpo | A bebida gelada resfria a garganta | O coração para de trabalhar :: Dá sensação de calor, e depois o corpo esfria.
+? 2 Por que é um erro tomar bebida alcoólica para esquentar o corpo? {id:5f29ee} :: O calor vai para a pele e se perde | O álcool congela dentro do corpo | A bebida gelada resfria a garganta | O coração para de trabalhar :: Dá sensação de calor, e depois o corpo esfria.
 V 2 Cerveja não vicia porque é fraca. :: F :: Cerveja tem álcool, e álcool pode viciar.
 ? 2 Quem pode ficar dependente do álcool? :: Qualquer pessoa | Só homens adultos | Só quem é pobre | Só quem bebe todo dia :: Acontece em todas as classes sociais.
 ? 2 O que Provérbios 20:1 diz sobre o vinho? :: É zombador | É remédio | É amigo | É alimento :: Ele promete alegria e entrega confusão. :: Provérbios 20:1
@@ -79,13 +79,13 @@ SEG
 A Templo de Deus :: Cuidar do corpo é uma forma de adorar.
 N 1 Coríntios 6:19–20 :: Acaso não sabem que o corpo de vocês é templo do Espírito Santo, que está em vocês, o qual receberam de Deus? Vocês não são de vocês mesmos; foram comprados por um preço. Portanto, glorifiquem a Deus com o corpo de vocês.
 A O caminho é pedir ajuda :: Dependência é doença e tem tratamento. Quem sofre precisa de cuidado, não de zombaria.
-? 1 Complete: “o corpo de vocês é ____ do Espírito Santo”. :: templo | servo | vaso | soldado :: Por isso escolhemos o que entra nele. :: 1 Coríntios 6:19 {NVI}
+? 1 Complete 1 Coríntios 6:19: “o corpo de vocês é ____ do Espírito Santo”. {id:d8158c} :: templo | servo | vaso | soldado :: Por isso escolhemos o que entra nele. :: 1 Coríntios 6:19 {NVI}
 ? 1 Quem usa drogas precisa principalmente de quê? :: Ajuda e tratamento | Apelidos e risadas | Castigo na rua | Segredo dos amigos :: Família, igreja e profissionais de saúde podem ajudar.
 P 2 Ligue a droga ao perigo. :: Maconha = Atrapalha memória e atenção | Cocaína e crack = Sobrecarregam o coração | Heroína = Pode parar a respiração | Nicotina = Vicia e está no cigarro :: Todas podem prender a pessoa.
 V 1 Experimentar uma vez nunca tem perigo. :: F :: Uma vez já pode causar acidente, intoxicação ou o começo do vício.
 ? 2 Uma pessoa passou mal depois de usar algo. O que fazer? :: Chamar adulto e SAMU e ficar perto | Fugir para não ser culpado | Fazer a pessoa vomitar logo | Oferecer outra bebida :: Conte ao atendente o que você sabe. É para salvar.
 ? 2 O que ajuda a cumprir um compromisso de não usar drogas? :: Bons amigos e um plano para dizer não | Testar para ver se consegue parar | Ficar perto para provar coragem | Contar só com a força de vontade :: E oração todos os dias.
-? 3 “Todo mundo da turma já usou.” O que pensar dessa frase? :: É pressão, e quase nunca é verdade | É prova de que faz bem | É motivo para correr atrás | É ordem do grupo todo :: Mesmo que fosse verdade, você pode escolher diferente.
+? 3 Alguém diz sobre a droga: “Todo mundo da turma já usou”. O que pensar dessa frase? {id:3a36fb} :: É pressão, e quase nunca é verdade | É prova de que faz bem | É motivo para correr atrás | É ordem do grupo todo :: Mesmo que fosse verdade, você pode escolher diferente.
 
 T ceu | Olhe para o céu | noite | Olhos no Alto | estrela
 L orion | Alfa Centauri e Órion | VII.1 | Caderno Pesquisador, p. 26; Enciclopédia, 15.10
@@ -96,23 +96,23 @@ A Bíblia e estrelas :: O livro de Jó cita Órion quando fala do poder de Deus.
 ? 1 Em que constelação fica Alfa Centauri? :: Centauro | Órion | Touro | Escorpião :: O nome já dá a pista.
 ? 2 Alfa e Beta Centauri ajudam a encontrar qual constelação? :: Cruzeiro do Sul | Órion | Cão Maior | Touro :: Elas ficam ao lado dele, como duas setas.
 ? 2 Qual é a estrela mais próxima do Sol? :: Próxima Centauri | Sírius | Antares | Betelgeuse :: Faz parte do sistema Alfa Centauri, a 4,24 anos-luz.
-P 2 Ligue a estrela à constelação. :: Sírius = Cão Maior | Antares = Escorpião | Betelgeuse = Órion | Aldebarã = Touro :: Sírius é a estrela que mais brilha à noite.
+P 2 Ligue cada estrela à sua constelação. {id:6b073a} :: Sírius = Cão Maior | Antares = Escorpião | Betelgeuse = Órion | Aldebarã = Touro :: Sírius é a estrela que mais brilha à noite.
 ? 2 O que é uma constelação? :: Desenho e região do céu | Um grupo de planetas | Uma chuva de meteoros | A luz de um satélite :: As estrelas parecem juntas, mas podem estar bem longe umas das outras.
 ? 2 Que livro da Bíblia pergunta se alguém pode soltar as cordas de Órion? :: Jó | Rute | Marcos | Tiago :: Deus fez essa pergunta para mostrar Seu poder. :: Jó 38:31
-Q 3 Que constelação sou eu? :: Tenho três estrelas em linha / Betelgeuse e Rigel moram aqui / Lembro um caçador :: Órion | Cruzeiro do Sul | Centauro | Escorpião :: Fácil de achar nas noites de verão no Brasil.
+Q 3 Que constelação do céu sou eu? {id:70ac82} :: Tenho três estrelas em linha / Betelgeuse e Rigel moram aqui / Lembro um caçador :: Órion | Cruzeiro do Sul | Centauro | Escorpião :: Fácil de achar nas noites de verão no Brasil.
 
 L visao3 | A visão das potestades | VII.1 | Caderno Pesquisador, p. 27; Primeiros Escritos, p. 41
 A 16 de dezembro de 1848 :: Ellen White viu as “potestades do céu” sendo abaladas: Sol, Lua e estrelas movidos pela voz de Deus.
 A O espaço aberto :: Na visão, o céu se abre em Órion, de onde vem a voz de Deus. Por ali descerá a santa cidade.
 A Fé e telescópio :: Isto é uma mensagem espiritual sobre a volta de Jesus. A astronomia estuda as estrelas de outro modo.
-? 1 Quem teve essa visão? :: Ellen White | J. N. Andrews | Tiago White | José Bates :: Ela a contou em Primeiros Escritos.
-? 1 De qual constelação fala a visão? :: Órion | Touro | Centauro | Escorpião :: Lembre dela ao ver as Três Marias.
-? 2 O que são as “potestades do céu” na visão? :: Sol, Lua e estrelas | Reis e generais | Anjos caídos | Nuvens e raios :: Jesus também falou delas em Mateus 24. :: Mateus 24:29
-? 2 E as “potestades da Terra”? :: Os governos e nações | As montanhas altas | Os animais ferozes | Os oceanos fundos :: Guerras, fome e doenças mostram esse abalo.
-? 2 O que abala os céus na visão? :: A voz de Deus | Um vulcão | Um cometa | O vento :: A mesma voz que criou tudo.
-? 2 O que desce pelo espaço aberto? :: A santa cidade | Uma chuva de pedras | Um arco de fogo | Uma nave de luz :: Apocalipse 21 também conta essa descida. :: Apocalipse 21:2
-V 2 A visão marca o dia em que Jesus vai voltar. :: F :: Ninguém sabe o dia nem a hora. :: Mateus 24:36
-? 3 Um amigo tem medo das notícias do fim do mundo. O que a visão pode lembrar a ele? :: Deus está no controle e vem nos buscar | É melhor não pensar em nada disso | Precisamos descobrir a data exata | Só quem mora longe está seguro :: Para quem ama Jesus, a volta é boa notícia.
+? 1 Quem teve a visão das potestades do céu, contada em Primeiros Escritos? {id:3d2e92} :: Ellen White | J. N. Andrews | Tiago White | José Bates :: Ela a contou em Primeiros Escritos.
+? 1 De qual constelação fala a visão das potestades do céu? {id:9ecc96} :: Órion | Touro | Centauro | Escorpião :: Lembre dela ao ver as Três Marias.
+? 2 Na visão contada em Primeiros Escritos, o que são as “potestades do céu”? {id:ba441a} :: Sol, Lua e estrelas | Reis e generais | Anjos caídos | Nuvens e raios :: Jesus também falou delas em Mateus 24. :: Mateus 24:29
+? 2 Na visão contada em Primeiros Escritos, o que são as “potestades da Terra”? {id:927c8a} :: Os governos e nações | As montanhas altas | Os animais ferozes | Os oceanos fundos :: Guerras, fome e doenças mostram esse abalo.
+? 2 Na visão contada em Primeiros Escritos, o que abala os céus? {id:49460b} :: A voz de Deus | Um vulcão | Um cometa | O vento :: A mesma voz que criou tudo.
+? 2 Na visão contada em Primeiros Escritos, há um espaço aberto no céu. O que desce por ele? {id:e3e7e3} :: A santa cidade | Uma chuva de pedras | Um arco de fogo | Uma nave de luz :: Apocalipse 21 também conta essa descida. :: Apocalipse 21:2
+V 2 A visão das potestades do céu marca o dia em que Jesus vai voltar. {id:7ac224} :: F :: Ninguém sabe o dia nem a hora. :: Mateus 24:36
+? 3 Um amigo tem medo do fim do mundo. O que a visão das potestades do céu pode lembrar a ele? {id:18f16c} :: Deus está no controle e vem nos buscar | É melhor não pensar em nada disso | Precisamos descobrir a data exata | Só quem mora longe está seguro :: Para quem ama Jesus, a volta é boa notícia.
 
 L planetas | Nosso quintal no espaço | VII.2 | Caderno Pesquisador, p. 28; Enciclopédia, 15.10
 A Estrela ou planeta? :: Estrela tem luz própria. Planeta brilha porque reflete a luz de sua estrela.
@@ -136,7 +136,7 @@ A Risco de luz :: “Estrela cadente” é um pedacinho de rocha brilhando ao en
 ? 2 Em que fase a Lua está num eclipse lunar? :: Cheia | Nova | Crescente | Minguante :: A Terra fica entre ela e o Sol.
 ? 2 O que a Lua ajuda a causar nos mares? :: As marés | Os corais | O sal | A cor azul :: A gravidade dela puxa a água.
 ? 2 Como se chama a rocha do espaço que chega ao chão? :: Meteorito | Meteoro | Cometa | Planeta :: Meteoro é o brilho; meteorito é a pedra.
-P 2 Ligue a palavra ao sentido. :: Zênite = Ponto bem acima de você | Nadir = Ponto oposto, abaixo | Órbita = Caminho em volta de um astro :: Aponte para o seu zênite agora!
+P 2 Ligue cada palavra da astronomia ao seu sentido. {id:d105e7} :: Zênite = Ponto bem acima de você | Nadir = Ponto oposto, abaixo | Órbita = Caminho em volta de um astro :: Aponte para o seu zênite agora!
 V 2 Óculos escuros comuns protegem para olhar um eclipse solar. :: F :: Eles não bastam. Só filtro próprio, com um adulto.
 ? 3 A que distância média a Lua está da Terra? :: Uns 384 mil km | Uns 4 mil km | Uns 40 km | Uns 4 bilhões de km :: Um raio de luz faz o caminho em pouco mais de 1 segundo.
 
@@ -146,7 +146,7 @@ A Água em viagem :: Evapora, vira nuvem, cai como chuva e volta para rios, solo
 A Som e luz :: O trovão é o barulho do ar aquecido de repente pelo raio.
 ? 1 Que nuvem parece um monte de algodão? :: Cúmulo | Cirro | Estrato | Neblina :: A base costuma ser reta.
 ? 1 O que causa o trovão? :: O raio aquecendo o ar | Nuvens se chocando | O vento na montanha | A chuva no chão :: O ar se expande com muita força.
-P 2 Ligue o instrumento ao que mede. :: Termômetro = Temperatura | Barômetro = Pressão do ar | Pluviômetro = Chuva | Anemômetro = Velocidade do vento :: Uma estação de tempo tem todos eles.
+P 2 Ligue cada instrumento do tempo ao que ele mede. {id:1d44b7} :: Termômetro = Temperatura | Barômetro = Pressão do ar | Pluviômetro = Chuva | Anemômetro = Velocidade do vento :: Uma estação de tempo tem todos eles.
 O 2 Siga a água na natureza, começando pelo mar. Coloque em ordem. {id:0e2115} :: Evaporação > Formação da nuvem > Chuva > Rio e solo :: Eclesiastes 1 já dizia que os rios voltam ao seu lugar. :: Eclesiastes 1:7
 ? 2 Qual é a diferença entre orvalho e geada? :: A geada é gelo; o orvalho é água | A geada cai; o orvalho sobe | O orvalho só existe no mar | São nomes da mesma coisa :: As duas aparecem em superfícies frias.
 ? 2 Por que existem as estações do ano? :: Pela inclinação da Terra | Pela distância da Lua | Pelo tamanho do Sol | Pela força do vento :: Quando é verão aqui no Sul, é inverno no Norte.
@@ -158,10 +158,10 @@ L flores2 | Por dentro da flor | VII.2 | Caderno Pesquisador, p. 31; Enciclopéd
 A Tudo tem função :: A sépala protege o botão. A pétala chama os visitantes.
 A Parte masculina :: Os estames têm a antera, onde fica o pólen.
 A Parte feminina :: O estigma recebe o pólen. No ovário ficam os óvulos, que podem virar sementes.
-? 1 Que parte da flor costuma ser colorida para atrair insetos? :: Pétala | Raiz | Caule | Semente :: Uma placa de “entre, por favor”!
-? 1 Onde fica o pólen? :: Na antera | Na raiz | Na sépala | No ovário :: A antera fica na ponta do estame.
+? 2 Por que muitas flores têm cor viva, perfume ou néctar? :: Para atrair quem leva o pólen | Para espantar as borboletas | Para guardar água da chuva | Para segurar o caule em pé :: Abelhas, borboletas e beija-flores vão atrás de alimento e carregam o pólen.
+? 1 Em que parte da flor fica o pólen? {id:e49653} :: Na antera | Na raiz | Na sépala | No ovário :: A antera fica na ponta do estame.
 ? 2 O que é polinização? :: Levar o pólen até o estigma | Regar a flor toda manhã | Colher a flor antes do fruto | Cortar as folhas secas :: Vento, insetos e aves fazem esse trabalho.
-P 2 Ligue a parte à função. :: Sépala = Protege o botão | Estigma = Recebe o pólen | Ovário = Guarda os óvulos | Pedúnculo = Sustenta a flor :: Desenhe e escreva os nomes.
+P 2 Ligue cada parte da flor à sua função. {id:bf4024} :: Sépala = Protege o botão | Estigma = Recebe o pólen | Ovário = Guarda os óvulos | Pedúnculo = Sustenta a flor :: Desenhe e escreva os nomes.
 ? 2 Depois da fecundação, em que o ovário pode se transformar? :: Fruto | Folha | Raiz | Espinho :: E os óvulos viram sementes.
 O 2 Como uma flor vira fruto? Coloque em ordem. {id:dfb0f0} :: A flor se abre > O pólen chega ao estigma > O fruto se forma > A semente cai na terra :: E tudo recomeça.
 ? 2 O milho não tem flores chamativas. Quem leva o pólen dele? :: O vento | O beija-flor | O morcego | A borboleta :: Quem usa o vento não precisa de propaganda.
@@ -175,8 +175,8 @@ A Olhe as aréolas :: São as almofadinhas de onde saem espinhos e flores. Só c
 ? 1 O que são os espinhos do cacto? :: Folhas modificadas | Raízes secas | Pelos de animal | Sementes duras :: Menos folha, menos água perdida.
 ? 2 Como saber se uma suculenta é mesmo um cacto? :: Tem aréolas | Tem cor verde | Tem espinhos | Vive num vaso :: Há plantas espinhosas que não são cactos.
 V 2 Toda suculenta é um cacto. :: F :: A babosa é suculenta e não é cacto.
-? 2 Que cacto alto é símbolo do sertão brasileiro? :: Mandacaru | Pitaya | Flor-de-maio | Cacto-bola :: Ele abriga e alimenta muitos animais.
-P 2 Ligue o cacto à pista. :: Pitaya = Fruta colorida | Palma = Alimenta o gado no sertão | Flor-de-maio = Enfeita vasos no outono | Coroa-de-frade = Tem um “gorro” no topo :: Todos são cactos!
+? 2 Que cacto alto é símbolo do Sertão brasileiro? {id:3970cb} :: Mandacaru | Pitaya | Flor-de-maio | Cacto-bola :: Ele abriga e alimenta muitos animais.
+P 2 Ligue cada cacto à sua pista. {id:7c2f0e} :: Pitaya = Fruta colorida | Palma = Alimenta o gado no sertão | Flor-de-maio = Enfeita vasos no outono | Coroa-de-frade = Tem um “gorro” no topo :: Todos são cactos!
 ? 2 Todo cacto vive no deserto? :: Não, alguns vivem em florestas | Sim, só na areia quente | Sim, só fora do Brasil | Não, a maioria vive no mar :: A flor-de-maio cresce sobre árvores da Mata Atlântica.
 ? 3 Seu cacto no vaso ficou mole e escuro embaixo. O que é mais provável? :: Água demais | Sol demais | Vento demais | Terra demais :: Ele prefere pouca água e terra que escorre bem.
 
@@ -187,8 +187,8 @@ A Pistas extras :: Pelos, penas, tocas, fezes e restos de comida também falam.
 ? 1 Qual animal apoia a planta inteira do pé? :: Urso | Gato | Cavalo | Veado :: Nós também somos assim.
 ? 1 O que uma trilha de pegadas mostra? :: A direção do animal | A idade exata | A cor do pelo | O nome do dono :: Veja para onde apontam os dedos.
 ? 2 Pegada com quatro dedos e marcas de unhas. Quem é mais provável? :: Cachorro | Gato | Cavalo | Galinha :: Felinos costumam esconder as unhas ao andar.
-P 2 Ligue o animal ao jeito de pisar. :: Humano = Planta do pé | Gato = Dedos | Veado = Casco :: Experimente andar na ponta dos dedos!
-? 2 Como se percebe que o animal corria? :: As pegadas ficam mais separadas | As pegadas ficam bem mais juntas | As pegadas somem na lama | As pegadas ficam mais redondas :: Passo longo, pressa grande.
+P 2 Ligue cada um ao jeito de pisar no chão. {id:0fc5bc} :: Humano = Planta do pé | Gato = Dedos | Veado = Casco :: Experimente andar na ponta dos dedos!
+? 2 Pelas pegadas, como se percebe que o animal corria? {id:a46d0e} :: As pegadas ficam mais separadas | As pegadas ficam bem mais juntas | As pegadas somem na lama | As pegadas ficam mais redondas :: Passo longo, pressa grande.
 ? 2 Pegadas de passarinho aparecem lado a lado, em pares. Como ele se movia? :: Saltando | Andando | Nadando | Rastejando :: O pardal salta; o pombo anda.
 ? 2 Qual destes também é sinal de um animal? :: Pena no chão | Nuvem no céu | Pedra lisa | Folha verde :: Bom rastreador olha tudo.
 ? 3 Você achou uma toca com pegadas frescas. O que fazer? :: Fotografar de longe e sair | Enfiar a mão para sentir | Pôr comida bem na entrada | Tampar para o bicho não fugir :: Observar sem perturbar protege você e o animal.
@@ -201,7 +201,7 @@ A Lugares que enganam :: Leito seco de rio pode encher de repente. Margem de lag
 ? 1 Que árvore é perigosa perto da barraca? :: A que está morta | A que tem flores | A mais baixa | A mais verde :: Galhos secos caem sem avisar.
 V 1 A base de uma encosta íngreme é um lugar seguro para a barraca. :: F :: Pedras, terra e água descem por ali.
 ? 2 Como deixar a barraca em relação ao vento forte? :: Protegida e com a porta para o outro lado | De lado, para pegar todo o vento | Aberta, para o vento passar | No alto, onde venta mais :: Vento de lado empurra e pode derrubar.
-P 2 Ligue o lugar ao problema. :: Leito seco = Enchente | Alto descampado = Vento forte | Margem do lago = Umidade e insetos | Árvore morta = Galho que cai :: Quem olha antes dorme melhor.
+P 2 Ligue cada lugar ao problema de acampar ali. {id:1bf936} :: Leito seco = Enchente | Alto descampado = Vento forte | Margem do lago = Umidade e insetos | Árvore morta = Galho que cai :: Quem olha antes dorme melhor.
 O 2 A unidade chegou ao lugar do acampamento. Coloque em ordem. {id:d0ea46} :: Observar o terreno > Limpar o chão > Armar a barraca > Guardar a mochila dentro :: Chegue com luz do dia!
 ? 2 Qual refeição é prática e segura para o primeiro almoço do acampamento? :: Sanduíche feito no dia | Maionese guardada no calor | Carne crua sem gelo | Creme de leite aberto :: Comida que estraga fácil fica para outra ocasião.
 ? 3 O único lugar plano fica ao lado de valas de água. O que fazer? :: Procurar outro lugar mais alto | Armar a barraca dentro da vala | Tampar as valas com galhos | Dormir com o pé na vala :: Vala mostra por onde a chuva corre.
@@ -223,9 +223,9 @@ L barraca2 | Barraca seca | VIII.2 | Caderno Pesquisador, p. 36; Enciclopédia, 
 A Chuva por dentro? :: O ar da respiração vira gotinhas no tecido frio. É a condensação.
 A Deixe respirar :: Abra as janelas de ventilação e não encoste nada na parede.
 A Limpeza no campo :: Lixo separado, banheiro longe da água e mãos sempre lavadas.
-? 1 O que é condensação? :: Vapor que vira gotinhas | Chuva que fura o teto | Água que sobe do chão | Tinta que sai da lona :: Igual ao copo gelado que fica molhado por fora.
-? 1 O que diminui a condensação? :: Ventilar a barraca | Fechar tudo bem | Cozinhar lá dentro | Molhar o teto :: E cozinhar dentro nunca: há risco de fogo e gás.
-P 2 Ligue a parte à função. :: Sobreteto = Protege da chuva | Estaca = Prende no chão | Vareta = Dá a forma | Isolante = Separa você do chão frio :: Confira tudo antes de sair de casa.
+? 1 De manhã, a barraca está molhada por dentro sem ter chovido. É condensação. O que é isso? {id:226134} :: Vapor que vira gotinhas | Chuva que fura o teto | Água que sobe do chão | Tinta que sai da lona :: Igual ao copo gelado que fica molhado por fora.
+? 1 O que diminui a umidade que se forma dentro da barraca? {id:a1d8ab} :: Ventilar a barraca | Fechar tudo bem | Cozinhar lá dentro | Molhar o teto :: E cozinhar dentro nunca: há risco de fogo e gás.
+P 2 Ligue cada parte da barraca à sua função. {id:c00f79} :: Sobreteto = Protege da chuva | Estaca = Prende no chão | Vareta = Dá a forma | Isolante = Separa você do chão frio :: Confira tudo antes de sair de casa.
 ? 2 Por que não encostar a mochila no tecido da barraca? :: A água pode passar para dentro | O tecido muda de cor | A mochila fica leve demais | O zíper para de abrir :: Encostou, molhou.
 ? 2 Onde deve ficar o banheiro do acampamento? :: Longe da água e da cozinha | Na beira do rio | Ao lado da cozinha | Atrás da barraca :: Assim ninguém adoece.
 ? 2 Que tipo de comida dura mais sem geladeira? :: Seca, como arroz e lentilha | Fresca, como leite e queijo | Cozida no dia anterior | Congelada em casa :: Coma primeiro o que estraga primeiro.
@@ -239,8 +239,8 @@ A Para voltar :: Some 180° ao azimute da ida. Se passar de 360°, tire 360°.
 ? 1 Para onde aponta a agulha da bússola? :: Norte magnético | Para o Sol | Para o mar | Para cima :: Por isso ela funciona até à noite.
 ? 1 Qual é o azimute do leste? :: 90° | 180° | 270° | 45° :: Um quarto da volta.
 P 2 Ligue a direção ao azimute. :: Nordeste = 45° | Sul = 180° | Oeste = 270° | Noroeste = 315° :: Desenhe um círculo e marque os quatro cantos.
-? 2 Você foi no azimute 45°. Qual é o da volta? :: 225° | 135° | 90° | 315° :: 45 mais 180.
-? 3 A ida foi em 270°. E a volta? :: 90° | 180° | 45° | 360° :: 270 mais 180 dá 450. Tire 360: sobra 90.
+? 2 Você foi no azimute 45°. Qual é o azimute da volta? {id:152fb3} :: 225° | 135° | 90° | 315° :: 45 mais 180.
+? 3 A ida foi no azimute 270°. E o da volta? {id:37bb70} :: 90° | 180° | 45° | 360° :: 270 mais 180 dá 450. Tire 360: sobra 90.
 ? 2 O que pode atrapalhar a bússola? :: Metal por perto | Sombra de árvore | Chuva fina | Barulho forte :: Afaste facas, celular e fivelas.
 ? 2 Como segurar a bússola para ler? :: Nivelada, na palma da mão | De cabeça para baixo | De pé, encostada no rosto | Dentro do bolso fechado :: Assim a agulha gira livre.
 O 2 Como seguir um azimute, a direção em graus na bússola? Coloque em ordem. {id:1cc718} :: Ajustar o ângulo na bússola > Girar o corpo até a agulha alinhar > Escolher um ponto à frente > Caminhar até ele :: Ao chegar, escolha outro ponto.
@@ -250,10 +250,10 @@ A Sinais do espaço :: O GPS calcula onde você está usando sinais de pelo meno
 A Papel não descarrega :: Leve também o endereço escrito e um mapa.
 A Escala :: Em 1:25.000, cada centímetro do mapa vale 250 metros.
 ? 1 De onde o GPS recebe sinais? :: De satélites | De estrelas | De antenas de rádio FM | Do norte magnético :: Por isso ele prefere céu aberto.
-? 1 O que levar caso a bateria acabe? :: Endereço escrito e mapa | Outro jogo no celular | Um espelho grande | Fones de ouvido :: Plano B sempre no bolso.
+? 1 Você vai sair com o GPS do celular. O que levar caso a bateria acabe? {id:01eb60} :: Endereço escrito e mapa | Outro jogo no celular | Um espelho grande | Fones de ouvido :: Plano B sempre no bolso.
 ? 2 De quantos satélites, pelo menos, o GPS costuma precisar? :: Quatro | Um | Dois | Cem :: Assim calcula posição, altura e hora.
 ? 2 Num mapa 1:25.000, 4 cm valem quanto? :: 1 km | 4 km | 250 m | 25 km :: 4 vezes 250 metros.
-P 2 Ligue a palavra do GPS ao sentido. :: Ponto marcado = Lugar salvo | Trilha gravada = Caminho já feito | Rota = Caminho planejado :: Teste com um adulto no bairro.
+P 2 Ligue cada palavra do GPS ao seu sentido. {id:85b4e4} :: Ponto marcado = Lugar salvo | Trilha gravada = Caminho já feito | Rota = Caminho planejado :: Teste com um adulto no bairro.
 ? 2 Onde o GPS costuma errar mais? :: Entre prédios altos | No campo aberto | Na praia vazia | No alto do morro :: O sinal bate nas paredes e se confunde.
 ? 2 Procurando um endereço, o que os números das casas mostram? :: Para que lado a rua cresce | Quantos moradores há | A idade da construção | A hora de fechar :: Veja dois números seguidos e siga a direção certa.
 ? 3 O GPS manda entrar numa rua escura e vazia. O que fazer? :: Parar em lugar seguro e pedir ajuda | Obedecer, porque ele sempre acerta | Correr para terminar logo | Desligar e andar sem rumo :: Você decide, não o aparelho.
@@ -266,18 +266,18 @@ A Sangrou muito? :: Pressione com pano limpo e não tire objeto cravado.
 ? 1 O que vem antes de socorrer alguém? :: Ver se o lugar é seguro | Tirar uma foto da cena | Dar água para a pessoa | Levantar a pessoa logo :: Dois feridos é pior do que um.
 O 1 Alguém se machucou. Coloque em ordem o que fazer. {id:6a2390} :: Ver se é seguro > Chamar adulto e 192 > Seguir o que o atendente diz > Ficar ao lado até a ajuda chegar :: Fale devagar o endereço.
 ? 2 Um corte está sangrando bastante. O que fazer? :: Pressionar com pano limpo | Lavar com álcool | Pôr terra ou pó de café | Deixar pingar até parar :: E chamar ajuda.
-? 2 O engasgado está tossindo forte. O que fazer? :: Deixar tossir e ficar perto | Dar tapas no rosto | Dar pão para empurrar | Enfiar o dedo na boca :: Se não consegue falar nem respirar, é emergência: chame ajuda na hora.
-? 2 Pele fria e pálida, fraqueza e confusão depois de um acidente podem indicar: :: Choque | Sono | Fome | Preguiça :: É emergência. Ligue 192 e mantenha a pessoa aquecida.
+? 2 Uma pessoa engasgada está tossindo forte. O que fazer? {id:f09b9b} :: Deixar tossir e ficar perto | Dar tapas no rosto | Dar pão para empurrar | Enfiar o dedo na boca :: Se não consegue falar nem respirar, é emergência: chame ajuda na hora.
+? 2 Depois de um acidente, pele fria e pálida, fraqueza e confusão podem indicar: {id:630dd5} :: Choque | Sono | Fome | Preguiça :: É emergência. Ligue 192 e mantenha a pessoa aquecida.
 ? 2 Uma pessoa comeu algo e o rosto está inchando, com falta de ar. O que é? :: Alergia grave: ligar 192 já | Vergonha: esperar passar | Fome: dar mais comida | Calor: abrir a janela :: Pode piorar em minutos.
 V 2 Quem bateu a cabeça e vomita ou fica confuso pode ir dormir sem avisar. :: F :: São sinais de alerta. Um adulto deve levar ao médico.
-? 3 A pessoa não responde e não respira normalmente. O que você faz? :: Grita por ajuda e liga 192 | Espera dez minutos para ver | Joga água fria no rosto | Coloca sentada e oferece chá :: O atendente orienta cada passo pelo telefone.
+? 3 Uma pessoa caída não responde e não respira normalmente. O que você faz? {id:567f5e} :: Grita por ajuda e liga 192 | Espera dez minutos para ver | Joga água fria no rosto | Coloca sentada e oferece chá :: O atendente orienta cada passo pelo telefone.
 
 L socorro4 | Fogo, choque e veneno | VIII.2 | Caderno Pesquisador, p. 37; Enciclopédia, 15.14
 SEG
 A Queimadura :: Água corrente fresca. Nada de gelo, manteiga ou pasta de dente.
 A Gás invisível :: O monóxido de carbono não tem cheiro nem cor. Nunca acenda fogareiro dentro da barraca.
 A Roupa pegou fogo :: Pare, deite e role.
-? 1 O que pôr numa queimadura pequena? :: Água corrente fresca | Pasta de dente | Manteiga | Gelo direto :: E não estoure as bolhas.
+? 1 O que pôr numa queimadura pequena logo depois que acontece? {id:289814} :: Água corrente fresca | Pasta de dente | Manteiga | Gelo direto :: E não estoure as bolhas.
 O 1 Sua roupa pegou fogo. Coloque em ordem o que fazer. {id:9ed413} :: Parar > Deitar > Rolar > Pedir ajuda :: Correr dá mais ar para o fogo.
 ? 2 Alguém está levando choque de um fio. O que fazer primeiro? :: Não tocar e desligar a energia | Puxar a pessoa pelo braço | Jogar água para esfriar | Segurar a outra mão dela :: Se não der para desligar com segurança, afaste-se e chame 193.
 ? 2 Por que o monóxido de carbono é tão perigoso? :: Não tem cheiro nem cor | Faz muito barulho | Mancha toda a roupa | Congela a água :: Dor de cabeça e tontura num lugar fechado: saia para o ar livre.
@@ -291,10 +291,10 @@ A Mordida :: Lave com água e sabão e vá ao médico. A raiva se previne antes 
 A Alguém se afogando :: Chame ajuda e jogue algo que flutue. Não entre na água.
 A Comida estragada :: Enjoo e diarreia depois de comer pedem descanso, água e um adulto avisado.
 ? 1 Um cachorro mordeu você. O que fazer primeiro? :: Lavar com água e sabão | Esconder para não levar bronca | Pôr pó de café | Esperar cicatrizar sozinho :: Depois, posto de saúde no mesmo dia.
-? 1 Um amigo está se afogando. O que você faz? :: Grita por ajuda e joga uma boia | Pula na água na mesma hora | Espera ele nadar de volta | Filma para mostrar depois :: Muita gente se afoga tentando salvar.
+? 2 Numa represa, você vê alguém se afogando e não há boia. O que mais serve para jogar? :: Uma garrafa grande, vazia e fechada | Uma mochila cheia de roupa | Uma pedra amarrada na corda | Um colchonete já molhado :: Garrafa vazia e tampada flutua. Chame ajuda e fique fora da água.
 ? 2 Que doença grave pode vir da mordida de cães e morcegos? :: Raiva | Gripe | Dengue | Catapora :: A vacina logo após a mordida evita a doença.
 ? 2 Qual é a diferença entre desidratação e insolação? :: Falta água; na outra o corpo superaquece | Uma dá só no frio; a outra só na chuva | Uma é na pele; a outra é nos olhos | Nenhuma: são nomes da mesma coisa :: Insolação com confusão é emergência.
 ? 2 Picada de aranha com dor forte. O que fazer? :: Ir ao médico com um adulto | Espremer o lugar da picada | Amarrar bem forte o braço | Cortar para sair o veneno :: Foto do bicho, de longe, pode ajudar.
-V 2 O ferimento ficou vermelho, quente e com pus. É sinal de infecção. :: V :: Mostre a um adulto e procure atendimento.
+V 2 Um ferimento ficou vermelho, quente e com pus. É sinal de infecção. {id:872d91} :: V :: Mostre a um adulto e procure atendimento.
 ? 2 A maionese ficou horas no sol. O que fazer? :: Jogar fora | Cheirar e comer | Pôr mais sal | Dividir com todos :: Comida perigosa nem sempre tem cheiro ruim.
-? 3 Num barco, quando se veste o colete? :: Antes de sair da margem | Quando a água entrar | Quando ventar forte | Só quem não sabe nadar :: No fundo do barco ele não salva ninguém.
+? 2 Qual é o jeito certo de usar o colete salva-vidas no barco? :: No seu tamanho e todo fechado | Folgado, para respirar melhor | Aberto, para tirar depressa | Guardado perto do banco :: Colete grande ou aberto pode sair do corpo na água.

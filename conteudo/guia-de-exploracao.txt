@@ -6,14 +6,14 @@ A O que é um mordomo :: É quem cuida do que pertence a outro. Deus é o dono. 
 A Quatro tesouros :: Corpo, talentos, tempo e bens. Todos vieram das mãos dEle.
 N Salmos 24:1 :: Do SENHOR é a terra e tudo o que nela existe, o mundo e os que nele vivem
 N 1 Coríntios 4:2 :: O que se requer desses administradores é que sejam fiéis.
-? 1 O que é um mordomo? :: Quem cuida do que é de outro | Quem é dono de muitas terras | Quem manda em um palácio | Quem trabalha sem receber :: José foi mordomo na casa de Potifar. :: Gênesis 39:4
-? 1 Complete: “Do SENHOR é a ____ e tudo o que nela existe”. :: terra | casa | lua | cidade :: Inclusive a gente. :: Salmos 24:1 {NVI}
-P 2 Ligue o tesouro ao texto. :: Corpo = 1 Coríntios 6:19 | Talentos = Mateus 25:15 | Tempo = Colossenses 4:5 | Bens = Provérbios 3:9 :: Quatro textos para guardar.
+? 1 Na Bíblia, o que é um mordomo? {id:237363} :: Quem cuida do que é de outro | Quem é dono de muitas terras | Quem manda em um palácio | Quem trabalha sem receber :: José foi mordomo na casa de Potifar. :: Gênesis 39:4
+? 1 Complete o Salmo 24:1: “Do SENHOR é a ____ e tudo o que nela existe”. {id:0ec620} :: terra | casa | lua | cidade :: Inclusive a gente. :: Salmos 24:1 {NVI}
+P 2 Deus nos confia tesouros. Ligue cada um ao texto da Bíblia. {id:c9cb2d} :: Corpo = 1 Coríntios 6:19 | Talentos = Mateus 25:15 | Tempo = Colossenses 4:5 | Bens = Provérbios 3:9 :: Quatro textos para guardar.
 ? 2 O que se espera de um administrador, segundo 1 Coríntios 4:2? :: Que seja fiel | Que seja rico | Que seja famoso | Que seja rápido :: Fidelidade vale mais do que tamanho.
 ? 2 Que tarefa Deus deu às pessoas em Gênesis 1? :: Cuidar da criação | Construir uma torre | Fazer um calendário | Contar as estrelas :: Dominar, ali, é cuidar como Ele cuida. :: Gênesis 1:26–28
 V 2 Mordomia fala só de dinheiro. :: F :: Fala da vida inteira.
-? 2 Na parábola dos talentos, o que fez o servo que recebeu um só? :: Enterrou | Dobrou | Gastou | Doou :: O medo paralisou. :: Mateus 25:18, 25
-? 3 Você desenha bem e quase ninguém sabe. O que um mordomo faz com isso? :: Usa o dom para ajudar em algo | Esconde para não parecer exibido | Espera até ficar perfeito | Cobra de todos os amigos :: Um cartaz para o clube já é um começo.
+? 2 Na parábola dos talentos, por que o servo de um talento só não fez nada com ele? :: Teve medo do senhor | Não sabia contar | Perdeu no caminho | Foi roubado à noite :: O medo de errar paralisa. Deus prefere quem tenta com o que tem. :: Mateus 25:24–25
+? 3 Você desenha bem e quase ninguém sabe. O que um bom mordomo de Deus faz com isso? {id:c1973b} :: Usa o dom para ajudar em algo | Esconde para não parecer exibido | Espera até ficar perfeito | Cobra de todos os amigos :: Um cartaz para o clube já é um começo.
 
 L mord2 | Vinte e quatro horas | AV.1 | Caderno Guia, p. 48–49
 A Presente igual para todos :: Rico ou pobre, cada um ganha 24 horas por dia.
@@ -24,21 +24,21 @@ N Colossenses 4:5 :: Sejam sábios quanto à sua maneira de viver para com os de
 ? 2 Quem dorme 8 horas por noite dorme quanto numa semana? :: 56 horas | 48 horas | 8 horas | 70 horas :: E faz muito bem: adolescente precisa disso ou mais.
 ? 2 Que parte da semana Deus separou para Ele e para nós? :: O sábado | A segunda-feira | A tarde de quarta | O feriado :: Um dia inteiro de presente. :: Êxodo 20:8–11
 V 2 Tempo de descanso é tempo perdido. :: F :: Até Jesus chamou os discípulos para descansar. :: Marcos 6:31
-O 2 Coloque o planejamento da semana em ordem. :: Anotar o que faço hoje > Ver onde exagero ou falto > Fazer um novo plano > Testar e ajustar :: Plano bom muda quando precisa.
+O 2 Você quer usar melhor o tempo. Coloque o planejamento da semana em ordem. {id:631b31} :: Anotar o que faço hoje > Ver onde exagero ou falto > Fazer um novo plano > Testar e ajustar :: Plano bom muda quando precisa.
 ? 2 Cinco minutos por dia de leitura da Bíblia dão quanto em um mês de 30 dias? :: 2 horas e meia | 30 minutos | 5 horas | 1 hora :: 150 minutos. Pouco vira muito.
-? 3 Seu mapa mostra 5 horas de tela por dia e nenhuma de exercício. O que fazer? :: Trocar uma parte por movimento, com um horário certo | Apagar o mapa e deixar tudo como está | Cortar o sono para caber o exercício também | Prometer mudar quando chegarem as férias :: Mudança pequena e marcada costuma durar.
+? 3 Você anotou a semana: 5 horas de tela por dia e nenhuma de exercício. O que fazer? {id:155321} :: Trocar uma parte por movimento, com um horário certo | Apagar o mapa e deixar tudo como está | Cortar o sono para caber o exercício também | Prometer mudar quando chegarem as férias :: Mudança pequena e marcada costuma durar.
 
 L mord3 | Dízimo e ofertas | AV.1 | Caderno Guia, p. 48; Malaquias 3:8–12
 A Dízimo :: É a décima parte do que se ganha. Pertence a Deus e sustenta quem prega o evangelho.
 A Oferta :: É um presente de gratidão. Cada um decide de coração.
 N 2 Coríntios 9:7 :: Cada um contribua conforme determinou no coração, não com pesar nem por obrigação, pois Deus ama a quem dá com alegria.
-? 1 O que quer dizer dízimo? :: Décima parte | Metade | Primeiro mês | Último troco :: Dez por cento.
-? 1 Você ganhou R$ 80 cortando grama. Quanto é o dízimo? :: R$ 8 | R$ 10 | R$ 80 | R$ 18 :: É só dividir por dez.
-? 2 Complete: “Deus ama a quem dá com ____”. :: alegria | pressa | fartura | ordem :: Ele olha o coração. :: 2 Coríntios 9:7 {NVI}
+? 2 Para que é usado o dízimo na Igreja Adventista? :: Sustentar a pregação do evangelho | Pagar a conta de luz do templo | Comprar o lanche do clube | Reformar a casa dos membros :: As ofertas cuidam de outras necessidades, como a manutenção do templo. :: 1 Coríntios 9:14
+? 1 Você vendeu pulseiras e ganhou R$ 80. Quanto separa para o dízimo? {id:fdc848} :: R$ 8 | R$ 10 | R$ 80 | R$ 18 :: É só dividir por dez.
+? 2 Complete 2 Coríntios 9:7: “Deus ama a quem dá com ____”. {id:49c01c} :: alegria | pressa | fartura | ordem :: Ele olha o coração. :: 2 Coríntios 9:7 {NVI}
 ? 2 Qual é a diferença entre dízimo e oferta? :: O dízimo é um décimo; a oferta, eu decido | O dízimo é para adultos; a oferta, para crianças | O dízimo é mensal; a oferta, anual | O dízimo é dinheiro; a oferta, só comida :: Os dois são adoração. :: Levítico 27:30; 2 Coríntios 9:7
 ? 2 Quem prometeu dar a Deus o décimo de tudo depois de um sonho? :: Jacó | Jonas | José | Josué :: Foi em Betel, com a escada. :: Gênesis 28:20–22
 V 2 O dízimo serve para comprar o favor de Deus. :: F :: O amor dEle é de graça. Devolver é dizer obrigado.
-? 2 Quando separar a parte de Deus, segundo Provérbios 3:9? :: Primeiro | No fim, se sobrar | Só no Natal | Quando alguém cobrar :: Os primeiros frutos. :: Provérbios 3:9
+? 2 Segundo Provérbios 3:9, quando separar a parte de Deus? {id:1e5d4f} :: Primeiro | No fim, se sobrar | Só no Natal | Quando alguém cobrar :: Os primeiros frutos. :: Provérbios 3:9
 ? 3 Um colega não tem nada para ofertar e está envergonhado. O que você diz? :: Deus vê o coração; você pode servir com o tempo | Peça emprestado para não ficar sem oferta | Quem não dá não devia ir à igreja | Ninguém precisa saber, finja que deu :: A viúva deu duas moedinhas, e Jesus notou. :: Marcos 12:41–44
 
 L mord4 | Mesada com plano | AV.1 | Caderno Guia, p. 49–50
@@ -46,10 +46,10 @@ A O exercício do caderno :: Imagine uma mesada de R$ 100 e divida em partes. Qu
 A Porcentagem sem medo :: Com R$ 100, cada 1% vale R$ 1.
 N Mateus 6:20 :: Mas acumulem para vocês tesouros nos céus, onde a traça e a ferrugem não destroem e onde os ladrões não arrombam nem furtam.
 ? 1 Numa mesada de R$ 100, quanto é 10%? :: R$ 10 | R$ 1 | R$ 100 | R$ 90 :: Dá para fazer de cabeça.
-? 2 Numa mesada de R$ 50, você guarda 20%. Quanto é? :: R$ 10 | R$ 20 | R$ 5 | R$ 25 :: 10% é 5. O dobro é 10.
-O 1 Coloque um bom plano para o dinheiro em ordem. :: Separar a parte de Deus > Guardar um pouco > Pagar o necessário > Gastar com o que gosto :: A ordem protege o que importa.
+? 2 Sua mesada é de R$ 60, e você resolve guardar 20%. Quanto vai para o cofrinho? :: R$ 12 | R$ 6 | R$ 20 | R$ 30 :: 10% de 60 são 6. O dobro são 12.
+O 1 Você recebeu a mesada. Coloque um bom plano para ela em ordem. {id:a311dd} :: Separar a parte de Deus > Guardar um pouco > Pagar o necessário > Gastar com o que gosto :: A ordem protege o que importa.
 ? 2 Onde Jesus manda juntar tesouros? :: Nos céus | No banco | Debaixo da terra | Na casa do rei :: Lá nada se estraga. :: Mateus 6:20
-? 2 Complete: “onde a traça e a ____ não destroem”. :: ferrugem | chuva | guerra | poeira :: Tudo aqui enferruja um dia. :: Mateus 6:20 {NVI}
+? 2 Complete Mateus 6:20, sobre os tesouros no Céu: “onde a traça e a ____ não destroem”. {id:03ccb8} :: ferrugem | chuva | guerra | poeira :: Tudo aqui enferruja um dia. :: Mateus 6:20 {NVI}
 V 2 Quem ganha pouco não precisa fazer plano. :: F :: Quem é fiel no pouco aprende a cuidar do muito. :: Lucas 16:10
 ? 2 A especialidade de Mordomia pede um projeto com um talento seu. Quanto tempo, no mínimo? {id:68d8cd} :: Cinco horas ou mais | Um minuto | Um ano inteiro | Meia hora :: Escolha um talento pouco usado.
 ? 3 A mesada acaba sempre no dia 10. Qual é a melhor mudança? :: Anotar os gastos e dividir por semana | Pedir adiantado o mês seguinte | Pegar emprestado com os colegas | Esconder dos pais que acabou :: Quem anota descobre para onde foi.
@@ -61,9 +61,9 @@ A Esperavam um rei :: O povo queria um reino com exército. Jesus falou de um re
 ? 1 Onde Jesus fez o Sermão do Monte? :: Perto do mar da Galileia | Dentro do templo | Numa praça de Roma | No palácio de Herodes :: Na encosta, ao ar livre.
 ? 1 O que Jesus fez na noite anterior ao sermão? :: Orou | Viajou | Pescou | Escreveu :: Pelos discípulos que ia escolher.
 ? 2 O que muita gente esperava do Messias? :: Que vencesse os romanos | Que construísse barcos | Que ensinasse a pescar | Que fosse embora logo :: Queriam poder. Ele trouxe perdão.
-? 2 Quem são os humildes de espírito, segundo o livro? :: Os que sabem que precisam de Deus | Os que não têm nenhum dinheiro | Os que nunca falam em público | Os que se acham muito bons :: Só quem tem sede pede água.
-P 2 Ligue a bem-aventurança à promessa. :: Os que choram = Serão consolados | Os humildes = Receberão a terra | Os puros de coração = Verão a Deus | Os pacificadores = Serão filhos de Deus :: Uma escada de alegria. :: Mateus 5:4–9
-V 2 Segundo o livro, os “que choram” são também os que têm tristeza pelo próprio pecado. :: V :: E Deus os consola com perdão.
+? 2 Segundo O Maior Discurso de Cristo, quem são os humildes de espírito? {id:df1708} :: Os que sabem que precisam de Deus | Os que não têm nenhum dinheiro | Os que nunca falam em público | Os que se acham muito bons :: Só quem tem sede pede água.
+? 3 Segundo O Maior Discurso de Cristo, por que os pacificadores são felizes? :: Levam a paz de Cristo aos outros | Nunca precisam falar com ninguém | Ganham todas as discussões | Moram longe de quem briga :: Quem tem paz com Deus ajuda os outros a encontrar essa paz.
+V 2 Em O Maior Discurso de Cristo, os “que choram” são também os que têm tristeza pelo próprio pecado. {id:f5e153} :: V :: E Deus os consola com perdão.
 O 2 O que Jesus fez antes do Sermão do Monte? Coloque em ordem. {id:f94407} :: Jesus ora à noite > Escolhe os discípulos > Desce e encontra a multidão > Sobe a encosta e ensina :: Oração antes da palavra. :: O Maior Discurso de Cristo, cap. 1; Lucas 6:12–20
 ? 3 Você se acha melhor que os outros da igreja. Qual bem-aventurança mexe com isso? :: A dos humildes de espírito | A dos pacificadores | A dos que choram | A dos perseguidos :: Quem se acha cheio não recebe nada.
 
@@ -72,14 +72,14 @@ A Sal e luz :: Sal só funciona misturado. Luz só ajuda se não ficar escondida
 A Por dentro :: Jesus não apagou a Lei. Ele mostrou que ela alcança o coração.
 N Mateus 5:16 :: Da mesma forma, brilhe a luz de vocês diante dos homens, para que vejam as suas boas obras e glorifiquem a seu Pai, que está nos céus.
 N Mateus 5:44 :: Mas eu digo: amem os seus inimigos e orem por aqueles que perseguem vocês
-? 1 Que duas coisas Jesus disse que somos? :: Sal e luz | Ouro e prata | Vento e fogo | Rio e mar :: Para dar sabor e mostrar o caminho. :: Mateus 5:13–14
-? 1 Complete: “amem os seus ____ e orem por aqueles que perseguem vocês”. :: inimigos | vizinhos | líderes | parentes :: O mais difícil dos amores. :: Mateus 5:44 {NVI}
-? 2 O que Jesus veio fazer com a Lei? :: Cumprir | Apagar | Esconder | Trocar :: Ele mesmo disse. :: Mateus 5:17
+? 2 Jesus nos chamou de sal. O que o sal precisa fazer para dar sabor? :: Misturar-se com a comida | Ficar guardado no saleiro | Virar uma pedra bem grande | Brilhar mais que os outros :: O livro explica: o cristão influencia de perto, vivendo no meio das pessoas. :: Mateus 5:13
+? 1 Complete Mateus 5:44: “amem os seus ____ e orem por aqueles que perseguem vocês”. {id:3a0f66} :: inimigos | vizinhos | líderes | parentes :: O mais difícil dos amores. :: Mateus 5:44 {NVI}
+? 3 Para Jesus, os mandamentos valem até onde? :: Até os pensamentos do coração | Só até o que os outros veem | Só até a porta da igreja | Até a pessoa ficar adulta :: Ele mostrou que a Lei fala de atos e também de intenções. :: Mateus 5:21–28
 ? 2 Para Jesus, onde começa o homicídio? :: Na raiva guardada | Na arma | No tribunal | Na mão do ladrão :: O problema nasce no coração. :: Mateus 5:21–22
-? 2 O que fazer antes de levar a oferta, se alguém está magoado com você? :: Fazer as pazes | Dobrar o valor | Esperar um ano | Mandar outro levar :: Primeiro o irmão, depois o altar. :: Mateus 5:23–24
-? 2 O que Jesus ensina sobre jurar? :: Que o sim seja sim | Que se jure pelo Céu | Que se jure bem alto | Que só o rei jure :: Quem fala a verdade não precisa jurar. :: Mateus 5:34–37
+? 2 Em Mateus 5, o que fazer antes de levar a oferta, se alguém está magoado com você? {id:653ed4} :: Fazer as pazes | Dobrar o valor | Esperar um ano | Mandar outro levar :: Primeiro o irmão, depois o altar. :: Mateus 5:23–24
+? 3 Jesus mandou não jurar. Como fica quem precisa jurar para os outros acreditarem? :: Mostra que a palavra dele vale pouco | Mostra que é a pessoa mais sincera | Fica livre de cumprir promessas | Ganha mais respeito dos amigos :: Quem fala sempre a verdade só precisa de “sim” e “não”. :: Mateus 5:33–37
 V 2 Devemos fazer o bem para que as pessoas nos admirem. :: F :: A luz aponta para o Pai, e não para nós. :: Mateus 5:16
-? 3 Alguém implica com você todos os dias. O que é “amar o inimigo” nesse caso? :: Não revidar, orar por ele e pedir ajuda | Aguentar calado e não contar a ninguém | Fingir que gosta e planejar o troco | Fazer tudo o que ele mandar :: Amar não é aceitar maldade. Um adulto precisa saber.
+? 3 Alguém implica com você todos os dias. O que é “amar os inimigos” nesse caso? {id:4928e5} :: Não revidar, orar por ele e pedir ajuda | Aguentar calado e não contar a ninguém | Fingir que gosta e planejar o troco | Fazer tudo o que ele mandar :: Amar não é aceitar maldade. Um adulto precisa saber.
 
 L disc3 | O verdadeiro motivo | AV.2 | O Maior Discurso de Cristo, cap. 4–5
 A Quem está olhando? :: Ajudar, orar e jejuar para aparecer já recebeu seu prêmio: o aplauso.
@@ -87,12 +87,12 @@ A O Pai nosso :: Primeiro Deus: nome, reino e vontade. Depois nós: pão, perdã
 N Mateus 6:6 :: Mas, quando você orar, vá para o seu quarto, feche a porta e ore ao seu Pai, que está em secreto. Então, o seu Pai, que vê em secreto, o recompensará.
 N Mateus 6:24 :: ― Ninguém pode servir a dois senhores, pois odiará um e amará o outro, ou se dedicará a um e desprezará o outro. Vocês não podem servir a Deus e ao dinheiro.
 ? 1 Onde Jesus mandou orar, em Mateus 6:6? :: No quarto fechado | Na praça, bem alto | Só no templo | No alto do telhado :: Conversa de filho com Pai.
-? 1 Complete: “Ninguém pode servir a dois ____”. :: senhores | povos | amigos | reinos :: Um deles vai mandar. :: Mateus 6:24 {NVI}
+? 1 Complete Mateus 6:24: “Ninguém pode servir a dois ____”. {id:e268ef} :: senhores | povos | amigos | reinos :: Um deles vai mandar. :: Mateus 6:24 {NVI}
 O 2 Coloque os pedidos do Pai nosso em ordem. :: Santificado seja o nome > Venha o reino > Seja feita a vontade > O pão de hoje > O perdão > Livra-nos do mal :: Deus primeiro. :: Mateus 6:9–13
-? 2 O que quer dizer santificar o nome de Deus? :: Respeitar nas palavras e na vida | Escrever em letras douradas | Nunca falar o nome dEle | Falar o nome dEle a toda hora :: Quem usa o sobrenome da família cuida dele.
-? 2 O que o livro ensina sobre “o pão nosso”? :: Que se pede também para os outros | Que só se deve comer pão | Que é preciso pedir uma vez por ano | Que Deus dá só a quem merece :: É “nosso”, e não “meu”.
+? 2 No Pai Nosso, o que quer dizer santificar o nome de Deus? {id:80323e} :: Respeitar nas palavras e na vida | Escrever em letras douradas | Nunca falar o nome dEle | Falar o nome dEle a toda hora :: Quem usa o sobrenome da família cuida dele.
+? 2 O que O Maior Discurso de Cristo ensina sobre “o pão nosso”? {id:878003} :: Que se pede também para os outros | Que só se deve comer pão | Que é preciso pedir uma vez por ano | Que Deus dá só a quem merece :: É “nosso”, e não “meu”.
 V 2 Segundo Jesus, quem recebe perdão também perdoa. :: V :: Coração fechado não recebe nem dá. :: Mateus 6:14–15
-? 2 Jejuar, segundo o livro, serve para: :: buscar a Deus com humildade | mostrar que se é mais santo | ganhar uma aposta | punir o próprio corpo :: O que conta é o coração. Na sua idade, só com os pais e sem risco à saúde.
+? 2 Segundo O Maior Discurso de Cristo, jejuar serve para: {id:add814} :: buscar a Deus com humildade | mostrar que se é mais santo | ganhar uma aposta | punir o próprio corpo :: O que conta é o coração. Na sua idade, só com os pais e sem risco à saúde.
 ? 3 Você ajudou uma família e deu vontade de postar com fotos. O que Mateus 6 sugere? :: Guardar entre você e Deus | Postar sem dizer o nome da rua | Postar e escrever “sem querer aparecer” | Contar para cada amigo em particular :: O Pai já viu. :: Mateus 6:3–4
 
 L disc4 | Não julgar, mas praticar | AV.2 | O Maior Discurso de Cristo, cap. 6
@@ -100,13 +100,13 @@ A Cisco e viga :: Quem tem uma viga no olho não consegue tirar cisco de ningué
 A Rocha :: Ouvir Jesus e fazer o que Ele diz é construir em lugar firme.
 N Mateus 7:3 :: ― Por que você repara no cisco que está no olho do seu irmão, mas não se dá conta da viga que está no seu próprio olho?
 N Mateus 7:7 :: ― Peçam, e será dado a vocês; busquem e vocês encontrarão; batam, e a porta será aberta a vocês.
-? 1 O que Jesus manda tirar primeiro? :: A viga do meu olho | O cisco do irmão | A pedra do caminho | O espinho do pé :: Depois eu enxergo para ajudar. :: Mateus 7:5
+? 2 Jesus falou de uma viga no olho de quem critica o outro. O que essa imagem mostra? :: Não vemos bem os nossos erros | Trabalhar com madeira é perigoso | Só os outros precisam mudar | Os olhos são a parte mais fraca :: Primeiro eu cuido do meu erro. Depois consigo ajudar com carinho. :: Mateus 7:3–5
 O 1 Coloque o convite de Mateus 7:7 em ordem. :: Peçam > Busquem > Batam :: Um passo mais perto a cada verbo. :: Mateus 7:7
-? 2 Como reconhecer um falso profeta? :: Pelos frutos | Pela roupa | Pela voz | Pelo sotaque :: Figueira não dá espinho. :: Mateus 7:15–20
-? 2 Na Palestina antiga, o que acontecia com a porta da cidade ao anoitecer, segundo o livro? :: Era fechada | Era pintada | Era vendida | Era lavada :: Por isso o viajante não podia se distrair.
-? 2 Como é o caminho que leva à vida? :: Estreito | Largo | Escuro | Plano :: E vale cada subida. :: Mateus 7:13–14
+? 2 Segundo Jesus, como reconhecer um falso profeta? {id:515692} :: Pelos frutos | Pela roupa | Pela voz | Pelo sotaque :: Figueira não dá espinho. :: Mateus 7:15–20
+? 2 Segundo O Maior Discurso de Cristo, o que acontecia com a porta das cidades antigas ao anoitecer? {id:680a74} :: Era fechada | Era pintada | Era vendida | Era lavada :: Por isso o viajante não podia se distrair.
+? 2 Segundo Jesus, em Mateus 7, como é o caminho que leva à vida? {id:e4352f} :: Estreito | Largo | Escuro | Plano :: E vale cada subida. :: Mateus 7:13–14
 V 2 “Não julgar” quer dizer nunca perceber que algo está errado. :: F :: Quer dizer não condenar nem se achar melhor. :: Mateus 7:1–5, 15
-? 2 O que aconteceu com a casa construída na areia? :: Caiu | Afundou devagar | Ficou de pé | Pegou fogo :: A tempestade veio para as duas. :: Mateus 7:26–27
+? 2 Jesus conta de duas casas, uma na rocha e outra na areia. O que é construir na rocha? :: Ouvir Jesus e praticar | Ter uma casa bem cara | Conhecer muitos versículos | Nunca passar por problemas :: Os dois construtores ouviram. Só um praticou. :: Mateus 7:24–27
 ? 3 No grupo, todos criticam o erro de um colega. O que “cisco e viga” faz você pensar? :: Eu também erro; vou falar com ele com carinho | Ele errou mais, então posso criticar | Vou contar outro erro dele que ninguém sabe | Melhor criticar só quando ele não ouvir :: Primeiro o espelho. Depois a ajuda.
 
 T influencia | Influência e serviço | cidade | Amigo que Convida | trilha
@@ -115,11 +115,11 @@ A Convide de verdade :: Trazer um amigo é ir buscar, sentar junto e apresentar 
 A Como Jesus fazia :: Ele se misturava com as pessoas, cuidava delas, ganhava a confiança e então dizia: “Segue-me”.
 N Provérbios 27:17 :: Como o ferro afia o ferro, assim o homem afia o seu companheiro.
 O 1 Como Jesus Se aproximava das pessoas? Coloque em ordem. {id:436a77} :: Aproximar-se das pessoas > Cuidar do que elas precisam > Ganhar a confiança > Convidar a segui-lo :: Convite vem depois do cuidado.
-? 1 Complete: “Como o ferro ____ o ferro, assim o homem afia o seu companheiro”. :: afia | quebra | molda | dobra :: Amizade boa deixa a gente melhor. :: Provérbios 27:17 {NVI}
+? 2 Provérbios 27:17 diz que ferro afia ferro. O que isso ensina sobre amizade? :: Amigos ajudam um ao outro a melhorar | Amigos precisam brigar todo dia | Amigos fortes não precisam de ninguém | Amigos devem ser todos iguais :: Uma boa amizade deixa os dois melhores. :: Provérbios 27:17
 ? 2 O que fazer quando seu amigo chega à igreja pela primeira vez? :: Sentar com ele e explicar o que acontece | Deixá-lo achar um lugar sozinho | Apresentá-lo no microfone sem avisar | Pedir que decore um verso na hora :: Lugar novo dá frio na barriga.
-? 2 Que tipo de reunião é boa para uma primeira visita? :: Uma em que ele se sinta à vontade | A mais longa do ano | Uma reunião só de adultos | Uma comissão da igreja :: Pense no gosto dele, não só no seu.
+? 2 Um amigo vai à igreja pela primeira vez. Que tipo de reunião é boa para ele? {id:a898d4} :: Uma em que ele se sinta à vontade | A mais longa do ano | Uma reunião só de adultos | Uma comissão da igreja :: Pense no gosto dele, não só no seu.
 ? 2 Numa semana de evangelismo jovem, qual tarefa você pode assumir? :: Receber as pessoas na porta | Decidir quem será batizado | Escolher sozinho todos os sermões | Mandar embora quem chega tarde :: Sorriso na porta também prega.
-V 2 Se o amigo não quiser ir, a amizade perdeu o sentido. :: F :: Amigo é amigo em qualquer resposta.
+V 2 Se o amigo não quiser ir à igreja, a amizade perdeu o sentido. {id:5538ef} :: F :: Amigo é amigo em qualquer resposta.
 ? 2 O que mais influencia um amigo? :: Viver o que se fala | Frases de efeito | Presentes caros | Pressão da turma :: Ele observa mais do que você imagina.
 ? 3 Seu amigo gostou do culto e perguntou como ser batizado. Qual é o próximo passo? :: Apresentar o pastor ou um líder e estudar junto | Marcar o batismo para o próximo fim de semana | Dizer que é melhor esperar ficar adulto | Responder que isso não é com você :: E os pais dele participam da decisão.
 
@@ -128,11 +128,11 @@ A Diáconos :: A palavra vem de servir. Em Atos 6, sete homens foram escolhidos 
 A Hoje :: Homens e mulheres cuidam do prédio, recebem as pessoas, ajudam no batismo, no lava-pés e nas ofertas.
 N Atos 6:3 :: Irmãos, escolham entre vocês sete homens de bom testemunho, cheios do Espírito e de sabedoria, e os encarregaremos desta tarefa.
 ? 1 O que quer dizer a palavra “diácono”? :: Servidor | Professor | Cantor | Guarda :: Servir é o nome e a função.
-? 1 Quantos homens foram escolhidos em Atos 6? :: Sete | Doze | Três | Dez :: Estêvão e Filipe estavam entre eles. :: Atos 6:3–5
+? 2 Em Atos 6, o que os apóstolos fizeram quando os sete foram escolhidos para servir? :: Oraram e puseram as mãos sobre eles | Deram roupas novas a cada um deles | Mandaram os sete para Roma | Fizeram uma prova escrita :: Servir às mesas também era um chamado sagrado. :: Atos 6:6
 ? 2 Que problema levou à escolha dos sete? :: Viúvas esquecidas na distribuição | Falta de músicos nos cultos | Uma briga por lugares no templo | Um barco que precisava de conserto :: Injustiça se resolve com gente de confiança. :: Atos 6:1
-? 2 Complete: “sete homens de bom ____, cheios do Espírito e de sabedoria”. :: testemunho | salário | humor | tamanho :: O caráter vem antes da tarefa. :: Atos 6:3 {NVI}
-P 2 Ligue a área ao que o diaconato faz. :: Prédio = Cuida da limpeza e da manutenção | Lava-pés = Prepara bacias, água e toalhas | Batismo = Apronta o tanque e as roupas | Ofertas = Recolhe e entrega à tesouraria :: Muito acontece antes de o culto começar.
-V 2 Servir em algo que ninguém vê é menos importante. :: F :: Deus vê, e o culto depende disso.
+? 2 Complete Atos 6:3: “sete homens de bom ____, cheios do Espírito e de sabedoria”. {id:ad6663} :: testemunho | salário | humor | tamanho :: O caráter vem antes da tarefa. :: Atos 6:3 {NVI}
+P 2 Ligue cada área da igreja ao que o diaconato faz. {id:da9f57} :: Prédio = Cuida da limpeza e da manutenção | Lava-pés = Prepara bacias, água e toalhas | Batismo = Apronta o tanque e as roupas | Ofertas = Recolhe e entrega à tesouraria :: Muito acontece antes de o culto começar.
+V 2 Na igreja, servir em algo que ninguém vê é menos importante. {id:741105} :: F :: Deus vê, e o culto depende disso.
 ? 2 Onde estão escritas as funções do diaconato? :: No Manual da Igreja | No hinário | No boletim da escola | No caderno de classes :: O requisito pede para ler esse capítulo.
 ? 3 Depois do culto há bancos fora do lugar e papéis no chão. O que faz quem entendeu o diaconato? :: Arruma sem precisar de convite | Reclama com o diácono-chefe | Vai embora, porque há quem cuide | Tira foto para mostrar o descuido :: Servir começa por enxergar.
 
@@ -140,11 +140,11 @@ L lavapes | Bacia, água e pão | AV.5 | Caderno Guia, p. 52; João 13
 A O Rei de joelhos :: Na última ceia, Jesus lavou os pés dos discípulos. Era trabalho de servo.
 A Cerimônias :: O lava-pés vem antes da Santa Ceia. O batismo é por imersão, como o de Jesus.
 N João 13:14 :: Pois bem, se eu, sendo Senhor e Mestre de vocês, lavei os pés de vocês, então vocês também devem lavar os pés uns dos outros.
-? 1 De quem Jesus lavou os pés? :: Dos discípulos | Dos soldados | Dos sacerdotes | Dos pescadores da praia :: Até de Judas. :: João 13:5, 11
-? 1 Complete: “lavei os ____ de vocês”. :: pés | olhos | mantos | copos :: O Mestre fez o serviço do servo. :: João 13:14 {NVI}
-? 2 Qual discípulo não queria deixar Jesus lavar seus pés? :: Pedro | João | Tomé | André :: Depois ele quis até a cabeça! :: João 13:6–9
+? 2 Na última ceia, o que Jesus usou para enxugar os pés dos discípulos? :: A toalha da cintura | O manto de Pedro | Um lençol de linho | Folhas de palmeira :: Era o trabalho do servo da casa. O Mestre o fez por amor. :: João 13:4–5
+? 1 Complete o que Jesus disse em João 13:14: “lavei os ____ de vocês”. {id:5d2041} :: pés | olhos | mantos | copos :: O Mestre fez o serviço do servo. :: João 13:14 {NVI}
+? 2 Depois de lavar os pés dos discípulos, o que Jesus pediu que eles fizessem? :: O mesmo uns pelos outros | Uma festa para os vizinhos | Um templo naquele lugar | Silêncio sobre aquela noite :: “Eu lhes dei o exemplo.” Por isso a igreja faz o lava-pés até hoje. :: João 13:14–15
 ? 2 O que o lava-pés nos lembra? :: Humildade e perdão | Riqueza e poder | Viagem e cansaço | Pressa e trabalho :: Boa hora para fazer as pazes.
-P 2 Ligue o símbolo ao sentido. :: Pão = Corpo de Jesus | Suco de uva = Sangue de Jesus | Água do batismo = Vida nova :: Três lembranças da mesma história. :: 1 Coríntios 11:23–26; Romanos 6:4
+P 2 Ligue cada símbolo da Ceia e do batismo ao seu sentido. {id:4b3825} :: Pão = Corpo de Jesus | Suco de uva = Sangue de Jesus | Água do batismo = Vida nova :: Três lembranças da mesma história. :: 1 Coríntios 11:23–26; Romanos 6:4
 O 2 Como é a cerimônia da Ceia do Senhor? Coloque em ordem. {id:f7012c} :: Lava-pés > Pão > Suco de uva > Hino e despedida :: Os diáconos preparam tudo antes. :: João 13; Mateus 26:26–30
 V 2 No batismo por imersão, a pessoa entra toda na água e sai. :: V :: Como morrer para o velho e nascer para o novo. :: Romanos 6:4
 ? 3 Você está brigado com alguém que estará no lava-pés. Qual é a melhor atitude? :: Procurar a pessoa e pedir perdão | Escolher outra sala para não vê-la | Fingir que está tudo certo | Faltar ao culto desse sábado :: Foi para isso que Jesus pegou a bacia. Se a pessoa machucou você, fale antes com um adulto de confiança.
@@ -153,39 +153,39 @@ T abrigosg | Teto na mata | floresta | Arquiteto da Mata | barraca
 L abrigog1 | Três abrigos | AV.7 | Caderno Guia, p. 54–55
 A Escolha pelo tempo e pelo lugar :: Lona em V para chuva com vento, meia-água para noite calma e rede com toldo para chão molhado.
 A Lona primeiro :: Um bom abrigo hoje se faz com lona e corda, sem cortar árvores.
-P 1 Ligue o abrigo à melhor situação. :: Lona em V = Chuva e vento | Meia-água = Noite calma, com vento de um lado só | Rede com toldo = Chão encharcado :: Três desenhos, três usos.
+P 1 Ligue cada tipo de abrigo à melhor situação. {id:65ea6e} :: Lona em V = Chuva e vento | Meia-água = Noite calma, com vento de um lado só | Rede com toldo = Chão encharcado :: Três desenhos, três usos.
 ? 1 De que é feito um abrigo que não machuca a mata? :: Lona e corda | Troncos verdes | Galhos arrancados | Casca de árvore viva :: Leve na mochila e traga de volta.
-? 2 Para que lado fica a parte fechada da meia-água? :: Para o vento | Para o rio | Para a trilha | Para o fogo :: Ela vira uma parede.
-? 2 Por que esticar bem a lona? :: Para a água escorrer | Para a cor aparecer | Para fazer barulho | Para gastar menos corda :: Barriga na lona vira piscina.
-O 2 Coloque a montagem da lona em V em ordem. :: Escolher o lugar > Amarrar a corda entre duas árvores > Jogar a lona por cima > Prender os cantos com estacas > Conferir se está firme :: Capriche nos nós.
-? 2 O que colocar entre o corpo e o chão frio? :: Isolante ou folhas secas | Só uma camiseta fina | Pedras lisas do rio | Nada, o chão esquenta :: Olhe as folhas antes: bicho também gosta de cama.
+? 2 No abrigo do tipo meia-água, para que lado fica a parte fechada? {id:6a434d} :: Para o vento | Para o rio | Para a trilha | Para o fogo :: Ela vira uma parede.
+? 2 No abrigo, por que esticar bem a lona? {id:3acbce} :: Para a água escorrer | Para a cor aparecer | Para fazer barulho | Para gastar menos corda :: Barriga na lona vira piscina.
+O 2 Coloque em ordem a montagem de um abrigo de lona em V. {id:488e10} :: Escolher o lugar > Amarrar a corda entre duas árvores > Jogar a lona por cima > Prender os cantos com estacas > Conferir se está firme :: Capriche nos nós.
+? 2 Dentro do abrigo de lona, o que colocar entre o corpo e o chão frio? {id:980087} :: Isolante ou folhas secas | Só uma camiseta fina | Pedras lisas do rio | Nada, o chão esquenta :: Olhe as folhas antes: bicho também gosta de cama.
 V 2 Quanto maior o abrigo, mais quente ele fica. :: F :: Pequeno guarda melhor o calor do corpo.
-? 3 Previsão de chuva fina e vento a noite toda. Você tem lona e corda. O que montar? :: Lona em V, baixa e bem presa | Meia-água aberta para o vento | Lona reta como teto de festa | Lona no chão, dormindo em cima :: Baixa segura o vento. Inclinada escorre a água.
+? 3 A previsão é de chuva fina e vento a noite toda. Você tem lona e corda. O que montar? {id:ee47e9} :: Lona em V, baixa e bem presa | Meia-água aberta para o vento | Lona reta como teto de festa | Lona no chão, dormindo em cima :: Baixa segura o vento. Inclinada escorre a água.
 
 L abrigog2 | Lugar seguro | AV.7 | Caderno Guia, p. 54–55; Manual de Especialidades, Vida silvestre
 SEG
 A Olhe para cima, para baixo e em volta :: Galho seco cai. Buraco tem dono. Rio sobe à noite.
 A Sempre com o líder :: Escolha e montagem são feitas com um adulto experiente por perto.
-? 1 Onde nunca montar abrigo? :: No leito seco de um rio | Num terreno plano e alto | Longe de galhos secos | Perto da barraca do líder :: A água pode chegar de repente.
+? 2 Por que não montar o abrigo no ponto mais baixo do terreno? :: A água da chuva se junta ali | O sol bate forte de manhã | A sombra atrai passarinhos | O chão é mais macio :: O ponto baixo alaga e também junta ar frio. Prefira um lugar um pouco mais alto e plano.
 ? 1 O que olhar antes de se instalar debaixo de uma árvore? :: Galhos secos e ninhos de vespa | A cor das folhas novas | O nome científico | O tamanho da sombra :: Segurança começa em cima da cabeça.
 ? 2 Começou a trovejar e você está num abrigo de lona sob árvore alta. O que fazer? :: Ir com o líder para um prédio ou carro fechado | Ficar encostado no tronco até a chuva passar | Segurar firme nas estacas de metal da lona | Subir no morro para ver a tempestade :: Lona não protege de raio.
-? 2 O que não pode ser usado dentro do abrigo? :: Fogareiro ou vela | Lanterna | Isolante | Saco de dormir :: Risco de incêndio e de gás venenoso.
+? 2 O que não pode ser usado dentro de um abrigo de lona? {id:c7e9f6} :: Fogareiro ou vela | Lanterna | Isolante | Saco de dormir :: Risco de incêndio e de gás venenoso.
 V 2 Caverna desconhecida é sempre um ótimo abrigo. :: F :: Pode ter animais, desabamento ou inundação.
-? 2 Como guardar comida à noite? :: Fechada e longe de onde se dorme | Aberta, perto do travesseiro | Enterrada junto da barraca | Dentro do tênis :: Cheiro chama visita.
-? 2 O que conferir antes de calçar o tênis de manhã? :: Se há algum bicho dentro | Se ele combina com a meia | Se o cadarço é novo | Se está bem gelado :: Bata a sola e olhe dentro.
-? 3 O lugar mais bonito fica na beira de um barranco. O líder pergunta sua opinião. O que diz? :: É lindo, mas vamos dormir longe da beira | Vamos dormir ali com muito cuidado | Vamos votar, e a maioria decide | Vamos amarrar uma corda na cintura :: Vista bonita se aproveita acordado, a distância segura.
+? 2 Você achou uma trilha de formigas passando no lugar do abrigo. O que fazer? :: Montar em outro ponto | Jogar açúcar mais longe | Tapar o formigueiro com barro | Dormir em cima da trilha :: Olhar o chão antes evita picadas e respeita os bichos que já moram ali.
+? 2 No acampamento, o que conferir antes de calçar o tênis de manhã? {id:631811} :: Se há algum bicho dentro | Se ele combina com a meia | Se o cadarço é novo | Se está bem gelado :: Bata a sola e olhe dentro.
+? 3 O lugar mais bonito para o abrigo fica na beira de um barranco. O líder pergunta sua opinião. O que diz? {id:f6d850} :: É lindo, mas vamos dormir longe da beira | Vamos dormir ali com muito cuidado | Vamos votar, e a maioria decide | Vamos amarrar uma corda na cintura :: Vista bonita se aproveita acordado, a distância segura.
 
 L mestrado | Mestre em Vida Campestre | AV.6 | Caderno Guia, p. 54
 A Sete especialidades :: O mestrado pede sete, entre elas acampamento, orientação, pioneirismo e excursionismo.
 A Tudo se junta :: Nó, mapa, cozinha e cuidado com a mata trabalham no mesmo passeio.
 ? 1 Mestrado é um grupo de especialidades. Quantas o de Vida Campestre pede? {id:048419} :: Sete | Duas | Doze | Vinte e cinco :: Escolha as que você já começou.
-P 2 Ligue a especialidade ao que ela ensina. :: Mapa e bússola = Achar o rumo | Pioneirismo = Construir com cordas e varas | Cozinha ao ar livre = Preparar a refeição | Excursionismo = Caminhar com segurança :: Juntas, fazem um guia.
+P 2 Ligue cada especialidade do Mestrado em Vida Campestre ao que ela ensina. {id:3c017c} :: Mapa e bússola = Achar o rumo | Pioneirismo = Construir com cordas e varas | Cozinha ao ar livre = Preparar a refeição | Excursionismo = Caminhar com segurança :: Juntas, fazem um guia.
 ? 2 Qual destas especialidades conta para o mestrado em Vida Campestre? {id:41b717} :: Vida silvestre | Culinária japonesa | Fotografia | Violão :: Também estão Arte de Acampar e Orientação com GPS.
-? 2 Para que serve uma amarra quadrada? :: Unir duas varas cruzadas | Emendar duas cordas | Pendurar uma panela | Fechar a barraca :: Base de mesas e portais.
-? 2 O que o norte do mapa ajuda a fazer? :: Alinhar mapa e terreno | Saber a temperatura | Contar os passos | Medir a chuva :: Primeiro oriente, depois ande.
+? 2 Nas pioneirias, para que serve uma amarra quadrada? {id:a7a86d} :: Unir duas varas cruzadas | Emendar duas cordas | Pendurar uma panela | Fechar a barraca :: Base de mesas e portais.
+? 2 Na orientação, para que serve o norte marcado no mapa? {id:5e1a63} :: Alinhar mapa e terreno | Saber a temperatura | Contar os passos | Medir a chuva :: Primeiro oriente, depois ande.
 O 2 Sua unidade vai fazer uma trilha. Coloque o dia em ordem. {id:3aee6b} :: Conferir rota e previsão > Avisar a hora da volta > Caminhar em grupo > Chegar e conferir se todos estão bem :: Trilha termina quando o último chega.
 V 2 Quem completa um mestrado não precisa mais estudar segurança. :: F :: Quem sabe mais cuida mais.
-? 3 Um desbravador novo na trilha está ficando para trás e com vergonha. O que faz um mestre de campo? :: Ajusta o ritmo e caminha ao lado dele | Manda ele andar mais depressa | Deixa ele no caminho com um apito | Pega a mochila dele e faz piada :: O grupo anda no passo do mais lento.
+? 3 Alguém novo na trilha está ficando para trás e com vergonha. O que faz quem tem o Mestrado em Vida Campestre? {id:5f712c} :: Ajusta o ritmo e caminha ao lado dele | Manda ele andar mais depressa | Deixa ele no caminho com um apito | Pega a mochila dele e faz piada :: O grupo anda no passo do mais lento.
 
 T coragemg | Coragem para cuidar | rio | Voz que Protege | escudo
 L bullying1 | Bullying não é brincadeira | AV.8 | Caderno Guia, p. 56
@@ -194,12 +194,12 @@ A O que é :: É machucar alguém de propósito, várias vezes, quando há desig
 A Três papéis :: Quem faz, quem sofre e quem assiste. Quem assiste pode mudar a história.
 N Provérbios 31:8 :: “Erga a voz em favor dos que não podem defender‑se; seja o defensor de todos os desamparados.
 ? 1 Quando a brincadeira deixa de ser brincadeira? :: Quando um dos lados está sofrendo | Quando alguém ri bem alto | Quando dura mais de um minuto | Quando acontece fora da escola :: Se só um ri, não tem graça.
-? 1 Complete: “Erga a ____ em favor dos que não podem defender-se”. :: voz | mão | porta | vela :: Calar ajuda quem machuca. :: Provérbios 31:8 {NVI}
-P 2 Ligue o tipo de bullying ao exemplo. :: Com palavras = Apelido que humilha | Físico = Empurrão de propósito | Social = Deixar sempre de fora | Pela internet = Montagem para zombar :: Todos machucam.
+? 1 Complete Provérbios 31:8: “Erga a ____ em favor dos que não podem defender-se”. {id:f76725} :: voz | mão | porta | vela :: Calar ajuda quem machuca. :: Provérbios 31:8 {NVI}
+P 2 Ligue cada tipo de bullying ao exemplo. {id:48760b} :: Com palavras = Apelido que humilha | Físico = Empurrão de propósito | Social = Deixar sempre de fora | Pela internet = Montagem para zombar :: Todos machucam.
 ? 2 O que fazer se você sofre bullying? :: Contar a um adulto e guardar provas | Aguentar até o fim do ano | Fazer o mesmo com outro mais novo | Parar de ir à escola sem explicar :: A culpa não é sua. Se o primeiro adulto não ajudar, conte a outro.
-? 2 O que mais ajuda a vítima na hora? :: Alguém ficar do lado dela | Alguém filmar tudo e postar | Alguém rir para aliviar | Alguém dizer que não foi nada :: Chame: “Vem sentar com a gente”.
+? 2 O que mais ajuda, na hora, quem está sofrendo bullying? {id:79097a} :: Alguém ficar do lado dela | Alguém filmar tudo e postar | Alguém rir para aliviar | Alguém dizer que não foi nada :: Chame: “Vem sentar com a gente”.
 V 2 Contar a um professor sobre bullying é ser fofoqueiro. :: F :: Fofoca espalha. Denúncia protege.
-? 2 Você percebe que passou do limite com um colega. O que fazer? :: Parar, pedir desculpas e mudar | Dizer que ele é sensível demais | Fazer igual, só que escondido | Esperar que ele esqueça :: Mudar também é coragem. Peça ajuda se for difícil.
+? 2 Você percebe que passou do limite na brincadeira com um colega. O que fazer? {id:8e330a} :: Parar, pedir desculpas e mudar | Dizer que ele é sensível demais | Fazer igual, só que escondido | Esperar que ele esqueça :: Mudar também é coragem. Peça ajuda se for difícil.
 ? 3 Criaram um grupo só para zombar de uma menina da sua sala. O que fazer? :: Sair, guardar provas, avisar um adulto e apoiá-la | Ficar no grupo para saber tudo o que falam | Zombar de quem criou o grupo na frente de todos | Mandar as mensagens para ela ver sozinha :: Ela não pode enfrentar isso só.
 
 L violencia1 | Paz que protege | AV.8 | Caderno Guia, p. 56
@@ -208,27 +208,27 @@ A Violência tem muitas formas :: Bater, ameaçar, humilhar, tocar sem respeito,
 A Números que ajudam :: Disque 100 para violência contra crianças e adolescentes. Polícia 190. SAMU 192. Mulheres: 180.
 N Salmos 34:18 :: O SENHOR está perto dos que têm o coração quebrantado e salva os de espírito abatido.
 ? 1 Que número recebe denúncias de violência contra crianças e adolescentes? :: 100 | 192 | 193 | 102 :: A ligação é grátis e pode ser sem nome.
-? 1 Complete: “O SENHOR está ____ dos que têm o coração quebrantado”. :: perto | atrás | acima | longe :: Ele não abandona quem sofre. :: Salmos 34:18 {NVI}
-P 1 Ligue o número ao serviço. :: 190 = Polícia Militar | 192 = SAMU | 193 = Bombeiros | 180 = Central da Mulher :: Decore e ensine em casa.
+? 1 Complete o Salmo 34:18: “O SENHOR está ____ dos que têm o coração quebrantado”. {id:b05a82} :: perto | atrás | acima | longe :: Ele não abandona quem sofre. :: Salmos 34:18 {NVI}
+P 1 Ligue cada número de telefone ao serviço. {id:d7bb19} :: 190 = Polícia Militar | 192 = SAMU | 193 = Bombeiros | 180 = Central da Mulher :: Decore e ensine em casa.
 ? 2 Um adulto pede segredo sobre um toque que incomodou você. O que fazer? :: Contar a alguém de confiança | Guardar, porque ele é adulto | Achar que você provocou | Esperar que aconteça de novo :: A culpa nunca é da criança. Conte até alguém ajudar.
 V 2 Deus quer que a pessoa agredida aguente calada. :: F :: Deus é defensor de quem sofre. Pedir ajuda é certo.
 ? 2 Dois colegas vão brigar com objetos na mão. O que fazer? :: Afastar-se e chamar um adulto | Entrar no meio para separar | Filmar para ter prova | Torcer pelo seu amigo :: Sua segurança vem primeiro.
 ? 2 O que ajuda na hora da raiva? :: Respirar, sair de perto e falar depois | Responder logo para não esquecer | Quebrar algo que seja seu | Descontar em quem é menor :: Raiva passa. O estrago fica. :: Efésios 4:26
-? 3 Uma amiga aparece com marcas e diz: “Não conta para ninguém”. O que responder? :: “Acredito em você. Vamos falar com um adulto.” | “Prometo que não conto para ninguém.” | “O que você fez para isso acontecer?” | “Isso é problema da sua família.” :: Acreditar e buscar ajuda pode salvar.
+? 3 Uma amiga aparece com marcas de agressão e diz: “Não conta para ninguém”. O que responder? {id:981ae6} :: “Acredito em você. Vamos falar com um adulto.” | “Prometo que não conto para ninguém.” | “O que você fez para isso acontecer?” | “Isso é problema da sua família.” :: Acreditar e buscar ajuda pode salvar.
 
 L drogasg | Livre para viver | AV.8 | Caderno Guia, p. 56
 SEG
 A O que as drogas fazem :: Mexem com o cérebro, que na adolescência ainda está crescendo. Algumas viciam muito rápido.
 A Cuidado, não vergonha :: Dependência é doença e tem tratamento. Quem usa precisa de ajuda, e não de desprezo.
 N Provérbios 13:20 :: Aquele que anda com os sábios será cada vez mais sábio, mas o companheiro dos tolos acabará mal.
-? 1 Por que o risco é maior na adolescência? :: O cérebro ainda está em formação | O corpo já está todo pronto | O adolescente sente menos dor | A lei permite nessa idade :: Proteja a obra!
+? 1 Por que as drogas são um risco ainda maior na adolescência? {id:a4aaee} :: O cérebro ainda está em formação | O corpo já está todo pronto | O adolescente sente menos dor | A lei permite nessa idade :: Proteja a obra!
 ? 1 O que há no cigarro eletrônico que causa dependência? :: Nicotina | Vitamina | Cafeína | Iodo :: Sabor de fruta não o torna seguro. E a venda é proibida no Brasil.
 ? 2 Que ajuda gratuita existe para quem tem dependência? :: O CAPS, do SUS | A delegacia do bairro | O posto de gasolina | A farmácia de plantão :: Lá há profissionais que tratam sem julgar.
 ? 2 O que mais protege um jovem das drogas? :: Boas amizades e conversa em casa | Provar para saber como é | Andar sempre sozinho | Achar que com ele não acontece :: Também esporte, fé e projetos.
-V 2 Experimentar só uma vez não tem risco. :: F :: Pode haver intoxicação já na primeira, e é assim que o vício começa.
-? 2 Qual é um bom jeito de recusar? :: “Não, obrigado. Vou nessa.” | “Hoje não, talvez amanhã.” | “Só um pouquinho.” | “Finge que eu usei.” :: Curto, firme e saindo de perto.
-? 2 Complete: “Aquele que anda com os ____ será cada vez mais sábio”. :: sábios | fortes | velhos | ricos :: Escolha quem caminha com você. :: Provérbios 13:20 {NVI}
-? 3 Numa festa, alguém desmaia depois de usar algo. Os outros têm medo de chamar ajuda. O que fazer? :: Ligar 192, chamar um adulto e ficar com a pessoa | Deixar dormir até o efeito passar por completo | Dar café e jogar água fria no rosto dela | Ir embora para não arrumar confusão :: Conte ao SAMU o que foi usado. A vida vem primeiro.
+V 2 A propaganda do cigarro eletrônico usa cores e sabores para atrair adolescentes. :: V :: Parece brincadeira, mas o produto vicia. No Brasil, a venda é proibida.
+? 2 Oferecem droga a você. Qual é um bom jeito de recusar? {id:59c328} :: “Não, obrigado. Vou nessa.” | “Hoje não, talvez amanhã.” | “Só um pouquinho.” | “Finge que eu usei.” :: Curto, firme e saindo de perto.
+? 2 Complete Provérbios 13:20: “Aquele que anda com os ____ será cada vez mais sábio”. {id:630fa2} :: sábios | fortes | velhos | ricos :: Escolha quem caminha com você. :: Provérbios 13:20 {NVI}
+? 3 Numa festa, alguém desmaia depois de usar droga. Os outros têm medo de chamar ajuda. O que fazer? {id:f02509} :: Ligar 192, chamar um adulto e ficar com a pessoa | Deixar dormir até o efeito passar por completo | Dar café e jogar água fria no rosto dela | Ir embora para não arrumar confusão :: Conte ao SAMU o que foi usado. A vida vem primeiro.
 
 L coracaoanimo | Falar também é coragem | AV.8 | Caderno Guia, p. 56
 SEG
@@ -236,24 +236,24 @@ A Conversar alivia :: Tristeza, medo e culpa crescem no escuro. Falar acende a l
 A CVV 188 :: É um número gratuito, 24 horas, para quem está sofrendo e precisa conversar.
 N Provérbios 12:25 :: A ansiedade oprime o coração do homem, mas uma palavra bondosa o anima.
 ? 1 Que número oferece conversa gratuita, 24 horas, a quem está sofrendo? :: 188 | 193 | 102 | 155 :: É o CVV. Um adulto de confiança também precisa saber.
-? 1 Complete: “uma palavra ____ o anima”. :: bondosa | longa | nova | alta :: Você pode ser essa palavra. :: Provérbios 12:25 {NVI}
-? 2 Um amigo conta algo difícil. Qual é a melhor primeira resposta? :: “Obrigado por me contar” | “Isso não é nada” | “Eu já passei por pior” | “Você precisa se animar” :: Acolher vem antes de aconselhar.
-? 2 Numa roda de conversa sobre um tema delicado, qual regra ajuda? :: Ninguém é obrigado a contar sua história | Todos têm de falar algo pessoal | Pode rir se for engraçado | O que se ouve pode ser espalhado :: Mas risco de vida ou abuso se conta a um adulto.
+? 1 Complete Provérbios 12:25, sobre o coração ansioso: “uma palavra ____ o anima”. {id:1b3666} :: bondosa | longa | nova | alta :: Você pode ser essa palavra. :: Provérbios 12:25 {NVI}
+? 2 Um amigo conta que está sofrendo. Qual é a melhor primeira resposta? {id:99b7db} :: “Obrigado por me contar” | “Isso não é nada” | “Eu já passei por pior” | “Você precisa se animar” :: Acolher vem antes de aconselhar.
+? 2 Numa roda de conversa sobre tristeza, qual regra ajuda? {id:c1872f} :: Ninguém é obrigado a contar sua história | Todos têm de falar algo pessoal | Pode rir se for engraçado | O que se ouve pode ser espalhado :: Mas risco de vida ou abuso se conta a um adulto.
 V 2 Sentir tristeza é falta de fé. :: F :: Davi e Elias choraram, e até Jesus chorou. :: João 11:35
 ? 2 Como apresentar uma palestra sobre um tema delicado? :: Com respeito, fontes boas e onde pedir ajuda | Com imagens chocantes para todos lembrarem | Com o nome de colegas como exemplo | Com piadas para ficar mais leve :: Alguém na plateia pode estar vivendo aquilo.
-O 2 Coloque o jeito de ajudar um amigo que sofre em ordem. :: Perceber > Perguntar e ouvir > Buscar um adulto > Continuar por perto :: Você não precisa resolver sozinho.
-? 3 Um amigo diz que não aguenta mais e pede segredo. O que fazer? :: Ficar com ele e chamar um adulto agora | Prometer segredo e esperar passar | Dizer que é exagero dele | Mandar uma mensagem amanhã :: Alguns segredos precisam ser quebrados por amor. Ligue 188 ou 192.
+O 2 Um amigo está sofrendo. Coloque em ordem o jeito de ajudar. {id:03099d} :: Perceber > Perguntar e ouvir > Buscar um adulto > Continuar por perto :: Você não precisa resolver sozinho.
+? 3 Um amigo diz que não aguenta mais viver e pede segredo. O que fazer? {id:5e4f43} :: Ficar com ele e chamar um adulto agora | Prometer segredo e esperar passar | Dizer que é exagero dele | Mandar uma mensagem amanhã :: Alguns segredos precisam ser quebrados por amor. Ligue 188 ou 192.
 
 L pazconflito | Quem faz a paz | AV.8 | Caderno Guia, p. 56
 A Conflito não é briga :: Pensar diferente é normal. O problema é o jeito de resolver.
 A Eu sinto :: “Eu fiquei triste quando...” abre conversa. “Você sempre...” fecha.
 N Efésios 4:32 :: Sejam bondosos e compassivos uns para com os outros, perdoando‑se mutuamente, como Deus os perdoou em Cristo.
 ? 1 Qual frase ajuda a resolver um conflito? :: “Eu fiquei triste com isso” | “Você nunca presta” | “Todo mundo te odeia” | “A culpa é toda sua” :: Fale do que você sentiu, e não de quem o outro é.
-? 1 Complete: “Sejam ____ e compassivos uns para com os outros”. :: bondosos | prudentes | corajosos | pacientes :: Bondade desarma. :: Efésios 4:32 {NVI}
+? 1 Complete Efésios 4:32: “Sejam ____ e compassivos uns para com os outros”. {id:105559} :: bondosos | prudentes | corajosos | pacientes :: Bondade desarma. :: Efésios 4:32 {NVI}
 O 2 Coloque os passos para resolver um conflito em ordem. :: Acalmar-se > Cada um fala do que sentiu > Pensar em soluções > Combinar o que vão fazer :: Cabeça quente não acha saída.
 ? 2 Que pessoa da Bíblia evitou uma briga levando comida a Davi? :: Abigail | Dalila | Jezabel | Rute :: Ela agiu rápido e com sabedoria. :: 1 Samuel 25:18–33
-? 2 O que Abraão fez quando os pastores dele e os de Ló brigaram? :: Deixou Ló escolher a terra primeiro | Expulsou Ló sem conversar | Chamou o faraó para decidir | Ficou com a melhor parte calado :: Paz valeu mais do que pasto. :: Gênesis 13:7–9
-V 2 Pedir desculpas mostra fraqueza. :: F :: É preciso coragem para reconhecer o erro.
+? 3 Abraão deixou Ló escolher a terra primeiro para evitar briga. Que lição serve para um conflito hoje? :: A paz vale mais do que levar vantagem | Quem é mais velho sempre tem razão | O melhor é nunca dividir nada | Quem escolhe primeiro sempre ganha :: Abraão tinha direito de escolher e abriu mão. Deus cuidou dele. :: Gênesis 13:8–9
+V 2 Num conflito, ouvir o outro lado quer dizer que eu concordo com tudo. :: F :: Ouvir é entender. Depois dá para discordar com respeito e buscar um acordo.
 ? 2 Qual destes é um pedido de desculpas de verdade? :: “Errei, e vou consertar” | “Desculpa se você se ofendeu” | “Foi mal, mas você começou” | “Tá bom, desculpa, já chega” :: Desculpa boa não traz “mas”.
 ? 3 Dois membros da unidade não se falam há um mês por causa de um jogo. O que você propõe? :: Uma conversa com os dois e o conselheiro | Uma votação para saber quem está certo | Trocar um deles de unidade sem avisar | Um novo jogo valendo a razão :: Ajuda de fora acalma.
 
@@ -263,8 +263,8 @@ A Três partes :: O que é, como prevenir e onde buscar ajuda.
 ? 1 Qual é uma boa fonte para uma palestra sobre drogas? :: Site do Ministério da Saúde | Áudio sem nome no celular | Comentário de um famoso | Vídeo com muitas curtidas :: Quem assina? Quando foi escrito?
 ? 1 O cartão de Guia pede para estudar temas da juventude. Quantos? {id:6e68fa} :: Dois | Cinco | Um | Dez :: São cinco opções na lista.
 O 2 Coloque o preparo da palestra em ordem. :: Escolher o tema com o líder > Pesquisar em fontes sérias > Montar um roteiro > Treinar em voz alta > Apresentar :: Quem treina treme menos.
-? 2 Duas fontes dizem coisas diferentes. O que fazer? :: Procurar uma terceira e perguntar a um especialista | Escolher a que combina mais com a minha opinião | Misturar as duas no mesmo slide sem avisar | Tirar cara ou coroa e seguir em frente :: Dúvida honesta melhora a pesquisa.
+? 2 Para a palestra, duas fontes dizem coisas diferentes. O que fazer? {id:667f2a} :: Procurar uma terceira e perguntar a um especialista | Escolher a que combina mais com a minha opinião | Misturar as duas no mesmo slide sem avisar | Tirar cara ou coroa e seguir em frente :: Dúvida honesta melhora a pesquisa.
 ? 2 Que convidado enriquece uma palestra sobre violência? :: Uma psicóloga ou assistente social | Um colega que gosta de assustar | Um vizinho que ouviu histórias | Um vendedor de alarmes :: O líder ajuda a convidar.
-V 2 Contar o caso de um colega, com nome, deixa a palestra mais forte. :: F :: Isso expõe a pessoa. Use exemplos inventados.
-? 2 O que não pode faltar no fim da palestra? :: Onde e com quem buscar ajuda | O nome de quem dormiu | Uma lista de culpados | A foto mais triste :: Alguém ali pode precisar.
+V 2 Contar o caso de um colega, com nome, deixa a palestra melhor. {id:c1f88e} :: F :: Isso expõe a pessoa. Use exemplos inventados.
+? 2 O que não pode faltar no fim de uma palestra sobre um tema difícil? {id:e04383} :: Onde e com quem buscar ajuda | O nome de quem dormiu | Uma lista de culpados | A foto mais triste :: Alguém ali pode precisar.
 ? 3 No meio da sua palestra, uma menina sai chorando. O que fazer? :: Um adulto combinado vai até ela, com calma | Parar tudo e perguntar o que ela tem na frente de todos | Fazer uma piada para quebrar o gelo | Continuar e comentar depois com os amigos :: Combine antes quem vai cuidar disso.

@@ -3,11 +3,11 @@ L projetos | Dois projetos | III.1–2 | Caderno Pioneiro, p. 21–22
 A Escolha com o clube :: O caderno sugere dez projetos: visitar, arrecadar, limpar, cuidar da natureza, orar e contar de Jesus.
 A Projeto Bálsamo :: No Dia de Finados, os desbravadores levam uma mensagem de esperança a quem visita o cemitério.
 ? 1 Em que dia acontece o Projeto Bálsamo? :: Finados | Natal | Páscoa | Ano-Novo :: Um dia de saudade precisa de consolo. :: Caderno Pioneiro, p. 21
-? 1 O que se junta na campanha para a ADRA? :: Roupas e alimentos | Selos e moedas | Livros de escola | Latas de tinta :: ADRA é a agência adventista de ajuda e desenvolvimento. :: Caderno Pioneiro, p. 21
-? 2 Bálsamo é um remédio que alivia. Por que o projeto tem esse nome? :: Leva consolo a quem está triste | Distribui remédio de farmácia | Vende perfume para o clube | Planta árvores com cheiro bom :: Uma palavra de esperança também alivia.
+? 1 O que se junta na campanha do clube para a ADRA? {id:3f6443} :: Roupas e alimentos | Selos e moedas | Livros de escola | Latas de tinta :: ADRA é a agência adventista de ajuda e desenvolvimento. :: Caderno Pioneiro, p. 21
+? 2 Bálsamo é um remédio que alivia. Por que o Projeto Bálsamo tem esse nome? {id:63bd2f} :: Leva consolo a quem está triste | Distribui remédio de farmácia | Vende perfume para o clube | Planta árvores com cheiro bom :: Uma palavra de esperança também alivia.
 O 2 O clube vai fazer um projeto de serviço. Coloque os passos em ordem. {id:da0746} :: Descobrir a necessidade > Planejar com o clube > Fazer o trabalho > Avaliar o que aprendeu :: Começar perguntando evita ajudar do jeito errado.
-P 2 Ligue a necessidade ao projeto do caderno. :: Gente que quer parar de fumar = Curso Como Deixar de Fumar | Praça suja = Mutirão de limpeza | Famílias sem comida = Campanha para a ADRA | Bairro parado = Passeata pró-saúde :: Projeto bom responde a um problema real. :: Caderno Pioneiro, p. 21
-? 2 Numa visita ao cemitério, qual é a melhor atitude? :: Falar baixo e entregar com carinho | Fazer muitas perguntas | Tirar fotos das pessoas | Contar piadas para animar :: Respeito antes de tudo.
+P 2 Ligue cada necessidade a um projeto do caderno. {id:2b00b8} :: Gente que quer parar de fumar = Curso Como Deixar de Fumar | Praça suja = Mutirão de limpeza | Famílias sem comida = Campanha para a ADRA | Bairro parado = Passeata pró-saúde :: Projeto bom responde a um problema real. :: Caderno Pioneiro, p. 21
+? 2 No Projeto Bálsamo, o clube visita o cemitério. Qual é a melhor atitude? {id:7e0583} :: Falar baixo e entregar com carinho | Fazer muitas perguntas | Tirar fotos das pessoas | Contar piadas para animar :: Respeito antes de tudo.
 ? 2 Antes de um mutirão na praça, o que o clube precisa ter? :: Autorização e adultos responsáveis | Uma plateia grande | Um troféu para o vencedor | Uniforme novo para todos :: Luvas e sacos de lixo também ajudam.
 ? 3 Você doou uma roupa rasgada e suja. O que faltou? :: Dar como eu gostaria de receber | Dar mais peças rasgadas | Colocar o meu nome nela | Entregar mais tarde :: Mateus 7:12 vale na sacola de doações. :: Mateus 7:12
 
@@ -15,7 +15,7 @@ L autoestima | Quem eu sou | IV.1 | Caderno Pioneiro, p. 22; Enciclopédia, 15.1
 A Valor que não muda :: Você foi criado por Deus e comprado por Jesus. Nota, roupa e curtida não mudam isso.
 A Amizade e relacionamentos :: Bons amigos dizem a verdade com carinho e ficam por perto na hora ruim.
 N 1 Samuel 16:7 :: O SENHOR não vê como o homem: o homem vê a aparência, mas o SENHOR vê o coração.
-? 1 Segundo 1 Samuel 16:7, o que o Senhor vê? :: O coração | A aparência | A altura | A idade :: Samuel aprendeu isso ao escolher Davi. :: 1 Samuel 16:7
+? 2 Samuel achou que o irmão mais velho de Davi seria o rei. Por que se enganou? :: Olhou só a aparência | Esqueceu o nome dele | Chegou tarde à casa | Ouviu mal o pai deles :: Deus vê o coração. O seu valor não está na aparência. :: 1 Samuel 16:6–7
 ? 2 O que é autoestima saudável? :: Reconhecer o meu valor e os meus limites | Me achar melhor do que todo mundo | Nunca admitir que errei em algo | Depender de elogio para ficar bem :: Nem se diminuir, nem se inflar.
 ? 2 Qual frase ajuda depois de um erro? :: “Errei, vou aprender com isso” | “Eu não sirvo para nada” | “A culpa é dos outros” | “Nunca mais eu tento” :: Errar é um fato. Não é o seu nome.
 ? 1 O que Provérbios 17:17 diz do amigo? :: Ama em todos os momentos | Só aparece na festa | Concorda com tudo | Nunca discorda :: Nos dias bons e nos ruins. :: Provérbios 17:17
@@ -30,7 +30,7 @@ A Paulo na prisão :: Ele escreveu “alegrem-se sempre no Senhor” de dentro d
 ? 1 De onde Paulo escreveu a carta aos Filipenses, cheia de alegria? :: Da prisão | Do palácio | Da praia | Da escola :: A alegria dele não dependia do lugar. :: Filipenses 1:13; 4:4
 ? 1 Diante de um problema, o otimista: :: procura uma saída | diz que não tem jeito | finge que não viu | culpa o tempo :: Ele enxerga o problema e também a esperança.
 ? 2 Doze espias foram a Canaã. Quais dois voltaram com esperança? :: Josué e Calebe | Moisés e Arão | Davi e Jônatas | Pedro e João :: Os outros dez só viram gigantes. :: Números 13–14
-P 2 Transforme a frase: ligue a pessimista à otimista. :: “Nunca vou aprender” = “Ainda não aprendi” | “Choveu, acabou tudo” = “Choveu, vamos ao plano B” | “Ninguém gosta de mim” = “Vou puxar conversa com alguém” :: Uma palavrinha muda a direção.
+P 2 Ligue cada frase pessimista à sua versão otimista. {id:133d46} :: “Nunca vou aprender” = “Ainda não aprendi” | “Choveu, acabou tudo” = “Choveu, vamos ao plano B” | “Ninguém gosta de mim” = “Vou puxar conversa com alguém” :: Uma palavrinha muda a direção.
 ? 2 Qual texto ajuda a lembrar que Deus tem bons planos? :: Jeremias 29:11 | Levítico 11:3 | Mateus 2:16 | Daniel 5:5 :: Pensamentos de paz, com futuro e esperança. :: Jeremias 29:11
 V 2 Otimista de verdade nunca fica triste. :: F :: Jesus chorou. Tristeza faz parte, e a esperança também. :: João 11:35
 ? 2 A tristeza de um colega já dura semanas, e ele não quer mais nada. O que fazer? :: Ficar perto e avisar um adulto | Dizer que é frescura | Deixar que passe sozinho | Rir para ele se animar :: Tristeza que não passa merece cuidado de gente preparada.
@@ -54,19 +54,19 @@ A O treino do caderno :: 10 minutos de aquecimento e alongamento, 5 de exercíci
 A Compromisso assinado :: O caderno pede um programa diário e a sua assinatura. Combine com um adulto e respeite o seu corpo.
 ? 1 O caderno sugere um treino curto para fazer em casa. Quantos minutos? {id:0f5ac5} :: 20 | 5 | 60 | 90 :: 10 + 5 + 5. Cabe em qualquer dia! :: Caderno Pioneiro, p. 23
 O 1 Coloque em ordem um treino simples para fazer em casa. {id:23f9b2} :: Aquecer e alongar > Exercícios localizados > Alongar de novo :: Começo e fim mais leves. :: Caderno Pioneiro, p. 23
-? 1 Para que serve o aquecimento? :: Preparar o corpo para o esforço | Gastar logo toda a energia | Deixar a roupa mais quente | Ficar no lugar do treino :: O coração e os músculos vão entrando no ritmo.
+? 2 Como deve ser o começo de um bom aquecimento? :: Leve, aumentando aos poucos | Com a força toda, bem rápido | Parado, até sentir frio | Depois do exercício mais difícil :: O coração e os músculos vão acordando devagar, e o risco de lesão cai.
 ? 2 Qual destes é um exercício localizado? :: Flexão de braço | Caminhada | Natação | Bicicleta :: Trabalha mais uma parte do corpo. O caderno cita também abdominal e canguru. :: Caderno Pioneiro, p. 23
 ? 2 Sentiu dor forte ou tontura no exercício. O que fazer? :: Parar e avisar um adulto | Continuar até passar | Correr mais rápido | Esconder de todos :: Dor forte é aviso, não desafio.
 ? 2 O que mais ajuda a criar o hábito de se exercitar? :: Um horário fixo e um passo possível | Treinar três horas no primeiro dia | Esperar ter vontade | Fazer só quando alguém olha :: Pouco e sempre vale mais que muito e nunca.
-V 2 Alongar garante que ninguém nunca vai se machucar. :: F :: Ajuda na mobilidade, mas não é garantia. Técnica, descanso e cuidado também contam.
+V 2 Dias de descanso fazem parte de um bom programa de exercícios. :: V :: É no descanso que o corpo se recupera e fica mais forte.
 ? 3 Você perdeu dois dias do seu programa. Qual é a melhor ideia? :: Retomar hoje, no ritmo normal | Desistir do compromisso | Fazer tudo dobrado de uma vez | Dizer que treinou :: Recomeçar também é treino.
 
 L remedios | Os verdadeiros remédios | V.2 | Caderno Pioneiro, p. 24; A Ciência do Bom Viver, p. 127
 A Oito remédios naturais :: Ar puro, luz solar, abstinência, repouso, exercício, boa alimentação, água e confiança em Deus.
 A Prevenir é melhor :: Ellen White escreveu que é melhor evitar a doença do que saber tratá-la depois. E, quando adoecemos, médico e tratamento são bênçãos também.
-? 1 Quantos são os remédios naturais? :: Oito | Três | Cinco | Dez :: Todos eles de graça ou quase. :: Caderno Pioneiro, p. 24
-? 1 Qual destes é um dos oito remédios naturais? :: Repouso | Café | Televisão | Açúcar :: Dormir bem conserta o corpo. :: Caderno Pioneiro, p. 24
-P 2 Ligue o remédio ao hábito. :: Ar puro = Abrir a janela do quarto | Repouso = Dormir cedo | Água = Levar a garrafinha | Luz solar = Brincar fora no começo da manhã :: Pequenos hábitos, todo dia.
+? 1 Tomar um pouco da luz da manhã é usar qual remédio natural? :: Luz solar | Repouso | Água | Abstinência :: A luz do sol ajuda o corpo a produzir vitamina D. Nos horários fortes, proteja a pele.
+? 2 Qual dos oito remédios naturais cuida mais da nossa ligação com Deus? :: Confiança em Deus | Exercício físico | Ar puro | Água :: Oração e fé trazem paz, e a paz também faz bem ao corpo.
+P 2 Ligue cada remédio natural ao hábito. {id:e3cf03} :: Ar puro = Abrir a janela do quarto | Repouso = Dormir cedo | Água = Levar a garrafinha | Luz solar = Brincar fora no começo da manhã :: Pequenos hábitos, todo dia.
 ? 2 Um dos remédios naturais é a abstinência. O que é isso? {id:9661ee} :: Não usar o que faz mal | Não comer nunca | Não falar com ninguém | Não sair de casa :: Álcool, cigarro e outras drogas ficam fora.
 ? 2 Ellen White escreveu sobre os remédios naturais. Em qual destes livros? {id:49d423} :: A Ciência do Bom Viver | O Desejado de Todas as Nações | Primeiros Escritos | Caminho a Cristo :: De Ellen White. :: Caderno Pioneiro, p. 24
 ? 2 Segundo Ellen White, como a natureza cura? {id:967aef} :: Aos poucos | Num instante | Só no verão | Só com chá :: Por isso pede cuidado e paciência. :: Caderno Pioneiro, p. 24
@@ -78,14 +78,14 @@ A Sete textos, sete palavras :: O caderno pede para ligar cada texto a uma palav
 A Vegetarianismo :: No Éden, Deus deu grãos e frutas como alimento. Uma dieta vegetariana bem planejada faz bem.
 N 1 Coríntios 10:31 :: Assim, quer vocês comam, quer bebam, quer façam qualquer outra coisa, façam tudo para a glória de Deus.
 N Provérbios 17:22 :: O coração bem-disposto é remédio eficiente, mas o espírito oprimido resseca os ossos.
-P 1 Ligue o texto à palavra-chave. :: Provérbios 17:22 = Alegria | Gênesis 1:29 = Frutas | Marcos 6:31 = Descansar | 1 Coríntios 10:31 = Glória :: Quatro dos sete textos do caderno. :: Caderno Pioneiro, p. 25
-P 2 Ligue o texto ao recado. :: 1 Coríntios 6:19–20 = O corpo é templo do Espírito | Efésios 5:18 = Não se embriagar | Provérbios 23:20–21 = Cuidado com o exagero na comida :: Os outros três. :: Caderno Pioneiro, p. 25
-? 1 Complete: “O coração bem-disposto é ____ eficiente”. :: remédio | motor | soldado | relógio :: Alegria faz bem ao corpo. :: Provérbios 17:22 {NVI}
+P 1 Ligue cada texto da Bíblia sobre saúde à palavra-chave. {id:9c5bac} :: Provérbios 17:22 = Alegria | Gênesis 1:29 = Frutas | Marcos 6:31 = Descansar | 1 Coríntios 10:31 = Glória :: Quatro dos sete textos do caderno. :: Caderno Pioneiro, p. 25
+P 2 Ligue cada texto da Bíblia sobre saúde ao recado. {id:ef13e6} :: 1 Coríntios 6:19–20 = O corpo é templo do Espírito | Efésios 5:18 = Não se embriagar | Provérbios 23:20–21 = Cuidado com o exagero na comida :: Os outros três. :: Caderno Pioneiro, p. 25
+? 1 Complete Provérbios 17:22: “O coração bem-disposto é ____ eficiente”. {id:ba7c9f} :: remédio | motor | soldado | relógio :: Alegria faz bem ao corpo. :: Provérbios 17:22 {NVI}
 ? 2 Por que Jesus chamou os discípulos para um lugar deserto? :: Para descansarem um pouco | Para se esconderem do rei | Para treinarem corrida | Para acharem água :: Era tanta gente que nem dava tempo de comer. :: Marcos 6:31
 ? 2 O que Deus deu para comer em Gênesis 1:29? :: Plantas com sementes e frutas | Peixes do rio e aves do céu | Pão de cevada e leite fresco | Mel do campo e gafanhotos :: O primeiro cardápio da Bíblia. :: Gênesis 1:29
 ? 2 Quem não come carne pode achar proteína em: :: feijão, lentilha e soja | alface e pepino | bala e refrigerante | água e gelo :: Quem deixa todo alimento animal precisa cuidar também da vitamina B12, com orientação. :: Enciclopédia, 15.8
 ? 2 Para pesquisar sobre saúde na internet, que fontes o caderno aceita? :: Sites acadêmicos e do governo | Vídeos de gente famosa | Correntes de mensagens | Anúncios de remédio :: E artigos científicos também. :: Caderno Pioneiro, p. 26
-? 3 “Quer comam, quer bebam...” Como isso muda o seu lanche? :: Penso no que honra a Deus | Como só o que é caro | Nunca mais como com amigos | Como tudo sem pensar :: Até o lanche pode ser um jeito de louvar. :: 1 Coríntios 10:31
+? 3 Paulo escreveu: “Quer comam, quer bebam...”. Como isso muda o seu lanche? {id:3127d3} :: Penso no que honra a Deus | Como só o que é caro | Nunca mais como com amigos | Como tudo sem pensar :: Até o lanche pode ser um jeito de louvar. :: 1 Coríntios 10:31
 
 T diluviot | O mundo debaixo d'água | mar | Caçador de Fósseis | vaso
 L fosseis1 | Como nasce um fóssil | VII.1 | Caderno Pioneiro, p. 29
@@ -94,58 +94,58 @@ A Rápido e sem ar :: Quanto mais depressa o organismo é enterrado, maior a cha
 ? 1 O que é um fóssil? :: Marca ou resto de vida do passado | Qualquer pedra pesada e antiga | Um tipo de vulcão apagado | Um metal muito raro :: Nem todo fóssil é osso. :: Caderno Pioneiro, p. 29
 ? 1 A resina que endureceu e guardou insetos chama-se: :: âmbar | carvão | argila | cal :: Parece uma joia amarela com um bichinho dentro. :: Caderno Pioneiro, p. 29
 O 2 Como se forma uma pegada fóssil? Coloque em ordem. :: O animal pisa na lama > Outra lama cobre a pegada > Tudo endurece e vira rocha > A rocha se parte e mostra a marca :: Um pé que passou há muito tempo. :: Caderno Pioneiro, p. 29
-? 2 O que ocupa o lugar das partes que se decompõem na mineralização? :: Sais minerais da água | Grãos de areia da praia | Bolhas de ar quente | Pedaços de folha seca :: Aos poucos, o organismo vira pedra. :: Caderno Pioneiro, p. 29
+? 2 Na formação de um fóssil, o que ocupa o lugar das partes que se decompõem? {id:95c74d} :: Sais minerais da água | Grãos de areia da praia | Bolhas de ar quente | Pedaços de folha seca :: Aos poucos, o organismo vira pedra. :: Caderno Pioneiro, p. 29
 ? 2 O caderno compara os minerais do fóssil a um pozinho branco que vemos em casa. Onde ele fica? {id:028729} :: Do fundo da chaleira | Do quadro da escola | Da farinha do pão | Da neve da serra :: É carbonato de cálcio, que estava dissolvido na água. :: Caderno Pioneiro, p. 29
 ? 2 O que mais ajuda um organismo a virar fóssil? :: Ser coberto depressa | Ficar no sol | Ser muito grande | Ter morrido no inverno :: Assim ele não apodrece nem é comido. :: Caderno Pioneiro, p. 29
-P 2 Ligue o fóssil ao modo como se formou. :: Inseto no âmbar = Preso na resina da árvore | Impressão de folha = Fina camada de carbono na rocha | Pegada = Marca na lama endurecida :: Três jeitos de guardar um pedaço do passado. :: Caderno Pioneiro, p. 29
-Q 2 O que sou eu? :: Já fui líquida e grudenta / Escorri de uma árvore / Às vezes guardo um inseto :: Âmbar | Carvão | Cal | Petróleo :: Resina que virou tesouro. :: Caderno Pioneiro, p. 29
+P 2 Ligue cada fóssil ao modo como se formou. {id:cf2506} :: Inseto no âmbar = Preso na resina da árvore | Impressão de folha = Fina camada de carbono na rocha | Pegada = Marca na lama endurecida :: Três jeitos de guardar um pedaço do passado. :: Caderno Pioneiro, p. 29
+Q 2 Que material da natureza sou eu? {id:3db9fb} :: Já fui líquida e grudenta / Escorri de uma árvore / Às vezes guardo um inseto :: Âmbar | Carvão | Cal | Petróleo :: Resina que virou tesouro. :: Caderno Pioneiro, p. 29
 ? 3 Um peixe morto na praia raramente vira fóssil. Por quê? :: É comido ou apodrece antes | Peixe não tem ossos | O sal derrete tudo | A areia é muito nova :: Falta o enterro rápido.
 
 L diluvio2 | O dilúvio e as rochas | VII.1 | Caderno Pioneiro, p. 29–30; Gênesis 6–8
 A A explicação do caderno :: Cremos no relato de Gênesis: um dilúvio cobriu a Terra. Águas e lama em grande quantidade explicam tantos fósseis enterrados.
 A Outras explicações :: Na escola, você vai ouvir que as camadas se formaram em milhões de anos. Conheça as duas ideias e saiba dizer, com respeito, em que você crê e por quê.
-? 1 Quantos dias e noites choveu no dilúvio? :: Quarenta | Sete | Cem | Doze :: E as fontes do abismo também se abriram. :: Gênesis 7:11–12
+? 2 No Dilúvio, a chuva foi só uma parte da água. De onde mais ela veio? :: Das fontes debaixo da terra | Da neve que derreteu nos polos | De um rio que mudou de lugar | De um lago perto da arca :: “Todas as fontes das grandes profundezas jorraram.” :: Gênesis 7:11
 ? 2 O caderno explica os fósseis pelo Dilúvio. Por que os animais do mar estão nas camadas de baixo? {id:ffbf0f} :: Foram enterrados primeiro | Eram os mais pesados | Nasceram por último | Fugiram para o fundo :: Depois vieram peixes, anfíbios, répteis, e por fim mamíferos e aves. :: Caderno Pioneiro, p. 29
 ? 2 O caderno explica os fósseis pelo Dilúvio. Por que mamíferos e aves ficaram por último? {id:eb9565} :: Fugiram para lugares altos | Não existiam ainda | Viviam no mar | Eram muito pequenos :: Pássaros voam, e mamíferos escalam. :: Caderno Pioneiro, p. 29
 O 2 Segundo o caderno, em que ordem os animais foram enterrados no Dilúvio? {id:4a5837} :: Criaturas do fundo do mar > Peixes > Répteis e anfíbios > Mamíferos e aves :: Da água para o alto dos montes. :: Caderno Pioneiro, p. 29
 ? 2 Além da Bíblia, onde há histórias de um grande dilúvio? :: Em povos do mundo todo | Só no Brasil | Só entre pescadores | Em nenhum lugar :: Babilônia, China, Havaí, México, Peru e muitos outros. :: Caderno Pioneiro, p. 29–30
 ? 2 Segundo Ellen White, em que se transformaram as florestas enterradas? :: Carvão e petróleo | Ouro e prata | Areia e sal | Vidro e barro :: O caderno traz esse texto de Patriarcas e Profetas. :: Patriarcas e Profetas, p. 108
-V 1 O arco-íris aparece em Gênesis como sinal da promessa de Deus. :: V :: Nunca mais um dilúvio destruirá a Terra. :: Gênesis 9:12–15
+V 1 Depois do Dilúvio, o arco-íris apareceu como sinal da promessa de Deus. {id:ed1d97} :: V :: Nunca mais um dilúvio destruirá a Terra. :: Gênesis 9:12–15
 ? 3 Na aula, a professora explica as camadas de outro jeito. O que é maduro fazer? :: Aprender a matéria e saber em que creio | Tapar os ouvidos na aula | Xingar a explicação dela | Fingir que não creio em nada :: Conhecer outra ideia não apaga a sua fé.
 
 L juizo | Juízo e salvação | VII.1 | Caderno Pioneiro, p. 31; Mateus 24:37–39
 A O que os fósseis lembram :: Para o caderno, cada fóssil é um lembrete de que o pecado destrói, e de que os juízos de Deus são justos.
 A O Juiz que pagou :: Jesus sofreu a pena no nosso lugar. A arca era a porta da graça naquele tempo. Hoje, Jesus é a porta.
-? 1 Quem construiu a arca? :: Noé | Moisés | Abraão | Davi :: Com a família, obedecendo a Deus. :: Gênesis 6:14, 22
-? 1 Quantas pessoas se salvaram na arca? :: Oito | Quatro | Doze | Duas :: Noé, a esposa, três filhos e três noras. :: 1 Pedro 3:20
+? 2 Além de construir a arca, que outra missão Noé tinha com o povo? :: Avisar e chamar as pessoas | Cobrar a entrada na arca | Contar os animais do mundo | Ensinar todos a nadar :: A Bíblia chama Noé de “pregador da justiça”. :: 2 Pedro 2:5
+? 1 Quantas pessoas se salvaram na arca de Noé? {id:f81d44} :: Oito | Quatro | Doze | Duas :: Noé, a esposa, três filhos e três noras. :: 1 Pedro 3:20
 ? 2 Com que época Jesus comparou o tempo da Sua volta? :: Os dias de Noé | Os dias de Davi | Os dias de Ester | Os dias de Salomão :: Todos ocupados, e poucos atentos. :: Mateus 24:37–39
-? 2 Quem fechou a porta da arca? :: O Senhor | Noé | Sem e Cam | O vento :: O convite tinha durado bastante tempo. :: Gênesis 7:16
+? 2 No Dilúvio, quem fechou a porta da arca? {id:c624f7} :: O Senhor | Noé | Sem e Cam | O vento :: O convite tinha durado bastante tempo. :: Gênesis 7:16
 ? 2 Quem pagou a pena pelos nossos pecados? :: Jesus | Noé | Os profetas | Os anjos :: O caderno diz que o próprio Juiz cumpriu a pena. :: Caderno Pioneiro, p. 31
-P 2 Ligue a cena do dilúvio à lição. :: Noé avisa o povo = Deus chama antes do juízo | A porta aberta = Há lugar para quem aceita | O arco-íris = Deus cumpre o que promete :: Juízo e graça na mesma história.
+P 2 Ligue cada cena do Dilúvio à lição sobre salvação. {id:431e89} :: Noé avisa o povo = Deus chama antes do juízo | A porta aberta = Há lugar para quem aceita | O arco-íris = Deus cumpre o que promete :: Juízo e graça na mesma história.
 V 2 A história do dilúvio mostra que Deus gosta de destruir. :: F :: Deus Se entristeceu, avisou e abriu um caminho de salvação. :: Gênesis 6:6; 2 Pedro 3:9
-? 3 O que fazer com a mensagem “como nos dias de Noé”? :: Viver pronto e convidar outros | Viver com medo de chuva | Construir um barco | Marcar a data do fim :: Estar pronto é estar com Jesus. :: Mateus 24:42
+? 3 O Dilúvio lembra que Jesus vai voltar. O que fazer com essa mensagem? {id:2082df} :: Viver pronto e convidar outros | Viver com medo de chuva | Construir um barco | Marcar a data do fim :: Estar pronto é estar com Jesus. :: Mateus 24:42
 
 T mochilao | De mochila nas costas | montanha | Pé na Trilha | barraca
 L refletor | O fogo refletor | VIII.1 | Caderno Pioneiro, p. 31; Enciclopédia, 15.12
 A Um aquecedor natural :: Atrás do fogo fica uma parede que devolve o calor. É útil em noite fria.
 A Sempre com um adulto :: Fogueira só onde é permitido, longe de barraca e mato, com água por perto. Quem acende é o instrutor com o grupo.
-? 1 Para que serve o fogo refletor? :: Aquecer numa noite fria | Mandar sinal de fumaça | Iluminar a estrada | Secar o rio :: A parede devolve o calor. :: Caderno Pioneiro, p. 31
+? 2 No fogo refletor, onde as pessoas ficam para aproveitar o calor? :: Do lado oposto à parede | Atrás da parede de troncos | Em cima da parede quente | Bem longe, contra o vento :: O fogo fica entre a parede e as pessoas, e a parede joga o calor para a frente.
 ? 2 Para onde o vento deve soprar no fogo refletor? :: Para a paliçada | Para a barraca | Para o mato | Para as pessoas :: Assim, faísca e fumaça vão para longe da barraca. :: Caderno Pioneiro, p. 31
-? 2 Segundo o caderno, qual formato de refletor é mais eficiente? :: Circular | Triangular | Quadrado | Em linha reta :: Melhor ainda se tiver uma superfície que reflita bem. :: Caderno Pioneiro, p. 31
-? 2 O que já existe na natureza e pode servir de refletor? :: Uma rocha ou um barranco | Um arbusto seco | Uma poça de água | Um monte de folhas :: Rocha seca! Pedra molhada pode estourar com o calor. :: Caderno Pioneiro, p. 31; Enciclopédia, 15.12
+? 2 Segundo o caderno, qual formato de fogo refletor é mais eficiente? {id:a30755} :: Circular | Triangular | Quadrado | Em linha reta :: Melhor ainda se tiver uma superfície que reflita bem. :: Caderno Pioneiro, p. 31
+? 2 O que já existe na natureza e pode servir de parede para o fogo refletor? {id:c94d6e} :: Uma rocha ou um barranco | Um arbusto seco | Uma poça de água | Um monte de folhas :: Rocha seca! Pedra molhada pode estourar com o calor. :: Caderno Pioneiro, p. 31; Enciclopédia, 15.12
 V 1 Dá para fazer uma fogueirinha dentro da barraca se estiver muito frio. :: F :: Nunca! Há risco de incêndio e de um gás venenoso sem cheiro. Use roupa seca e saco de dormir.
 ? 2 Hora de dormir. O que fazer com a fogueira? :: Apagar e conferir se esfriou | Deixar acesa para aquecer | Cobrir com folhas secas | Pôr mais lenha :: Fogo sozinho é incêndio esperando o vento.
-P 2 Ligue a regra ao motivo. :: Longe da barraca = O tecido pega fogo fácil | Água por perto = Apagar depressa | Chão limpo em volta = O fogo não se espalha :: Regra com motivo fica fácil de lembrar.
+P 2 Ligue cada regra da fogueira ao motivo. {id:1ee36c} :: Longe da barraca = O tecido pega fogo fácil | Água por perto = Apagar depressa | Chão limpo em volta = O fogo não se espalha :: Regra com motivo fica fácil de lembrar.
 ? 3 O parque proibiu fogueiras por causa da seca. O que o clube faz? :: Cumpre e usa roupas quentes | Faz uma bem pequena | Acende de noite, escondido | Pede perdão depois :: Cuidar da mata também é servir.
 
 L mochilap | Arrumar a mochila | VIII.2 | Caderno Pioneiro, p. 32; Enciclopédia, 15.12
 A Mochila firme :: Carregue nas costas, com as duas alças. Nada pendurado por fora, para não desequilibrar.
 A O que usa por último entra primeiro :: E o que se usa numa emergência fica por cima ou nos bolsos de fora.
 ? 1 Segundo o caderno, o que entra primeiro na mochila? :: O que será usado por último | O que será usado já | O lanche | O mapa :: Assim você não desmonta tudo para achar a capa. :: Caderno Pioneiro, p. 32
-? 1 Onde vão os itens de emergência? :: Em cima ou nos bolsos laterais | Bem no fundo | Dentro do saco de dormir | Na mochila de um amigo :: Fáceis de pegar sem procurar. :: Caderno Pioneiro, p. 32
-? 2 Onde ficam as coisas leves e volumosas? :: No fundo | Penduradas por fora | No bolso da frente | Em cima de tudo :: O saco de dormir, por exemplo. :: Caderno Pioneiro, p. 32
-? 2 O que vai junto às costas? :: Coisas macias, como roupas | Coisas duras, como panelas | A machadinha com a bainha | As latas de comida cheias :: Servem de almofada. :: Caderno Pioneiro, p. 32
-? 2 Por que não pendurar coisas do lado de fora? :: Desequilibram e enroscam | Ficam bonitas demais | Fazem a mochila durar | Pesam menos assim :: Balançou, tropeçou. :: Caderno Pioneiro, p. 32
+? 1 Na mochila, onde vão os itens de emergência? {id:5ee470} :: Em cima ou nos bolsos laterais | Bem no fundo | Dentro do saco de dormir | Na mochila de um amigo :: Fáceis de pegar sem procurar. :: Caderno Pioneiro, p. 32
+? 2 Na mochila, onde ficam as coisas leves e volumosas? {id:613cb0} :: No fundo | Penduradas por fora | No bolso da frente | Em cima de tudo :: O saco de dormir, por exemplo. :: Caderno Pioneiro, p. 32
+? 2 Na mochila, o que vai encostado às costas? {id:937997} :: Coisas macias, como roupas | Coisas duras, como panelas | A machadinha com a bainha | As latas de comida cheias :: Servem de almofada. :: Caderno Pioneiro, p. 32
+? 2 Por que não pendurar coisas do lado de fora da mochila? {id:613b44} :: Desequilibram e enroscam | Ficam bonitas demais | Fazem a mochila durar | Pesam menos assim :: Balançou, tropeçou. :: Caderno Pioneiro, p. 32
 ? 1 Qual é o jeito certo de andar com a mochila? :: Ereto, com as duas alças | Num ombro só | Bem curvado | Na mão, trocando de lado :: O desenho do caderno mostra os três jeitos, e só um está certo. :: Caderno Pioneiro, p. 32
 ? 2 Para que servem sacos plásticos na mochila? :: Manter tudo seco e separado | Deixar a carga mais pesada | Guardar os bichos da trilha | Fazer barulho no caminho :: Um vazio também ajuda com a roupa suja. :: Caderno Pioneiro, p. 32
 ? 3 A mochila de um amigo menor está pesada demais. O que a unidade faz? :: Divide o que é de todos | Manda ele correr | Deixa ele para trás | Joga coisas fora no mato :: O ritmo do grupo é o de quem vai mais devagar.
@@ -153,24 +153,24 @@ A O que usa por último entra primeiro :: E o que se usa numa emergência fica p
 L equipamento | A lista do acampamento | VIII.2 | Caderno Pioneiro, p. 32–33
 A Para dormir, aquecer e limpar :: Barraca, saco de dormir, colchonete, roupa de frio, meias extras, sabonete, toalha, escova de dentes.
 A Para a alma :: O caderno põe na lista a Bíblia e a Lição da Escola Sabatina.
-? 1 Para que serve o colchonete de espuma? :: Afastar o corpo do chão frio | Flutuar no meio do rio | Cobrir o teto da barraca | Guardar a comida do grupo :: E ainda deixa mais macio. :: Caderno Pioneiro, p. 32
-? 1 Como levar o mapa? :: Num saco plástico | Dobrado no sapato | Solto na mão | Colado na barraca :: Mapa molhado não ajuda ninguém. :: Caderno Pioneiro, p. 32
+? 1 No acampamento, para que serve o colchonete de espuma? {id:387ed3} :: Afastar o corpo do chão frio | Flutuar no meio do rio | Cobrir o teto da barraca | Guardar a comida do grupo :: E ainda deixa mais macio. :: Caderno Pioneiro, p. 32
+? 1 Num acampamento, como proteger o mapa da chuva? {id:963707} :: Num saco plástico | Dobrado no sapato | Solto na mão | Colado na barraca :: Mapa molhado não ajuda ninguém. :: Caderno Pioneiro, p. 32
 ? 2 Por que tirar as pilhas da lanterna na viagem? :: Para ela não acender sozinha | Para ela ficar mais leve | Para as pilhas crescerem | Para emprestar a um amigo :: Senão, à noite, cadê a luz? :: Caderno Pioneiro, p. 32
 ? 2 O que vai no estojo pessoal de primeiros socorros? :: Curativos, tesoura e pinça | Martelo, pregos e serrote | Linha, anzol e isca | Tinta, pincel e papel :: Guardado num recipiente que não deixa entrar água. :: Caderno Pioneiro, p. 32
-? 2 O que o caderno manda separar num saco plástico à parte? :: Um jogo completo de roupas | Todas as meias sujas | O lanche do ônibus | As pilhas usadas :: Roupa seca vale ouro depois da chuva. :: Caderno Pioneiro, p. 32
-P 2 Ligue o item à utilidade. :: Jaqueta impermeável = Chuva e vento | Bússola = Direção | Repelente = Insetos | Agulha e linha = Consertar roupa :: Cada coisa com o seu motivo. :: Caderno Pioneiro, p. 32–33
+? 2 O caderno manda separar algo sempre seco, embalado à parte. O quê? {id:da4f22} :: Um jogo completo de roupas | Todas as meias sujas | O lanche do ônibus | As pilhas usadas :: Roupa seca vale ouro depois da chuva. :: Caderno Pioneiro, p. 32
+P 2 Ligue cada item do equipamento à sua utilidade. {id:b2fbdf} :: Jaqueta impermeável = Chuva e vento | Bússola = Direção | Repelente = Insetos | Agulha e linha = Consertar roupa :: Cada coisa com o seu motivo. :: Caderno Pioneiro, p. 32–33
 ? 2 Por que levar roupa em camadas? :: Dá para pôr e tirar conforme o frio | Fica mais bonito na foto | Pesa mais e aquece menos | Assim não precisa de barraca :: O caderno lembra: não dá para vestir o que ficou em casa. :: Caderno Pioneiro, p. 32
 Q 1 Que item da mochila sou eu? :: Funciono sem pilha / Tenho uma agulha / Aponto o norte :: Bússola | Lanterna | Canivete | Relógio :: Companheira do mapa. :: Caderno Pioneiro, p. 32
-? 3 A mochila encheu. O que sai primeiro? :: O espelho grande e o jogo eletrônico | A capa de chuva e a lanterna | O estojo de primeiros socorros | As roupas secas de reserva :: Primeiro o que protege, depois o que diverte.
+? 3 A mochila do acampamento encheu. O que sai primeiro? {id:c78df1} :: O espelho grande e o jogo eletrônico | A capa de chuva e a lanterna | O estojo de primeiros socorros | As roupas secas de reserva :: Primeiro o que protege, depois o que diverte.
 
 T resgate | Resgate básico | rio | Resgate Seguro | escudo
 L cordas15 | Cordas que ajudam | VIII.3 | Caderno Pioneiro, p. 34; Enciclopédia, 15.11
 A O nó certo :: Cada nó tem um trabalho: unir, encurtar ou formar uma laçada.
 A Só com instrutor :: Nó para resgatar pessoas se treina com instrutor e material próprio. Aqui você aprende a reconhecer.
-? 1 O nó catau serve para: :: encurtar uma corda | cortar uma corda | molhar uma corda | pintar uma corda :: Sem precisar cortar nada.
-? 1 Qual nó forma uma laçada que não aperta? :: Lais de guia | Nó corrediço | Catau | Nó de escota :: Por isso ele é lembrado nos resgates. :: Caderno Pioneiro, p. 34
+? 2 Você quer pendurar um varal, mas a corda é comprida demais. Que nó resolve sem cortar? :: Catau | Escota | Fateixa | Pescador :: O catau dobra a sobra e deixa a corda do tamanho certo.
+? 1 Qual nó forma uma laçada fixa, que não aperta? {id:a3458c} :: Lais de guia | Nó corrediço | Catau | Nó de escota :: Por isso ele é lembrado nos resgates. :: Caderno Pioneiro, p. 34
 ? 2 Para unir uma corda fina a uma grossa, qual nó se usa? :: Nó de escota | Catau | Lais de guia | Volta do fiel :: Ele segura bem cordas diferentes.
-P 2 Ligue o nó ao trabalho. :: Catau = Encurtar a corda | Lais de guia = Laçada que não corre | Nó de escota = Unir cordas de grossuras diferentes | Volta do fiel = Prender a corda num poste :: Quatro nós, quatro trabalhos.
+P 2 Ligue cada nó ao trabalho que ele faz no campo. {id:2bc96e} :: Catau = Encurtar a corda | Lais de guia = Laçada que não corre | Nó de escota = Unir cordas de grossuras diferentes | Volta do fiel = Prender a corda num poste :: Quatro nós, quatro trabalhos.
 ? 2 O caderno pede para enrolar e lançar cordas de quantos metros? :: 15 | 5 | 50 | 100 :: Uma leve e uma pesada. :: Caderno Pioneiro, p. 34
 ? 2 Por que guardar a corda bem enrolada? :: Para usar na hora sem embaraçar | Para ela encolher com o tempo | Para ela ficar mais pesada | Para ninguém achar na mochila :: Numa emergência, cada segundo conta.
 ? 2 Antes de usar uma corda, o que olhar? :: Se está gasta ou cortada | Se é da cor do clube | Se tem cheiro bom | Se é nova na loja :: Corda ruim se aposenta.
@@ -179,11 +179,11 @@ V 1 Qualquer corda de varal serve para resgatar uma pessoa. :: F :: Vida pede co
 L aereo | Olhe para cima! | VIII.3 | Caderno Pioneiro, p. 34; Enciclopédia, 15.12
 A Ser visto do céu :: De cima, uma pessoa é um pontinho. Cor viva, brilho, movimento e lugar aberto ajudam.
 A Sinais no chão :: Letras bem grandes, feitas com pedras ou panos: V pede ajuda, e X pede ajuda médica.
-? 1 Qual lugar ajuda mais um avião a ver você? :: Um campo aberto | Debaixo das árvores | Dentro da gruta | Atrás da rocha :: Fique visível e em segurança.
-? 1 Que cor chama mais atenção na mata verde? :: Laranja | Verde | Marrom | Preto :: Por isso coletes de resgate são laranja.
-? 2 O que reflete a luz do sol e serve de sinal? :: Um espelho | Uma meia | Um galho | Um tijolo :: O brilho é visto de muito longe.
-P 2 Ligue o sinal no chão ao significado. :: V = Preciso de ajuda | X = Preciso de ajuda médica | N = Não | Y = Sim :: Sinais internacionais. Faça bem grandes!
-? 2 Como fazer letras no chão que se vejam do alto? :: Grandes e de cor diferente do chão | Pequenas e bem caprichadas | Verdes sobre a grama | Escondidas na sombra :: Tamanho e contraste.
+? 1 Você está perdido. Que lugar ajuda mais um avião a ver você? {id:d012ac} :: Um campo aberto | Debaixo das árvores | Dentro da gruta | Atrás da rocha :: Fique visível e em segurança.
+? 1 Que cor chama mais a atenção de um avião sobre a mata verde? {id:9df52d} :: Laranja | Verde | Marrom | Preto :: Por isso coletes de resgate são laranja.
+? 2 O que reflete a luz do sol e serve de sinal para um avião? {id:1eca6e} :: Um espelho | Uma meia | Um galho | Um tijolo :: O brilho é visto de muito longe.
+P 2 Ligue cada sinal feito no chão ao que ele diz ao piloto. {id:fe16a8} :: V = Preciso de ajuda | X = Preciso de ajuda médica | N = Não | Y = Sim :: Sinais internacionais. Faça bem grandes!
+? 2 Como fazer no chão letras que um piloto veja do alto? {id:cca970} :: Grandes e de cor diferente do chão | Pequenas e bem caprichadas | Verdes sobre a grama | Escondidas na sombra :: Tamanho e contraste.
 ? 2 Com os dois braços erguidos em Y, a pessoa diz ao helicóptero: :: sim, preciso de ajuda | não, está tudo bem | podem ir embora | estou só dançando :: Um braço para cima e outro para baixo quer dizer não.
 V 1 Quando o helicóptero pousa, o certo é correr até ele. :: F :: Espere a equipe chamar. As hélices são muito perigosas.
 ? 3 Você se perdeu do grupo na mata. O que ajuda mais a ser achado? :: Parar, ficar visível e apitar | Andar sem parar até escurecer | Descer o rio nadando | Se esconder da chuva numa toca longe :: Três apitos, pausa, três apitos.
@@ -192,24 +192,24 @@ L resgate1 | Primeiro, a segurança | VIII.3 | Caderno Pioneiro, p. 34; Enciclop
 SEG
 A Resgate de emergência :: É tirar alguém de um perigo que ameaça a vida agora. Bombeiros: 193. SAMU: 192.
 A Você não pode virar vítima :: Olhe o lugar antes. Se for perigoso para você, chame ajuda e fique a uma distância segura.
-? 1 Qual é o número dos Bombeiros? :: 193 | 190 | 192 | 100 :: 192 é o SAMU, e 190 é a Polícia.
+? 2 Você ligou para os Bombeiros. O que é mais importante dizer primeiro? :: Onde você está e o que houve | Seu nome completo e sua idade | De quem foi a culpa de tudo | O nome do seu clube e unidade :: Com o endereço, o socorro já pode sair. Só desligue quando o atendente mandar.
 ? 1 Você vê alguém em perigo. O que fazer primeiro? :: Ver se o lugar é seguro e pedir ajuda | Correr até a pessoa sem olhar | Filmar com o celular | Ir embora calado :: Socorrista ferido não socorre ninguém.
 ? 1 Alguém está encostado num fio elétrico. O que você NÃO pode fazer? :: Tocar na pessoa | Chamar ajuda | Avisar os outros | Ficar longe :: A corrente passaria para você.
 ? 2 Num fio caído na rua, o que é certo? :: Ficar longe e chamar os Bombeiros | Puxar o fio com um galho seco | Pular por cima e seguir andando | Jogar água para apagar a faísca :: E avise as outras pessoas para não chegarem perto.
 ? 2 Sentiu cheiro de gás em casa. O que NÃO fazer? :: Acender a luz | Abrir as janelas | Sair da casa | Avisar um adulto :: Uma faísca do interruptor pode causar explosão.
-O 1 A roupa de alguém pegou fogo. Coloque em ordem. :: Parar > Deitar no chão > Rolar :: Correr só aumenta as chamas. Depois, chame ajuda.
-? 2 Numa casa cheia de fumaça, por onde é melhor sair? :: Abaixado, perto do chão | Em pé e correndo | Subindo para o telhado | Pela cozinha em chamas :: A fumaça quente sobe. O ar melhor fica embaixo.
+V 2 Se a roupa de alguém pegar fogo, a pessoa deve correr para o vento apagar. :: F :: Correr aumenta o fogo. O certo é parar, deitar e rolar.
+? 2 Numa casa em chamas, a porta está quente quando você encosta as costas da mão. O que fazer? :: Não abrir e buscar outra saída | Abrir depressa e correr | Jogar perfume na porta | Esperar esfriar, sentado ali :: Porta quente avisa que há fogo do outro lado.
 ? 3 Alguém ficou dentro da casa em chamas. Você já saiu. E agora? :: Avisar os Bombeiros onde a pessoa está | Voltar para buscar | Abrir todas as portas por fora | Esperar em silêncio :: Eles têm roupa, ar e treino para entrar.
 
 L resgate2 | Água e gelo | VIII.3 | Caderno Pioneiro, p. 34; Enciclopédia, 15.14
 SEG
 A Alcançar ou lançar, nunca pular :: Quem se afoga agarra com muita força. Muitos morrem tentando salvar nadando.
 A Grite por ajuda :: Chame o salva-vidas ou ligue 193. Depois, estenda ou jogue algo que boie.
-? 1 Um amigo está se afogando. O que você NÃO deve fazer? :: Pular na água | Gritar por ajuda | Jogar uma boia | Estender um galho :: Nem quem nada bem deve ir sem treino.
+? 1 Um amigo está se afogando no rio. O que você NÃO deve fazer? {id:5fa6e6} :: Pular na água | Gritar por ajuda | Jogar uma boia | Estender um galho :: Nem quem nada bem deve ir sem treino.
 O 1 Alguém está se afogando, e você está na margem. Coloque em ordem. {id:387f64} :: Gritar por ajuda > Lançar algo que flutue > Puxar da margem, bem firme :: Fique deitado ou bem apoiado para não cair.
 ? 1 Qual destes boia e pode ser jogado a quem se afoga? :: Garrafa plástica vazia e fechada | Pedra amarrada num pano | Panela de ferro | Tênis molhado :: Bola e isopor também servem.
-? 2 Como estender um galho sem cair na água? :: Deitado ou bem apoiado na margem | Em pé, na ponta dos pés | Correndo por cima das pedras | De costas para o rio, sem olhar :: Senão, serão dois na água.
-? 2 A pessoa saiu da água e não respira normalmente. O que fazer? {id:9c1895} :: Ligar 192 ou 193 e seguir a orientação | Virar a pessoa de cabeça para baixo | Dar bastante água para ela beber | Esperar um tempo até ela acordar :: Um adulto treinado começa a reanimação.
+? 2 Para salvar alguém na água, como estender um galho sem cair também? {id:09926c} :: Deitado ou bem apoiado na margem | Em pé, na ponta dos pés | Correndo por cima das pedras | De costas para o rio, sem olhar :: Senão, serão dois na água.
+? 2 Uma pessoa foi tirada da água e não respira normalmente. O que fazer? {id:9c1895} :: Ligar 192 ou 193 e seguir a orientação | Virar a pessoa de cabeça para baixo | Dar bastante água para ela beber | Esperar um tempo até ela acordar :: Um adulto treinado começa a reanimação.
 ? 2 O gelo de um lago quebrou e alguém caiu. Como ajudar? :: De terra firme, estendendo algo comprido | Correndo por cima do gelo até a pessoa | Pulando na água para ficar junto dela | Batendo no gelo com força para abrir :: No Brasil é raro, mas o caderno pede.
 V 1 Quem está se afogando sempre grita e acena. :: F :: Muitas vezes o afogamento é silencioso. Fique de olho!
 ? 3 Qual atitude evita quase todos os afogamentos? :: Nadar só com adulto cuidando | Confiar que sabe nadar | Entrar depois de comer | Escolher o rio mais bonito :: Prevenir é o melhor resgate.
@@ -220,10 +220,10 @@ A A regra :: Não mova a vítima. Só se mexe em quem está em perigo imediato, 
 A Carregar é treino em grupo :: Cadeirinha de mãos, cobertor e maca se praticam com instrutor, com um colega são, perto do chão.
 ? 1 Alguém caiu do alto e reclama do pescoço. O que fazer? :: Deixar parado e ligar 192 | Sentar a pessoa | Virar o pescoço devagar | Levar no colo :: Mexer pode piorar uma lesão na coluna.
 ? 1 Quando se pode mover uma vítima sem esperar a equipe? :: Se há perigo imediato no lugar | Se ela está no sol | Se há muita gente olhando | Se ela pedir água :: Fogo, desabamento, água subindo.
-? 2 Antes de mover, o que verificar? :: Se ela responde, respira e onde dói | Se ela trouxe algum documento | Se o sapato dela está limpo | Se ela sabe o seu nome todo :: E chame ajuda antes de tudo.
-P 2 Ligue o transporte à situação. :: Apoiar no ombro = Consegue andar com ajuda | Cadeirinha de mãos = Acordada, sentada, sem lesão grave | Maca = Precisa ir deitada, com equipe treinada :: Reconhecer é para todos. Fazer é com treino.
-? 2 Na cadeirinha de quatro mãos, a vítima precisa: :: estar acordada e se segurar | estar dormindo e bem quieta | ficar em pé o tempo todo | levar a mochila nas costas :: São dois socorristas, com as mãos cruzadas.
-? 2 Num transporte em grupo, quem dá a ordem de levantar? :: Uma pessoa só | Todos ao mesmo tempo | A vítima | Quem gritar primeiro :: Assim todos levantam juntos, sem trancos.
+? 2 Antes de mover uma pessoa ferida, o que verificar? {id:5c544e} :: Se ela responde, respira e onde dói | Se ela trouxe algum documento | Se o sapato dela está limpo | Se ela sabe o seu nome todo :: E chame ajuda antes de tudo.
+P 2 Ligue cada transporte de ferido à situação. {id:db8bd6} :: Apoiar no ombro = Consegue andar com ajuda | Cadeirinha de mãos = Acordada, sentada, sem lesão grave | Maca = Precisa ir deitada, com equipe treinada :: Reconhecer é para todos. Fazer é com treino.
+? 2 Dois socorristas carregam um ferido na cadeirinha de quatro mãos. Ele precisa: {id:816bdc} :: estar acordada e se segurar | estar dormindo e bem quieta | ficar em pé o tempo todo | levar a mochila nas costas :: São dois socorristas, com as mãos cruzadas.
+? 2 Quando um grupo carrega um ferido, quem dá a ordem de levantar? {id:5a5f97} :: Uma pessoa só | Todos ao mesmo tempo | A vítima | Quem gritar primeiro :: Assim todos levantam juntos, sem trancos.
 V 2 Para erguer peso com segurança, dobre as costas e mantenha as pernas retas. :: F :: É o contrário: dobre os joelhos e mantenha as costas retas.
 ? 3 Todos querem ajudar a carregar um ferido que está num lugar seguro. O que você diz? :: Vamos esperar o socorro | Vamos logo, no colo | Cada um puxa um braço | Vamos de bicicleta :: Esperar também é ajudar.
 
@@ -232,10 +232,10 @@ SEG
 A Não perca tempo :: Contar o grupo, olhar os lugares próximos e avisar o líder. Se não aparecer logo, avisar a polícia ou os bombeiros.
 A Não existe esperar 24 horas :: Desaparecimento se comunica na hora, ainda mais de criança.
 ? 1 Quanto tempo se deve esperar para avisar a polícia do sumiço de uma criança? :: Nenhum: avisa-se na hora | Um dia inteiro, no mínimo | Dois dias, sem contar nada | Uma semana, se for férias :: As primeiras horas são as mais importantes.
-? 1 Falta um colega na contagem. O que fazer primeiro? :: Avisar o líder | Sair sozinho procurando | Esperar o jantar | Contar amanhã :: Quem procura sozinho pode se perder também.
-? 2 Qual informação ajuda mais a polícia? :: Onde e quando foi visto por último | A nota que ele tirou na escola | O time para o qual ele torce | O que ele almoçou no domingo :: Conte também a roupa, a altura e se toma remédio.
+? 1 Na contagem do grupo, falta um colega. O que fazer primeiro? {id:2650e5} :: Avisar o líder | Sair sozinho procurando | Esperar o jantar | Contar amanhã :: Quem procura sozinho pode se perder também.
+? 2 Qual informação ajuda mais a polícia a achar uma pessoa perdida? {id:91dcff} :: Onde e quando foi visto por último | A nota que ele tirou na escola | O time para o qual ele torce | O que ele almoçou no domingo :: Conte também a roupa, a altura e se toma remédio.
 O 2 Falta alguém da unidade no acampamento. Coloque em ordem o que fazer. {id:1fa689} :: Contar o grupo > Avisar o líder > Olhar os lugares próximos > Chamar as autoridades :: Rápido, calmo e organizado.
 ? 2 Como é uma busca bem feita na mata? :: Em grupos, com um coordenador | Cada um por si | À noite e sem lanterna | Gritando todos juntos sem parar :: E com registro de quem foi e por onde.
-? 2 Por que não pisar em qualquer lugar durante a busca? :: Para não apagar as pistas | Para não sujar a bota | Para não gastar a trilha | Para não acordar ninguém :: Pegadas e objetos contam por onde ele passou.
-? 2 Durante a busca, por que alguém fica no acampamento? :: O perdido pode voltar | Para descansar mais | Para guardar o lanche | Para não molhar o pé :: E para receber recados.
+? 2 Por que não pisar em qualquer lugar na busca por uma pessoa perdida? {id:1fee9f} :: Para não apagar as pistas | Para não sujar a bota | Para não gastar a trilha | Para não acordar ninguém :: Pegadas e objetos contam por onde ele passou.
+? 2 Durante a busca por alguém perdido, por que uma pessoa fica no acampamento? {id:5658b0} :: O perdido pode voltar | Para descansar mais | Para guardar o lanche | Para não molhar o pé :: E para receber recados.
 ? 3 Qual hábito evita que alguém se perca? :: Andar em dupla e contar o grupo | Ir sempre na frente correndo | Cortar caminho pela mata | Desligar o apito :: Dupla que se cuida volta junta.

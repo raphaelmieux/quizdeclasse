@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Converte conteudo/*.txt em data/*.json e recusa questões incompletas.
 
-Uso: python3 tools/montar.py
+Uso: python3 tools/montar.py [--parecidas]
+--parecidas mostra os pares de perguntas que parecem iguais (só aviso).
 O formato dos arquivos está explicado em docs/conteudo.md.
 """
 import hashlib, json, pathlib, re, sys, unicodedata
@@ -175,7 +176,33 @@ def montar(cid, arquivos):
     return classe
 
 
+COMUNS = set("a o as os de da do das dos e em no na nos nas um uma que qual quais para por com se como quem foi sua seu "
+             "ele ela isso segundo complete ligue cada coloque ordem livro caderno voce".split())
+
+
+def repetidas(classes):
+    """Recusa enunciados iguais em qualquer classe e devolve os pares parecidos."""
+    vistos, lista, pares = {}, [], []
+    for c in classes:
+        for t in c["trechos"]:
+            for l in t["licoes"]:
+                for q in l["questoes"]:
+                    texto = " ".join(re.findall(r"\w+", simples(q["p"] + " " + " ".join(q.get("pistas", [])))))
+                    if texto in vistos: erros.append(f"{q['id']}: mesma pergunta de {vistos[texto]}: {q['p'][:70]}")
+                    vistos.setdefault(texto, q["id"])
+                    if q["tipo"] == "mc":
+                        lista.append((q, {w[:6] for w in texto.split()} - COMUNS, {w[:6] for w in re.findall(r"\w+", simples(q["certa"]))} - COMUNS))
+    for i, (a, pa, ra) in enumerate(lista):
+        for b, pb, rb in lista[i + 1:]:  # parecida: enunciado quase igual, ou meio igual com a mesma resposta
+            comum = len(pa & pb)
+            if comum < 2: continue
+            igual = comum / len(pa | pb)
+            if igual >= .8 or (igual >= .5 and ra and rb and (ra <= rb or rb <= ra)): pares.append((a, b))
+    return pares
+
+
 prontas = [montar(*c) for c in CLASSES]
+parecidas = repetidas(prontas)
 for i in CONTEXTO.keys() - usados: erros.append(f"contexto.txt: {i} não é uma lição")
 if len(versos_nvi) > LIMITE_NVI: erros.append(f"{len(versos_nvi)} versículos da NVI: passa do limite")
 if palavras_nvi > palavras_total * .25: erros.append("citações da NVI passam de 25% do conteúdo")
@@ -188,3 +215,7 @@ for c in prontas:
     print(f"{c['nome']}: {len(c['trechos'])} trechos, {sum(len(t['licoes']) for t in c['trechos'])} lições, {len(qs)} questões",
           {n: sum(q["nivel"] == n for q in qs) for n in (1, 2, 3)}, {t: sum(q["tipo"] == t for q in qs) for t in ("mc", "vf", "ord", "par", "pistas")})
 print(f"NVI: {len(versos_nvi)} versículos de {LIMITE_NVI}; {palavras_nvi / palavras_total:.1%} do conteúdo")
+if parecidas:
+    print(f"Aviso: {len(parecidas)} par(es) de perguntas parecidas" + ("" if "--parecidas" in sys.argv else " (veja com --parecidas)"))
+    if "--parecidas" in sys.argv:
+        for a, b in parecidas: print(f"  {a['id']}: {a['p']} => {a['certa']}\n  {b['id']}: {b['p']} => {b['certa']}\n")
