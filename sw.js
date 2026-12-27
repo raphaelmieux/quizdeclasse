@@ -1,6 +1,6 @@
 // Guarda o app no aparelho para funcionar sem internet.
 // Entrega a cópia guardada na hora e busca a versão nova para a próxima visita.
-const CACHE = 'quizdeclasse-v7';
+const CACHE = 'quizdeclasse-v8';
 const ARQUIVOS = ['./', 'css/app.css', 'css/arte.css', 'js/sprites.js', 'img/arte.png', 'img/inicio.png', 'img/fogueira-acesa.png', 'img/fogueira-brasa.png', 'js/app.js', 'js/config.js', 'js/motor.js', 'js/arte.js', 'js/som.js', 'js/backup.js',
   'data/amigo.json', 'data/amigo-da-natureza.json',
   'data/companheiro.json', 'data/companheiro-de-excursionismo.json', 'data/pesquisador.json', 'data/pesquisador-de-campo-e-bosque.json', 'audio/certo.mp3', 'audio/errado.mp3', 'fonts/jersey.woff2', 'fonts/pressstart.woff2',

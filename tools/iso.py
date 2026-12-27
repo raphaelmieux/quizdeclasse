@@ -99,6 +99,15 @@ class Cena:
             s.itens.append(((lambda f: lambda p: f(loc(p)) * esc)(f), len(s.mats), None, None))
             s.mats.append((r, (lambda pin: (lambda p: pin(loc(p))))(pin) if pin else None, b, ru))
         return s
+    def dobrado(s, q, k, h):
+        """a mesma cena curvada pelo vento: q é a fase (0 a 1), k quantos pixels o topo anda, h a altura"""
+        c = Cena(s.sol, s.luz, s.tinta); c.mats = list(s.mats); c.pontos = s.pontos; w = 2 * np.pi * q
+        def loc(p):
+            z = np.clip(p[:, 2] / h, 0, 1.3); d = k * z ** 1.5 * np.sin(w) + min(k, 1.) * .4 * z * np.sin(p[:, 2] * .9 + p[:, 0] * .5 + w)
+            return p - d[:, None] * DIREITA
+        for f, m, *_ in s.itens: c.itens.append(((lambda f: lambda p: f(loc(p)) * .9)(f), m, None, None))
+        c.mats = [(r, (lambda pin: lambda p: pin(loc(p)))(pin) if pin else None, b, ru) for r, pin, b, ru in s.mats]
+        return c
     def ponto(s, c, forca, raio, cor='#ffb347'): s.pontos.append((_v(*c), forca, raio, rgb(cor))); return s
     def dist(s, p):
         d = np.full(len(p), 1e6); m = np.zeros(len(p), int)

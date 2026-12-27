@@ -58,3 +58,5 @@ Depois abra `http://localhost:8000`.
 ## Arte
 
 As figuras isométricas são desenhos próprios, gerados por código. `tools/modelos.py` descreve os objetos, `tools/iso.py` os transforma em pixels e `python3 tools/arte.py` (precisa de `numpy` e `Pillow`) grava `img/`, `js/sprites.js`, `css/arte.css` e os ícones do app.
+
+As animações (vento, água, fogo, aves) são quadros lado a lado na mesma folha, tocados por CSS em `css/app.css`. Só se move o que está na tela, e nada se move quando o aparelho pede menos movimento.

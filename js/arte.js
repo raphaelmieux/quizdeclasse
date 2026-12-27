@@ -20,17 +20,20 @@ const espelho = (linhas) => linhas.map((l) => l + [...l].reverse().join(''));
 // ---------- figuras isométricas (img/arte.png, desenhada por tools/arte.py) ----------
 const E = 2; // cada ponto da arte ocupa 2 pixels da tela
 const figura = (nome, classe = '', estilo = '') => {
-  const [x, y, l, a] = SPRITES[nome];
+  const [x, y, l, a, , , n] = SPRITES[nome];
+  if (n) { classe += ` a${n}`; estilo += `;--f:${-(x + l * n) * E}px`; } // os quadros ficam em fila na folha
   return `<i class="s ${classe}" style="width:${l * E}px;height:${a * E}px;background-position:${-x * E}px ${-y * E}px;${estilo}"></i>`;
 };
+// o vento vem da esquerda: cada planta balança um pouco depois da vizinha
+const sopro = (x, y) => (((x + y / 2) / 240 % 2.4) - 5).toFixed(2);
 // põe a figura com o pé em (x, y); quem está mais embaixo fica na frente
 const em = (nome, x, y, classe = '', extra = '') => {
   const [, , , , px, py] = SPRITES[nome];
-  return figura(nome, classe, `left:${x - px * E}px;top:${y - py * E}px;${extra}`);
+  return figura(nome, classe, `left:${x - px * E}px;top:${y - py * E}px;animation-delay:${sopro(x, y)}s;${extra}`);
 };
 const TAM = { p: 'p', m: 'm', g: 'g' };
 export const tigre = (feliz = false, tam = 'p') => `<span class="tigre" aria-hidden="true">${figura(`tigre-${feliz ? 'feliz' : 'serio'}-${TAM[tam]}`)}</span>`;
-const chama = (tam, x, y, z = '') => `<span class="fogo" style="${z}">${[0, 1, 2].map((q) => em(`chama-${tam}-${q}`, x, y, `q${q}`)).join('')}</span>`;
+const chama = (tam, x, y) => `<span class="fogo">${em(`chama-${tam}`, x, y)}${[0, 1, 2, 3, 4].map((q) => `<i class="grao fagulha" style="left:${x - 10 + (q * 7) % 20}px;top:${y - 30}px;animation-delay:${-q * .55}s"></i>`).join('')}</span>`;
 
 // g: figuras grandes na lateral do caminho; m: miúdas espalhadas
 const PAISAGENS = {
@@ -45,6 +48,39 @@ const PAISAGENS = {
   rio: { piso: 'tabua', g: ['caiaque', 'juncos', 'caiaque-verde', 'ninfeias'], m: ['ninfeias', 'juncos', 'peixe'] },
 };
 
+// ---------- o que se mexe em cada paisagem ----------
+const VIDA = {
+  campo: { capim: 'capim', brisa: 1, voa: ['borboleta-a', 'borboleta-c'] },
+  floresta: { capim: 'capim-escuro', brisa: 1, cai: 'folha' },
+  deserto: { brisa: 1 }, praia: { brisa: 1 }, mar: { onda: 1 }, rio: { onda: 1 },
+  montanha: { cai: 'floco' },
+  noite: { capim: 'capim-noite', cai: 'vagalume' },
+  cidade: { capim: 'capim', voa: ['borboleta-b', 'borboleta-a'], cai: 'petala' },
+};
+const acaso = (n) => { const v = Math.sin(n * 127.1 + 31.7) * 43758.5; return v - Math.floor(v); };
+function vida(paisagem, cima, baixo, semente, caminho) {
+  const v = VIDA[paisagem], alto = baixo - cima, sorte = (n) => acaso(semente * 97 + n);
+  let h = '';
+  const lugares = (cada, faz) => { for (let y = cima + 50, n = 0; y < baixo - 30; y += cada, n++) h += faz(n, y); };
+  if (v.capim) lugares(34, (n, y) => {
+    const yy = y + sorte(n) * 20, fundo = `z-index:${1000 + Math.round(yy)}`;
+    const x = (n % 2 ? 10 : 262) + sorte(n + 50) * 88;
+    return (Math.abs(x - caminho(yy)) > 50 ? em(v.capim, x, yy, '', fundo) : '') + em(v.capim, -40 - sorte(n + 90) * 420, yy, 'largo', fundo) + em(v.capim, 400 + sorte(n + 130) * 420, yy + 9, 'largo', fundo);
+  });
+  if (v.brisa) lugares(300, (n, y) => `<span class="sopro" style="left:${20 + sorte(n) * 120}px;top:${y + 60 + sorte(n + 9) * 120}px;animation-delay:${-sorte(n + 20) * 7}s">${figura('brisa', '', `animation-delay:${-sorte(n + 20) * 7}s`)}</span>`);
+  if (v.voa) lugares(330, (n, y) => `<span class="voo" style="left:${40 + sorte(n) * 200}px;top:${y + 90}px;animation-delay:${-sorte(n + 7) * 12}s">${figura(v.voa[n % 2], '', 'animation-delay:0s')}</span>`);
+  if (v.cai) lugares(alto > 900 ? 110 : 80, (n, y) => `<i class="grao ${v.cai}" style="left:${sorte(n) * 350}px;top:${y}px;animation-delay:${-sorte(n + 40) * 8}s"></i>`);
+  return h;
+}
+const ceuVivo = (classe = '') => `<div class="aves ${classe}" aria-hidden="true">${[[0, 0], [-34, 18], [-30, -22]].map(([x, y], n) => figura('ave', '', `left:${x}px;top:${y}px;animation-delay:${-n * .17}s`)).join('')}</div>`;
+// só anima o que está na tela, para poupar bateria
+let olho;
+export function animar(raiz) {
+  olho?.disconnect();
+  olho = new IntersectionObserver((es) => es.forEach((e) => e.target.parentNode.classList.toggle('vivo', e.isIntersecting)), { rootMargin: '80px' });
+  raiz.querySelectorAll('.pedaco>.chao').forEach((e) => olho.observe(e));
+}
+
 // ---------- trilha: tudo encaixado em ladrilhos de 56 x 28 ----------
 export const PASSO = 56, MEIO = 180;
 const LADO = [0, 1, 0, -1];
@@ -54,11 +90,12 @@ export const xDe = (k) => MEIO + 112 * colunaDe(k);
 export function mundo(trechos, total, altura, yDe) {
   let h = '';
   const topoTerra = yDe(total) - 84;
+  const caminho = (y) => { const k = (yDe(0) - y) / PASSO, b = Math.floor(k); return xDe(b) + (xDe(b + 1) - xDe(b)) * (k - b); };
   trechos.forEach(({ paisagem, inicio, passos }, i) => {
     const p = PAISAGENS[paisagem], ultimo = i === trechos.length - 1;
     const baixo = i ? yDe(inicio) + 28 : altura, cima = ultimo ? topoTerra : yDe(inicio + passos) + 28;
     const fase = (((yDe(inicio) - 56 - cima) % 112) + 112) % 112;
-    h += `<i class="faixa chao-${paisagem}" style="top:${cima}px;height:${baixo - cima}px;background-position:50% ${fase}px"></i>`;
+    h += `<div class="pedaco"><i class="faixa chao chao-${paisagem}" style="top:${cima}px;height:${baixo - cima}px;background-position:50% ${fase}px">${VIDA[paisagem].onda ? `<b class="onda onda-${paisagem}"></b>` : ''}</i>${vida(paisagem, cima, baixo, i + 1, caminho)}`;
     if (i) h += `<i class="faixa borda borda-${paisagem}" style="top:${baixo}px"></i>`;
     if (ultimo) h += `<i class="faixa topo topo-${paisagem}" style="top:${cima - 14}px"></i>`;
     // caminho
@@ -77,11 +114,12 @@ export function mundo(trechos, total, altura, yDe) {
         h += em(lista[(k + q * 2 + 8) % lista.length], MEIO + l * (290 + q * 140 + (k % 3) * 28), yy, 'enfeite largo', `z-index:${1000 + Math.round(yy)}`);
       }
     }
+    h += '</div>';
   });
   const y = topoTerra;
   h += em('bandeira', xDe(total), yDe(total), 'enfeite', `z-index:${1000 + Math.round(yDe(total))}`);
   h += em('nuvem0', 70, y - 60, 'nuvem') + em('nuvem1', 290, y - 110, 'nuvem') + em('nuvem0', 330, y - 30, 'nuvem') + em('nuvem1', -150, y - 90, 'nuvem') + em('nuvem0', 560, y - 80, 'nuvem');
-  return `<div class="mundo" aria-hidden="true">${h}</div>`;
+  return `<div class="mundo" aria-hidden="true">${h}${ceuVivo()}</div>`;
 }
 export const bloco = (cor, quadrado, grande) => {
   const nome = `bloco-${cor.slice(1).toLowerCase()}-${quadrado ? 'q' : 'r'}-${grande ? 'g' : 'p'}`, [, , , , px, py] = SPRITES[nome];
@@ -136,7 +174,7 @@ export const listras = `<div class="listras" aria-hidden="true">${lado('esq')}${
 // ---------- cenas grandes: um pedaço de acampamento, como um quarto isométrico ----------
 const palco = (nome, fogo) => {
   const [l, a, x, y] = CENAS[nome];
-  return `<div class="palco" aria-hidden="true"><div style="width:${l * E}px;height:${a * E}px;background-image:url(img/${nome}.png)">${fogo ? chama(fogo, x * E, y * E) : ''}</div></div>`;
+  return `<div class="palco" aria-hidden="true"><div style="width:${l * E}px;height:${a * E}px;background-image:url(img/${nome}.png);--f:${-l * 4 * E}px">${fogo ? chama(fogo, x * E, y * E) : ''}</div></div>`;
 };
 export const cenaFogueira = (dias, acesa) => `<div class="cena-fogueira">${em('lua', 60, 70)}${palco(dias || acesa ? 'fogueira-acesa' : 'fogueira-brasa', dias || acesa ? (dias > 13 ? 'g' : dias > 4 ? 'm' : 'p') : '')}</div>`;
-export const cenaCapa = `<div class="cena-capa">${em('nuvem0', 40, 60, 'nuvem')}${em('nuvem1', 320, 40, 'nuvem')}${palco('inicio', 'p')}</div>`;
+export const cenaCapa = `<div class="cena-capa">${em('nuvem0', 40, 60, 'nuvem')}${em('nuvem1', 320, 40, 'nuvem')}${ceuVivo()}${palco('inicio', 'p')}</div>`;

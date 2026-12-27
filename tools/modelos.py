@@ -5,7 +5,7 @@ from iso import Cena, rampa, bola, caixa, capsula, cone, rosca, telhado, junta, 
 OURO, CREME, TINTA, LENCO = '#f7a823', '#fff3dc', '#3d1f1a', '#ffe14d'
 
 
-def tigre(feliz=False, sentado=False):
+def tigre(feliz=False, aceno=0):
     """De frente para o eixo +y; quem chama gira. Cabeça e corpo quase da mesma largura."""
     c = Cena()
     def listras(p):
@@ -34,7 +34,7 @@ def tigre(feliz=False, sentado=False):
     for l in (-1, 1):
         c.por(junta(1, capsula((l * 3.5, 0, 6), (l * 3.6, .6, 2.6), 2.7), bola((l * 3.6, 2, 1.9), (2.8, 3.6, 2))), OURO)
         c.por(bola((l * 3.6, 4.7, 1.8), (2, 1.2, 1.4)), CREME)
-        if feliz: c.por(junta(.8, capsula((l * 5.6, 0, 15), (l * 10.6, 1.4, 19), 1.9), bola((l * 11.2, 1.6, 20.2), 2.3)), OURO)
+        if feliz: c.por(junta(.8, capsula((l * 5.6, 0, 15), (l * (10.6 - aceno * .4 * (l < 0)), 1.4, 19 + aceno * (l < 0)), 1.9), bola((l * (11.2 - aceno * .8 * (l < 0)), 1.6, 20.2 + 1.6 * aceno * (l < 0)), 2.3)), OURO)
         else: c.por(junta(.8, capsula((l * 5.8, .2, 15), (l * 7.6, 2.4, 10), 1.9), bola((l * 7.5, 2.9, 8.9), 2.1)), OURO)
     c.por(junta(1, rosca((0, 0, 17), 5.9, 1.8), bola((0, 5, 15), (4.4, 1.9, 2.6))), LENCO, brilho=.3)
     c.por(bola((0, 6.9, 14), 1.35), '#c8362f', brilho=.15)
@@ -175,9 +175,9 @@ def lenha():
     for k in range(9): a = k * .698; c.por(bola((10 * np.cos(a), 10 * np.sin(a), 1.6), (2.7, 2.7, 2.2)), '#9b929c')
     for k in range(4): a = k * .785 + .2; c.por(capsula((-7 * np.cos(a), -7 * np.sin(a), 2), (7 * np.cos(a), 7 * np.sin(a), 3.2), 1.6), '#8d5530')
     return c
-def bandeira(cor='#ffbf1f'):
+def bandeira(cor='#ffbf1f', q=0):
     c = Cena(); c.por(capsula((0, 0, 0), (0, 0, 32), 1.1), CREME); c.por(bola((0, 0, 33), 1.9), '#ffe14d')
-    c.por(lambda p: caixa((0, 0, 0), (.9, 9, 5.6), .4)(np.stack([p[:, 0] - 1.3 * np.sin(p[:, 1] * .45), p[:, 1] + 9.6, p[:, 2] - 25.5], 1)) * .8, cor, brilho=.28); return c
+    c.por(lambda p: caixa((0, 0, 0), (.9, 9, 5.6), .4)(np.stack([p[:, 0] - 1.3 * np.sin(p[:, 1] * .45 + 2 * np.pi * q) * np.clip(-p[:, 1] / 9, .15, 1.2), p[:, 1] + 9.6, p[:, 2] - 25.5], 1)) * .8, cor, brilho=.28); return c
 def cerca():
     c = Cena()
     for y in (-9, 0, 9): c.por(caixa((0, y, 4.5), (1.2, 1.2, 4.7), .5), '#fff1d2')
@@ -195,10 +195,10 @@ def nuvem(k=0):
 def lua():
     c = Cena(luz=.5); c.por(bola((0, 0, 0), 11), ['#ffeeb8', '#f2cf86'], lambda p: (np.linalg.norm(p - np.array([5, 8, 5]), axis=1) < 3.4) | (np.linalg.norm(p - np.array([9, 4, -3]), axis=1) < 2.4) | (np.linalg.norm(p - np.array([3, 9, -4]), axis=1) < 1.8), brilho=.1); return c
 def chamas(q, tam=1.):
-    """fogo: três línguas que dançam; q é o quadro da animação"""
+    """fogo: três línguas que dançam; q é a fase (0 a 1)"""
     c = Cena(luz=1.)
     def lingua(x, y, h, r, f):
-        w = np.sin(q * 2.1 + f) * 1.1; m = np.cos(q * 2.1 + f) * 1.4
+        a = 2 * np.pi * q; w = np.sin(a + f) * 1.3; m = np.cos(a + f) * 1.4 + np.sin(2 * a + f) * .9
         return junta(1.4, bola((x, y, 3.4), (r, r, 3.6)), capsula((x, y, 4), (x + w, y - w, h * .62 + m), r * .82, r * .5), capsula((x + w, y - w, h * .62 + m), (x + w * .2, y - w * .2, h + m * 1.6), r * .5, .5))
     f = junta(1.2, lingua(0, 0, 21, 5, 0), lingua(-2.6, 2.6, 12, 3.4, 2), lingua(2.8, -2.8, 13.5, 3.4, 4))
     def cor(p):
@@ -235,4 +235,16 @@ def terreno(n, topo, terra='#b98555', h=9):
     c.por(caixa((0, 0, -h / 2 - .2), (m, m, h / 2 + .2), 1.2), [topo, terra, '#8f5f3e'], lambda p: np.where(p[:, 2] > -2.4 - 1.1 * np.abs(np.sin((p[:, 0] - p[:, 1]) * .42)), 0, np.where(np.sin(p[:, 0] * .9 + p[:, 1] * .9) * np.sin(p[:, 2] * 1.4) > .72, 2, 1)))
     r, pin, b, ru = c.mats[0]; r2 = rampa(clarear(topo, .13))
     c.mats[0] = ([r[0], r[1], r[2], r2], lambda p: np.where((pin(p) == 0) & (p[:, 2] > -.6) & ((np.floor(p[:, 0] / L) + np.floor(p[:, 1] / L)) % 2 == 0), 3, pin(p)), b, .1)
+    return c
+
+def capim(cor='#5cb544'):
+    c = Cena()
+    for x, y, h, i in ((-3.4, 1, 8, -1.6), (-1, -1.6, 11, -.5), (1, 1.6, 12, .8), (3, -1, 9, 1.8), (4.6, 2, 6, 2)): c.por(capsula((x, y, 0), (x + i, y - i, h), 1.15, .35), cor)
+    return c
+def ave(q):
+    """voa para a direita da tela"""
+    c = Cena(luz=.55); z = 30 + np.sin(2 * np.pi * q) * -.8; a = np.sin(2 * np.pi * q + 1.2) * .9
+    c.por(junta(.8, capsula((-3, 0, z), (2, 0, z + .3), 1.5, 1.7), bola((3.6, 0, z + .9), 1.6)), '#fff6e6'); c.por(capsula((4.9, 0, z + .8), (6.4, 0, z + .4), .7, .3), '#ff9f43')
+    c.por(capsula((-3.4, 0, z), (-6, 0, z + .3), 1, 1.1), '#8fa3bd')
+    for l in (-1, 1): c.por(junta(.5, capsula((.4, l, z + .6), (-.2, l * 4.4, z + .6 + 4 * a), 1.2, 1.1), capsula((-.2, l * 4.4, z + .6 + 4 * a), (-1.8, l * 8, z + .6 + 5.4 * a), 1.1, .4)), ['#fff6e6', '#5b6b86'], lambda p: np.abs(p[:, 1]) > 6)
     return c

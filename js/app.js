@@ -83,6 +83,7 @@ function telaTrilha() {
   }).join('');
   tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button></header>
     <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 190}px">Você chegou ao topo!</p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
+  A.animar($('.trilha'));
   const alvo = $('.no.vez') || $('.cume');
   scrollTo(0, alvo.getBoundingClientRect().top + scrollY - innerHeight * .55);
 }
