@@ -60,3 +60,12 @@ Depois abra `http://localhost:8000`.
 As figuras isométricas são desenhos próprios, gerados por código. `tools/modelos.py` descreve os objetos, `tools/iso.py` os transforma em pixels e `python3 tools/arte.py` (precisa de `numpy` e `Pillow`) grava `img/`, `js/sprites.js`, `css/arte.css` e os ícones do app.
 
 As animações (vento, água, fogo, aves) são quadros lado a lado na mesma folha, tocados por CSS em `css/app.css`. Só se move o que está na tela, e nada se move quando o aparelho pede menos movimento.
+
+### Padrão visual
+
+Vale para tudo o que for criado daqui em diante:
+
+- visão isométrica 2:1, aconchegante e fofa, com desenhos próprios;
+- degradê pontilhado, luz de um lado e sombra no chão;
+- todo cenário novo ganha vida com movimentos pequenos e calmos (vento, água, fogo, bichos), em quadros de pixel art;
+- o movimento nunca cobre textos nem botões, pausa quando sai da tela e respeita o pedido de menos movimento do aparelho.
