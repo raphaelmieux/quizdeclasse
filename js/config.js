@@ -11,7 +11,7 @@ export const CLASSES = [
   { id: 'companheiro-de-excursionismo', nome: 'Companheiro de Excursionismo', cor: '#c9102f', sombra: '#8c081e', pronta: true, avancada: true },
   { id: 'pesquisador', nome: 'Pesquisador', cor: '#00855a', sombra: '#005c3e', pronta: true },
   { id: 'pesquisador-de-campo-e-bosque', nome: 'Pesquisador de Campo e Bosque', cor: '#00855a', sombra: '#005c3e', pronta: true, avancada: true },
-  { id: 'pioneiro', nome: 'Pioneiro', cor: '#7a716d', sombra: '#554e4b' },
+  { id: 'pioneiro', nome: 'Pioneiro', cor: '#7a716d', sombra: '#554e4b', pronta: true },
   { id: 'pioneiro-de-novas-fronteiras', nome: 'Pioneiro de Novas Fronteiras', cor: '#7a716d', sombra: '#554e4b', avancada: true },
   { id: 'excursionista', nome: 'Excursionista', cor: '#960a56', sombra: '#66043a' },
   { id: 'excursionista-na-mata', nome: 'Excursionista na Mata', cor: '#960a56', sombra: '#66043a', avancada: true },

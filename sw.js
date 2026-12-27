@@ -1,9 +1,9 @@
 // Guarda o app no aparelho para funcionar sem internet.
 // Entrega a cópia guardada na hora e busca a versão nova para a próxima visita.
-const CACHE = 'quizdeclasse-v11';
+const CACHE = 'quizdeclasse-v12';
 const ARQUIVOS = ['./', 'css/app.css', 'css/arte.css', 'js/sprites.js', 'img/arte.png', 'img/inicio.png', 'img/fogueira-acesa.png', 'img/fogueira-brasa.png', 'js/app.js', 'js/config.js', 'js/motor.js', 'js/arte.js', 'js/som.js', 'js/backup.js',
   'data/amigo.json', 'data/amigo-da-natureza.json',
-  'data/companheiro.json', 'data/companheiro-de-excursionismo.json', 'data/pesquisador.json', 'data/pesquisador-de-campo-e-bosque.json', 'audio/certo.mp3', 'audio/errado.mp3', 'audio/fim.mp3', 'audio/festa.mp3', 'audio/tique.mp3', 'fonts/jersey.woff2', 'fonts/pressstart.woff2',
+  'data/companheiro.json', 'data/companheiro-de-excursionismo.json', 'data/pesquisador.json', 'data/pesquisador-de-campo-e-bosque.json', 'data/pioneiro.json', 'audio/certo.mp3', 'audio/errado.mp3', 'audio/fim.mp3', 'audio/festa.mp3', 'audio/tique.mp3', 'fonts/jersey.woff2', 'fonts/pressstart.woff2',
   'manifest.webmanifest', 'icons/icone-192.png'];
 
 self.addEventListener('install', (e) => e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARQUIVOS).then(() => { c.add('audio/trilha.mp3').catch(() => {}); })).then(() => self.skipWaiting())));
