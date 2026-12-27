@@ -7,7 +7,7 @@ export const hoje = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneO
 
 export const estadoNovo = () => ({
   v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0, pend: [],
-  ajustes: { som: true, musica: true, calmo: false, livre: false }, mod: 0,
+  ajustes: { som: true, musica: true, trilha: 0, calmo: false, livre: false }, mod: 0,
 });
 
 export function embaralhar(lista, rnd = Math.random) {

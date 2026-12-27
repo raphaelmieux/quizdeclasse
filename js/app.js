@@ -1,7 +1,7 @@
 import { CLASSES } from './config.js';
 import * as M from './motor.js';
 import * as A from './arte.js';
-import { tocar, musica, prepararSons } from './som.js';
+import { tocar, musica, prepararSons, TRILHAS } from './som.js';
 import * as B from './backup.js';
 import * as V from './voz.js';
 
@@ -467,7 +467,10 @@ function telaAjustes(aviso = '') {
   const a = estado.ajustes;
   const chave = (id, t, x) => `<label class="chave"><span><b>${t}</b><small>${x}</small></span><input type="checkbox" role="switch" data-aj="${id}" ${a[id] ? 'checked' : ''}></label>`;
   tela(`<main class="ajustes"><h1>Ajustes</h1>
-    <section class="painel">${chave('musica', 'Música de fundo', 'Trilha 8-bit durante o jogo')}${chave('som', 'Sons', 'Toques de acerto e de festa')}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
+    <section class="painel"><h2>Som</h2>${chave('musica', 'Música de fundo', 'Desligue para ouvir só os efeitos')}
+    <fieldset class="trilhas" ${a.musica ? '' : 'disabled'}><legend>Qual música?</legend>${['Variar', ...TRILHAS.map((t) => t.nome)].map((n, i) => `<label><input type="radio" name="trilha" value="${i}" ${(a.trilha || 0) === i ? 'checked' : ''}><span>${n}</span></label>`).join('')}</fieldset>
+    ${chave('som', 'Efeitos', 'Toques de acerto, de erro e de festa')}</section>
+    <section class="painel"><h2>Jogo</h2>${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
     ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda só o progresso do jogo, numa pasta escondida da conta. O app não vê seu nome, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><p><a href="privacidade.html">Política de privacidade</a></p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
     <section class="painel"><h2>Para o instrutor</h2><p>Veja os temas que mais precisam de reforço.</p><button class="leve" data-ir="instrutor">Ver o que reforçar</button></section>
     <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
@@ -520,17 +523,19 @@ document.addEventListener('click', async (e) => {
   if (d.ir) IR[d.ir]();
   else if (d.no) abrirNo(+d.no);
   else if (d.classe) { estado.classe = d.classe; guardar(); pintar(); telaTrilha(); }
-  else if ('musica' in d) { const m = estado.ajustes.musica = !estado.ajustes.musica; guardar(); musica(m); b.textContent = botaoMusica(); b.setAttribute('aria-pressed', m); }
+  else if ('musica' in d) { const m = estado.ajustes.musica = !estado.ajustes.musica; guardar(); ligarMusica(); b.textContent = botaoMusica(); b.setAttribute('aria-pressed', m); }
   else if (d.acao) ACOES[d.acao](b);
   else if ('nuvem' in d) { b.disabled = true; b.textContent = 'Conectando...'; ligarNuvem(b); }
   else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>', [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj }; guardar(); pintar(); telaTrilha(); }]]);
   else if (app.classList.contains('t-sessao')) cliqueSessao(b);
 });
-document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') musica(estado.ajustes.musica); som('tique'); } });
+document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); $('.trilhas').disabled = !estado.ajustes.musica; } som('tique'); }
+  if (e.target.name === 'trilha') { estado.ajustes.trilha = +e.target.value; guardar(); ligarMusica(); som('tique'); } });
 // o navegador só libera áudio depois do primeiro toque
-for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => { if (estado.ajustes.som) prepararSons(); if (estado.ajustes.musica) musica(true); });
+for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => { if (estado.ajustes.som) prepararSons(); if (estado.ajustes.musica) ligarMusica(); });
 
 // ---------- tela de início: aparece sempre que a página abre ----------
+const ligarMusica = () => musica(estado.ajustes.musica, estado.ajustes.trilha || 0);
 const botaoMusica = () => `Música: ${estado.ajustes.musica ? 'ligada' : 'desligada'}`;
 function telaInicio() {
   const volta = Object.keys(estado.itens).length > 0, c = CLASSES.find((x) => x.id === estado.classe), f = M.fogueira(estado);
