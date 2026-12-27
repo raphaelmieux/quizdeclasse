@@ -191,14 +191,14 @@ function responder(certo, detalhe = '') {
   const frase = certo ? (s.seguidas >= 5 ? `${s.seguidas} seguidas! Que garra!` : ['Isso aí!', 'Muito bem!', 'Boa!', 'Certinho!'][s.feitas % 4]) : s.tempo ? 'Quase!' : 'Quase! Essa volta daqui a pouco.';
   $('.retorno').innerHTML = `<div class="${certo ? 'bom' : 'ruim'}"><h2>${frase}</h2>${detalhe ? `<p>${detalhe}</p>` : ''}${s.tempo ? '' : `<p>${esc(q.exp)}</p><p class="fonte">${esc(q.fonte)}${q.nvi ? ', NVI' : ''}</p>`}<button class="forte" data-segue>Continuar</button></div>`;
   $('.retorno [data-segue]').focus({ preventScroll: true });
-  if (s.tempo && certo) setTimeout(() => { if (sessao === s && s.travado && s.vez === vez) proxima(); }, 650);
+  if (s.tempo && certo) setTimeout(() => { if (sessao === s && !s.fim && s.travado && s.vez === vez) proxima(); }, 650);
 }
 
 const marcar = (sel, certa) => app.querySelectorAll(sel).forEach((b) => { if (Object.values(b.dataset)[0] === certa) b.classList.add('ok'); });
 
 function cliqueSessao(b) {
   const s = sessao, q = s.fila[0], d = b.dataset;
-  if ('sair' in d) return dialogo('<h2>Sair agora?</h2><p>O que você já respondeu fica guardado, mas a fase recomeça depois.</p>', [['Continuar jogando'], ['Sair', () => { clearInterval(s.relogio); guardar(); telaTrilha(); }]]);
+  if ('sair' in d) return dialogo('<h2>Sair agora?</h2><p>O que você já respondeu fica guardado, mas a fase recomeça depois.</p>', [['Continuar jogando'], ['Sair', () => { s.fim = true; clearInterval(s.relogio); guardar(); telaTrilha(); }]]);
   if ('segue' in d) { if (!s.travado) { s.fila.shift(); s.feitas++; } return proxima(); }
   if (s.travado) return;
   if ('pista' in d) {
@@ -257,6 +257,8 @@ function fimSessao() {
 
 function fimDesafio(acabouTempo) {
   const s = sessao, n = s.no, t = atual().trechos[n.trecho];
+  if (s.fim) return;
+  s.fim = true;
   clearInterval(s.relogio);
   if (caixa.open) caixa.close();
   if (s.primeiras < M.MINIMO_DESAFIO) {
@@ -332,7 +334,7 @@ function telaAjustes(aviso = '') {
     <section class="painel">${chave('som', 'Sons', 'Toques de acerto e de festa')}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
     ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda só o progresso do jogo, numa pasta escondida da conta. O app não vê seu nome, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><button class="forte" data-nuvem>${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
     <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
-    <section class="painel creditos"><h2>Sobre</h2><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira (CPB), e em <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi (CPB). Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
+    <section class="painel creditos"><h2>Sobre</h2><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira (CPB), em <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi (CPB), e em <i>Caminho a Cristo</i> e <i>Primeiros Escritos</i>, de Ellen G. White. Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
 }
 
 async function ligarNuvem() {

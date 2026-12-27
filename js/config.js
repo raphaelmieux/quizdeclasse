@@ -7,8 +7,8 @@ export const GOOGLE_CLIENT_ID = '';
 export const CLASSES = [
   { id: 'amigo', nome: 'Amigo', cor: '#0a4da3', sombra: '#033a7e', pronta: true },
   { id: 'amigo-da-natureza', nome: 'Amigo da Natureza', cor: '#0a4da3', sombra: '#033a7e', pronta: true, avancada: true },
-  { id: 'companheiro', nome: 'Companheiro', cor: '#c9102f', sombra: '#8c081e' },
-  { id: 'companheiro-de-excursionismo', nome: 'Companheiro de Excursionismo', cor: '#c9102f', sombra: '#8c081e', avancada: true },
+  { id: 'companheiro', nome: 'Companheiro', cor: '#c9102f', sombra: '#8c081e', pronta: true },
+  { id: 'companheiro-de-excursionismo', nome: 'Companheiro de Excursionismo', cor: '#c9102f', sombra: '#8c081e', pronta: true, avancada: true },
   { id: 'pesquisador', nome: 'Pesquisador', cor: '#00855a', sombra: '#005c3e' },
   { id: 'pesquisador-de-campo-e-bosque', nome: 'Pesquisador de Campo e Bosque', cor: '#00855a', sombra: '#005c3e', avancada: true },
   { id: 'pioneiro', nome: 'Pioneiro', cor: '#7a716d', sombra: '#554e4b' },
