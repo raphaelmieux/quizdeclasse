@@ -121,6 +121,20 @@ export function mundo(trechos, total, altura, yDe) {
   h += em('nuvem0', 70, y - 60, 'nuvem') + em('nuvem1', 290, y - 110, 'nuvem') + em('nuvem0', 330, y - 30, 'nuvem') + em('nuvem1', -150, y - 90, 'nuvem') + em('nuvem0', 560, y - 80, 'nuvem');
   return `<div class="mundo" aria-hidden="true">${h}${ceuVivo()}</div>`;
 }
+// ---------- cenário das perguntas: o mesmo lugar onde a pedra aparece no mapa ----------
+const CEU = { noite: 'ceu-noite' };
+export function cenario(paisagem) {
+  const p = PAISAGENS[paisagem], H = 128;
+  const pos = (n, lado, x, y) => `<span class="pe" style="${lado}:${x}px;top:${y}">${em(n, 0, 0)}</span>`;
+  const g = (i) => p.g[i % p.g.length], m = (i) => p.m[i % p.m.length];
+  let h = `<i class="alto ${CEU[paisagem] || 'ceu-dia'}"></i><i class="faixa chao chao-${paisagem}">${VIDA[paisagem].onda ? `<b class="onda onda-${paisagem}"></b>` : ''}</i><i class="faixa topo-${paisagem}"></i>`;
+  h += pos(g(0), 'left', 34, `${H + 26}px`) + pos(g(1), 'right', 70, `${H + 20}px`) + pos(m(0), 'left', 150, `${H + 14}px`);
+  h += pos(g(2), 'left', 46, '58%') + pos(m(1), 'right', 60, '52%') + pos(m(2), 'left', 60, '96%') + pos(g(3), 'right', 64, '94%');
+  for (let i = 0; i < 6; i++) h += `<span class="largo">${pos(i % 2 ? m(i) : g(i), 'left', 60 + (i * 53) % 190, `${28 + i * 13}%`)}${pos(i % 2 ? g(i + 1) : m(i + 1), 'right', 70 + (i * 71) % 190, `${24 + i * 13}%`)}</span>`;
+  return `<div class="cenario" aria-hidden="true">${h}<div class="pedaco vivo">${vida(paisagem, H, 1000, 3, () => -999)}</div></div>`;
+}
+export const estouro = (n) => `<span class="estouro" aria-hidden="true">${Array.from({ length: n }, (_, i) => { const a = (i / n) * 2 * Math.PI, r = 70 + (i % 3) * 34; return `<i style="--x:${Math.round(Math.cos(a) * r * 1.5)}px;--y:${Math.round(Math.sin(a) * r * .8 - 30)}px;background:${['#fbba00', '#fff', '#c9102f', '#0a4da3', '#1c8a3c'][i % 5]}"></i>`; }).join('')}</span>`;
+
 export const bloco = (cor, quadrado, grande) => {
   const nome = `bloco-${cor.slice(1).toLowerCase()}-${quadrado ? 'q' : 'r'}-${grande ? 'g' : 'p'}`, [, , , , px, py] = SPRITES[nome];
   return figura(nome, 'bloco', `margin:${-py * E}px 0 0 ${-px * E}px`);

@@ -6,7 +6,7 @@ export const MINIMO_DESAFIO = 8;
 export const hoje = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000);
 
 export const estadoNovo = () => ({
-  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0,
+  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0, pend: [],
   ajustes: { som: true, musica: true, calmo: false, livre: false }, mod: 0,
 });
 
@@ -178,6 +178,35 @@ export function tempoDesafio(questoes, calmo = false) {
     return soma + 4 + texto.length / 14 + (q.tipo === 'ord' || q.tipo === 'par' ? 8 : 0);
   }, 0);
   return Math.ceil((s * (calmo ? 1.6 : 1)) / 5) * 5;
+}
+
+// ---------- correções: nenhuma resposta errada fica para trás ----------
+export function anotarErro(estado, id, acertou) {
+  const resto = (estado.pend || []).filter((x) => x !== id);
+  estado.pend = acertou ? resto : [...resto, id];
+}
+// a pergunta volta no formato original, para a criança corrigir a própria resposta
+export function montarCorrecao(classes, estado) {
+  const qs = (estado.pend || []).map((id) => buscar(classes, id)).filter(Boolean);
+  estado.pend = qs.map((q) => q.id);
+  return qs.map((q) => ({ ...q, volta: true }));
+}
+
+// ---------- combo: acertos seguidos comemorados em degraus ----------
+export const COMBOS = [[3, 'Boa sequência!'], [5, 'Que garra!'], [8, 'Rugido de tigre!'], [10, 'Imparável!'], [15, 'Mestre da trilha!'], [20, 'Lendário!']];
+export function combo(n) {
+  const grau = COMBOS.filter(([m]) => n >= m).length;
+  // depois do último degrau, festa a cada 10
+  const festa = COMBOS.some(([m]) => m === n) || (n > 20 && n % 10 === 0);
+  return { grau, festa, nome: grau ? COMBOS[grau - 1][1] : '' };
+}
+
+// ---------- montar a sequência: tirar de um lugar e pôr em outro ----------
+export function encaixar(ordem, item, lugar) {
+  const de = ordem.indexOf(item), r = ordem.filter((x) => x !== item);
+  if (lugar === null) return r;
+  r.splice(Math.min(de >= 0 && de < lugar ? lugar - 1 : lugar, r.length), 0, item);
+  return r;
 }
 
 // ---------- juntar o progresso deste aparelho com o do backup ----------

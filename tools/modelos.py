@@ -5,7 +5,7 @@ from iso import Cena, rampa, bola, caixa, capsula, cone, rosca, telhado, junta, 
 OURO, CREME, TINTA, LENCO = '#f7a823', '#fff3dc', '#3d1f1a', '#ffe14d'
 
 
-def tigre(feliz=False, aceno=0):
+def tigre(feliz=False, aceno=0, rabo=0, pisca=False, sobe=0):
     """De frente para o eixo +y; quem chama gira. Cabeça e corpo quase da mesma largura."""
     c = Cena()
     def listras(p):
@@ -15,6 +15,7 @@ def tigre(feliz=False, aceno=0):
         tras = (y < -4) & (np.abs(((z - 20) % 4) - 2) < .9)
         return topo | lado | tras
     cabeca = junta(2.5, bola((0, 0, 26.5), (9.6, 8.6, 8.6)), bola((-4.6, 2, 23.6), (5, 5, 4.6)), bola((4.6, 2, 23.6), (5, 5, 4.6)))
+    corpo_todo, c = c, Cena()
     c.por(cabeca, [OURO, TINTA], listras)
     for l in (-1, 1):
         c.por(bola((l * 6.9, -.6, 34.2), (3.1, 2.3, 3.3)), OURO)
@@ -22,12 +23,15 @@ def tigre(feliz=False, aceno=0):
         c.por(bola((l * 6.7, 7.1, 22.7), (1.7, .9, 1.1)), '#ff9a86', brilho=.15)
         if feliz:
             c.por(junta(.3, capsula((l * 2.6, 8.6, 26.3), (l * 4.2, 8.5, 27.9), .62), capsula((l * 4.2, 8.5, 27.9), (l * 5.8, 7.6, 26.3), .62)), TINTA)
+        elif pisca:
+            c.por(capsula((l * 2.9, 8.6, 26.2), (l * 5.4, 7.9, 26.2), .62), TINTA)
         else:
             c.por(bola((l * 4.1, 7.9, 26.6), (1.55, 1.1, 2.2)), '#2a1418')
             c.por(bola((l * 4.1 - .5, 9, 27.6), (.62, .5, .7)), '#ffffff', brilho=.6)
     c.por(junta(1, bola((-1.8, 7.7, 22.4), (2.7, 2.2, 2.2)), bola((1.8, 7.7, 22.4), (2.7, 2.2, 2.2)), bola((0, 7.4, 21), (2.2, 1.8, 1.6))), CREME)
     c.por(bola((0, 10, 23.9), (1.35, .9, .95)), '#5a2430')
     if feliz: c.por(bola((0, 9.4, 20.7), (1.5, 1, 1.3)), '#a8323c')
+    cara, c = c, corpo_todo; c.grupo(cara, (0, 0, sobe))
     corpo = junta(2, bola((0, -.4, 11.5), (6.3, 5.6, 7.6)), bola((0, -.4, 8), (6.6, 5.9, 5.4)))
     c.por(corpo, [OURO, TINTA], lambda p: (np.abs(p[:, 0]) > 4.4) & (np.abs((p[:, 2] % 4) - 2) < .85))
     c.por(bola((0, 2.6, 9.8), (4.3, 3.7, 6)), CREME)
@@ -39,10 +43,10 @@ def tigre(feliz=False, aceno=0):
     c.por(junta(1, rosca((0, 0, 17), 5.9, 1.8), bola((0, 5, 15), (4.4, 1.9, 2.6))), LENCO, brilho=.3)
     c.por(bola((0, 6.9, 14), 1.35), '#c8362f', brilho=.15)
     for l in (-1, 1): c.por(capsula((l * .7, 6, 13.8), (l * 2.5, 6.2, 9.4), 1.5, .7), LENCO, brilho=.25)
-    pts = [(3, -5, 5), (8.5, -7, 5), (12, -6, 9), (11.6, -5, 14.5)]
+    pts = [(3, -5, 5), (8.5 + rabo * .5, -7, 5), (12 + rabo, -6, 9), (11.6 + rabo * 1.9, -5, 14.5)]
     for k, (a, b) in enumerate(zip(pts, pts[1:])):
         c.por(capsula(a, b, 1.75), [OURO, TINTA], (lambda k: lambda p: (np.abs(((p[:, 2] + p[:, 0] * .6) % 5) - 2.5) < .9) if k else np.zeros(len(p)))(k))
-    c.por(bola((11.6, -5, 15.3), 2), TINTA)
+    c.por(bola((11.6 + rabo * 2, -5, 15.3), 2), TINTA)
     return c
 
 
