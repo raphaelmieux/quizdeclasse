@@ -1,26 +1,65 @@
-// Sons curtos gerados na hora, sem arquivos.
-let ctx;
-const nota = (f, quando, dur, tipo = 'triangle', vol = 0.16) => {
+// Efeitos 8-bit gerados na hora e a trilha de fundo, em laço.
+let ctx, fundo, volume, carregando, quer;
+const audio = () => { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); return ctx; };
+const nota = (f, quando, dur, vol = 0.07) => {
   const o = ctx.createOscillator(), v = ctx.createGain(), t = ctx.currentTime + quando;
-  o.type = tipo; o.frequency.value = f;
-  v.gain.setValueAtTime(0, t);
-  v.gain.linearRampToValueAtTime(vol, t + 0.02);
-  v.gain.exponentialRampToValueAtTime(0.001, t + dur);
+  o.type = 'square'; o.frequency.value = f;
+  v.gain.setValueAtTime(vol, t);
+  v.gain.setValueAtTime(vol, t + dur * .6);
+  v.gain.linearRampToValueAtTime(0, t + dur);
   o.connect(v).connect(ctx.destination);
-  o.start(t); o.stop(t + dur + 0.05);
+  o.start(t); o.stop(t + dur + 0.02);
 };
-const MUSICAS = {
-  certo: [[660, 0, .15], [880, .09, .22]],
-  errado: [[260, 0, .18], [220, .12, .25]],
-  fim: [[523, 0, .2], [659, .12, .2], [784, .24, .35]],
-  festa: [[523, 0, .2], [659, .13, .2], [784, .26, .2], [1047, .39, .5], [784, .39, .5], [1319, .62, .7]],
-  tique: [[1200, 0, .05]],
+const EFEITOS = {
+  certo: [[660, 0, .09], [988, .09, .22]],
+  errado: [[262, 0, .13], [208, .13, .22]],
+  fim: [[523, 0, .11], [659, .11, .11], [784, .22, .11], [1047, .33, .3]],
+  festa: [[523, 0, .11], [659, .11, .11], [784, .22, .11], [1047, .33, .22], [784, .55, .11], [1047, .66, .5], [1319, .66, .5]],
+  tique: [[1200, 0, .04]],
 };
+// efeitos gravados; enquanto o arquivo não chega, vale a versão gerada na hora
+const GRAVADOS = { certo: .5, errado: .34, fim: .4, festa: .42, tique: .22 };
+const prontos = {};
+function buscar(nome) {
+  prontos[nome] = null;
+  fetch(`audio/${nome}.mp3`).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject())).then((d) => ctx.decodeAudioData(d))
+    .then((b) => { prontos[nome] = b; }).catch(() => { delete prontos[nome]; });
+}
+export function prepararSons() {
+  try { audio(); for (const n in GRAVADOS) if (!(n in prontos)) buscar(n); } catch { /* aparelho sem áudio */ }
+}
 export function tocar(nome, ligado = true) {
   if (!ligado) return;
   try {
-    ctx ||= new (window.AudioContext || window.webkitAudioContext)();
-    ctx.resume();
-    MUSICAS[nome].forEach(([f, q, d]) => nota(f, q, d));
+    audio().resume();
+    prepararSons();
+    if (prontos[nome]) {
+      const f = ctx.createBufferSource(), v = ctx.createGain();
+      f.buffer = prontos[nome]; v.gain.value = GRAVADOS[nome];
+      f.connect(v).connect(ctx.destination); f.start();
+    } else EFEITOS[nome].forEach(([f, q, d]) => nota(f, q, d));
   } catch { /* aparelho sem áudio */ }
 }
+
+// O arquivo repete o começo depois do laço: assim a emenda não aparece em nenhum aparelho.
+const LACO = 66.6837; // segundos: 20 compassos
+export async function musica(ligada) {
+  quer = ligada;
+  try {
+    if (!ligada) { if (volume) volume.gain.setTargetAtTime(0, ctx.currentTime, .1); if (fundo) { fundo.stop(ctx.currentTime + .5); fundo = null; } return; }
+    audio().resume();
+    if (fundo || carregando) return;
+    carregando = true;
+    const r = await fetch('audio/trilha.mp3');
+    if (!r.ok) return;
+    const b = await ctx.decodeAudioData(await r.arrayBuffer());
+    if (!quer) return;
+    fundo = ctx.createBufferSource(); volume = ctx.createGain();
+    Object.assign(fundo, { buffer: b, loop: true, loopStart: 1, loopEnd: 1 + LACO });
+    volume.gain.setValueAtTime(0, ctx.currentTime);
+    volume.gain.linearRampToValueAtTime(.3, ctx.currentTime + 1.5);
+    fundo.connect(volume).connect(ctx.destination);
+    fundo.start();
+  } catch { /* sem áudio ou sem internet na primeira vez */ } finally { carregando = false; }
+}
+document.addEventListener('visibilitychange', () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });

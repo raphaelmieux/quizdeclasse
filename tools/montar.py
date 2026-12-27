@@ -10,7 +10,9 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CLASSES = [("amigo", ["amigo-1.txt", "amigo-2.txt", "amigo-3.txt"]),
            ("amigo-da-natureza", ["amigo-da-natureza.txt"]),
            ("companheiro", ["companheiro-1.txt", "companheiro-2.txt", "companheiro-3.txt"]),
-           ("companheiro-de-excursionismo", ["companheiro-de-excursionismo.txt"])]
+           ("companheiro-de-excursionismo", ["companheiro-de-excursionismo.txt"]),
+           ("pesquisador", ["pesquisador-1.txt", "pesquisador-2.txt", "pesquisador-3.txt"]),
+           ("pesquisador-de-campo-e-bosque", ["pesquisador-de-campo-e-bosque.txt"])]
 PAISAGENS = {"campo", "floresta", "deserto", "mar", "montanha", "praia", "noite", "cidade", "rio"}
 LIMITE_NVI = 500
 erros, versos_nvi = [], set()

@@ -8,6 +8,8 @@ Jogo de perguntas para Desbravadores estudarem o cartão da classe. É um site e
 - Amigo da Natureza: 2 trechos, 8 lições e 57 perguntas
 - Companheiro: 13 trechos, 57 lições e 431 perguntas
 - Companheiro de Excursionismo: 3 trechos, 13 lições e 96 perguntas
+- Pesquisador: 13 trechos, 56 lições e 441 perguntas
+- Pesquisador de Campo e Bosque: 4 trechos, 18 lições e 133 perguntas
 
 As outras classes aparecem como "Em breve".
 
@@ -49,5 +51,21 @@ Depois abra `http://localhost:8000`.
 
 - Textos bíblicos: Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Citados em pequena quantidade, com referência; o montador conta os versículos e para se passar de 500 ou de 25% do conteúdo.
 - As perguntas são originais. Os textos integrais dos livros e dos cadernos não estão neste repositório e não devem ser incluídos.
-- Fontes Lilita One, Knewave e Nunito: SIL Open Font License, em `fonts/`.
+- Fontes Jersey 15 e Press Start 2P: SIL Open Font License, em `fonts/`.
+- Trilha de fundo (`audio/trilha.mp3`): tema original gerado com o ElevenLabs Music. Não usa a melodia do Hino dos Desbravadores. Os efeitos gravados em `audio/` também vêm do ElevenLabs.
 - Projeto independente, sem vínculo oficial com o Clube de Desbravadores. Não usa os emblemas oficiais.
+
+## Arte
+
+As figuras isométricas são desenhos próprios, gerados por código. `tools/modelos.py` descreve os objetos, `tools/iso.py` os transforma em pixels e `python3 tools/arte.py` (precisa de `numpy` e `Pillow`) grava `img/`, `js/sprites.js`, `css/arte.css` e os ícones do app.
+
+As animações (vento, água, fogo, aves) são quadros lado a lado na mesma folha, tocados por CSS em `css/app.css`. Só se move o que está na tela, e nada se move quando o aparelho pede menos movimento.
+
+### Padrão visual
+
+Vale para tudo o que for criado daqui em diante:
+
+- visão isométrica 2:1, aconchegante e fofa, com desenhos próprios;
+- degradê pontilhado, luz de um lado e sombra no chão;
+- todo cenário novo ganha vida com movimentos pequenos e calmos (vento, água, fogo, bichos), em quadros de pixel art;
+- o movimento nunca cobre textos nem botões, pausa quando sai da tela e respeita o pedido de menos movimento do aparelho.

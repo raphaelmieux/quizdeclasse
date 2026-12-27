@@ -1,7 +1,7 @@
 import { CLASSES } from './config.js';
 import * as M from './motor.js';
 import * as A from './arte.js';
-import { tocar } from './som.js';
+import { tocar, musica, prepararSons } from './som.js';
 import * as B from './backup.js';
 
 const CHAVE = 'quizdeclasse';
@@ -50,33 +50,40 @@ function tela(html, { classe = '', aba = null } = {}) {
   clearInterval(sessao?.relogio);
   app.className = classe;
   const n = aba === null ? 0 : M.vencidas(todas(), estado);
-  app.innerHTML = html + (aba === null ? '' : `<nav aria-label="Principal">${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 26)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}</nav>`);
+  app.innerHTML = html + (aba === null ? '' : `<nav aria-label="Principal">${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}</nav>`);
   scrollTo(0, 0);
 }
 const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses };
 
 // ---------- trilha ----------
-const PASSO = 104;
+const PE = 190; // espaço abaixo da primeira fase
 function telaTrilha() {
-  const c = atual(), i0 = M.noAtual(c, estado), fogo = M.fogueira(estado);
-  let i = 0;
+  const c = atual(), i0 = M.noAtual(c, estado), fogo = M.fogueira(estado), cor = CLASSES.find((x) => x.id === estado.classe).cor;
+  // cada trecho gasta dois passos a mais: um para a placa e um de respiro
+  let k = 0;
   const trechos = c.trechos.map((t, ti) => {
-    const nos = c.nos.filter((n) => n.trecho === ti);
-    const altura = nos.length * PASSO + 128;
-    const pontos = nos.map((_, k) => [180 + Math.round(Math.sin((i + k) * .95 + .4) * 82), altura - 146 - k * PASSO]);
-    const cor = nos.map((n, k) => {
-      const idx = i + k, feito = estado.nos[n.id], vez = idx === i0, aberto = feito || vez || estado.ajustes.livre;
+    const passos = c.nos.filter((n) => n.trecho === ti).length + 2, inicio = k;
+    k += passos;
+    return { paisagem: t.paisagem, inicio, passos };
+  });
+  const total = k, altura = PE + total * A.PASSO + 400, yDe = (n) => altura - PE - n * A.PASSO;
+  let i = 0;
+  const secoes = c.trechos.map((t, ti) => {
+    const { inicio } = trechos[ti];
+    const botoes = c.nos.filter((n) => n.trecho === ti).map((n, j) => {
+      const idx = i++, feito = estado.nos[n.id], vez = idx === i0, aberto = feito || vez || estado.ajustes.livre;
       const est = vez ? 'vez' : feito ? 'feito' : aberto ? 'aberto' : 'preso';
       const ic = !aberto ? 'cadeado' : n.tipo === 'desafio' ? 'relogio' : n.tipo === 'revisao' ? 'girar' : feito ? 'check' : 'estrela';
       const rotulo = `${n.nome}${feito ? ', concluída' : vez ? ', próxima fase' : aberto ? '' : ', bloqueada'}`;
-      const [x, y] = pontos[k];
-      return `<button class="no ${est} ${n.tipo}" data-no="${idx}" style="left:${x / 3.6}%;top:${y}px" aria-label="${esc(rotulo)}">${A.icone(ic, vez ? 36 : 30)}</button>${vez ? `<span class="guia" style="left:${(x > 180 ? x - 92 : x + 92) / 3.6}%;top:${y}px">${A.tigre()}</span>` : ''}`;
+      const x = A.xDe(inicio + 1 + j), y = yDe(inicio + 1 + j);
+      const pedra = est === 'feito' ? '#fbba00' : est === 'preso' ? '#cfc6bb' : cor;
+      return `${vez ? `<span class="guia" style="left:${x}px;top:${y}px">${A.tigre()}</span>` : ''}<button class="no ${est} ${n.tipo}" data-no="${idx}" style="left:${x}px;top:${y}px" aria-label="${esc(rotulo)}">${A.bloco(pedra, n.tipo === 'desafio', vez)}${A.icone(ic, vez ? 32 : 24)}</button>`;
     }).join('');
-    i += nos.length;
-    return `<section class="trecho" style="height:${altura}px;z-index:${c.trechos.length - ti}" aria-label="Trecho ${ti + 1}: ${esc(t.nome)}">${A.cenario(t.paisagem, altura, pontos, ti === 0)}<h2 class="placa" style="top:${altura - 76}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${cor}</section>`;
+    return `<section aria-label="Trecho ${ti + 1}: ${esc(t.nome)}"><h2 class="placa" style="top:${yDe(inicio)}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${botoes}</section>`;
   }).join('');
-  tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 22)}${fogo.atual}</button></header>
-    <main class="trilha">${trechos}<div class="cume">${A.nuvens}${i0 >= c.nos.length ? '<p>Você chegou ao topo!</p>' : ''}</div></main>`, { classe: 't-trilha', aba: 'trilha' });
+  tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button></header>
+    <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 190}px">Você chegou ao topo!</p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
+  A.animar($('.trilha'));
   const alvo = $('.no.vez') || $('.cume');
   scrollTo(0, alvo.getBoundingClientRect().top + scrollY - innerHeight * .55);
 }
@@ -143,14 +150,14 @@ function proxima() {
   if (!q) return s.tempo ? fimDesafio(false) : fimSessao();
   const pct = Math.round((s.feitas / s.total) * 100);
   app.className = `t-sessao ${s.tempo ? 'desafio' : ''}`;
-  app.innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 22)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}</header><main class="q">${q.tipo === 'aula' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
+  app.innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}</header><main class="q">${q.tipo === 'aula' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
   s.travado = false;
   scrollTo(0, 0);
   const h = $('.q h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
 }
 
 const referencia = (q) => q.nvi ? `${esc(q.t || q.fonte)}, NVI` : '';
-const cartao = (c) => `<p class="etq">${c.nvi ? 'Versículo' : 'Para aprender'}</p><h1>${esc(c.t)}</h1><div class="fala alto">${A.tigre(true)}<p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p></div>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}<button class="forte fim" data-segue>Entendi</button>`;
+const cartao = (c) => `<p class="etq">${c.nvi ? 'Versículo' : 'Para aprender'}</p><h1>${esc(c.t)}</h1><div class="fala alto">${A.tigre(true, 'm')}<p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p></div>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}<button class="forte fim" data-segue>Entendi</button>`;
 
 const INSTR = { ord: 'Toque nas frases na ordem certa', par: 'Toque em um item e depois no par dele', pistas: 'Quem é? Peça mais pistas se precisar', vf: 'Certo ou errado?' };
 function pergunta(q) {
@@ -252,7 +259,7 @@ function fimSessao() {
   som('fim');
   const f = M.fogueira(estado), tudo = s.errou.size === 0;
   const depois = s.depois;
-  tela(`<main class="vitoria simples">${A.tigre(true)}<h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira.</p>${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão. É assim que a memória fica forte.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 34)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : ''}</div></main>`, { classe: 't-vitoria' });
+  tela(`<main class="vitoria simples">${A.tigre(true, 'g')}<h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira.</p>${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão. É assim que a memória fica forte.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : ''}</div></main>`, { classe: 't-vitoria chao-ouro' });
 }
 
 function fimDesafio(acabouTempo) {
@@ -265,7 +272,7 @@ function fimDesafio(acabouTempo) {
     M.marcarDia(estado); guardar();
     const fracas = [...new Set([...s.errou, ...s.fila.map((q) => q.id)])];
     s.fracas = fracas;
-    return tela(`<main class="vitoria simples">${A.tigre()}<h1>${acabouTempo ? 'O tempo acabou!' : s.primeiras >= 6 ? 'Foi por pouco!' : 'Ainda dá!'}</h1><p>Você acertou <b>${s.primeiras}</b>. O distintivo pede ${M.MINIMO_DESAFIO}.</p><p>Você não perdeu nada. Os melhores trilheiros treinam o trecho difícil e voltam.</p><div class="op"><button class="forte" data-acao="fracas">Treinar o que faltou</button><button class="leve" data-acao="repetir">Tentar de novo já</button><button class="leve" data-acao="trilha">Voltar à trilha</button></div></main>`, { classe: 't-vitoria' });
+    return tela(`<main class="vitoria simples">${A.tigre(false, 'm')}<h1>${acabouTempo ? 'O tempo acabou!' : s.primeiras >= 6 ? 'Foi por pouco!' : 'Ainda dá!'}</h1><p>Você acertou <b>${s.primeiras}</b>. O distintivo pede ${M.MINIMO_DESAFIO}.</p><p>Você não perdeu nada. Os melhores trilheiros treinam o trecho difícil e voltam.</p><div class="op"><button class="forte" data-acao="fracas">Treinar o que faltou</button><button class="leve" data-acao="repetir">Tentar de novo já</button><button class="leve" data-acao="trilha">Voltar à trilha</button></div></main>`, { classe: 't-vitoria chao-ouro' });
   }
   const antes = estado.rec[n.id], tempo = Math.max(1, Math.round(s.gasto)), recorde = !antes || tempo < antes, novo = !estado.dist[n.id];
   if (recorde) estado.rec[n.id] = tempo;
@@ -273,7 +280,7 @@ function fimDesafio(acabouTempo) {
   concluir();
   som('festa');
   const topo = M.noAtual(atual(), estado) >= atual().nos.length;
-  tela(`<main class="vitoria grande">${A.listras}${confete()}<div class="festa">${A.tigre(true)}</div><h1>${novo ? 'Que garra!' : recorde ? 'Novo recorde!' : 'Venceu de novo!'}</h1><p>Você venceu o desafio de <b>${esc(t.nome)}</b> com ${s.primeiras} acertos.</p><div class="tempo">${mmss(tempo)}</div><p>${antes ? (recorde ? `Seu recorde anterior era ${mmss(antes)}` : `Seu recorde continua ${mmss(antes)}`) : 'Este é o seu primeiro recorde'}</p>${novo ? `<div class="premio" hidden>${A.distintivo(t.icone, n.trecho)}<b>${esc(t.distintivo)}</b></div>` : ''}<div class="op"><button class="forte" data-acao="${novo ? 'colar' : 'trilha'}">${novo ? 'Colar meu distintivo' : 'Continuar'}</button></div>${topo ? '<p class="aviso">Você terminou toda a trilha desta classe! Agora mostre ao seu instrutor as atividades práticas do cartão.</p>' : ''}</main>`, { classe: 't-vitoria' });
+  tela(`<main class="vitoria grande">${A.listras}${confete()}<div class="festa">${A.tigre(true, 'g')}</div><h1>${novo ? 'Que garra!' : recorde ? 'Novo recorde!' : 'Venceu de novo!'}</h1><p>Você venceu o desafio de <b>${esc(t.nome)}</b> com ${s.primeiras} acertos.</p><div class="tempo">${mmss(tempo)}</div><p>${antes ? (recorde ? `Seu recorde anterior era ${mmss(antes)}` : `Seu recorde continua ${mmss(antes)}`) : 'Este é o seu primeiro recorde'}</p>${novo ? `<div class="premio" hidden>${A.distintivo(t.icone, n.trecho)}<b>${esc(t.distintivo)}</b></div>` : ''}<div class="op"><button class="forte" data-acao="${novo ? 'colar' : 'trilha'}">${novo ? 'Colar meu distintivo' : 'Continuar'}</button></div>${topo ? '<p class="aviso">Você terminou toda a trilha desta classe! Agora mostre ao seu instrutor as atividades práticas do cartão.</p>' : ''}</main>`, { classe: 't-vitoria chao-ouro' });
 }
 const confete = () => `<div class="confete" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${['#fff', '#35180C', '#c9102f', '#0a4da3', '#1c8a3c'][i % 5]};animation-delay:${(i % 9) * .16}s;animation-duration:${2.4 + (i % 5) * .35}s"></i>`).join('')}</div>`;
 
@@ -301,9 +308,9 @@ function telaFogueira() {
   const vistas = Object.keys(estado.itens).length;
   tela(`<main class="fogueira">${A.cenaFogueira(f.atual, f.hoje)}<h1>${f.atual ? `${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira` : f.total ? 'A brasa ainda está quente' : 'Acenda sua fogueira'}</h1>
     <p>${f.hoje ? 'Fogueira acesa hoje. Ela cresce a cada dia seguido de estudo.' : f.atual ? 'Faça uma fase hoje para ela continuar crescendo.' : f.total ? 'Uma fase hoje e o fogo volta. O que você aprendeu continua com você.' : 'Complete uma fase e o fogo começa.'}</p>
-    <div class="semana">${semana.map((d) => `<span class="${estado.dias.includes(d) ? 'sim' : ''}">${letra(d)}${A.icone('fogo', 22)}</span>`).join('')}</div>
+    <div class="semana">${semana.map((d) => `<span class="${estado.dias.includes(d) ? 'sim' : ''}">${letra(d)}${A.icone('fogo', 24)}</span>`).join('')}</div>
     <section class="painel"><h2>Revisão do dia</h2><p>${!vistas ? 'Quando você fizer a primeira lição, as revisões aparecem aqui.' : n ? `${n} ${n === 1 ? 'pergunta pediu' : 'perguntas pediram'} para voltar hoje.` : 'Tudo em dia! Se quiser, dá para treinar mais um pouco.'}</p>${vistas ? `<button class="forte" data-acao="diaria">${n ? 'Revisar agora' : 'Treinar mais'}</button>` : ''}</section>
-    <section class="painel recordes"><h2>Seus recordes</h2><dl><div><dt>Maior fogueira</dt><dd>${f.maior} ${f.maior === 1 ? 'dia' : 'dias'}</dd></div><div><dt>Acertos seguidos</dt><dd>${estado.seq}</dd></div><div><dt>Dias de estudo</dt><dd>${f.total}</dd></div></dl></section></main>`, { classe: 't-fogueira', aba: 'fogueira' });
+    <section class="painel recordes"><h2>Seus recordes</h2><dl><div><dt>Maior fogueira</dt><dd>${f.maior} ${f.maior === 1 ? 'dia' : 'dias'}</dd></div><div><dt>Acertos seguidos</dt><dd>${estado.seq}</dd></div><div><dt>Dias de estudo</dt><dd>${f.total}</dd></div></dl></section></main>`, { classe: 't-fogueira ceu-noite', aba: 'fogueira' });
 }
 
 // ---------- distintivos ----------
@@ -315,7 +322,7 @@ function telaDistintivos() {
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
   }).join('');
-  tela(`<main class="album">${A.listras}<h1>Distintivos</h1>${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album', aba: 'distintivos' });
+  tela(`<main class="album"><h1>Distintivos</h1>${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album chao-ouro', aba: 'distintivos' });
 }
 
 // ---------- classes ----------
@@ -331,10 +338,10 @@ function telaAjustes(aviso = '') {
   const a = estado.ajustes;
   const chave = (id, t, x) => `<label class="chave"><span><b>${t}</b><small>${x}</small></span><input type="checkbox" role="switch" data-aj="${id}" ${a[id] ? 'checked' : ''}></label>`;
   tela(`<main class="ajustes"><h1>Ajustes</h1>
-    <section class="painel">${chave('som', 'Sons', 'Toques de acerto e de festa')}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
+    <section class="painel">${chave('musica', 'Música de fundo', 'Trilha 8-bit durante o jogo')}${chave('som', 'Sons', 'Toques de acerto e de festa')}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
     ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda só o progresso do jogo, numa pasta escondida da conta. O app não vê seu nome, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><button class="forte" data-nuvem>${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
     <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
-    <section class="painel creditos"><h2>Sobre</h2><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira (CPB), em <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi (CPB), e em <i>Caminho a Cristo</i> e <i>Primeiros Escritos</i>, de Ellen G. White. Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
+    <section class="painel creditos"><h2>Sobre</h2><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira (CPB), em <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi (CPB), em <i>Além da Magia</i>, de Denis Cruz (CPB), no artigo “John Nevins Andrews: um legado de missão”, de Edmilson Marçal (Centro de Pesquisas Ellen G. White, 2023), e em <i>Caminho a Cristo</i> e <i>Primeiros Escritos</i>, de Ellen G. White. Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
 }
 
 async function ligarNuvem() {
@@ -361,22 +368,29 @@ document.addEventListener('click', async (e) => {
   if (d.ir) IR[d.ir]();
   else if (d.no) abrirNo(+d.no);
   else if (d.classe) { estado.classe = d.classe; guardar(); pintar(); telaTrilha(); }
+  else if ('musica' in d) { const m = estado.ajustes.musica = !estado.ajustes.musica; guardar(); musica(m); b.textContent = botaoMusica(); b.setAttribute('aria-pressed', m); }
   else if (d.acao) ACOES[d.acao](b);
   else if ('nuvem' in d) { b.disabled = true; b.textContent = 'Conectando...'; ligarNuvem(); }
   else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>', [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj }; guardar(); pintar(); telaTrilha(); }]]);
   else if (app.classList.contains('t-sessao')) cliqueSessao(b);
 });
-document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); som('tique'); } });
+document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') musica(estado.ajustes.musica); som('tique'); } });
+// o navegador só libera áudio depois do primeiro toque
+for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => { if (estado.ajustes.som) prepararSons(); if (estado.ajustes.musica) musica(true); });
 
-// ---------- início ----------
-function boasVindas() {
-  tela(`<main class="capa">${A.listras}<div class="festa">${A.tigre(true)}</div><h1>Quiz de Classe</h1><p>Uma trilha para aprender tudo do seu cartão, um passo por dia.</p><button class="forte" data-ir="trilha">Entrar na trilha</button></main>`, { classe: 't-capa' });
+// ---------- tela de início: aparece sempre que a página abre ----------
+const botaoMusica = () => `Música: ${estado.ajustes.musica ? 'ligada' : 'desligada'}`;
+function telaInicio() {
+  const volta = Object.keys(estado.itens).length > 0, c = CLASSES.find((x) => x.id === estado.classe), f = M.fogueira(estado);
+  const texto = !volta ? 'Uma trilha para aprender tudo do seu cartão, um passo por dia.'
+    : f.atual ? `${esc(c.nome)}: ${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira.` : `Sua trilha de ${esc(c.nome)} está esperando.`;
+  tela(`<main class="capa"><div class="letreiro"><h1>Quiz<small>de</small>Classe</h1><p>${texto}</p></div>${A.cenaCapa}<div class="op"><button class="forte" data-ir="trilha">${volta ? 'Continuar' : 'Começar'}</button><button class="leve" data-musica aria-pressed="${estado.ajustes.musica}">${botaoMusica()}</button></div></main>`, { classe: 't-capa ceu-dia' });
 }
 try {
   await Promise.all(CLASSES.filter((c) => c.pronta).map((c) => carregarClasse(c.id)));
   if (!carregadas.has(estado.classe)) estado.classe = 'amigo';
   pintar();
-  if (Object.keys(estado.itens).length) telaTrilha(); else boasVindas();
+  telaInicio();
 } catch {
   app.innerHTML = '<main class="capa"><h1>Sem sinal na trilha</h1><p>Não consegui carregar as perguntas. Confira a internet e abra de novo.</p></main>';
 }
