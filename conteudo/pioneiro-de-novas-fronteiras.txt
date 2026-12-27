@@ -59,9 +59,9 @@ A A pergunta :: Um perito na lei quis saber: “E quem é o meu próximo?”. Je
 A O herói inesperado :: Judeus e samaritanos não se davam bem. Mesmo assim, foi o samaritano que parou.
 ? 1 Para onde o homem ferido estava indo? :: Jericó | Belém | Nazaré | Damasco :: Ele descia de Jerusalém. :: Lucas 10:30
 ? 1 Quem parou para ajudar? :: O samaritano | O sacerdote | O levita | O soldado :: Os outros passaram pelo outro lado. :: Lucas 10:31–33
-O 2 Coloque a história em ordem. :: Ladrões atacam o viajante > Passa o sacerdote > Passa o levita > Para o samaritano > Os dois chegam à hospedaria :: Só o último fez diferença. :: Lucas 10:30–34
+O 2 Coloque em ordem a parábola do bom samaritano. {id:3b6c61} :: Ladrões atacam o viajante > Passa o sacerdote > Passa o levita > Para o samaritano > Os dois chegam à hospedaria :: Só o último fez diferença. :: Lucas 10:30–34
 ? 2 O que o samaritano pôs nas feridas? :: Óleo e vinho | Água e sal | Mel e barro | Leite e figo :: Era o cuidado que se conhecia na época. :: Lucas 10:34
-? 2 Quanto ele pagou ao dono da hospedaria? :: Dois denários | Trinta moedas | Um anel de ouro | Nada, saiu escondido :: E prometeu pagar o resto na volta. :: Lucas 10:35
+? 2 Quanto o samaritano pagou ao dono da hospedaria? {id:f0b922} :: Dois denários | Trinta moedas | Um anel de ouro | Nada, saiu escondido :: E prometeu pagar o resto na volta. :: Lucas 10:35
 ? 2 Por que a história surpreendeu quem ouvia? :: O herói era de um povo rejeitado | O ladrão devolveu o dinheiro | O viajante era um rei disfarçado | O burro sabia o caminho de casa :: Amor não pergunta de onde a pessoa é.
 ? 3 Quem é o seu próximo hoje? :: Quem precisa e está ao meu alcance | Só quem frequenta a minha igreja | Só quem mora na minha casa | Só quem já me deu um presente :: Foi essa a lição de Jesus. :: Lucas 10:36–37
 
@@ -143,7 +143,7 @@ P 1 Ligue o norte ao que ele segue. :: Verdadeiro = O polo | Magnético = A agul
 ? 2 O que é declinação magnética? :: O ângulo entre o norte verdadeiro e o magnético | O defeito de uma bússola que caiu no chão duro | A descida de um morro até a beira de um rio | A hora em que a agulha para de se mexer :: O mapa informa o valor e o ano.
 V 2 A declinação magnética é a mesma no mundo todo. :: F :: Muda de lugar para lugar e com os anos.
 ? 2 Para que serve a resseção? :: Descobrir onde você está | Saber que horas são | Medir a chuva do dia | Limpar a bússola :: Dois pontos conhecidos já bastam. Três dão mais certeza.
-O 2 Coloque a resseção em ordem. :: Achar dois pontos conhecidos > Medir o azimute de cada um > Traçar as linhas no mapa > Ver onde elas se cruzam :: O cruzamento é você.
+O 2 A resseção descobre onde você está no mapa. Coloque os passos em ordem. {id:16cbb6} :: Achar dois pontos conhecidos > Medir o azimute de cada um > Traçar as linhas no mapa > Ver onde elas se cruzam :: O cruzamento é você.
 ? 3 Com três pontos, as linhas formaram um triângulo pequeno. O que isso quer dizer? :: Você está por ali, com um pequeno erro | O mapa está errado e deve ir para o lixo | A bússola quebrou e parou de funcionar | Você está em três lugares ao mesmo tempo :: É o triângulo de erro. Confira olhando o terreno.
 ? 2 Como orientar o mapa sem bússola? :: Combinando o desenho com o que se vê | Virando o mapa até ficar bonito | Dobrando o mapa no meio | Esperando o vento parar :: Rio, morro e estrada servem de referência.
 
@@ -198,7 +198,7 @@ O 2 Coloque em ordem para apagar a fogueira. :: Parar de pôr lenha > Jogar águ
 L cozinhacampo | Chef do acampamento | AV.10 | Especialidade de Fogueiras e cozinha ao ar livre; Caderno Pioneiro, p. 56; Enciclopédia, 15.12
 A Seis refeições :: O cardápio tem seis refeições equilibradas. Uma delas é leve e sem cozinhar, para o dia de caminhada.
 A Longe dos bichos :: Comida fechada, fora da barraca de dormir, e nada de restos no chão.
-? 1 Quantas refeições tem o cardápio da especialidade? :: Seis | Duas | Doze | Vinte :: Depois vem a lista de compras.
+? 1 A especialidade pede um cardápio de acampamento. Com quantas refeições? {id:493e68} :: Seis | Duas | Doze | Vinte :: Depois vem a lista de compras.
 ? 1 Que lanche combina com o dia de caminhada? :: Frutas, castanhas e pão | Sopa quente de panela | Feijoada bem temperada | Sorvete de três sabores :: Leve, sem cozinhar e fácil de levar.
 P 2 Ligue o modo de cozinhar. :: Cozer = Na água | Fritar = Em bastante óleo | Refogar = Em pouco óleo | Assar = No calor seco :: Um acampamento, quatro jeitos.
 ? 2 Por que lavar bem pratos e panelas? :: Restos juntam germes e atraem bichos | Panela limpa deixa a comida mais doce | A água fica mais bonita com o sabão | Assim o fogo acende mais depressa :: Lave longe do rio.
@@ -215,7 +215,7 @@ P 2 Ligue a pessoa ao trabalho. :: Sinaleiro = Move a bandeira | Registrador = D
 ? 2 Que bandeirola aparece melhor contra o verde das árvores? :: A branca | A verde | A marrom | A preta :: E a vermelha vai bem contra o céu azul.
 ? 2 A outra equipe acenou “R”. O que quer dizer? :: Recebi a mensagem | Repita tudo de novo | Retire a bandeira | Rio à frente, cuidado :: Só então o sinaleiro sai da posição.
 ? 2 O que vale mais ao mandar sinais? :: Exatidão | Velocidade | Força no braço | Bandeira cara :: A velocidade vem com o treino.
-O 2 Coloque o contato em ordem. :: Escolher um lugar aberto > Chamar a outra equipe > Esperar o “K” > Mandar a mensagem > Receber o “R” :: Ninguém fala antes da hora.
+O 2 Duas equipes conversam com bandeiras. Coloque em ordem. {id:1cf100} :: Escolher um lugar aberto > Chamar a outra equipe > Esperar o “K” > Mandar a mensagem > Receber o “R” :: Ninguém fala antes da hora.
 ? 3 Você errou uma letra no meio da mensagem. O que fazer? :: Avisar o erro e recomeçar a palavra | Continuar e torcer para dar certo | Culpar o registrador e ir embora | Mandar o resto bem mais depressa :: Assumir o erro salva a mensagem.
 
 L paratodos | Palavra para todos | AV.7 | Caderno Pioneiro, p. 45 e 50–51; Salmo 23; Mateus 24; Enciclopédia, 15.13
@@ -256,7 +256,7 @@ Q 2 Que rocha sou eu? :: Já fui calcário / Mudei com calor e pressão / Escult
 L recreativa | Brincar também é classe | AV.8 | Caderno Pioneiro, p. 52; Enciclopédia, 15.12
 A Uma especialidade nova :: Escolha em Atividades recreativas uma que você ainda não fez.
 A Para que serve :: Lazer bom descansa a mente, junta os amigos e cuida do corpo que Deus deu.
-? 1 A especialidade do requisito 8 precisa ser: :: Uma que você ainda não fez | A mesma do ano passado | A mais difícil de todas | A que o amigo já terminou :: Hora de tentar algo diferente!
+? 1 O cartão pede uma especialidade recreativa. Ela precisa ser: {id:d0dc2c} :: Uma que você ainda não fez | A mesma do ano passado | A mais difícil de todas | A que o amigo já terminou :: Hora de tentar algo diferente!
 ? 1 Para que serve um bom lazer? :: Descansar e juntar os amigos | Provar que você é o melhor | Fugir das tarefas de casa | Ficar acordado a noite toda :: Jesus também chamou os discípulos para descansar. :: Marcos 6:31
 ? 2 Como escolher bem? :: Ver o que gosto e o que posso aprender | Pegar a primeira da lista sem olhar | Escolher a que dá menos trabalho | Copiar a escolha do colega ao lado :: Converse com seu conselheiro.
 V 1 Quem não é bom num esporte não deve tentar. :: F :: Todo mundo começa do começo.

@@ -112,13 +112,13 @@ A Discípulo é aprendiz :: Quem segue Jesus vai ficando parecido com Ele. O fru
 N Gálatas 5:22–23 :: Entretanto, o fruto do Espírito é amor, alegria, paz, paciência, amabilidade, bondade, fidelidade, mansidão e domínio próprio. Contra essas coisas não há lei.
 N João 14:15 :: Se vocês me amam, obedecerão aos meus mandamentos.
 N Mateus 22:37–39 :: Jesus respondeu: “Ame ao Senhor, o seu Deus, com todo o seu coração, com toda a sua alma e com todo o seu entendimento”. Este é o primeiro e maior mandamento. E o segundo é semelhante a ele: “Ame ao seu próximo como a você mesmo”.
-? 1 Qual é a primeira qualidade do fruto do Espírito na lista? :: Amor | Coragem | Fama | Riqueza :: As outras crescem junto com ela. :: Gálatas 5:22
+? 1 Gálatas 5 traz a lista do fruto do Espírito. Qual é a primeira qualidade? {id:db4add} :: Amor | Coragem | Fama | Riqueza :: As outras crescem junto com ela. :: Gálatas 5:22
 ? 2 Quantas qualidades aparecem no fruto do Espírito? :: Nove | Cinco | Sete | Doze :: É um fruto só, com nove gomos. :: Gálatas 5:22–23
 ? 2 Qual destas NÃO está na lista do fruto do Espírito? :: Ambição | Paciência | Mansidão | Bondade :: Ambição puxa para mim. O fruto serve aos outros. :: Gálatas 5:22–23
 ? 1 Complete: “Se vocês me amam, ____ aos meus mandamentos”. :: obedecerão | cantarão | escreverão | ensinarão :: Obediência é amor em ação. :: João 14:15 {NVI}
 ? 1 Qual é o maior mandamento, segundo Jesus? :: Amar a Deus de todo o coração | Guardar as festas de Israel | Dar esmolas todo dia | Jejuar uma vez por semana :: E o segundo é parecido: amar o próximo. :: Mateus 22:37–38
 P 2 Ligue a cena à parte do fruto. :: Esperar a vez sem reclamar = Paciência | Parar de comer na hora certa = Domínio próprio | Cumprir o que combinou = Fidelidade | Tratar bem o colega novo = Amabilidade :: O fruto aparece em dias comuns.
-? 2 O caderno pede um relatório de uma semana. Relatório de quê? :: De como vivi essas qualidades | De quantos capítulos li | De quem errou comigo | Das notas da escola :: E pergunta também o que dá para melhorar. :: Caderno Pioneiro, p. 17
+? 2 O cartão pede para viver o fruto do Espírito por uma semana e fazer um relatório. Relatório de quê? {id:5698c4} :: De como vivi essas qualidades | De quantos capítulos li | De quem errou comigo | Das notas da escola :: E pergunta também o que dá para melhorar. :: Caderno Pioneiro, p. 17
 ? 3 Falhei no domínio próprio de novo. Qual é o melhor passo? :: Pedir perdão e a ajuda do Espírito | Desistir, porque nasci assim | Esconder e fingir que está bom | Comparar com quem é pior :: O fruto é do Espírito: Ele faz crescer.
 
 T inspiracao | Como Deus fala | noite | Luz no Caminho | livro
@@ -217,7 +217,7 @@ A Coragem para dizer a verdade :: Jeremias avisou que Jerusalém cairia. Quisera
 A Ninguém apaga a Palavra :: Um rei cortou e queimou o rolo da mensagem. Deus mandou escrever tudo de novo.
 ? 1 O que o rei Jeoaquim fez com o rolo? :: Cortou e queimou | Guardou no Templo | Leu para o povo | Mandou copiar :: Pedaço por pedaço, no braseiro. :: Jeremias 36:23
 ? 1 Quem escreveu o que Jeremias ditava? :: Baruque | Daniel | Esdras | Natã :: Era o secretário e amigo do profeta. :: Jeremias 36:4
-O 1 Coloque em ordem. :: Jeremias dita a mensagem > Baruque lê para o povo > O rei queima o rolo > Outro rolo é escrito :: E o segundo rolo veio com mais palavras ainda! :: Jeremias 36
+O 1 O livro de Jeremias quase se perdeu. Coloque a história em ordem. {id:5e220d} :: Jeremias dita a mensagem > Baruque lê para o povo > O rei queima o rolo > Outro rolo é escrito :: E o segundo rolo veio com mais palavras ainda! :: Jeremias 36
 ? 2 Em que estação o rei estava junto ao fogo quando ouviu o rolo? :: No inverno | No verão | Na primavera | Na colheita :: O rei estava no palácio de inverno, com o braseiro aceso. :: Jeremias 36:22
 ? 2 Em Jeremias 26, por que quiseram matar o profeta? :: Ele anunciou a queda da cidade | Ele roubou ouro do Templo | Ele fugiu no meio da guerra | Ele quis o trono para si :: Ele só repetiu o que Deus mandou. :: Jeremias 26:8–11
 ? 2 Qual rei de Judá foi levado preso para a Babilônia em Jeremias 52? :: Zedequias | Josias | Ezequias | Davi :: A cidade caiu depois de um longo cerco. :: Jeremias 52:4–11
@@ -255,11 +255,11 @@ L dn3 | Quatro no fogo | II.6 | Caderno Pioneiro, p. 20; Daniel 3
 A Uma ordem impossível :: O rei fez uma estátua enorme e mandou todos se ajoelharem ao som da música.
 A Três ficaram em pé :: Sadraque, Mesaque e Abede-Nego preferiram a fornalha a adorar um ídolo.
 ? 1 Quantos homens foram jogados na fornalha? :: Três | Um | Dois | Quatro :: Mas o rei viu quatro andando no fogo! :: Daniel 3:23–25
-? 1 O que aconteceu com eles? :: Saíram sem nem cheiro de fogo | Fugiram pela janela | Ficaram um pouco queimados | Pagaram uma multa :: Nem um fio de cabelo foi atingido. :: Daniel 3:27
+? 1 O que aconteceu com os três amigos de Daniel na fornalha? {id:9f3441} :: Saíram sem nem cheiro de fogo | Fugiram pela janela | Ficaram um pouco queimados | Pagaram uma multa :: Nem um fio de cabelo foi atingido. :: Daniel 3:27
 ? 2 Quantas vezes mais quente o rei mandou deixar a fornalha? :: Sete | Três | Dez | Doze :: De tão quente, matou os soldados que os levaram. :: Daniel 3:19–22
 ? 2 Qual era o sinal para se ajoelhar? :: O som dos instrumentos | O nascer do sol | Um tiro de canhão | A chegada do rei :: Trombeta, flauta, harpa e outros. :: Daniel 3:5
 ? 2 O que os três disseram sobre Deus? :: Ele pode livrar, e mesmo se não livrar, não adoraremos | Ele precisa livrar, senão vamos adorar | Ele não liga para estátuas | Ele vai derrubar o palácio hoje, na frente de todos nós :: Fé que não faz chantagem com Deus. :: Daniel 3:17–18
-? 2 Qual mandamento eles estavam obedecendo? :: Não adorar imagens | Não furtar | Honrar os pais | Não cobiçar :: O segundo dos Dez Mandamentos. :: Êxodo 20:4–5
+? 2 Os três amigos não se curvaram à estátua. Que mandamento obedeciam? {id:bdc089} :: Não adorar imagens | Não furtar | Honrar os pais | Não cobiçar :: O segundo dos Dez Mandamentos. :: Êxodo 20:4–5
 V 2 Daniel aparece dentro da fornalha com os três amigos. :: F :: O capítulo 3 nem menciona Daniel. O quarto era Alguém enviado por Deus. :: Daniel 3
 ? 3 Todo o grupo faz algo errado e só você não quer. Qual lição da fornalha ajuda? :: Deus fica com quem fica firme | O fogo nunca machuca | Basta fingir que se ajoelha | O grupo sempre tem razão :: Eles não ficaram sozinhos nem lá dentro. :: Daniel 3:25
 
@@ -271,7 +271,7 @@ A A festa interrompida :: Anos depois, Belsazar zombou dos objetos do Templo. Um
 ? 2 Qual foi o erro de Nabucodonosor? :: Orgulho | Preguiça | Mentira | Medo :: Ele disse que fez tudo com a própria força. :: Daniel 4:30
 ? 2 Que objetos Belsazar usou na festa? :: As taças do Templo | As coroas da Pérsia | Os escudos de Davi | As lâmpadas de Roma :: Beberam nelas e louvaram ídolos. :: Daniel 5:2–4
 P 3 Ligue a palavra da parede ao significado. :: Mene = Deus contou os dias do teu reino | Tequel = Foste pesado e achado em falta | Peres = O reino foi dividido :: Só Daniel conseguiu explicar. :: Daniel 5:26–28
-? 2 O que aconteceu naquela mesma noite? :: Belsazar morreu e o reino passou aos medos | O palácio inteiro pegou fogo sozinho | Daniel fugiu da cidade com os amigos | O rei pediu perdão e mudou de vida :: O aviso se cumpriu na hora. :: Daniel 5:30–31
+? 2 O que aconteceu na mesma noite em que a mão escreveu na parede? {id:1c711c} :: Belsazar morreu e o reino passou aos medos | O palácio inteiro pegou fogo sozinho | Daniel fugiu da cidade com os amigos | O rei pediu perdão e mudou de vida :: O aviso se cumpriu na hora. :: Daniel 5:30–31
 ? 2 Como terminou a história de Nabucodonosor? :: Ele louvou a Deus | Ele perdeu tudo | Ele fugiu de casa | Ele fez outra estátua :: O orgulhoso aprendeu a olhar para o céu. :: Daniel 4:34–37
 ? 3 Você ganhou uma competição. Qual atitude mostra que aprendeu com Daniel 4? :: Agradecer a Deus e a quem ajudou | Dizer que ninguém chega perto | Rir de quem perdeu | Esconder que ganhou :: Dá para ficar feliz sem ficar orgulhoso. :: Daniel 4:37
 
@@ -280,7 +280,7 @@ A Uma armadilha :: Os inimigos não acharam erro em Daniel. Então inventaram um
 A Janela aberta :: Daniel soube da lei, foi para casa e orou como sempre fazia.
 ? 1 Quantas vezes por dia Daniel orava? :: Três | Uma | Cinco | Sete :: Com as janelas abertas para Jerusalém. :: Daniel 6:10
 ? 1 Quem fechou a boca dos leões? :: Um anjo enviado por Deus | Um guarda amigo do rei | O próprio Daniel, com força | O rei Dario, à meia-noite :: Daniel saiu sem um arranhão. :: Daniel 6:22
-O 1 Coloque em ordem. :: A lei proíbe orar > Daniel ora assim mesmo > Daniel vai para a cova > O rei encontra Daniel vivo :: Fidelidade do começo ao fim. :: Daniel 6
+O 1 Inimigos fazem uma armadilha para Daniel. Coloque a história em ordem. {id:8de967} :: A lei proíbe orar > Daniel ora assim mesmo > Daniel vai para a cova > O rei encontra Daniel vivo :: Fidelidade do começo ao fim. :: Daniel 6
 ? 2 Qual rei assinou a lei? :: Dario | Nabucodonosor | Saul | Herodes :: Ele gostava de Daniel e passou a noite sem dormir. :: Daniel 6:9, 18
 ? 2 Por que os outros oficiais queriam derrubar Daniel? :: Inveja | Fome | Engano de nome | Ordem de Deus :: O rei pensava em dar a ele o maior cargo. :: Daniel 6:3–5
 ? 2 Por quantos dias a lei proibia pedir algo a outro que não fosse o rei? :: Trinta | Três | Dez | Noventa :: Um mês inteiro. Daniel não esperou acabar. :: Daniel 6:7
@@ -343,7 +343,7 @@ A Para o outro lado :: Deus disse Nínive. Jonas comprou passagem para Társis.
 A Quem precisava mudar :: Nínive se arrependeu. Jonas ficou zangado. No fim, Deus ensina compaixão ao próprio profeta.
 ? 1 Para onde Deus mandou Jonas? :: Nínive | Társis | Belém | Roma :: Era uma cidade grande e violenta. :: Jonas 1:2
 ? 1 Para onde Jonas tentou ir? :: Társis | Nínive | Jerusalém | Egito :: Bem na direção contrária. :: Jonas 1:3
-O 1 Coloque em ordem. :: Jonas foge de navio > Vem a tempestade > Um grande peixe engole Jonas > Nínive se arrepende > Deus faz crescer uma planta :: Quatro capítulos cheios de surpresa. :: Jonas 1–4
+O 1 Coloque em ordem a história do profeta Jonas. {id:0f339c} :: Jonas foge de navio > Vem a tempestade > Um grande peixe engole Jonas > Nínive se arrepende > Deus faz crescer uma planta :: Quatro capítulos cheios de surpresa. :: Jonas 1–4
 ? 2 O que Jonas fazia no navio durante a tempestade? :: Dormia | Remava | Pescava | Cantava :: Dá para fugir até dormindo. :: Jonas 1:5
 ? 2 Quem mais se arrependeu com Nínive, vestindo pano de saco? :: Até o rei | Só as crianças | Só os soldados | Ninguém mais :: Do maior ao menor. :: Jonas 3:5–6
 ? 2 Por que Jonas ficou zangado? :: Deus perdoou a cidade | O peixe voltou | O navio afundou | Ninguém o ouviu :: Ele queria castigo. Deus queria gente salva. :: Jonas 4:1–2

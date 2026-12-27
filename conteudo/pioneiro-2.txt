@@ -7,7 +7,7 @@ A Os magos :: Vieram do Oriente seguindo uma estrela. A Bíblia fala de três pr
 V 1 A Bíblia diz que os magos eram três. :: F :: Ela só conta três presentes. O número de magos ninguém sabe. :: Mateus 2:1–11
 ? 2 Para onde José levou a família para escapar de Herodes? :: Egito | Síria | Roma | Galileia :: Um anjo avisou José em sonho. :: Mateus 2:13–14
 ? 2 Por que o bebê devia se chamar Jesus? :: Ele salvaria o povo dos pecados | Era o nome do avô de Maria | Os magos pediram esse nome | Herodes mandou por carta :: Jesus quer dizer “o Senhor salva”. :: Mateus 1:21
-O 1 Coloque em ordem. :: Jesus nasce em Belém > Os magos O adoram > A família foge para o Egito > A família vai morar em Nazaré :: Muitos quilômetros para um bebê. :: Mateus 2
+O 1 Coloque em ordem os primeiros anos da vida de Jesus. {id:3f163e} :: Jesus nasce em Belém > Os magos O adoram > A família foge para o Egito > A família vai morar em Nazaré :: Muitos quilômetros para um bebê. :: Mateus 2
 ? 2 Como os magos voltaram para casa? :: Por outro caminho | De navio | Com os soldados | Passando por Herodes :: Foram avisados em sonho. :: Mateus 2:12
 ? 3 Jesus foi refugiado quando bebê. O que isso diz sobre quem chega de outro país? :: Merece acolhida e respeito | Precisa provar que é bom | Deve ficar longe | Tem que voltar logo :: Jesus sabe o que é ser estrangeiro.
 
@@ -19,7 +19,7 @@ A “Está escrito” :: Tentado no deserto, Jesus respondeu três vezes com a B
 ? 2 Como Jesus venceu cada tentação? :: Citando a Bíblia | Fazendo um milagre | Fugindo do deserto | Chamando anjos :: Texto guardado na memória é escudo pronto. :: Mateus 4:4, 7, 10
 P 2 Ligue a tentação à resposta. :: Pedras em pães = Não só de pão vive o homem | Pular do Templo = Não ponha Deus à prova | Reinos do mundo = Adore só ao Senhor :: As três respostas vêm de Deuteronômio. :: Mateus 4:1–10
 ? 2 Qual era o trabalho de Pedro e André quando Jesus os chamou? :: Pescadores | Carpinteiros | Cobradores | Pastores :: Deixaram as redes na mesma hora. :: Mateus 4:18–20
-? 2 O que Jesus disse que eles pescariam? :: Gente | Pérolas | Baleias | Nada :: “Pescadores de homens.” :: Mateus 4:19
+? 2 Pedro e André eram pescadores. O que Jesus disse que eles pescariam? {id:d60646} :: Gente | Pérolas | Baleias | Nada :: “Pescadores de homens.” :: Mateus 4:19
 ? 2 O que a voz do céu disse no batismo? :: “Este é o meu Filho amado” | “Este é o novo rei de Roma” | “Voltem para casa” | “Subam ao monte” :: Pai, Filho e Espírito na mesma cena. :: Mateus 3:16–17
 ? 3 O tentador também citou a Bíblia. O que isso ensina? :: Conhecer o contexto do texto | Desconfiar da Bíblia toda | Decorar sem entender | Evitar ler em voz alta :: Jesus respondeu com outro texto que completava o sentido. :: Mateus 4:6–7
 
@@ -44,7 +44,7 @@ N Mateus 7:24 :: Portanto, quem ouve estas minhas palavras e as pratica é como 
 ? 2 O que é construir sobre a rocha? :: Ouvir Jesus e praticar | Ouvir e decorar | Ler sem parar | Morar na montanha :: Ouvir as duas casas ouviram. Praticar é que faz diferença. :: Mateus 7:24
 ? 2 Que aves e plantas Jesus usou para falar de confiança? :: Aves do céu e lírios do campo | Águias da serra e cedros altos | Corujas da noite e figueiras | Galinhas do sítio e trigais :: Se Deus cuida delas, cuida de você. :: Mateus 6:26–30
 ? 2 O que devemos buscar em primeiro lugar? :: O reino de Deus | Uma boa nota | Muitos amigos | Um lugar de honra :: O resto entra na ordem certa. :: Mateus 6:33
-P 2 Ligue as três ordens às promessas. :: Peçam = E será dado | Busquem = E encontrarão | Batam = E a porta será aberta :: Continue pedindo! :: Mateus 7:7
+P 2 Jesus ensinou a pedir com insistência. Ligue cada ordem à promessa. {id:350a66} :: Peçam = E será dado | Busquem = E encontrarão | Batam = E a porta será aberta :: Continue pedindo! :: Mateus 7:7
 ? 2 Quem vê o cisco no olho do outro deve primeiro: :: tirar a viga do próprio olho | contar o caso para o grupo | soprar o olho dele com força | fechar os dois olhos :: Olhe no espelho antes de apontar. :: Mateus 7:3–5
 ? 3 Uma pessoa posta foto dando esmola para ganhar curtidas. O que Mateus 6 diria? :: A recompensa dela já foi recebida | Isso vale o dobro | Ela devia dar mais | Só vale se tiver muitas curtidas :: Ajude sem plateia. :: Mateus 6:1–4
 
@@ -143,8 +143,8 @@ A Coração de mãe :: E terminou chorando por Jerusalém, como a galinha que qu
 ? 1 O que é ser hipócrita? :: Fingir ser o que não é | Falar muito alto | Estudar demais | Ter poucos amigos :: A palavra vem do teatro grego: ator de máscara.
 ? 1 A que ave Jesus Se comparou? :: Uma galinha com pintinhos | Uma águia no penhasco | Uma pomba branca | Uma coruja à noite :: Ele quer juntar e proteger. :: Mateus 23:37
 ? 2 A que Jesus comparou os líderes bonitos por fora? :: Túmulos pintados de branco | Casas de madeira pintada | Moedas de ouro polidas | Barcos novos e furados :: Lindos por fora, mortos por dentro. :: Mateus 23:27
-? 2 O que eles limpavam só por fora? :: O copo e o prato | A porta e a janela | O manto e a sandália | O barco e a rede :: Limpe por dentro, e o lado de fora também fica limpo. :: Mateus 23:25–26
-? 2 Eles davam dízimo até dos temperos, mas esqueciam o quê? :: Justiça, misericórdia e fidelidade | Hortelã, endro e cominho | Festas, cantos e danças | Ouro, prata e bronze :: Jesus disse para fazer uma coisa sem deixar a outra. :: Mateus 23:23
+? 2 Jesus disse que os líderes religiosos limpavam só por fora. Limpavam o quê? {id:11a655} :: O copo e o prato | A porta e a janela | O manto e a sandália | O barco e a rede :: Limpe por dentro, e o lado de fora também fica limpo. :: Mateus 23:25–26
+? 2 Os líderes davam dízimo até dos temperos, mas esqueciam o quê? {id:d35363} :: Justiça, misericórdia e fidelidade | Hortelã, endro e cominho | Festas, cantos e danças | Ouro, prata e bronze :: Jesus disse para fazer uma coisa sem deixar a outra. :: Mateus 23:23
 ? 2 “Coar um mosquito e engolir um camelo” é: :: ligar para o pequeno e esquecer o grande | comer depressa demais e passar mal depois | cozinhar sem cuidado e estragar a sopa | ter medo de insetos e gostar de animais :: Uma piada séria de Jesus! :: Mateus 23:24
 V 1 Jesus mandou imitar tudo o que aqueles líderes faziam. :: F :: Eles diziam e não faziam. :: Mateus 23:3
 ? 3 Você é gentil no clube e grosso em casa. Que conselho de Mateus 23 serve? :: Limpar primeiro o lado de dentro | Ser grosso nos dois lugares | Sair menos de casa | Caprichar mais no uniforme :: Quem somos em casa é quem somos.
@@ -155,7 +155,7 @@ A O autor :: Michelson Borges é jornalista. Quando jovem, acreditava na evoluç
 A Óculos para ver o mundo :: Cosmovisão é o jeito de enxergar tudo. O livro compara duas: a que deixa Deus de fora e a que começa com o Criador.
 ? 1 Qual é a profissão do autor de A História da Vida? :: Jornalista | Médico | Geólogo | Astrônomo :: Ele mesmo avisa isso na introdução. :: A História da Vida, introdução
 ? 1 Onde o autor estava quando se encheu de perguntas sobre a vida? :: Na praia, olhando o céu | No laboratório da escola | No topo de um vulcão | Dentro de um museu :: Era a praia do Rincão, em Santa Catarina. :: A História da Vida, introdução
-? 2 Quem falou de criacionismo com ele pela primeira vez? :: Um colega do curso de química | O professor de História | Um pastor na rádio | Um astronauta :: Uma boa conversa de colega pode mudar uma vida. :: A História da Vida, introdução
+? 2 Quem falou de criacionismo com o autor pela primeira vez? {id:19484e} :: Um colega do curso de química | O professor de História | Um pastor na rádio | Um astronauta :: Uma boa conversa de colega pode mudar uma vida. :: A História da Vida, introdução
 ? 2 O que é cosmovisão? :: O jeito de enxergar o mundo | Um telescópio novo | A visão de um pássaro | Um mapa das estrelas :: Todo mundo tem uma, mesmo sem perceber. :: A História da Vida, cap. 1
 ? 1 O que o criacionismo afirma? :: Deus criou a vida | A vida veio de outro planeta | Tudo sempre existiu igual | Os animais criaram o homem :: É o que lemos em Gênesis 1. :: Gênesis 1:1
 ? 2 Que cientista mostrou que micróbios não nascem do nada? :: Louis Pasteur | Isaac Newton | Galileu Galilei | Alexandre Pope :: Vida vem de vida. Foi no século 19. :: A História da Vida, cap. 2

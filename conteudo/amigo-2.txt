@@ -5,7 +5,7 @@ A Pentateuco :: Gênesis, Êxodo, Levítico, Números e Deuteronômio. “Penta�
 A Históricos :: Josué, Juízes, Rute, 1 e 2 Samuel, 1 e 2 Reis, 1 e 2 Crônicas, Esdras, Neemias e Ester.
 ? 1 Quantos livros tem o Antigo Testamento? :: 39 | 27 | 66 | 12 :: São 39 no Antigo e 27 no Novo: 66 na Bíblia toda.
 ? 1 Qual é o primeiro livro da Bíblia? :: Gênesis | Êxodo | Salmos | Mateus :: Gênesis conta o começo de tudo.
-O 2 Coloque o Pentateuco em ordem. :: Gênesis > Êxodo > Levítico > Números > Deuteronômio :: São os cinco livros da Lei.
+O 2 O Pentateuco são os cinco primeiros livros da Bíblia. Coloque em ordem. {id:702450} :: Gênesis > Êxodo > Levítico > Números > Deuteronômio :: São os cinco livros da Lei.
 ? 2 Qual destes é um livro histórico? :: Josué | Jó | Isaías | Levítico :: Josué abre os 12 livros históricos.
 O 3 Coloque estes livros históricos em ordem. :: Josué > Juízes > Rute > 1 Samuel > 1 Reis :: Depois vêm as Crônicas, Esdras, Neemias e Ester.
 ? 2 Qual livro histórico tem nome de uma rainha? :: Ester | Rute | Neemias | Juízes :: Ester foi rainha da Pérsia. É o último dos históricos.

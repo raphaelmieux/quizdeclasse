@@ -17,10 +17,10 @@ L planejar1 | Servir com plano | III.1–2 | Caderno Companheiro, p. 12–13
 A Duas missões :: O requisito pede pelo menos 2 horas servindo alguém da comunidade e 5 horas num projeto da igreja ou do bairro.
 A Bom serviço tem plano :: Descubra a necessidade, converse com a pessoa, peça autorização, divida tarefas, faça e depois avalie.
 A Respeito sempre :: Quem recebe ajuda não é troféu. Nada de fotos que envergonhem a pessoa.
-? 1 Qual o tempo mínimo servindo a comunidade no primeiro requisito? :: 2 horas | 30 minutos | 10 horas | 1 mês :: E 5 horas no projeto maior.
+? 1 O cartão de Companheiro pede tempo servindo a comunidade. Quanto, no mínimo? {id:9d1326} :: 2 horas | 30 minutos | 10 horas | 1 mês :: E 5 horas no projeto maior.
 ? 1 Qual é o primeiro passo de um bom projeto de serviço? :: Descobrir a necessidade real | Fazer as camisetas do grupo | Tirar fotos para divulgar | Escolher quem vai aparecer :: Ouvir antes de agir. :: Enciclopédia, item SOC-01
-O 2 Coloque o projeto em ordem. :: Descobrir a necessidade > Pedir autorização e planejar > Dividir as tarefas > Fazer o serviço > Avaliar o resultado :: Avaliar ajuda a fazer melhor da próxima vez. :: Enciclopédia, item SOC-01
-? 2 Qual destas ideias está no caderno para o projeto de 5 horas? :: Plantar flores para presentear | Vender ingressos | Assistir a um filme | Jogar bola :: Reformar uma sala da igreja e cuidar da natureza também valem.
+O 2 Você vai planejar um projeto para ajudar a comunidade. Coloque em ordem. {id:9e4aa3} :: Descobrir a necessidade > Pedir autorização e planejar > Dividir as tarefas > Fazer o serviço > Avaliar o resultado :: Avaliar ajuda a fazer melhor da próxima vez. :: Enciclopédia, item SOC-01
+? 2 O cartão também pede um projeto de 5 horas. Qual destas ideias serve para ele? {id:e1bff7} :: Plantar flores para presentear | Vender ingressos | Assistir a um filme | Jogar bola :: Reformar uma sala da igreja e cuidar da natureza também valem.
 ? 2 Num asilo, o que mais costuma alegrar os idosos? :: Conversar e ouvir histórias com atenção | Entregar um folheto e ir logo embora | Tirar fotos e mexer no celular | Conversar só com os amigos da unidade :: Companheirismo é presença.
 ? 2 Antes de visitar um hospital com a unidade, é preciso: :: Ter autorização do hospital e dos pais | Ir sem avisar | Levar animais | Escolher horário de madrugada :: Hospital tem regras que protegem os doentes. :: Enciclopédia, item SOC-01
 ? 3 Vocês entregaram cestas e alguém quer postar o rosto da família. O melhor é: :: Não expor a família | Postar com nome | Pedir pose triste | Marcar o endereço :: Servir com respeito protege quem recebe. :: Enciclopédia, item SOC-01
@@ -48,7 +48,7 @@ A Vape também :: Cigarro eletrônico pode viciar e fazer mal. Não é “só va
 ? 2 O que é fumante passivo? :: Quem respira a fumaça dos outros | Quem fuma só de vez em quando | Quem já parou de fumar | Quem fuma sem gostar muito :: A fumaça faz mal a quem está perto, principalmente a crianças.
 ? 2 O que o monóxido de carbono faz? :: Atrapalha o sangue de levar oxigênio | Limpa os pulmões de quem fuma | Dá mais energia para os músculos | Ajuda o coração a descansar :: É o mesmo gás perigoso do escapamento dos carros.
 V 1 O cigarro eletrônico não faz mal porque é só vapor. :: F :: Ele pode ter nicotina e outras substâncias que viciam e prejudicam.
-P 2 Ligue ao que é. :: Nicotina = Substância que vicia | Alcatrão = Mistura que suja os pulmões | Enfisema = Doença que tira o fôlego :: Conhecer o perigo ajuda a dizer não.
+P 2 Ligue cada palavra sobre o cigarro ao que ela é. {id:c5206e} :: Nicotina = Substância que vicia | Alcatrão = Mistura que suja os pulmões | Enfisema = Doença que tira o fôlego :: Conhecer o perigo ajuda a dizer não.
 ? 2 Que tóxicos também estão na fumaça? :: Arsênio, benzeno e amônia | Ferro, cálcio e zinco | Açúcar, sal e água | Vitaminas A, C e D :: Ninguém colocaria isso na comida!
 ? 3 Um primo oferece: “só uma vez, não dá nada”. Qual a melhor resposta? :: “Não, obrigado”, e sair dali | “Só uma, então” | “Deixa para amanhã” | “Só se ninguém contar” :: Recuse com clareza, saia e conte a um adulto de confiança. :: Enciclopédia, itens SOC-02 e 15.8
 
@@ -169,7 +169,7 @@ A Orientar-se pelo sol :: Aponte o braço direito para onde o sol nasce: à fren
 ? 2 Qual ponto fica entre o norte e o leste? :: Nordeste | Noroeste | Sudeste | Sudoeste :: NE é a sigla.
 ? 2 Braço direito para o nascer do sol. O que está à sua frente? :: Norte | Sul | Oeste | Leste :: Atrás fica o sul.
 O 2 No sentido do relógio, começando do norte. :: Norte > Nordeste > Leste > Sudeste > Sul > Sudoeste :: Depois viriam oeste e noroeste.
-? 2 No desenho do caderno, às 15 horas o sol está perto de qual ponto? :: Noroeste | Nordeste | Sudeste | Leste :: Às 9 horas, nordeste. Ao meio-dia, norte. À tarde ele vai para o oeste.
+? 2 No Brasil, às 3 horas da tarde, o sol está perto de qual ponto? {id:2d71d5} :: Noroeste | Nordeste | Sudeste | Leste :: Às 9 horas, nordeste. Ao meio-dia, norte. À tarde ele vai para o oeste.
 P 2 Ligue a sigla ao ponto. :: NE = Nordeste | SE = Sudeste | SO = Sudoeste | NO = Noroeste :: Os colaterais ficam no meio dos cardeais.
 ? 3 Que constelação ajuda a achar o sul à noite? :: Cruzeiro do Sul | Órion | Escorpião | Touro :: Ela aparece até na bandeira do Brasil.
 ? 3 Você olha para o pôr do sol. O que está à sua direita? :: Norte | Sul | Leste | Oeste :: De frente para o oeste, o norte fica à direita.
@@ -183,7 +183,7 @@ V 1 Nunca se deve acampar perto de barranco, por perigo de desabamento. :: V :: 
 ? 1 Por que não armar a barraca debaixo de árvores? :: Galhos podem cair com o vento | Árvores fazem barulho | Folhas são verdes | Não há motivo :: Galho seco é um perigo escondido.
 ? 2 Para que lado virar a barraca e pegar o sol da manhã? :: Leste | Oeste | Sul | Sudoeste :: O sol nasce no leste, não no sudoeste.
 ? 2 Quando usar um plástico sob o saco de dormir? :: Sempre, em qualquer terreno | Só em terreno muito úmido | Só na praia | Nunca :: Todo chão solta umidade durante a noite.
-? 2 Na lista da especialidade, o que é “boa vontade”? :: Bom trato com o dono do local e os vizinhos | Vontade de acordar cedo e fazer ginástica | Força para carregar as barracas de todos | Um jeito de arrumar a lenha da fogueira :: Um acampamento educado é sempre bem-vindo.
+? 2 Ao escolher onde acampar, é preciso pensar na “boa vontade”. O que é isso? {id:bf4f58} :: Bom trato com o dono do local e os vizinhos | Vontade de acordar cedo e fazer ginástica | Força para carregar as barracas de todos | Um jeito de arrumar a lenha da fogueira :: Um acampamento educado é sempre bem-vindo.
 ? 3 O leito do rio está seco, plano e com areia macia. É bom lugar? :: Não, a água pode chegar de repente | Sim, é macio | Sim, se for noite | Só para barracas grandes :: Chuva longe dali pode encher o rio depressa.
 P 3 Ligue o fator à pergunta certa. :: Vento = De que lado ele sopra? | Água = Há fonte limpa por perto? | Vida silvestre = Há ninhos ou tocas aqui? | Boa vontade = O dono autorizou? :: São os fatores da especialidade de Acampamento II.
 
@@ -218,9 +218,9 @@ A Cronograma :: É a lista do que vai acontecer e a que horas.
 A Meditação criativa :: Conte uma história bíblica como se fosse hoje. O caderno sugere Jó como um grande empresário. Precisa de roteiro, cenário e figurino.
 ? 1 O que é um cronograma? :: Lista de atividades com horários | Mapa com o caminho da trilha | Conta de tudo o que foi gasto | Lista de músicas da fogueira :: Assim ninguém fica perdido no tempo.
 ? 1 O que os pais precisam assinar antes do acampamento? :: A autorização | O cardápio | O mapa | O roteiro da peça :: Sem ela, o desbravador não viaja.
-O 2 Coloque o planejamento em ordem. :: Escolher local e data > Pedir autorizações > Dividir as tarefas > Separar comida e equipamento > Partir > Avaliar :: Bom acampamento começa semanas antes.
+O 2 A unidade vai acampar. Coloque o planejamento em ordem. {id:26b132} :: Escolher local e data > Pedir autorizações > Dividir as tarefas > Separar comida e equipamento > Partir > Avaliar :: Bom acampamento começa semanas antes.
 ? 2 Para que serve um plano B? :: Para agir se o tempo ou o local mudar | Para gastar todo o dinheiro do clube | Para cada um acampar onde quiser | Para não precisar pedir autorização :: Chuva não avisa.
-? 2 No exemplo do caderno, Jó seria hoje: :: Um grande empresário | Um astronauta | Um jogador | Um cantor :: A história antiga ganha roupa nova.
+? 2 O caderno imagina as histórias da Bíblia hoje. Jó, que era muito rico, seria: {id:78ece5} :: Um grande empresário | Um astronauta | Um jogador | Um cantor :: A história antiga ganha roupa nova.
 ? 2 O que uma encenação bíblica precisa respeitar? :: A mensagem da história da Bíblia | O tamanho do palco | A moda | A opinião da plateia :: Mude o cenário, nunca a lição.
 ? 3 Falta um dia para sair e a previsão é de temporal. O que fazer? :: Os líderes mudam o plano ou a data | Todos vão e torcem para não chover | Ninguém conta aos pais sobre a chuva | Cada família decide na hora de sair :: Coragem prudente também é cancelar.
 

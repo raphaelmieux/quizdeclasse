@@ -108,7 +108,7 @@ SEG
 A Regras da caminhada :: Ande em grupo, na trilha, no passo do mais lento. Leve água, avise o caminho a um responsável e nunca saia sozinho.
 A Se você se perder :: Pare. Pense. Observe. Planeje. Fique num lugar seguro e faça sinais com apito.
 ? 1 Você percebeu que se perdeu. Qual é a primeira coisa a fazer? :: Parar e ficar calmo | Correr | Subir na árvore mais alta | Andar até escurecer :: Correr só deixa você mais longe da trilha.
-O 2 Coloque os passos em ordem. :: Pare > Pense > Observe > Planeje :: Quatro passos que ajudam a decidir com calma.
+O 2 Você se perdeu na mata. Coloque em ordem o que fazer. {id:6e2453} :: Pare > Pense > Observe > Planeje :: Quatro passos que ajudam a decidir com calma.
 ? 1 No grupo, quem marca o ritmo da caminhada? :: O mais lento | O mais rápido | O mais alto | O mais novo no clube :: Assim ninguém fica para trás.
 ? 2 Qual objeto ajuda a chamar socorro sem cansar a voz? :: Apito | Boné | Corda | Caneca :: Três sinais repetidos costumam ser entendidos como pedido de ajuda.
 ? 2 Antes de sair, o que é importante fazer? :: Avisar um responsável sobre o caminho | Guardar segredo | Deixar a água em casa | Sair sem olhar o tempo :: Se algo der errado, saberão onde procurar.

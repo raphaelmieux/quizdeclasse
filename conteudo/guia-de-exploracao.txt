@@ -51,7 +51,7 @@ O 1 Coloque um bom plano para o dinheiro em ordem. :: Separar a parte de Deus > 
 ? 2 Onde Jesus manda juntar tesouros? :: Nos céus | No banco | Debaixo da terra | Na casa do rei :: Lá nada se estraga. :: Mateus 6:20
 ? 2 Complete: “onde a traça e a ____ não destroem”. :: ferrugem | chuva | guerra | poeira :: Tudo aqui enferruja um dia. :: Mateus 6:20 {NVI}
 V 2 Quem ganha pouco não precisa fazer plano. :: F :: Quem é fiel no pouco aprende a cuidar do muito. :: Lucas 16:10
-? 2 Quanto tempo por pessoa o caderno pede num projeto novo com um talento? :: Cinco horas ou mais | Um minuto | Um ano inteiro | Meia hora :: Escolha um talento pouco usado.
+? 2 A especialidade de Mordomia pede um projeto com um talento seu. Quanto tempo, no mínimo? {id:68d8cd} :: Cinco horas ou mais | Um minuto | Um ano inteiro | Meia hora :: Escolha um talento pouco usado.
 ? 3 A mesada acaba sempre no dia 10. Qual é a melhor mudança? :: Anotar os gastos e dividir por semana | Pedir adiantado o mês seguinte | Pegar emprestado com os colegas | Esconder dos pais que acabou :: Quem anota descobre para onde foi.
 
 T discursot | O Maior Discurso | montanha | Casa na Rocha | sol
@@ -64,7 +64,7 @@ A Esperavam um rei :: O povo queria um reino com exército. Jesus falou de um re
 ? 2 Quem são os humildes de espírito, segundo o livro? :: Os que sabem que precisam de Deus | Os que não têm nenhum dinheiro | Os que nunca falam em público | Os que se acham muito bons :: Só quem tem sede pede água.
 P 2 Ligue a bem-aventurança à promessa. :: Os que choram = Serão consolados | Os humildes = Receberão a terra | Os puros de coração = Verão a Deus | Os pacificadores = Serão filhos de Deus :: Uma escada de alegria. :: Mateus 5:4–9
 V 2 Segundo o livro, os “que choram” são também os que têm tristeza pelo próprio pecado. :: V :: E Deus os consola com perdão.
-O 2 Coloque a manhã do sermão em ordem. :: Jesus ora à noite > Escolhe os discípulos > Desce e encontra a multidão > Sobe a encosta e ensina :: Oração antes da palavra. :: O Maior Discurso de Cristo, cap. 1; Lucas 6:12–20
+O 2 O que Jesus fez antes do Sermão do Monte? Coloque em ordem. {id:f94407} :: Jesus ora à noite > Escolhe os discípulos > Desce e encontra a multidão > Sobe a encosta e ensina :: Oração antes da palavra. :: O Maior Discurso de Cristo, cap. 1; Lucas 6:12–20
 ? 3 Você se acha melhor que os outros da igreja. Qual bem-aventurança mexe com isso? :: A dos humildes de espírito | A dos pacificadores | A dos que choram | A dos perseguidos :: Quem se acha cheio não recebe nada.
 
 L disc2 | Sal, luz e a Lei | AV.2 | O Maior Discurso de Cristo, cap. 2–3
@@ -114,7 +114,7 @@ L influ1 | Amigos para Cristo | AV.3–4 | Caderno Guia, p. 51; Serviço Cristã
 A Convide de verdade :: Trazer um amigo é ir buscar, sentar junto e apresentar os outros.
 A Como Jesus fazia :: Ele se misturava com as pessoas, cuidava delas, ganhava a confiança e então dizia: “Segue-me”.
 N Provérbios 27:17 :: Como o ferro afia o ferro, assim o homem afia o seu companheiro.
-O 1 Coloque o jeito de Jesus em ordem. :: Aproximar-se das pessoas > Cuidar do que elas precisam > Ganhar a confiança > Convidar a segui-lo :: Convite vem depois do cuidado.
+O 1 Como Jesus Se aproximava das pessoas? Coloque em ordem. {id:436a77} :: Aproximar-se das pessoas > Cuidar do que elas precisam > Ganhar a confiança > Convidar a segui-lo :: Convite vem depois do cuidado.
 ? 1 Complete: “Como o ferro ____ o ferro, assim o homem afia o seu companheiro”. :: afia | quebra | molda | dobra :: Amizade boa deixa a gente melhor. :: Provérbios 27:17 {NVI}
 ? 2 O que fazer quando seu amigo chega à igreja pela primeira vez? :: Sentar com ele e explicar o que acontece | Deixá-lo achar um lugar sozinho | Apresentá-lo no microfone sem avisar | Pedir que decore um verso na hora :: Lugar novo dá frio na barriga.
 ? 2 Que tipo de reunião é boa para uma primeira visita? :: Uma em que ele se sinta à vontade | A mais longa do ano | Uma reunião só de adultos | Uma comissão da igreja :: Pense no gosto dele, não só no seu.
@@ -145,7 +145,7 @@ N João 13:14 :: Pois bem, se eu, sendo Senhor e Mestre de vocês, lavei os pés
 ? 2 Qual discípulo não queria deixar Jesus lavar seus pés? :: Pedro | João | Tomé | André :: Depois ele quis até a cabeça! :: João 13:6–9
 ? 2 O que o lava-pés nos lembra? :: Humildade e perdão | Riqueza e poder | Viagem e cansaço | Pressa e trabalho :: Boa hora para fazer as pazes.
 P 2 Ligue o símbolo ao sentido. :: Pão = Corpo de Jesus | Suco de uva = Sangue de Jesus | Água do batismo = Vida nova :: Três lembranças da mesma história. :: 1 Coríntios 11:23–26; Romanos 6:4
-O 2 Coloque a cerimônia em ordem. :: Lava-pés > Pão > Suco de uva > Hino e despedida :: Os diáconos preparam tudo antes. :: João 13; Mateus 26:26–30
+O 2 Como é a cerimônia da Ceia do Senhor? Coloque em ordem. {id:f7012c} :: Lava-pés > Pão > Suco de uva > Hino e despedida :: Os diáconos preparam tudo antes. :: João 13; Mateus 26:26–30
 V 2 No batismo por imersão, a pessoa entra toda na água e sai. :: V :: Como morrer para o velho e nascer para o novo. :: Romanos 6:4
 ? 3 Você está brigado com alguém que estará no lava-pés. Qual é a melhor atitude? :: Procurar a pessoa e pedir perdão | Escolher outra sala para não vê-la | Fingir que está tudo certo | Faltar ao culto desse sábado :: Foi para isso que Jesus pegou a bacia. Se a pessoa machucou você, fale antes com um adulto de confiança.
 
@@ -178,12 +178,12 @@ V 2 Caverna desconhecida é sempre um ótimo abrigo. :: F :: Pode ter animais, d
 L mestrado | Mestre em Vida Campestre | AV.6 | Caderno Guia, p. 54
 A Sete especialidades :: O mestrado pede sete, entre elas acampamento, orientação, pioneirismo e excursionismo.
 A Tudo se junta :: Nó, mapa, cozinha e cuidado com a mata trabalham no mesmo passeio.
-? 1 Quantas especialidades da lista o mestrado pede? :: Sete | Duas | Doze | Vinte e cinco :: Escolha as que você já começou.
+? 1 Mestrado é um grupo de especialidades. Quantas o de Vida Campestre pede? {id:048419} :: Sete | Duas | Doze | Vinte e cinco :: Escolha as que você já começou.
 P 2 Ligue a especialidade ao que ela ensina. :: Mapa e bússola = Achar o rumo | Pioneirismo = Construir com cordas e varas | Cozinha ao ar livre = Preparar a refeição | Excursionismo = Caminhar com segurança :: Juntas, fazem um guia.
-? 2 Qual destas está na lista de Vida Campestre? :: Vida silvestre | Culinária japonesa | Fotografia | Violão :: Também estão Arte de Acampar e Orientação com GPS.
+? 2 Qual destas especialidades conta para o mestrado em Vida Campestre? {id:41b717} :: Vida silvestre | Culinária japonesa | Fotografia | Violão :: Também estão Arte de Acampar e Orientação com GPS.
 ? 2 Para que serve uma amarra quadrada? :: Unir duas varas cruzadas | Emendar duas cordas | Pendurar uma panela | Fechar a barraca :: Base de mesas e portais.
 ? 2 O que o norte do mapa ajuda a fazer? :: Alinhar mapa e terreno | Saber a temperatura | Contar os passos | Medir a chuva :: Primeiro oriente, depois ande.
-O 2 Coloque o dia de trilha em ordem. :: Conferir rota e previsão > Avisar a hora da volta > Caminhar em grupo > Chegar e conferir se todos estão bem :: Trilha termina quando o último chega.
+O 2 Sua unidade vai fazer uma trilha. Coloque o dia em ordem. {id:3aee6b} :: Conferir rota e previsão > Avisar a hora da volta > Caminhar em grupo > Chegar e conferir se todos estão bem :: Trilha termina quando o último chega.
 V 2 Quem completa um mestrado não precisa mais estudar segurança. :: F :: Quem sabe mais cuida mais.
 ? 3 Um desbravador novo na trilha está ficando para trás e com vergonha. O que faz um mestre de campo? :: Ajusta o ritmo e caminha ao lado dele | Manda ele andar mais depressa | Deixa ele no caminho com um apito | Pega a mochila dele e faz piada :: O grupo anda no passo do mais lento.
 
@@ -261,7 +261,7 @@ L temapalestra | Pesquisar e falar bem | AV.8 | Caderno Guia, p. 56
 A Fonte boa :: Prefira o Ministério da Saúde, livros sérios e profissionais da área.
 A Três partes :: O que é, como prevenir e onde buscar ajuda.
 ? 1 Qual é uma boa fonte para uma palestra sobre drogas? :: Site do Ministério da Saúde | Áudio sem nome no celular | Comentário de um famoso | Vídeo com muitas curtidas :: Quem assina? Quando foi escrito?
-? 1 Quantos temas o caderno pede para estudar nesse requisito? :: Dois | Cinco | Um | Dez :: São cinco opções na lista.
+? 1 O cartão de Guia pede para estudar temas da juventude. Quantos? {id:6e68fa} :: Dois | Cinco | Um | Dez :: São cinco opções na lista.
 O 2 Coloque o preparo da palestra em ordem. :: Escolher o tema com o líder > Pesquisar em fontes sérias > Montar um roteiro > Treinar em voz alta > Apresentar :: Quem treina treme menos.
 ? 2 Duas fontes dizem coisas diferentes. O que fazer? :: Procurar uma terceira e perguntar a um especialista | Escolher a que combina mais com a minha opinião | Misturar as duas no mesmo slide sem avisar | Tirar cara ou coroa e seguir em frente :: Dúvida honesta melhora a pesquisa.
 ? 2 Que convidado enriquece uma palestra sobre violência? :: Uma psicóloga ou assistente social | Um colega que gosta de assustar | Um vizinho que ouviu histórias | Um vendedor de alarmes :: O líder ajuda a convidar.

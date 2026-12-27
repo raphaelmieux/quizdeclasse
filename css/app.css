@@ -271,7 +271,7 @@ body{letter-spacing:.2px}
 .borda{height:48px;background-position:50% 0;background-repeat:repeat-x;z-index:1}
 .topo.faixa,.faixa[class*=topo-]{display:block;padding:0;max-width:none;height:14px;background-position:50% 0;background-repeat:repeat-x;z-index:0;pointer-events:none}
 .largo{display:none}@media(min-width:620px){.largo{display:block}}
-.placa{left:180px;z-index:26000}
+.placa{left:180px;z-index:26000;margin-top:-9px}
 .mundo{pointer-events:none}
 .no{z-index:27000;position:absolute;width:84px;height:56px;translate:-50% -68%;display:grid;place-items:center}
 .no .bloco{position:absolute;left:50%;top:68%;z-index:-1}
@@ -327,7 +327,8 @@ body{letter-spacing:.2px}
 .sopro{animation:sopro 7s linear infinite}
 .sopro .s{animation-name:brisa;animation-timing-function:steps(8)}
 @keyframes sopro{35%,to{transform:translateX(110px)}}
-@keyframes brisa{35%,to{background-position-x:var(--f)}}
+/* some ao terminar: depois do último quadro vem outra figura na folha */
+@keyframes brisa{0%{visibility:visible}35%{background-position-x:var(--f);visibility:visible}35.01%,to{background-position-x:var(--f);visibility:hidden}}
 /* borboletas */
 .voo{animation:voo 12s steps(60) infinite}.voo .s{animation-duration:.5s}
 @keyframes voo{20%{transform:translate(46px,-34px)}40%{transform:translate(84px,8px)}60%{transform:translate(30px,40px)}80%{transform:translate(-30px,6px)}}
@@ -372,10 +373,10 @@ dialog .assunto{color:var(--cls);font-size:20px}
 .tigre.pensa{animation:pensa .8s steps(1)}
 @keyframes pensa{20%,60%{transform:translateX(-4px)}40%,80%{transform:translateX(4px)}}
 /* combo */
-.combao{position:relative;text-align:center;font:400 20px/1.2 Arcade,monospace;color:#b34700}
+.combao{position:relative;isolation:isolate;text-align:center;font:400 20px/1.2 Arcade,monospace;color:#b34700}
 .combao b{display:inline-block;position:relative;text-decoration:none;animation:pipoca .5s steps(5) 2}
 .combao.g2{font-size:23px}.combao.g3{font-size:26px}.combao.g4{font-size:29px;color:#c9102f}.combao.g5,.combao.g6{font-size:32px;color:#c9102f}
-.estouro{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none}
+.estouro{position:absolute;z-index:-1;left:50%;top:50%;width:0;height:0;pointer-events:none}
 .estouro i{position:absolute;width:8px;height:8px;margin:-4px;animation:estouro .9s steps(9) both}
 @keyframes estouro{0%{transform:none;opacity:1}80%{opacity:1}to{transform:translate(var(--x),var(--y));opacity:0}}
 /* arrastar */
@@ -385,3 +386,7 @@ dialog .assunto{color:var(--cls);font-size:20px}
 .casas li::before{color:#fff}
 .casas li.aqui{box-shadow:0 -8px 0 var(--ouro)}.casas li.abaixo{box-shadow:0 8px 0 var(--ouro)}
 .arrastando{position:fixed;left:0;top:0;z-index:99;pointer-events:none;background:#fff4c9;font-size:21px;line-height:1.25;padding:8px 13px;box-shadow:0 -4px 0 var(--tinta),0 4px 0 var(--tinta),-4px 0 0 var(--tinta),4px 0 0 var(--tinta),8px 12px 0 #0004;cursor:grabbing}
+/* fim de fase: a festa acontece no mesmo lugar da lição */
+.t-fim{background:#7fbf5a}
+.t-fim .simples{z-index:1;position:relative}
+.t-fim .simples .quadro{background:#fffdf6;border:4px solid var(--tinta);padding:22px 18px;width:100%;max-width:420px;display:flex;flex-direction:column;align-items:center;gap:14px}

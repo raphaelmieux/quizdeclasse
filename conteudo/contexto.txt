@@ -1,0 +1,509 @@
+# De que trata cada lição, para ninguém precisar adivinhar.
+# OBRA chave | apresentação do livro (aparece no cartão que abre a lição)
+# id da lição | assunto em poucas palavras (aparece acima de toda pergunta) | @chave parte do livro, ou uma apresentação
+# O assunto não pode conter a resposta de nenhuma pergunta da lição.
+
+OBRA vaso | Vaso de Barro, de Neila D. Oliveira, é o livro que a classe de Amigo lê. É uma história: em 1915, a jovem Anna e seu amigo Gary investigam quem foi Ellen White, uma das pioneiras da Igreja Adventista.
+OBRA ano | Servo de Deus e Amigo de Todos, de Maksym Krupskyi, é o livro do ano de 2026. Conta a história de Léo, um desbravador que gosta de computador e está aprendendo a ser amigo de verdade.
+OBRA cristo | Caminho a Cristo, de Ellen G. White, é um livro pequeno, de 13 capítulos, sobre como chegar a Jesus e viver com Ele.
+OBRA primeiros | Primeiros Escritos, de Ellen G. White, reúne as primeiras visões que ela contou. Ellen White foi uma das pioneiras da Igreja Adventista.
+OBRA magia | Além da Magia, de Denis Cruz, é o livro que a classe de Pesquisador lê. Pedro, de 14 anos, sonha em ser bruxo, até conhecer Tiago, o Tato, e o avô dele, José.
+OBRA andrews | John Nevins Andrews foi um pioneiro adventista. Esta lição usa o artigo “John Nevins Andrews: um legado de missão”, de Edmilson Marçal.
+OBRA vida | A História da Vida, do jornalista Michelson Borges, é o livro que a classe de Pioneiro lê. Ele pergunta de onde veio a vida e mostra por que o autor crê na criação.
+OBRA galapagos | Expedição Galápagos, de Michelson Borges, é uma aventura. O menino Thiago viaja com o pai para conhecer os animais das ilhas Galápagos.
+OBRA midia | Nos Bastidores da Mídia, de Michelson Borges, é o livro que a classe de Excursionista lê. Ele ajuda a perceber as ideias que chegam até nós pelas telas, músicas e notícias.
+OBRA poder | No Poder do Espírito é um livro de sermões. O pregador W. W. Prescott falou numa campal, uma grande reunião em barracas, na Austrália, em 1895.
+OBRA heranca | Nossa Herança conta a história da Igreja Adventista, dos primeiros estudiosos da Bíblia até os missionários no Brasil.
+OBRA pioneiros | Pioneiros Adventistas conta a vida das pessoas que começaram a Igreja e o Clube de Desbravadores.
+OBRA temperanca | Temperança, de Ellen G. White, é um livro sobre cuidar do corpo e vencer maus hábitos com a ajuda de Deus.
+OBRA desejado | O Desejado de Todas as Nações, de Ellen G. White, conta a vida de Jesus. O capítulo 7 fala de quando Ele era menino.
+OBRA discurso | O Maior Discurso de Cristo, de Ellen G. White, explica o Sermão do Monte, que está em Mateus 5 a 7.
+OBRA servico | Serviço Cristão, de Ellen G. White, reúne conselhos sobre como ajudar as pessoas e falar de Jesus.
+
+# ---------- Amigo
+voto | O Voto do Desbravador: a promessa que fazemos no clube
+lei1 | A Lei do Desbravador: os quatro primeiros itens
+lei2 | A Lei do Desbravador: os quatro últimos itens
+criacao | Gênesis 1 e 2: a semana da criação do mundo
+eden | Gênesis 2 a 4: Adão, Eva e seus filhos
+diluvio | Gênesis 6 a 11: o Dilúvio e a torre de Babel
+abraao | Gênesis 12 a 22: a história de Abraão
+jaco | Gênesis 24 a 33: a família de Isaque
+jose | Gênesis 37 a 50: José, vendido pelos irmãos
+moises | Êxodo 1 a 5: o começo da história de Moisés
+pragas | Êxodo 7 a 12: as pragas que caíram sobre o Egito
+pascoa | Êxodo 12 a 18: o povo de Israel sai do Egito
+sinai | Êxodo 19 a 40: Israel acampado no deserto
+livros1 | Antigo Testamento: os livros da Lei e os de história
+livros2 | Antigo Testamento: os livros de poesia e os dos profetas
+tribos | As doze tribos: as famílias que formaram o povo de Israel
+versos | Os versículos que a classe de Amigo pede para guardar
+cidadao | Ser bom cidadão e conhecer a ADRA, agência adventista de ajuda
+regra | A Regra Áurea: como tratar as pessoas
+hino | O Hino Nacional Brasileiro: autores e palavras difíceis
+daniel | Daniel 1: o jovem Daniel no palácio da Babilônia
+alimentos | Os grupos de alimentos e o que cada um faz no corpo
+exercicio | Saúde: mexer o corpo e dormir bem
+agua | Segurança em rio, piscina e mar
+felinos | Especialidade de Felinos: os gatos e seus parentes selvagens
+caes | Especialidade de Cães: raças e parentes selvagens
+mamiferos | Especialidade de Mamíferos: os animais que mamam
+sementes | Especialidades de Sementes e de Aves de estimação
+biblianat | Plantas, animais e outras coisas da natureza na Bíblia
+nos1 | Especialidade de Nós e amarras: os primeiros nós
+nos2 | Especialidade de Nós e amarras: mais nós do cartão
+barracas | Acampamento: onde montar a barraca e como tratar a água
+perdido | Caminhada na natureza e o que fazer se você se perder
+acampar | Acampamento: fogueira segura e cuidado com a natureza
+vaso1 | Livro Vaso de Barro, cap. 1 a 5: Anna vai ao acampamento | @vaso No começo, Anna viaja para seu primeiro acampamento e recebe uma notícia que muda suas férias.
+vaso2 | Livro Vaso de Barro, cap. 6 a 10: Ellen White quando menina | @vaso Agora os dois amigos descobrem como foi a infância de Ellen White.
+vaso3 | Livro Vaso de Barro, cap. 12 a 15: Ellen White, a mensageira | @vaso Nesta parte, eles descobrem as visões, o casamento e o trabalho de Ellen White.
+vaso4 | Livro Vaso de Barro, cap. 16 a 18: o fim da história | @vaso Chegamos ao final: o que Anna e Gary fizeram com tudo o que descobriram?
+servo1 | Livro do ano, cap. 1: Léo e seu amigo Daniel | @ano No capítulo 1, Léo decepciona Daniel, seu melhor amigo.
+servo2 | Livro do ano, cap. 2 a 4: Léo e o passeio no rio | @ano Nestes capítulos, Léo tenta consertar a amizade, e o clube se prepara para descer um rio.
+servo3 | Livro do ano, cap. 5 e 6: Léo toma uma decisão | @ano No final do livro, conversas com amigos fazem Léo pensar no que quer para a vida.
+# ---------- Amigo da Natureza
+hinod | O Hino dos Desbravadores: o que a letra quer dizer
+josejonas | Duas histórias da Bíblia: a de José e a de Jonas
+ester | Livro de Ester: a jovem judia que virou rainha da Pérsia
+rute | Livro de Rute: uma viúva leal numa terra estrangeira
+maneiras | Boas maneiras à mesa e no trato com as pessoas
+campista | Especialidade de Arte de acampar: lugar, mala e mochila
+flores | Especialidades de Flores e de Insetos
+ferramentas | Acampamento: ferramentas de corte e fogo, sempre com adulto
+# ---------- Companheiro
+voto2 | O Voto do Desbravador na vida de todo dia
+dez1 | Êxodo 20: os mandamentos que falam do amor a Deus
+dez2 | Êxodo 20: os mandamentos que falam do amor às pessoas
+dez3 | Êxodo 20: para que servem os Dez Mandamentos
+nt1 | Novo Testamento: os primeiros livros
+nt2 | Novo Testamento: as cartas que Paulo escreveu
+nt3 | Novo Testamento: de Hebreus até o fim da Bíblia
+versos2 | Versículos de Companheiro sobre proteção e confiança
+versos3 | Versículos de Companheiro sobre perdão e a grandeza de Deus
+corrida | 1 Coríntios 9: Paulo compara a vida cristã com o esporte
+nuvem | Números 9 a 12: o povo de Israel viaja pelo deserto
+espias | Números 13 e 14: homens são enviados para ver Canaã
+cora | Números 16 e 17: alguns se revoltam contra Moisés
+rocha | Números 20 e 21: falta água no deserto
+balaao | Números 22 a 24: um rei quer amaldiçoar Israel
+levitico | Levítico 11: os animais que Israel podia ou não comer
+despedida | Deuteronômio: os últimos dias de Moisés
+jordao | Josué 1 a 4: Israel vai entrar na terra prometida
+jerico | Josué 5 a 24: a conquista da terra prometida
+gideao | Juízes 6 e 7: Deus chama Gideão para defender Israel
+sansao | Juízes 13 a 16: a vida de Sansão
+espigas | Livro de Rute: Rute vai morar em Belém
+samuel | 1 Samuel 1 a 3: a infância do profeta Samuel
+arcadaalianca | 1 Samuel 4 a 6: Israel perde a arca da aliança numa guerra
+saul | 1 Samuel 8 a 15: Israel pede um rei
+golias | 1 Samuel 16 e 17: Davi, antes de ser rei
+jonatas | 1 Samuel 18 a 31: Davi foge do rei Saul
+reidavi | 2 Samuel 1 a 9: Davi se torna rei
+absalao | 2 Samuel 11 a 18: os erros de Davi e a revolta na família
+cristo1 | Livro Caminho a Cristo, cap. 1 e 2: o amor de Deus por nós | @cristo Os dois primeiros capítulos mostram como Deus nos ama e por que precisamos de Jesus.
+cristo2 | Livro Caminho a Cristo, cap. 3 e 4: arrependimento e confissão | @cristo Os capítulos 3 e 4 explicam o que fazer quando erramos.
+cristo3 | Livro Caminho a Cristo, cap. 5 a 7: entrega, fé e obediência | @cristo Os capítulos 5 a 7 falam de entregar a vida a Deus e confiar no que Ele promete.
+cristo4 | Livro Caminho a Cristo, cap. 8 a 10: crescer como cristão | @cristo Os capítulos 8 a 10 mostram como crescer com Jesus e ajudar os outros.
+cristo5 | Livro Caminho a Cristo, cap. 11 a 13: conversar com Deus | @cristo Os últimos capítulos falam de conversar com Deus, das dúvidas e da alegria.
+parabolas | As parábolas: histórias que Jesus contava para ensinar
+milagres | Os milagres de Jesus nos Evangelhos
+sermao | Mateus 5 a 7: o que Jesus ensinou no Sermão da Montanha
+volta | O que a Bíblia diz sobre o retorno de Jesus
+iguais | O que a Bíblia ensina sobre tratar todos do mesmo jeito
+planejar1 | Requisitos de serviço: planejar um projeto para a comunidade
+aptidao | Saúde: treinar o corpo com segurança
+cigarro | Saúde: o que o cigarro e o vape fazem com o corpo
+nado2 | Especialidade de Natação principiante II
+anfibios | Especialidade de Anfíbios: sapos, salamandras e seus parentes
+aves2 | Especialidade de Aves: corpo e vida das aves
+galinhas | Especialidade de Aves domésticas: galinhas, patos e perus
+repteis | Especialidade de Répteis: cobras, tartarugas e jacarés
+moluscos | Especialidade de Moluscos: conchas, polvos e caracóis
+arvores | Especialidade de Árvores e arbustos
+pecuaria | Especialidade de Pecuária: a criação de gado
+rosa | A Rosa dos Ventos: achar as direções
+terreno | Acampamento: como escolher o lugar da barraca
+nos3 | Especialidade de Nós e amarras: os nós de Companheiro
+cama | Acampamento: cuidar da barraca, do saco de dormir e da comida
+planejar2 | Planejar um acampamento e a meditação dele
+ano1 | Livro Servo de Deus e Amigo de Todos, cap. 1 a 3: detalhes | @ano Aqui valem os detalhes dos capítulos 1 a 3: a escola, os amigos e o clube de Léo.
+ano3 | Livro Servo de Deus e Amigo de Todos, cap. 4 a 6: detalhes | @ano Aqui valem os detalhes dos capítulos 4 a 6: a descida do rio e as conversas depois dela.
+# ---------- Companheiro de Excursionismo
+bandeira | A Bandeira do Brasil: formas, cores e estrelas
+usobandeira | Regras para usar e guardar a Bandeira do Brasil
+visao1 | “Minha Primeira Visão”, de Ellen White: o caminho | @primeiros “Minha Primeira Visão” conta o que ela viu ainda jovem: uma viagem do povo de Deus até o Céu.
+visao2 | “Minha Primeira Visão”, de Ellen White: a Cidade Santa | @primeiros Esta é a segunda parte de “Minha Primeira Visão”: a volta de Jesus e a chegada à Cidade Santa.
+profetas | O dom de profecia: como Deus fala por meio de pessoas
+familia | Família, amizade e as cerimônias do Clube de Desbravadores
+mochila2 | Especialidade de Excursionismo: preparar a mochila
+clima | Especialidade de Excursionismo: roupa e saco de dormir
+cardapio | Especialidade de Excursionismo: comida para levar na trilha
+socorro2 | Primeiros socorros numa caminhada longa
+quinze | Quadro de nós: para que serve cada nó
+avesnativas | Aves que vivem na natureza do Brasil
+arvoresnativas | Árvores que nascem na natureza do Brasil
+# ---------- Pesquisador
+lei3 | A Lei do Desbravador na vida de todo dia
+versos4 | Versículos de Pesquisador sobre promessa e propósito
+versos5 | Versículos de Pesquisador sobre proteção e pureza
+levitico2 | Levítico 11: os animais que Israel podia ou não comer
+salomao | 1 Reis 1 a 4: Salomão começa a reinar
+templo | 1 Reis 5 a 10: uma grande obra em Jerusalém
+divisao | 1 Reis 11 e 12: o fim do reino de Salomão
+elias1 | 1 Reis 16 e 17: Elias nos anos sem chuva
+carmelo | 1 Reis 18: Elias enfrenta os profetas de Baal
+horebe | 1 Reis 19 e 21: um profeta foge e um rei faz uma injustiça
+eliseu1 | 2 Reis 2 e 4: Eliseu continua o trabalho de Elias
+naama | 2 Reis 5: Naamã, um general da Síria, está doente
+cerco | 2 Reis 6 e 7: Israel em guerra contra a Síria
+ezequias | Dois reis de Judá: Ezequias e Joás
+josias | 2 Reis 22: Josias, um rei de Judá ainda menino
+queda | 2 Reis 23 a 25: os últimos reis de Judá
+esdras | A volta dos judeus do cativeiro na Babilônia
+neemias | Livro de Neemias: a reconstrução de Jerusalém
+ester2 | Livro de Ester: uma rainha e seu povo em perigo
+jo | Livro de Jó: um homem bom que perdeu tudo
+salmos1 | Salmos que falam de confiança, entre o 1 e o 46
+salmos2 | Salmos de louvor, entre o 67 e o 150
+proverbios | Livros de Provérbios e Eclesiastes: conselhos para a vida
+nicodemos | João 3: Nicodemos, um líder judeu, procura Jesus
+samaritana | João 4: Jesus conversa com uma mulher de Samaria
+samaritano | Lucas 10: a parábola do homem ferido na estrada
+prodigo | Lucas 15: três parábolas sobre coisas perdidas
+zaqueu | Lucas 19: o encontro de Jesus com Zaqueu
+magia1 | Livro Além da Magia, partes 1 a 5: Pedro e o aluno novo | @magia No começo, um aluno novo chega à escola com um livro misterioso na mochila.
+magia2 | Livro Além da Magia, partes 6 a 12: a visita à casa de Tiago | @magia Nesta parte, Pedro conhece a família de Tiago e quer descobrir o que há no livro misterioso.
+magia3 | Livro Além da Magia, partes 13 a 23: Tiago na escola | @magia Nesta parte, a fé de Tiago é posta à prova na escola.
+magia4 | Livro Além da Magia, da parte 24 ao fim | @magia Chegamos ao final, com as perguntas mais difíceis de Pedro.
+ano4 | Livro Servo de Deus e Amigo de Todos: as escolhas de Léo | @ano Agora repare nas pequenas escolhas que Léo faz ao longo do livro.
+servir2 | Requisitos de serviço: preparar um projeto na comunidade
+orgao | Requisito de cidadania: visitar um órgão público da cidade
+pressao | Pressão de grupo: quando os amigos insistem
+herodes | Marcos 6: o rei Herodes e a pressão dos convidados
+lideranca | Dirigir uma reunião ou um culto do clube
+alcool | Saúde: o que o álcool faz com o corpo
+drogas | Saúde: por que ficar longe das drogas
+orion | Especialidade de Astronomia: as constelações
+visao3 | Primeiros Escritos: a visão das potestades do céu | @primeiros Aqui, a visão é sobre o céu se abalando antes da volta de Jesus. “Potestades” quer dizer poderes.
+planetas | Especialidade de Astronomia: o Sol e os planetas
+lua | Especialidade de Astronomia: Lua, eclipses e meteoros
+nuvens | Especialidade de Meteorologia: nuvens, chuva e raios
+flores2 | Especialidade de Flores: as partes da flor
+cactos | Especialidade de Cactos: plantas de lugares secos
+rastros | Especialidade de Rastreio de animais: pegadas e pistas
+segredos | Acampamento: escolher um bom lugar
+fogueiras2 | Acampamento: tipos de fogueira
+barraca2 | Acampamento: manter a barraca seca e limpa
+bussola | Orientação: usar a bússola
+gps | Orientação: GPS, mapa e escala
+socorro3 | Primeiros socorros: os primeiros minutos
+socorro4 | Primeiros socorros: queimadura, gás e choque
+socorro5 | Primeiros socorros: animais, calor, água e comida
+# ---------- Pesquisador de Campo e Bosque
+emblema | O emblema dos Desbravadores: o que cor e figura querem dizer
+ordemunida | Ordem unida: formação, comandos e bandeirim
+andrews1 | J. N. Andrews, pioneiro adventista: infância e estudos | @andrews Primeiro, a juventude dele.
+andrews2 | J. N. Andrews, pioneiro adventista: a mudança para a Europa | @andrews Agora, a viagem dele com os filhos para a Europa.
+comissao | Mateus 28: a missão que Jesus deu antes de subir ao Céu
+cortesia | Valor próprio e boas maneiras com as pessoas
+asseio | Higiene, postura e cuidado com o corpo
+familia2 | A vida em família e a chegada do sábado
+dezkm | Preparar a caminhada da classe de Pesquisador
+semagulha | Orientação: achar o rumo pelo céu
+amarras | Pioneiria: as amarras que juntam as varas
+moveis | Pioneiria: móveis de madeira e corda para o acampamento
+cardapio2 | Planejar a comida de um acampamento de fim de semana
+cerimonias2 | As cerimônias do Clube de Desbravadores
+morse1 | Código Morse: letras feitas de sinais curtos e longos
+morse2 | Código Morse: mensagens com lanterna
+braille | Braille: a escrita de quem não enxerga
+libras | Libras e outras formas de falar com as mãos e bandeiras
+# ---------- Pioneiro
+alvoja | O Alvo JA, ideal dos Jovens Adventistas
+lemaja | O Lema JA, ideal dos Jovens Adventistas
+bemav1 | As bem-aventuranças de Jesus: as quatro primeiras
+bemav2 | As bem-aventuranças de Jesus: as últimas
+versos6 | Isaías 26:3, Romanos 12:12 e Salmo 37:5
+versos7 | João 14, Filipenses 3 e 1 Samuel 15: textos para guardar
+salmo23b | O Salmo 23, escrito por Davi
+cristo6 | Colossenses 1: quem é Jesus, segundo Paulo
+discipulo | Como vive um discípulo: Gálatas 5, João 14 e Mateus 22
+revelacao | Como a Bíblia chegou até nós: três palavras importantes
+estudobiblico | Preparar um estudo bíblico sobre a Palavra de Deus
+eclesiastes | Livro de Eclesiastes: conselhos sobre o tempo e a vida
+isaias1 | Livro do profeta Isaías, capítulos 5 a 35
+isaias2 | Livro do profeta Isaías, capítulos 40 a 53
+isaias3 | Livro do profeta Isaías, capítulos 58 a 61
+jeremias1 | Livro do profeta Jeremias, capítulos 9, 10 e 18
+jeremias2 | Livro do profeta Jeremias, capítulos 26, 36 e 52
+dn1 | Daniel 1: quatro jovens judeus na corte da Babilônia
+dn2 | Daniel 2: o rei da Babilônia tem um sonho
+dn3 | Daniel 3: a estátua do rei e a fornalha
+dn45 | Daniel 4 e 5: dois reis da Babilônia
+dn6 | Daniel 6: Daniel já idoso, sob um novo rei
+dn7 | Daniel 7: uma visão com animais simbólicos
+dn89 | Daniel 8 e 9: visões e a oração de Daniel
+dn1012 | Daniel 10 a 12: a última visão do livro
+joelamos | Dois profetas do Antigo Testamento: Joel e Amós
+jonas2 | Livro de Jonas: o profeta que não quis obedecer
+zacarias4 | Três profetas: Miqueias, Ageu e Zacarias
+malaquias | Livro do profeta Malaquias
+mt12 | Mateus 1 e 2: o nascimento de Jesus
+mt34 | Mateus 3 e 4: batismo, tentação e primeiros discípulos
+mt5 | Mateus 5: primeira parte do Sermão do Monte
+mt67 | Mateus 6 e 7: segunda parte do Sermão do Monte
+mt89 | Mateus 8 e 9: curas e outros milagres de Jesus
+mt1012 | Mateus 10 a 12: Jesus envia os discípulos e ensina
+mt13 | Mateus 13: parábolas sobre o reino dos céus
+mt1415 | Mateus 14 e 15: milagres de Jesus na Galileia
+mt1617 | Mateus 16 e 17: quem é Jesus e a transfiguração
+mt1820 | Mateus 18 a 20: perdão, riqueza e grandeza
+mt2122 | Mateus 21 e 22: Jesus chega à capital
+mt23 | Mateus 23: Jesus fala da religião de aparência
+vida1 | Livro A História da Vida: introdução, cap. 1 e 2 | @vida No começo, o autor conta como surgiram as dúvidas dele.
+vida2 | Livro A História da Vida, cap. 2 e 3: seres vivos e fósseis | @vida Nesta parte, ele olha para animais e fósseis curiosos.
+vida3 | Livro A História da Vida, cap. 7 e 8: cientistas que criam | @vida Nesta parte, ele apresenta cientistas que acreditavam em Deus.
+vida4 | Livro A História da Vida, cap. 4, 9 e 10: o Dilúvio e a Bíblia | @vida Nesta parte, ele fala da arca de Noé e de cópias antigas da Bíblia.
+galapagos | Livro Expedição Galápagos: a viagem de Thiago e do pai | @galapagos
+ano5 | Livro Servo de Deus e Amigo de Todos: a história inteira | @ano Aqui valem perguntas sobre o livro todo, do começo ao fim.
+projetos | Dois projetos de serviço: o Bálsamo e o da ADRA
+autoestima | Autoestima e amizade: o valor que Deus dá a você
+otimismo | Olhar os problemas com esperança
+ministerio | Ministério pessoal: levar pessoas a conhecer Jesus
+exercicio2 | Montar um programa pessoal de exercícios
+remedios | Os remédios naturais que Deus nos deu
+textossaude | Textos da Bíblia que falam de saúde
+fosseis1 | Especialidade de Fósseis: como se formam
+diluvio2 | O Dilúvio de Gênesis e as camadas de rocha
+juizo | O Dilúvio de Gênesis e o que ele ensina sobre salvação
+refletor | Acampamento: o fogo refletor
+mochilap | Preparar a mochila para acampar
+equipamento | O equipamento pessoal para acampar
+cordas15 | Usar cordas e nós no campo
+aereo | Pedir ajuda a um avião ou helicóptero
+resgate1 | Resgate básico: fogo, gás e eletricidade
+resgate2 | Resgate básico: água e gelo
+resgate3 | Resgate básico: quando e como transportar um ferido
+busca | Procurar uma pessoa perdida
+# ---------- Pioneiro de Novas Fronteiras
+cidadania1 | Cidadania cristã: obedecer a Deus e às leis
+cidadania2 | Regras oficiais para usar a Bandeira do Brasil
+cidadania3 | Como o Brasil é governado
+cidadania4 | Cidadania cristã: direitos, deveres e serviço
+samaritano1 | Lucas 10: a parábola do homem ferido na estrada
+samaritano2 | Ajudar os vizinhos, como o bom samaritano
+aventura1 | Requisito de aventura: caminhar, pedalar, nadar ou remar
+mapa1 | Especialidade de Mapa e bússola: o mapa topográfico
+mapa2 | Especialidade de Mapa e bússola: escala e distância
+mapa3 | Especialidade de Mapa e bússola: coordenadas
+bussola1 | Especialidade de Mapa e bússola: graus e direções
+bussola2 | Especialidade de Mapa e bússola: os três nortes
+bussola3 | Orientação sem bússola: Sol e estrelas
+machadinha | Uso seguro da machadinha no acampamento
+fogochuva | Acampamento: fogueira em dia molhado
+fogoscozinha | Especialidade de Fogueiras e cozinha: tipos de fogo
+cozinhacampo | Especialidade de Fogueiras e cozinha: preparar refeições
+sinaleiro | Semáfora e Morse com bandeirola: mensagens à distância
+paratodos | Textos da Bíblia em Libras ou em Braille
+folhas25 | Coleção da classe: folhas e flores
+pedras25 | Coleção da classe: rochas, borboletas ou conchas
+recreativa | Fazer uma especialidade recreativa nova
+# ---------- Excursionista
+objetivoja | O Objetivo JA, ideal dos Jovens Adventistas
+apostolos | Marcos 3: os homens que Jesus escolheu
+frutoesp | Gálatas 5: o fruto do Espírito
+ano6 | Livro Servo de Deus e Amigo de Todos: os motivos de Léo | @ano Agora pense nos motivos: por que cada personagem agiu assim?
+versos8 | Romanos 8:28, 2 Crônicas 20 e Salmo 46
+versos9 | Apocalipse 21, 2 Pedro 1, 1 João 2 e outros textos
+espirito1 | O Espírito Santo: quem Ele é, segundo a Bíblia
+espirito2 | O Espírito Santo: o trabalho dEle em nós
+fim1 | Os acontecimentos antes da volta de Jesus
+fim2 | A segunda vinda: como a Bíblia e o caderno a descrevem
+fim3 | A volta de Jesus: Atos 1, Apocalipse 1 e 1 Tessalonicenses 4
+fim4 | Apocalipse 20 a 22: o milênio e a nova Terra
+sab1 | O sábado no Antigo Testamento
+sab2 | O sábado na vida de Jesus e dos apóstolos
+sab3 | Como guardar o sábado hoje
+mt24 | Mateus 24: os sinais da volta de Jesus
+mt25 | Mateus 25: três ensinos de Jesus sobre estar pronto
+mt26 | Mateus 26: a noite em que Jesus foi preso
+mt2728 | Mateus 27 e 28: a morte e a volta de Jesus à vida
+mc7 | Marcos 7: tradições, pureza e duas curas
+mc910 | Marcos 9 e 10: Jesus a caminho de Jerusalém
+mc1112 | Marcos 11 e 12: Jesus em Jerusalém
+mc16 | Marcos 16: a manhã da ressurreição
+lc1 | Lucas 1: antes do nascimento de Jesus
+lc2 | Lucas 2: a infância de Jesus
+lc78 | Lucas 7 e 8: João Batista, parábolas e milagres
+lc1012 | Lucas 10 a 12: visitas e ensinos de Jesus
+lc1314 | Lucas 13 e 14: o reino de Deus e o banquete
+lc1516 | Lucas 15 e 16: parábolas de Jesus
+lc1719 | Lucas 17 a 19: gratidão, oração e fé
+lc2124 | Lucas 21 a 24: da prisão de Jesus à ressurreição
+jo12 | João 1 e 2: os primeiros seguidores e o primeiro sinal
+jo34 | João 3 e 4: João Batista, a samaritana e um pai aflito
+jo56 | João 5 e 6: uma cura em Betesda e uma multidão com fome
+jo78 | João 7 e 8: Jesus ensina no Templo
+jo910 | João 9 e 10: um cego de nascença e o Bom Pastor
+jo11 | João 11 e 12: a morte de um amigo de Jesus
+jo1316 | João 13 a 16: a última ceia de Jesus
+jo1721 | João 17 a 21: a oração, a cruz e a ressurreição
+at12 | Atos 1 e 2: o começo da igreja cristã
+at34 | Atos 3 e 4: uma cura na porta do Templo
+at57 | Atos 5 a 7: a igreja cresce e é perseguida
+at8 | Atos 8: Filipe leva a mensagem para longe
+lirio | Autoestima cristã: gostar de quem você é, sem se achar
+regraaurea | Convivência em família, segundo a Bíblia
+dinheiro | O jeito cristão de lidar com o que ganhamos
+firme | Pressão de grupo: técnicas para dizer não
+convite | Convidar amigos e tratar bem os vizinhos
+projetoex | Requisito de serviço: um projeto na comunidade
+incluir | Incluir pessoas com deficiência nas atividades
+organizar | Como funciona a igreja local e seus departamentos
+acristo1 | Especialidade de Aventuras com Cristo: hábitos com Deus
+acristo2 | Especialidade de Aventuras com Cristo: servir aos outros
+borboleta | João 3: a transformação da borboleta e a nossa
+tabaco2 | Saúde: o que há na fumaça do cigarro
+recusar | Saúde: como recusar álcool e outras drogas
+equilibrio | Temperança: equilíbrio em sono, comida e tela
+voto3 | O voto de temperança e o discurso que a classe pede
+exped1 | Planejar uma expedição a pé com o grupo
+exped2 | Fazer o relatório da expedição
+pionferr | Especialidade de Pioneirias: ferramentas
+pionobra | Especialidade de Pioneirias: construir com madeira
+midia1 | Livro Nos Bastidores da Mídia: introdução e cap. 1 | @midia No começo, o autor explica o que há por trás do que assistimos.
+midia2 | Livro Nos Bastidores da Mídia, cap. 2 e 3: convencer pessoas | @midia Nestes capítulos, ele mostra os truques usados para convencer as pessoas.
+midia3 | Livro Nos Bastidores da Mídia, cap. 4 e 9: TV e videogame | @midia Nestes capítulos, ele fala da televisão e dos videogames.
+midia4 | Livro Nos Bastidores da Mídia, cap. 5: a música | @midia Neste capítulo, ele fala do poder da música.
+midia5 | Livro Nos Bastidores da Mídia, cap. 11 a 13: como vencer | @midia Nos últimos capítulos, ele mostra como fazer boas escolhas.
+# ---------- Excursionista na Mata
+leideus | A lei de Deus: Salmo 119, 1 João 5 e os Dez Mandamentos
+autoridade | Respeito às autoridades, segundo a Bíblia
+moral1 | Dez princípios morais que a classe pede para discutir
+visitamiss | Requisito: fazer uma visita missionária
+testj1 | Especialidade de Testemunho juvenil: ações
+textos1 | Testemunho juvenil: textos sobre volta de Jesus, sábado e morte
+textos2 | Testemunho juvenil: textos sobre salvação e juízo
+estudoirmao | Testemunho juvenil: dar um estudo bíblico
+sabadonat | Atividades na natureza para o sábado à tarde
+sabadoalegre | Como aproveitar o sábado: Isaías 58 e Mateus 12
+modestia | Modéstia cristã: roupa e aparência
+recreacao | Diversão boa, segundo os princípios cristãos
+moveiscamp | Pioneiria: móveis para o acampamento
+portal | Pioneiria: um portal para o acampamento
+ordem2 | Ordem unida: as palavras da formação
+voz | Ordem unida: comandar a unidade
+plantasrisco | Plantas que fazem mal: segurança no campo
+picadas2 | Picadas de cobra, aranha, escorpião e insetos
+terrenos | Caminhar no deserto, no pântano, no rio e na floresta
+norteagua | Especialidade de Vida silvestre: rumo, água e medidas
+silvestre2 | Especialidade de Vida silvestre: emergências
+silvestre3 | Especialidade de Vida silvestre: abrigo e pegadas
+# ---------- Guia
+votob1 | O Voto de Fidelidade da classe de Guia
+ano7 | Livro Servo de Deus e Amigo de Todos, cap. 5: o sentido da vida | @ano No capítulo 5, as conversas com Diego fazem Léo pensar no sentido da vida.
+poder1 | Livro No Poder do Espírito: os sermões de uma campal, em 1895 | @poder Primeiro, conheça o pregador e o tema dele.
+poder2 | Livro No Poder do Espírito: quatro dos sermões | @poder Agora, o que dizem alguns desses sermões.
+anjos1 | Apocalipse: a mensagem do primeiro anjo
+anjos2 | Apocalipse 14: a mensagem do segundo e do terceiro anjo
+igrejas1 | Apocalipse 2: cartas de Jesus às igrejas da Ásia
+igrejas2 | Apocalipse 3: as últimas cartas de Jesus às igrejas da Ásia
+pedras12 | Apocalipse 21: as pedras da Nova Jerusalém
+amor13 | 1 Coríntios 13: como Paulo descreve o amor
+promessa7 | 2 Crônicas 7:14 e Apocalipse 22: promessas de Deus
+combate | Duas cartas do Novo Testamento: coragem até o fim
+reino6 | Mateus 6: Jesus fala da ansiedade
+dons1 | Dons espirituais: o que são e para que servem
+dons2 | Dons espirituais: Romanos 12, 1 Coríntios 12 e Efésios 4
+dons3 | Dons espirituais no livro de Atos
+dons4 | 1 Coríntios 12: a igreja e seus membros
+sant1 | O santuário que Israel levava no deserto: as partes
+sant2 | O santuário de Israel: o que cada objeto ensinava
+sant3 | Levítico 16: o Dia da Expiação, feito uma vez no ano
+sant4 | Êxodo 28: as roupas de quem servia no santuário
+sant5 | Hebreus: o Sumo Sacerdote que cuida de nós hoje
+miller | Livro Nossa Herança: Guilherme Miller, pregador da volta de Jesus | @heranca Tudo começa com Guilherme Miller, que estudava as profecias da Bíblia.
+desapont | Livro Nossa Herança: os dias em que esperaram Jesus voltar | @heranca Muita gente esperava a volta de Jesus em 1844. Veja o que aconteceu.
+pionsab | História adventista: o sábado e os primeiros líderes | @heranca Depois de 1844, um pequeno grupo descobriu o sábado na Bíblia.
+organiz | Livro Nossa Herança: a Igreja Adventista ganha forma | @heranca Aqui, os grupos pequenos se juntam e viram uma Igreja organizada.
+clubehist | Livro Pioneiros Adventistas: a história dos Desbravadores | @pioneiros Esta lição conta como nasceu o nosso clube.
+brasil1 | História adventista no Brasil: as primeiras notícias | @heranca Esta lição conta como a mensagem adventista chegou ao Brasil.
+brasil2 | História adventista no Brasil: os primeiros convertidos | @heranca Agora, os primeiros adventistas do Brasil.
+brasil3 | História adventista na América do Sul: os missionários | @heranca Agora, os missionários que foram a lugares difíceis de alcançar.
+brasil4 | História adventista no Brasil: a Igreja se organiza | @heranca Agora, como a Igreja se organizou por aqui.
+at9 | Atos 9: a mudança na vida de Saulo, depois chamado Paulo
+at10 | Atos 10 a 12: Pedro e as pessoas de outros povos
+at13 | Atos 13 e 14: a primeira viagem missionária de Paulo
+at16 | Atos 16: Paulo e Silas na cidade de Filipos
+at17 | Atos 17 e 18: Paulo na Grécia
+at19 | Atos 19 e 20: a terceira viagem de Paulo
+at21 | Atos 21 a 26: Paulo é preso e se defende
+at27 | Atos 27 e 28: a viagem de Paulo, preso, pelo mar
+rm12 | Romanos 12 a 14: conselhos de Paulo para conviver
+co2 | 2 Coríntios: Paulo fala das suas lutas
+galg | Gálatas 5 e 6: a vida guiada pelo Espírito
+efesiosg | Efésios 5 e 6: a armadura do cristão
+fpcl | Filipenses 4 e Colossenses 3: cartas de Paulo
+tsg | 1 e 2 Tessalonicenses: cartas sobre a volta de Jesus
+timg | 1 e 2 Timóteo: cartas a um jovem pastor
+filemom | Filemom: uma carta sobre um escravo que fugiu
+hb11 | Hebreus 11: pessoas que confiaram em Deus
+tiagog | Carta de Tiago: fé que aparece nas atitudes
+pedrog | 1 e 2 Pedro: cartas para cristãos que sofriam
+joaog | Cartas de 1 João e de Judas
+ap1 | Apocalipse 1 e 7: as primeiras visões de João
+ap12 | Apocalipse 12: a mulher e o dragão
+ap13 | Apocalipse 13 e 14: as bestas e o monte Sião
+ap20 | Apocalipse 19 e 20: a vitória de Jesus e o milênio
+ap21 | Apocalipse 21: a nova Terra
+visitag | Visitar um doente e ajudar uma família
+evang1 | Evangelismo: falar de Jesus aos amigos
+evang2 | Evangelismo: contar o que Deus fez por você
+profiss1 | Escolha profissional: o trabalho aos olhos de Deus
+profiss2 | Escolha profissional: como decidir
+paisg | Relacionamento entre pais e filhos
+namorog | Amizade, paixão e namoro com respeito
+corpocriado | As mudanças do corpo na adolescência
+oitorem | Ensinar crianças sobre os remédios naturais
+vontade | Livro Temperança: como vencer maus hábitos | @temperanca Esta parte fala de como sair de um mau hábito.
+nutri1 | Especialidade de Nutrição: os grupos de alimentos
+nutri2 | Especialidade de Nutrição: vitaminas e minerais
+rotulos | Especialidade de Nutrição: ler embalagens
+cultfis | Especialidade de Cultura física: tipos de exercício
+organog | Como a Igreja Adventista e o clube se organizam
+orca1 | Especialidade de Orçamento familiar: entradas e gastos
+orca2 | Especialidade de Orçamento familiar: compras a prazo
+orca3 | Especialidade de Orçamento familiar: papéis e golpes
+ensinar2 | Como ensinar uma especialidade a outras pessoas
+infancia | Livro O Desejado de Todas as Nações, cap. 7: Jesus menino | @desejado
+ecog1 | Especialidade de Ecologia: as palavras principais
+ecog2 | Especialidade de Ecologia: a cadeia alimentar
+riovivo | Especialidade de Ecologia: a saúde dos rios
+conservag | Conservação ambiental: lixo, água e animais
+acampg | Liderança campestre: planejar um acampamento
+perdidog | Liderança campestre: quando o grupo se perde
+sabcampo | Liderança campestre: o sábado no acampamento
+arlivre | Pessoas da Bíblia que viveram ao ar livre
+liderja | Liderança campestre: ser um bom líder
+# ---------- Guia de Exploração
+mord1 | Especialidade de Mordomia: cuidar do que é de Deus
+mord2 | Especialidade de Mordomia: o uso do tempo
+mord3 | Especialidade de Mordomia: devolver e ofertar
+mord4 | Especialidade de Mordomia: dinheiro e talentos
+disc1 | Livro O Maior Discurso de Cristo, cap. 1 e 2 | @discurso Primeiro, o lugar do sermão e as bem-aventuranças.
+disc2 | Livro O Maior Discurso de Cristo, cap. 2 e 3 | @discurso Agora, o que Jesus disse sobre a nossa influência e sobre a Lei.
+disc3 | Livro O Maior Discurso de Cristo, cap. 4 e 5 | @discurso Agora, a esmola, a oração e o jejum.
+disc4 | Livro O Maior Discurso de Cristo, cap. 6 | @discurso No final, Jesus fala de julgar os outros e de pôr em prática o que Ele disse.
+influ1 | Livro Serviço Cristão: levar amigos a Jesus | @servico Esta lição usa o capítulo sobre métodos: o jeito de Jesus de se aproximar das pessoas.
+diacono1 | O trabalho dos diáconos e diaconisas na igreja
+lavapes | João 13: a cerimônia da Ceia do Senhor e o batismo
+abrigog1 | Vida silvestre: montar abrigos
+abrigog2 | Vida silvestre: o lugar certo para o abrigo
+mestrado | O Mestrado em Vida Campestre, um grupo de especialidades
+bullying1 | Temas da juventude: o bullying
+violencia1 | Temas da juventude: a violência
+drogasg | Temas da juventude: as drogas
+coracaoanimo | Temas da juventude: tristeza e saúde da mente
+pazconflito | Temas da juventude: resolver conflitos
+temapalestra | Temas da juventude: preparar uma palestra

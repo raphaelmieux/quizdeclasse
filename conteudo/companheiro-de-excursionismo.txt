@@ -9,7 +9,7 @@ A As cores :: O povo costuma dizer: verde das matas, amarelo das riquezas, azul 
 ? 1 Quantas estrelas tem a bandeira? :: 27 | 26 | 21 | 50 :: 26 estados e o Distrito Federal.
 P 1 Ligue a cor ao significado popular. :: Verde = Matas | Amarelo = Riquezas | Azul = Céu | Branco = Paz :: É assim que o povo costuma explicar.
 ? 2 Em que data a bandeira atual foi adotada? :: 19 de novembro de 1889 | 7 de setembro de 1822 | 15 de novembro de 1889 | 22 de abril de 1500 :: Por isso 19 de novembro é o Dia da Bandeira.
-O 2 De fora para dentro. :: Retângulo verde > Losango amarelo > Círculo azul > Faixa branca :: Desenhe nessa ordem que fica fácil!
+O 2 Monte a Bandeira do Brasil, de fora para dentro. {id:076407} :: Retângulo verde > Losango amarelo > Círculo azul > Faixa branca :: Desenhe nessa ordem que fica fácil!
 ? 2 As estrelas representam o céu de qual cidade? :: Rio de Janeiro | Brasília | São Paulo | Salvador :: Era a capital em 1889.
 V 2 Cada estrela fica no lugar em que o estado está no mapa. :: F :: As estrelas mostram o céu, não o mapa.
 ? 3 Que constelação da bandeira ajuda a achar o sul? :: Cruzeiro do Sul | Ursa Maior | Leão | Touro :: Ela brilha no centro do círculo azul. :: Enciclopédia, 15.13
@@ -48,7 +48,7 @@ A Vontade de ficar :: Ellen pediu para comer do fruto. Jesus disse que ainda nã
 ? 2 Quem eram Fitch e Stockman? :: Pregadores do advento que já tinham morrido | Irmãos de Ellen que moravam muito longe | Anjos que guiavam o povo pelo caminho | Reis que receberam coroas mais bonitas :: Por isso não viram o desapontamento de 1844.
 ? 2 Como estavam os animais na Nova Terra? :: Juntos e em paz | Presos | Brigando | Dormindo :: Leão, cordeiro, leopardo e lobo, todos juntos.
 ? 2 O que os salvos faziam fora da cidade? :: Cuidavam do campo e colhiam flores que não murcham | Dormiam o dia inteiro debaixo da árvore da vida | Construíam muros mais altos em volta da cidade | Vendiam as coroas para comprar casas maiores :: Na Nova Terra há trabalho feliz, louvor e natureza.
-O 2 Coloque a visão em ordem. :: Caminho estreito > Nuvem no oriente > Mortos em Cristo ressuscitam > Mar de vidro e coroas > Entrada na cidade :: Do caminho difícil à festa.
+O 2 O que Ellen White viu em sua primeira visão? Coloque em ordem. {id:c3641b} :: Caminho estreito > Nuvem no oriente > Mortos em Cristo ressuscitam > Mar de vidro e coroas > Entrada na cidade :: Do caminho difícil à festa.
 ? 2 Como Ellen se sentiu quando a visão terminou? :: Triste, com saudade daquele lugar | Com raiva por ter acordado | Sem lembrar de quase nada | Com medo de contar o que viu :: A Terra pareceu escura depois de ver o Céu.
 ? 3 Quando lembraram das provações, os salvos disseram: :: Que era fácil alcançar o Céu | Que não valeu a pena | Que queriam voltar | Que esqueceram Jesus :: Perto da glória, as dificuldades ficaram pequenas.
 
@@ -89,7 +89,7 @@ A Escolher bem :: Olhe o tamanho, as alças acolchoadas e a barrigueira, que pas
 ? 1 No lema, o que se tira da natureza? :: Fotos | Flores | Pedras | Conchas :: A lembrança vai na câmera e na memória.
 ? 2 Para que serve a barrigueira da mochila? :: Passar o peso para o quadril | Guardar a garrafa de água | Deixar a mochila mais bonita | Prender o boné e o casaco :: Os ombros agradecem.
 ? 2 O que deve ficar fácil de pegar? :: Capa de chuva, água e primeiros socorros | Pijama, travesseiro e livro de histórias | Comida do último dia e panelas | Saco de dormir e roupa de sábado :: Você pode precisar deles na trilha.
-O 2 Arrume em ordem. :: Fazer a lista > Separar o que é necessário > Embalar em sacos que não molham > Pôr o pesado perto das costas > Ajustar as alças :: Mochila boa começa na lista.
+O 2 Como preparar a mochila para uma caminhada? Coloque em ordem. {id:d039e7} :: Fazer a lista > Separar o que é necessário > Embalar em sacos que não molham > Pôr o pesado perto das costas > Ajustar as alças :: Mochila boa começa na lista.
 ? 3 A mochila puxa você para trás. O que fazer? :: Trazer o peso para perto das costas | Pendurar mais coisas fora | Andar mais rápido | Soltar as alças :: Peso longe do corpo desequilibra.
 ? 2 Qual é o jeito mais seguro de pôr uma mochila pesada? :: Dobrar os joelhos ou pedir ajuda a um companheiro | Jogar nas costas de uma vez, bem depressa | Puxar por uma alça só, girando o corpo | Dobrar as costas e deixar as pernas retas :: Assim você protege as costas.
 
@@ -114,7 +114,7 @@ A Sem panela :: O caderno pede 20 alimentos que dá para preparar sem utensílio
 ? 2 Como ocupar menos espaço com comida? :: Separar por refeição, sem as caixas | Levar tudo em latas grandes | Levar os vidros | Não levar comida :: E escreva o nome em cada saquinho.
 ? 2 Qual cardápio serve para 2 dias sem geladeira? :: Aveia, macarrão, lentilha e frutas | Leite aberto e queijo fresco | Maionese e salada | Iogurte e creme :: Alimentos secos aguentam a viagem.
 ? 2 Com quem e quando se cozinha no fogo? :: Com um adulto, onde é permitido | Sozinho, dentro da barraca | Perto do mato seco | Em qualquer lugar :: Fogo é ferramenta, não brinquedo.
-O 2 Antes de comer na trilha. :: Lavar as mãos > Preparar com água segura > Cozinhar bem > Comer > Guardar todo o lixo :: Barriga boa, caminhada boa.
+O 2 Hora de cozinhar na trilha. Coloque em ordem. {id:924ce9} :: Lavar as mãos > Preparar com água segura > Cozinhar bem > Comer > Guardar todo o lixo :: Barriga boa, caminhada boa.
 ? 3 Para a excursão, por que escolher alimentos de supermercado simples? :: São fáceis de achar e baratos | São os que mais pesam na mochila | São os que estragam mais rápido | São os únicos que têm sabor :: Não precisa de comida especial para acampar bem.
 
 L socorro2 | Saúde na trilha | AV.11 | Caderno Companheiro, p. 55–56; Enciclopédia, 15.14

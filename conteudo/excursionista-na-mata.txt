@@ -35,7 +35,7 @@ P 1 Ligue a palavra ao sentido. :: Honestidade = Falar e agir com verdade | Leal
 ? 2 Quem devolveu quatro vezes mais a quem tinha enganado? :: Zaqueu | Judas | Pilatos | Acã :: Justiça também conserta. :: Lucas 19:8
 ? 2 O que é integridade? :: Ser a mesma pessoa em todo lugar | Nunca errar em nada na vida | Saber falar bem em público | Ter muitos amigos :: Íntegro quer dizer “inteiro”.
 V 2 Pedir desculpas mostra fraqueza. :: F :: Precisa de coragem e de humildade.
-O 2 Uma decisão difícil, passo a passo. :: Parar e orar > Ver o que a Bíblia diz > Ouvir alguém maduro > Pensar em quem será afetado > Decidir e assumir :: Decisão boa aguenta a luz do dia.
+O 2 Você precisa tomar uma decisão difícil. Coloque os passos em ordem. {id:8eb798} :: Parar e orar > Ver o que a Bíblia diz > Ouvir alguém maduro > Pensar em quem será afetado > Decidir e assumir :: Decisão boa aguenta a luz do dia.
 ? 3 Um amigo passou a cola da prova para o grupo inteiro. Ninguém foi pego. O que combina com honestidade? :: Não usar e estudar para a sua nota | Usar só em uma questão difícil | Usar, já que todos usaram | Apagar depois da prova :: Nota limpa dorme bem.
 
 L visitamiss | A visita | AV.2 | Caderno Excursionista, p. 44
@@ -43,7 +43,7 @@ A O pedido do cartão :: Acompanhar o pastor ou o ancião numa visita missionár
 A Mais ouvir que falar :: Na visita, a pessoa é mais importante que o assunto.
 ? 1 Com quem você faz a visita pedida no cartão? :: Pastor ou ancião | Só com um amigo | Sozinho | Com um vendedor :: Você vai para aprender e ajudar. :: Caderno Excursionista, p. 44
 ? 2 O que preparar antes da visita? :: Combinar o horário e orar pela pessoa | Uma lista de erros que a pessoa cometeu | Um sermão de uma hora para ler lá | Uma surpresa: aparecer sem avisar :: Respeito pela casa dos outros.
-O 2 Uma boa visita, em ordem. :: Cumprimentar > Perguntar como estão > Ouvir > Ler um texto curto > Orar juntos > Despedir-se :: Curta e carinhosa.
+O 2 Como fazer uma boa visita missionária? Coloque em ordem. {id:05020a} :: Cumprimentar > Perguntar como estão > Ouvir > Ler um texto curto > Orar juntos > Despedir-se :: Curta e carinhosa.
 ? 2 Quanto tempo deve durar uma visita comum? :: Pouco, sem cansar a família | A tarde inteira | Até servirem o jantar | O tempo de um filme :: É melhor deixar saudade.
 ? 2 A pessoa contou um problema da família. O que você faz com isso? :: Guarda em segredo e ora por ela | Conta no grupo da unidade | Usa de exemplo no culto | Pergunta para os vizinhos :: Quem confia merece cuidado. Se for perigo, o pastor ou os pais precisam saber.
 V 1 Durante a visita, tudo bem ficar respondendo mensagens no celular. :: F :: Celular guardado diz: “você é importante”.
@@ -53,7 +53,7 @@ T testjuvenil | Testemunho juvenil | cidade | Voz Jovem | coracao
 L testj1 | Mãos à obra | AV.3 | Caderno Excursionista, p. 45
 A Uma especialidade de ação :: Trazer cinco pessoas ao culto, convidar amigos para o clube, distribuir literatura, recolher alimentos.
 A Contar depois :: Você relata quinze atividades. Anotar ajuda a lembrar o que Deus fez.
-? 1 Quantas pessoas a especialidade pede para trazer ao culto ou à Escola Sabatina? :: Cinco | Vinte | Uma | Doze :: Uma de cada vez, com amizade. :: Caderno Excursionista, p. 45
+? 1 A especialidade de Testemunho juvenil pede para trazer pessoas à igreja. Quantas? {id:88d077} :: Cinco | Vinte | Uma | Doze :: Uma de cada vez, com amizade. :: Caderno Excursionista, p. 45
 ? 1 Quantas unidades de literatura, no mínimo, na campanha? :: Vinte | Duas | Cinco | Mil :: Entregue com um sorriso. :: Caderno Excursionista, p. 45
 ? 2 Como entregar um folheto com respeito? :: Sorrir, oferecer e aceitar um “não” | Pôr na mão e sair correndo | Insistir até a pessoa pegar | Jogar um monte por cima do muro :: Folheto no chão vira lixo.
 ? 2 O que combina com uma campanha de alimentos? :: Conferir a validade antes de entregar | Levar o que está vencido em casa | Entregar em sacos rasgados | Postar fotos de quem recebeu :: Quem recebe merece o melhor e tem direito à privacidade.
@@ -72,7 +72,7 @@ P 2 Ligue o texto ao assunto. :: João 14:1–3 = Volta de Jesus | Êxodo 20:8�
 ? 2 Que outro texto fala da morte como sono? :: João 11:11–14 | Marcos 11:1–7 | Atos 3:1–8 | Lucas 2:41–52 :: Jesus disse que ia acordar Lázaro. :: João 11:11–14
 ? 2 Que texto conta que o sábado vem desde a Criação? :: Gênesis 2:1–3 | Lucas 15:1–7 | Rute 1:16 | Salmos 23:1 :: Muito antes do Sinai. :: Gênesis 2:1–3
 ? 2 Segundo Atos 1:11, como Jesus vai voltar? :: Do mesmo jeito que subiu | Em segredo, sem ninguém ver | Como um bebê, outra vez | Só em sonhos :: De forma real e visível. :: Atos 1:11
-O 2 Um jeito de decorar um texto. :: Ler e entender > Repetir em partes > Dizer inteiro sem olhar > Repetir no dia seguinte > Repetir na outra semana :: É assim que este app faz com você!
+O 2 Como decorar um texto da Bíblia? Coloque os passos em ordem. {id:349d0a} :: Ler e entender > Repetir em partes > Dizer inteiro sem olhar > Repetir no dia seguinte > Repetir na outra semana :: É assim que este app faz com você!
 V 2 Como a pessoa vai achar bonito, posso citar um texto fora do assunto. :: F :: Leia o que vem antes e depois. O contexto protege o sentido.
 ? 3 Uma colega perdeu a avó e pergunta: “Onde ela está agora?”. Como responder? :: Com carinho: descansando, até Jesus chamar | Com pressa: “morreu, acabou” | Com vinte textos seguidos no celular | Com uma história de fantasmas :: Primeiro o abraço. Depois a esperança. :: 1 Tessalonicenses 4:13–18
 
@@ -92,8 +92,8 @@ P 2 Ligue o texto ao assunto. :: Efésios 2:8 = Graça | João 3:3 = Conversão 
 L estudoirmao | Estudar com alguém | AV.3 | Caderno Excursionista, p. 45
 A Classe bíblica :: A especialidade pede ajudar em dez reuniões de classe bíblica e dar um estudo da Bíblia.
 A Pergunta aberta :: “O que chamou a sua atenção?” rende mais conversa do que “entendeu?”.
-? 1 Em quantas reuniões de classe bíblica a especialidade pede ajuda? :: Dez | Duas | Trinta | Uma :: Dá uns dois meses e meio de amizade. :: Caderno Excursionista, p. 45
-O 2 Um estudo bíblico simples. :: Orar > Ler o texto > Perguntar o que ele diz > Aplicar à vida > Convidar a uma decisão :: Quem ensina é o Espírito Santo.
+? 1 A especialidade de Testemunho juvenil pede para ajudar numa classe bíblica. Em quantas reuniões? {id:1a1ed6} :: Dez | Duas | Trinta | Uma :: Dá uns dois meses e meio de amizade. :: Caderno Excursionista, p. 45
+O 2 Você vai dar um estudo bíblico simples. Coloque em ordem. {id:aadd80} :: Orar > Ler o texto > Perguntar o que ele diz > Aplicar à vida > Convidar a uma decisão :: Quem ensina é o Espírito Santo.
 ? 2 Qual pergunta abre a conversa? :: “O que esse texto mostra sobre Deus?” | “Você não sabia disso, sabia?” | “Entendeu ou vou ter que repetir?” | “Está certo, não está?” :: Ela convida a pensar.
 ? 2 Surgiu uma pergunta que você não sabe. Qual é a melhor resposta? :: “Vou pesquisar e te conto no próximo” | “Isso não é importante” | “Não pode perguntar isso” | “Acho que é assim”, inventando :: Humildade gera confiança. Lembre de voltar com a resposta!
 ? 2 Como estudar bem a lição da Escola Sabatina? :: Um pouco por dia, com a Bíblia aberta | Tudo na sexta, bem depressa | Só ouvir no sábado de manhã | Ler as respostas do final :: Sete goles valem mais que um balde.
@@ -105,7 +105,7 @@ L sabadonat | Sábado à tarde lá fora | AV.4 | Caderno Excursionista, p. 46–
 A Cinco atividades :: O requisito pede cinco ideias na natureza para o sábado à tarde, com nome, participantes, materiais e descrição.
 A O alvo :: Voltar para casa conhecendo melhor o Criador.
 N Salmos 104:24 :: Quão numerosas são as tuas obras, SENHOR! Com sabedoria fizeste todas elas; a terra está cheia das tuas criaturas.
-? 1 Quantas atividades na natureza o requisito pede? :: Cinco | Duas | Doze | Vinte :: Dá mais de um mês de sábados! :: Caderno Excursionista, p. 46
+? 1 O cartão pede para planejar atividades na natureza para o sábado. Quantas? {id:87c019} :: Cinco | Duas | Doze | Vinte :: Dá mais de um mês de sábados! :: Caderno Excursionista, p. 46
 P 2 Ligue o nome à atividade. :: Trilha dos sentidos = Ouvir, cheirar e tocar | Caça à Criação = Achar algo de cada dia de Gênesis 1 | Salmo ilustrado = Desenhar a paisagem do texto | Orquestra da mata = Contar os cantos das aves :: Já são quatro. Falta inventar uma!
 ? 2 O que não pode faltar na ficha da atividade? :: Nome, participantes, materiais e descrição | Placar, juiz, tempo e prêmio | Preço, loja, marca e cor | Regra, multa, falta e pênalti :: Com ela, outra unidade pode repetir. :: Caderno Excursionista, p. 46
 ? 2 Qual atividade combina melhor com o sábado? :: Observar aves e agradecer por elas | Campeonato valendo troféu | Comprar mudas na feira | Treino pesado de corrida :: Sábado é para encontrar Deus e descansar.
@@ -153,8 +153,8 @@ T obraex | Mãos que constroem | rio | Construtor de Campo | barraca
 L moveiscamp | Cinco móveis | AV.5 | Caderno Excursionista, p. 48–49
 A O desafio :: Construir cinco móveis de acampamento e um portal para a unidade.
 A Primeiro pequeno :: O caderno mostra os projetos feitos em miniatura, com palitos de churrasco.
-? 1 Quantos móveis de acampamento o requisito pede? :: Cinco | Dois | Dez | Um :: E ainda um portal! :: Caderno Excursionista, p. 48
-? 1 Que material o caderno usa na miniatura? :: Palitos de churrasco | Blocos de gelo | Tijolos | Latas :: Errar no palito sai barato. :: Caderno Excursionista, p. 48
+? 1 O cartão pede para fazer móveis de acampamento. Quantos? {id:05bba3} :: Cinco | Dois | Dez | Um :: E ainda um portal! :: Caderno Excursionista, p. 48
+? 1 Antes do móvel de verdade, dá para fazer uma miniatura. Que material o caderno usa? {id:f77a19} :: Palitos de churrasco | Blocos de gelo | Tijolos | Latas :: Errar no palito sai barato. :: Caderno Excursionista, p. 48
 ? 2 Para que serve a miniatura? :: Testar a ideia antes de gastar material | Enfeitar a barraca do diretor | Vender na cantina do clube | Substituir o móvel de verdade :: Você descobre cedo onde falta apoio.
 ? 2 Se a miniatura usa 10 cm para cada metro, quanto mede nela uma mesa de 2 m? :: 20 cm | 2 cm | 12 cm | 200 cm :: Isso se chama escala: aqui, de 1 para 10.
 P 2 Ligue o móvel ao problema que ele resolve. :: Varal = Roupa molhada | Porta-panelas = Louça no chão | Banco = Gente comendo em pé | Sapateira = Barraca cheia de lama :: Só construa o que o campo precisa.
@@ -168,7 +168,7 @@ A Dá as boas-vindas :: O portal mostra o nome da unidade e a criatividade de to
 A Peso no alto :: Tudo que fica acima da cabeça precisa de base firme, amarra revisada e um adulto conferindo.
 ? 1 Quem confere o portal antes de alguém passar? :: Um adulto que entende de pioneiria | O mais corajoso da unidade | O primeiro visitante | Quem fez a placa :: Portal bonito é portal em pé.
 ? 2 O que impede o portal de tombar para a frente ou para trás? :: Cordas esticadas dos dois lados | Uma placa maior no alto | Bandeiras coloridas nas pontas | Pedras em cima da travessa :: As cordas se chamam estais. Sinalize para ninguém tropeçar.
-O 2 Coloque em ordem. :: Desenhar o projeto > Separar varas e cordas > Montar deitado no chão > Levantar com adultos > Prender as cordas :: Quase tudo se amarra com os pés no chão.
+O 2 A unidade vai construir um portal de varas. Coloque em ordem. {id:1ffb39} :: Desenhar o projeto > Separar varas e cordas > Montar deitado no chão > Levantar com adultos > Prender as cordas :: Quase tudo se amarra com os pés no chão.
 ? 2 Durante a montagem, onde ficam os curiosos? :: Longe, fora do alcance da queda | Embaixo, ajudando a olhar | Sentados na travessa | Encostados nas varas :: Uma distância maior que a altura do portal.
 ? 2 Começou um vento forte. O que fazer com o portal? :: Afastar todos e avisar o adulto | Segurar com as mãos | Subir para apertar o nó | Pendurar mais enfeites :: Vento empurra placa como se fosse vela de barco.
 V 2 Posso subir no portal para tirar uma foto. :: F :: Ele foi feito para passar por baixo, não para escalar.
@@ -188,7 +188,7 @@ V 2 Na ordem unida, cada um faz o movimento quando se sentir pronto. :: F :: Tod
 L voz | A voz de comando | AV.10 | Caderno Excursionista, p. 56; Enciclopédia, 15.13
 A Três partes :: Advertência chama a atenção. Comando diz o que será feito. Execução manda fazer.
 A Marcar o passo :: Há passo ordinário, passo acelerado e passo de estrada, mais livre, para caminhadas.
-O 2 Coloque a voz de comando em ordem. :: Advertência > Comando propriamente dito > Execução :: Por exemplo: “Unidade! Direita… Volver!” :: Caderno Excursionista, p. 56
+O 2 Toda ordem na formação tem três partes. Coloque em ordem. {id:7d8475} :: Advertência > Comando propriamente dito > Execução :: Por exemplo: “Unidade! Direita… Volver!” :: Caderno Excursionista, p. 56
 P 2 Em “Unidade! Direita… Volver!”, ligue as partes. :: Unidade! = Advertência | Direita = Comando | Volver! = Execução :: Só se mexe na última. :: Caderno Excursionista, p. 56
 ? 1 Que passo é mais livre, próprio para longas caminhadas? :: Passo de estrada | Passo ordinário | Passo acelerado | Passo lateral :: Mantém o grupo junto, sem marcar o ritmo. :: Caderno Excursionista, p. 56
 ? 2 Por que há uma pausa antes da execução? :: Para todos se prepararem | Para o líder respirar fundo | Para contar os presentes | Para o grupo conversar :: Sem pausa, cada um vira numa hora.

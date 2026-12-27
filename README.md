@@ -25,6 +25,9 @@ Todas as doze classes estão prontas.
 - Pergunta errada volta na mesma lição, em outro formato, e de novo no dia seguinte.
 - Pergunta certa volta em 3, 7, 14, 30 e 60 dias.
 - O relógio só aparece no desafio do fim de cada trecho. Assuntos de segurança ficam fora dele.
+- Cada lição acontece na mesma paisagem do mapa.
+- As respostas erradas voltam no fim da fase, e ninguém sai sem corrigir. Se a página fechar antes, a correção espera na próxima vez.
+- Acertos seguidos formam um combo, comemorado em 3, 5, 8, 10, 15 e 20, e depois a cada 10.
 - O progresso fica no navegador. O backup no Google é opcional: veja [docs/backup-google.md](docs/backup-google.md).
 
 ## Publicar no GitHub Pages

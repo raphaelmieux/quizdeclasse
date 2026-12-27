@@ -120,6 +120,7 @@ const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart
 function comecarLicao(n) {
   const { aquecer, questoes } = M.montarLicao(todas(), n.licao, estado);
   const aula = n.licao.aula.map((c) => ({ tipo: 'aula', ...c }));
+  if (n.licao.abre) aula.unshift({ tipo: 'aula', etq: 'Antes de começar', t: n.licao.nome, x: n.licao.abre });
   comecar({ no: n, titulo: n.licao.nome, questoes: [...aquecer, ...aula, ...questoes] });
 }
 function comecarDesafio(n) {
@@ -158,6 +159,8 @@ function comecar(s) {
   } else proxima();
 }
 
+// a paisagem do mapa onde a fase está; revisão e correção solta ficam no acampamento, à noite
+const lugarDe = (s) => { const n = s.no || s.ondeFoi; return n ? atual().trechos[n.trecho].paisagem : 'noite'; };
 function proxima() {
   const s = sessao, q = s.fila[0];
   if (!q) return s.tempo ? fimDesafio(false) : s.aoFim ? s.aoFim() : fimSessao();
@@ -168,7 +171,7 @@ function proxima() {
     return proxima();
   }
   const pct = Math.round((s.feitas / s.total) * 100);
-  const lugar = s.no || s.ondeFoi, p = lugar ? atual().trechos[lugar.trecho].paisagem : 'noite';
+  const p = lugarDe(s);
   app.className = `t-sessao ${s.tempo ? 'desafio' : ''}`;
   if (app.dataset.p !== p || !$('.mesa')) { app.innerHTML = `${A.cenario(p)}<div class="mesa"></div>`; app.dataset.p = p; }
   $('.mesa').innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}<b class="combo" ${s.seguidas > 1 ? '' : 'hidden'}>${s.seguidas > 1 ? placar(s.seguidas) : ''}</b></header><main class="q">${q.tipo === 'aula' || q.tipo === 'aviso' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
@@ -180,7 +183,7 @@ function proxima() {
 const referencia = (q) => q.nvi ? `${esc(q.t || q.fonte)}, NVI` : '';
 const placar = (n) => `${A.icone('fogo', 24)}<span aria-label="Combo de ${n} acertos">x${n}</span>`;
 const placaAssunto = (texto) => `<p class="assunto placa-a">${esc(texto)}</p>`;
-const cartao = (c) => `${c.tipo === 'aviso' ? '' : placaAssunto(assunto(sessao.no.licao))}<div class="fala alto"><div class="balao"><p class="etq">${c.tipo === 'aviso' ? 'Quase lá' : c.nvi ? 'Versículo' : 'Para aprender'}</p><h1>${esc(c.t)}</h1><p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}</div>${A.tigre(true, 'm')}</div><button class="forte fim" data-segue>${c.tipo === 'aviso' ? 'Corrigir' : 'Entendi'}</button>`;
+const cartao = (c) => `${c.tipo === 'aviso' ? '' : placaAssunto(assunto(sessao.no.licao))}<div class="fala alto"><div class="balao"><p class="etq">${c.tipo === 'aviso' ? 'Quase lá' : c.etq || (c.nvi ? 'Versículo' : 'Para aprender')}</p><h1>${esc(c.t)}</h1><p>${c.nvi ? '“' : ''}${esc(c.x)}${c.nvi ? '”' : ''}</p>${c.nvi ? `<p class="fonte">${referencia(c)}</p>` : ''}</div>${A.tigre(true, 'm')}</div><button class="forte fim" data-segue>${c.tipo === 'aviso' ? 'Corrigir' : 'Entendi'}</button>`;
 
 const INSTR = { ord: 'Arraste ou toque para pôr em ordem', par: 'Toque em um item e depois no par dele', pistas: 'Quem é? Peça mais pistas se precisar', vf: 'Certo ou errado?' };
 function pergunta(q) {
@@ -193,7 +196,7 @@ function pergunta(q) {
   if (q.tipo === 'ord') { q.ordem = []; corpo = `<ol class="casas">${q.itens.map(() => '<li></li>').join('')}</ol><div class="banco">${mexer(q.itens).map((o) => `<button data-o="${esc(o)}">${esc(o)}</button>`).join('')}</div><button class="forte" data-conferir disabled>Conferir</button>`; }
   if (q.tipo === 'par') { q.falhas = 0; q.feitos = 0; corpo = `<div class="pares"><div>${M.embaralhar(q.pares).map((p) => `<button data-e="${esc(p[0])}" aria-pressed="false">${esc(p[0])}</button>`).join('')}</div><div>${M.embaralhar(q.pares).map((p) => `<button data-d="${esc(p[1])}">${esc(p[1])}</button>`).join('')}</div></div>`; }
   const enun = `<div class="fala ${q.tipo === 'par' || q.tipo === 'ord' || q.p.length > 95 ? 'menor' : ''}">${A.tigre()}<div class="balao"><p class="etq">${etq}</p><h1>${esc(q.p).replace('____', '<span class="lacuna"><span class="so-leitor">lacuna</span></span>')}</h1></div></div>`;
-  return `${placaAssunto(assunto(q.licao))}${enun}${corpo}`;
+  return `${q.tipo === 'pistas' ? '' : placaAssunto(assunto(q.licao))}${enun}${corpo}`;
 }
 // nunca entregar a sequência já pronta
 const mexer = (itens) => { let r; do r = M.embaralhar(itens); while (r.every((x, i) => x === itens[i])); return r; };
@@ -351,7 +354,7 @@ function fimSessao() {
   som('fim');
   const f = M.fogueira(estado), tudo = s.errou.size === 0;
   const depois = s.depois;
-  tela(`<main class="vitoria simples">${A.tigre(true, 'g')}<h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira${s.errou.size ? ' e corrigiu todas as outras' : ''}.</p>${s.melhor > 2 ? `<div class="mini-fogo">${A.icone('estrela', 32)}<b>Melhor combo: x${s.melhor}</b></div>` : ''}${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${botaoNuvem()}${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : ''}</div></main>`, { classe: 't-vitoria chao-ouro' });
+  tela(`${A.cenario(lugarDe(s))}<main class="vitoria simples">${A.tigre(true, 'g')}<div class="quadro"><h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira${s.errou.size ? ' e corrigiu todas as outras' : ''}.</p>${s.melhor > 2 ? `<div class="mini-fogo">${A.icone('estrela', 32)}<b>Melhor combo: x${s.melhor}</b></div>` : ''}${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${botaoNuvem()}${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : ''}</div></div></main>`, { classe: 't-vitoria t-fim' });
 }
 
 function fimDesafio(acabouTempo) {
@@ -364,7 +367,7 @@ function fimDesafio(acabouTempo) {
     M.marcarDia(estado); guardar();
     const fracas = [...new Set([...s.errou, ...s.fila.map((q) => q.id)])];
     s.fracas = fracas;
-    return tela(`<main class="vitoria simples">${A.tigre(false, 'm')}<h1>${acabouTempo ? 'O tempo acabou!' : s.primeiras >= 6 ? 'Foi por pouco!' : 'Ainda dá!'}</h1><p>Você acertou <b>${s.primeiras}</b>. O distintivo pede ${M.MINIMO_DESAFIO}.</p><p>Você não perdeu nada. Os melhores trilheiros treinam o trecho difícil e voltam.</p><div class="op"><button class="forte" data-acao="fracas">${s.errou.size ? 'Corrigir e treinar' : 'Treinar o que faltou'}</button>${s.errou.size ? '' : '<button class="leve" data-acao="repetir">Tentar de novo já</button><button class="leve" data-acao="trilha">Voltar à trilha</button>'}</div></main>`, { classe: 't-vitoria chao-ouro' });
+    return tela(`${A.cenario(lugarDe(s))}<main class="vitoria simples">${A.tigre(false, 'm')}<div class="quadro"><h1>${acabouTempo ? 'O tempo acabou!' : s.primeiras >= 6 ? 'Foi por pouco!' : 'Ainda dá!'}</h1><p>Você acertou <b>${s.primeiras}</b>. O distintivo pede ${M.MINIMO_DESAFIO}.</p><p>Você não perdeu nada. Os melhores trilheiros treinam o trecho difícil e voltam.</p><div class="op"><button class="forte" data-acao="fracas">${s.errou.size ? 'Corrigir e treinar' : 'Treinar o que faltou'}</button>${s.errou.size ? '' : '<button class="leve" data-acao="repetir">Tentar de novo já</button><button class="leve" data-acao="trilha">Voltar à trilha</button>'}</div></div></main>`, { classe: 't-vitoria t-fim' });
   }
   const antes = estado.rec[n.id], tempo = Math.max(1, Math.round(s.gasto)), recorde = !antes || tempo < antes, novo = !estado.dist[n.id];
   if (recorde) estado.rec[n.id] = tempo;
@@ -434,7 +437,7 @@ function telaAjustes(aviso = '') {
     <section class="painel">${chave('musica', 'Música de fundo', 'Trilha 8-bit durante o jogo')}${chave('som', 'Sons', 'Toques de acerto e de festa')}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
     ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda só o progresso do jogo, numa pasta escondida da conta. O app não vê seu nome, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
     <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
-    <section class="painel creditos"><h2>Sobre</h2><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira (CPB), em <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi (CPB), em <i>Além da Magia</i>, de Denis Cruz (CPB), no artigo “John Nevins Andrews: um legado de missão”, de Edmilson Marçal (Centro de Pesquisas Ellen G. White, 2023), e em <i>Caminho a Cristo</i> e <i>Primeiros Escritos</i>, de Ellen G. White. Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
+    <section class="painel creditos"><h2>Sobre</h2><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira, <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi, <i>Além da Magia</i>, de Denis Cruz, <i>A História da Vida</i>, <i>Expedição Galápagos</i> e <i>Nos Bastidores da Mídia</i>, de Michelson Borges, todos da CPB, em <i>No Poder do Espírito</i>, <i>Nossa Herança</i> e <i>Pioneiros Adventistas</i>, no artigo “John Nevins Andrews: um legado de missão”, de Edmilson Marçal (Centro de Pesquisas Ellen G. White, 2023), e nos livros de Ellen G. White: <i>Caminho a Cristo</i>, <i>Primeiros Escritos</i>, <i>Temperança</i>, <i>O Desejado de Todas as Nações</i>, <i>O Maior Discurso de Cristo</i>, <i>Serviço Cristão</i> e <i>A Ciência do Bom Viver</i>. Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
 }
 
 // o Google encerra a permissão depois de uma hora: aí a criança salva com um toque no fim da fase

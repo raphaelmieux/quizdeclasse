@@ -66,7 +66,7 @@ V 2 A Bíblia diz que o fruto proibido era uma maçã. :: F :: A Bíblia fala s�
 ? 2 Qual era o trabalho de Abel? :: Cuidar de ovelhas | Cultivar a terra | Construir barcos | Vender tecidos :: Abel era pastor; Caim era lavrador. :: Gênesis 4:2
 ? 2 O que Deus fez antes de Caim atacar Abel? :: Avisou Caim do perigo | Mandou Abel embora | Escondeu Abel | Ficou em silêncio :: Deus falou com Caim e o avisou para dominar o pecado. :: Gênesis 4:6–7
 ? 3 Quem ficou guardando o caminho da árvore da vida? :: Querubins | Noé e os filhos | Leões | Caim :: Quando o casal saiu do jardim, querubins guardaram o caminho. :: Gênesis 3:24
-O 2 O que aconteceu primeiro? :: Deus forma Adão > Deus faz a mulher > O casal come o fruto > Saem do jardim > Caim mata Abel :: A história vai do jardim perfeito até a dor do primeiro crime.
+O 2 Coloque em ordem o que aconteceu com Adão e Eva no jardim. {id:ae89b4} :: Deus forma Adão > Deus faz a mulher > O casal come o fruto > Saem do jardim > Caim mata Abel :: A história vai do jardim perfeito até a dor do primeiro crime.
 
 L diluvio | Noé e Babel | II.6 | Gênesis 6–9 e 11
 A Um barco gigante :: O mundo estava cheio de violência. Deus mandou Noé construir a arca e salvou a família dele e os animais.
@@ -158,7 +158,7 @@ A Pão do céu :: No deserto, Deus mandou o maná. Na sexta-feira caía em dobro
 ? 2 O que aconteceu com as águas amargas de Mara? :: Ficaram doces | Viraram sangue | Secaram | Congelaram :: Deus mostrou a Moisés uma madeira para jogar na água. :: Êxodo 15:23–25
 ? 3 Quem segurou as mãos de Moisés na batalha contra Amaleque? :: Arão e Hur | Josué e Calebe | Jetro e Gérson | Judá e Levi :: Enquanto as mãos ficavam erguidas, Israel vencia. :: Êxodo 17:12
 ? 3 Que conselho Jetro deu a Moisés? :: Dividir o trabalho com outros líderes | Voltar ao Egito | Trabalhar mais horas | Parar de julgar o povo :: Bons líderes sabem delegar. :: Êxodo 18
-O 2 Coloque a viagem em ordem. :: Noite da Páscoa > Travessia do mar > Águas de Mara > Maná no deserto > Conselho de Jetro :: Do Egito ao Sinai, Deus cuidou de cada passo. :: Êxodo 12–18
+O 2 Israel saiu do Egito. Coloque a viagem em ordem. {id:c82407} :: Noite da Páscoa > Travessia do mar > Águas de Mara > Maná no deserto > Conselho de Jetro :: Do Egito ao Sinai, Deus cuidou de cada passo. :: Êxodo 12–18
 
 L sinai | O Sinai e o santuário | II.6 | Êxodo 19–40
 A Os Dez Mandamentos :: No monte Sinai, Deus deu ao povo os Dez Mandamentos, a lei do amor a Deus e às pessoas.

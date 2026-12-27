@@ -65,7 +65,7 @@ N 1 Reis 3:9 :: Dá, pois, ao teu servo um coração cheio de discernimento para
 ? 2 Quem ungiu Salomão com óleo? :: O sacerdote Zadoque | O general Joabe | O sacerdote Eli | O príncipe Adonias :: O profeta Natã estava junto. :: 1 Reis 1:38–39
 ? 2 Com Davi já velho, quem tentou ficar com o trono? :: Adonias | Roboão | Joiada | Jônatas :: Quando soube da unção, ele correu e agarrou as pontas do altar. :: 1 Reis 1
 ? 2 Duas mulheres diziam ser mãe do mesmo bebê. Como o rei descobriu? :: Pelo amor da mãe verdadeira | Pela cor dos olhos do bebê | Pelo relato de um vizinho | Por um sorteio no palácio :: A mãe de verdade preferiu perder o filho a vê-lo ferido. :: 1 Reis 3:16–28
-O 2 Coloque em ordem. :: Adonias tenta ser rei > Salomão é ungido > Deus aparece em Gibeão > O rei julga o caso do bebê :: A sabedoria veio como resposta de oração. :: 1 Reis 1; 3
+O 2 Davi está velho, e Israel precisa de um novo rei. Coloque em ordem. {id:8e1741} :: Adonias tenta ser rei > Salomão é ungido > Deus aparece em Gibeão > O rei julga o caso do bebê :: A sabedoria veio como resposta de oração. :: 1 Reis 1; 3
 ? 2 Sobre o que Salomão também falava, segundo 1 Reis 4? :: Plantas e animais | Barcos a vapor | Reis do futuro | Letras do Egito :: Do cedro até o hissopo que cresce no muro! Era um pesquisador. :: 1 Reis 4:33
 ? 3 Na véspera de uma decisão difícil, o que aprender com Salomão? :: Pedir sabedoria a Deus | Fazer o que der vontade | Copiar o mais popular | Fugir da decisão :: Tiago 1:5 repete essa promessa para nós.
 
@@ -92,7 +92,7 @@ A Norte e sul :: O norte ficou com o nome de Israel. O sul, com Jerusalém, pass
 ? 2 Que conselho Roboão seguiu? :: O dos jovens, de ser duro | O dos anciãos, de servir | O do profeta, de jejuar | O da rainha, de viajar :: Ele prometeu peso maior, e o povo foi embora. :: 1 Reis 12:6–14
 ? 2 O que Jeroboão colocou em Betel e em Dã? :: Bezerros de ouro | Tábuas da Lei | Torres de vigia | Escolas de profetas :: Ele não queria que o povo fosse a Jerusalém. :: 1 Reis 12:28–29
 P 2 Ligue ao reino ou à pessoa. :: Reino do norte = Israel | Reino do sul = Judá | Primeiro rei do norte = Jeroboão | Profeta da capa = Aías :: Isso ajuda a entender todos os livros dos Reis. :: 1 Reis 11–12
-O 2 Coloque em ordem. :: Salomão se afasta de Deus > Aías rasga a capa > Roboão responde com dureza > O reino se divide :: Uma escolha errada foi puxando a outra. :: 1 Reis 11–12
+O 2 Como o reino de Israel se dividiu? Coloque em ordem. {id:3baf37} :: Salomão se afasta de Deus > Aías rasga a capa > Roboão responde com dureza > O reino se divide :: Uma escolha errada foi puxando a outra. :: 1 Reis 11–12
 ? 3 Você virou capitão e a unidade pede menos bronca. O que Roboão devia ter feito? :: Ouvir e servir o povo | Gritar ainda mais | Trocar todos do grupo | Fingir que não ouviu :: Os anciãos disseram: se servir ao povo, ele ficará com você. :: 1 Reis 12:7
 
 T elias | Elias, o corajoso | montanha | Fogo no Altar | fogo
@@ -106,7 +106,7 @@ A Todo dia, o bastante :: Corvos levavam comida. Depois, a farinha e o azeite de
 ? 2 O que a viúva de Sarepta tinha em casa? :: Farinha e azeite, bem pouco | Peixe e mel, em potes | Carne e leite, de sobra | Uvas e figos, em cestos :: Ela ia fazer a última refeição com o filho. :: 1 Reis 17:12
 ? 2 O que aconteceu com a farinha e o azeite? :: Não acabaram | Viraram ouro | Foram roubados | Estragaram :: Deus cuidou dos três durante a seca. :: 1 Reis 17:16
 ? 2 Quando o filho da viúva morreu, o que Elias fez? :: Orou, e o menino viveu | Foi buscar um médico | Fugiu para o deserto | Mandou chamar o rei :: Ele clamou a Deus três vezes. :: 1 Reis 17:21–22
-O 2 Coloque em ordem. :: Elias anuncia a seca > Os corvos levam comida > O riacho seca > A viúva reparte o pão > O filho dela volta a viver :: Quando uma porta fechou, Deus já tinha outra. :: 1 Reis 17
+O 2 O profeta Elias vive um tempo de seca. Coloque a história em ordem. {id:67d1bd} :: Elias anuncia a seca > Os corvos levam comida > O riacho seca > A viúva reparte o pão > O filho dela volta a viver :: Quando uma porta fechou, Deus já tinha outra. :: 1 Reis 17
 ? 3 A viúva repartiu antes de sobrar. O que isso ensina? :: Generosidade é confiar em Deus | Só rico pode ajudar alguém | É melhor esconder a comida | Ajudar sempre dá prejuízo :: Ela deu o pouco que tinha e não faltou.
 
 L carmelo | O fogo no Carmelo | II.3 | Caderno Pesquisador, p. 13; 1 Reis 18
@@ -119,7 +119,7 @@ A Oração curta :: Os profetas de Baal gritaram o dia inteiro. Elias fez uma or
 ? 2 Quantas pedras Elias usou no altar? :: Doze | Sete | Três | Quarenta :: Uma para cada tribo, mesmo com o reino dividido. :: 1 Reis 18:31
 ? 2 “Titubear para um lado e para outro” quer dizer: :: Ficar em dúvida, sem decidir | Dançar em volta do altar | Andar perdido pelo monte | Trabalhar em dois lugares :: Elias queria uma decisão. :: 1 Reis 18:21
 ? 2 Que sinal pequeno apareceu antes da grande chuva? :: Uma nuvem do tamanho da mão | Um arco de sete cores | Um corvo com um ramo | Um trovão no meio da noite :: O ajudante olhou para o mar sete vezes. :: 1 Reis 18:44
-O 2 Coloque em ordem. :: Os profetas de Baal gritam > Elias conserta o altar > Jogam água na lenha > Cai fogo do céu > Volta a chover :: Que dia! :: 1 Reis 18
+O 2 Elias desafia os profetas de Baal no monte Carmelo. Coloque em ordem. {id:687859} :: Os profetas de Baal gritam > Elias conserta o altar > Jogam água na lenha > Cai fogo do céu > Volta a chover :: Que dia! :: 1 Reis 18
 V 2 Baal respondeu aos profetas dele no fim da tarde. :: F :: Não houve voz nem resposta: Baal não existia de verdade. :: 1 Reis 18:29
 
 L horebe | A voz mansa e a vinha | II.3 | Caderno Pesquisador, p. 13; 1 Reis 19; 21
@@ -154,12 +154,12 @@ A Um general doente :: Naamã comandava o exército da Síria, mas tinha lepra.
 A Uma voz pequena :: Uma menina israelita, levada como serva, contou que havia um profeta capaz de ajudar.
 A Sete mergulhos :: A ordem parecia simples demais, e ele quase foi embora com raiva.
 ? 1 Que doença Naamã tinha? :: Lepra | Febre | Cegueira | Surdez :: Era uma doença de pele muito temida. :: 2 Reis 5:1
-? 1 Quantas vezes ele mergulhou no Jordão? :: Sete | Três | Doze | Uma :: A pele ficou como a de um menino. :: 2 Reis 5:14
+? 1 Quantas vezes Naamã mergulhou no rio Jordão? {id:221989} :: Sete | Três | Doze | Uma :: A pele ficou como a de um menino. :: 2 Reis 5:14
 ? 2 Quem falou do profeta para a família de Naamã? :: Uma menina israelita | O rei da Síria | Um soldado ferido | O irmão de Eliseu :: Ela era serva numa casa estrangeira e mesmo assim quis o bem dele. :: 2 Reis 5:2–3
 ? 2 Por que Naamã ficou bravo? :: Achou a ordem simples demais | Achou o preço muito alto | O rio estava congelado | Eliseu não era de Israel :: Ele esperava um espetáculo. Deus pediu obediência. :: 2 Reis 5:11–12
 ? 2 O que Eliseu fez com os presentes de Naamã? :: Não aceitou | Dividiu com o rei | Vendeu no mercado | Guardou no Templo :: A cura era presente de Deus, sem preço. :: 2 Reis 5:16
 ? 2 O que Geazi, o ajudante, fez de errado? :: Mentiu para ficar com presentes | Contou a cura para o povo | Dormiu durante a viagem | Quebrou o vaso do profeta :: A ganância trouxe a doença para ele. :: 2 Reis 5:20–27
-O 2 Coloque em ordem. :: A menina fala do profeta > Naamã viaja até Eliseu > Fica bravo com a ordem > Mergulha sete vezes > É curado :: Os servos o ajudaram a mudar de ideia. :: 2 Reis 5
+O 2 O general Naamã tem lepra. Coloque a história em ordem. {id:afc382} :: A menina fala do profeta > Naamã viaja até Eliseu > Fica bravo com a ordem > Mergulha sete vezes > É curado :: Os servos o ajudaram a mudar de ideia. :: 2 Reis 5
 ? 3 Você é o mais novo do grupo e sabe algo que pode ajudar. O que a menina faria? :: Falaria com carinho | Ficaria calada por medo | Contaria só vantagens | Esperaria virar adulta :: Tamanho não mede coragem. :: 2 Reis 5:3
 
 L cerco | Exércitos invisíveis | II.3 | Caderno Pesquisador, p. 13; 2 Reis 6–7
@@ -196,7 +196,7 @@ A Ouvir e mudar :: O rei ouviu a leitura, rasgou as roupas de tristeza e foi bus
 ? 1 O que foi achado no Templo? :: O Livro da Lei | A arca de Noé | A coroa de Davi | O cajado de Moisés :: Estava esquecido dentro da casa de Deus! :: 2 Reis 22:8
 ? 2 Quem encontrou o livro? :: Hilquias, o sacerdote | Hulda, a profetisa | Neemias, o copeiro | Hirão, o rei :: Ele o entregou a Safã, que leu para o rei. :: 2 Reis 22:8–10
 ? 2 O que Josias fez ao ouvir a leitura? :: Rasgou as roupas, triste | Mandou guardar de novo | Riu do que estava escrito | Jogou o livro no fogo :: Rasgar as roupas mostrava dor e arrependimento. :: 2 Reis 22:11
-? 2 Que profetisa ele consultou? :: Hulda | Débora | Miriã | Ana :: Deus também falou por meio de mulheres. :: 2 Reis 22:14
+? 2 Que profetisa o rei Josias mandou consultar? {id:77e0a6} :: Hulda | Débora | Miriã | Ana :: Deus também falou por meio de mulheres. :: 2 Reis 22:14
 P 2 Ligue a pessoa ao que fez. :: Josias = Rei que ouviu a Lei | Hilquias = Achou o livro | Hulda = Deu a mensagem de Deus | Safã = Leu o livro para o rei :: Trabalho de equipe! :: 2 Reis 22
 V 1 A Bíblia pode ficar “perdida” mesmo dentro de casa. :: V :: Basta ficar fechada. Abra a sua hoje!
 ? 3 Lendo a Bíblia, você percebe que está fazendo algo errado. O que faz um “Josias”? :: Pede perdão e muda | Fecha o livro depressa | Procura outro livro | Espera ficar adulto :: Ouvir de verdade é mudar.
@@ -210,7 +210,7 @@ A Não foi o fim :: Setenta anos depois, Ciro, rei da Pérsia, deixou o povo vol
 ? 2 Quem era o último rei de Judá? :: Zedequias | Josias | Roboão | Joás :: Ele tentou fugir à noite e foi capturado. :: 2 Reis 25:1–7
 ? 2 Por que Deus mandou tantos mensageiros? :: Tinha compaixão do povo | Queria assustar os reis | Gostava de repetir avisos | Precisava de mais soldados :: Aviso é sinal de amor. :: 2 Crônicas 36:15
 ? 2 Quem permitiu a volta para Jerusalém? :: Ciro, rei da Pérsia | Faraó, rei do Egito | Acabe, rei de Israel | Hirão, rei de Tiro :: Ele mandou reconstruir o Templo. :: 2 Crônicas 36:22–23
-O 2 Coloque em ordem. :: Josias acha a Lei > O povo zomba dos avisos > Babilônia queima Jerusalém > Judá vive no exílio > Ciro deixa o povo voltar :: A última palavra foi de esperança. :: 2 Reis 22–25; 2 Crônicas 36
+O 2 Como Jerusalém caiu? Coloque os fatos em ordem. {id:b8a8e9} :: Josias acha a Lei > O povo zomba dos avisos > Babilônia queima Jerusalém > Judá vive no exílio > Ciro deixa o povo voltar :: A última palavra foi de esperança. :: 2 Reis 22–25; 2 Crônicas 36
 ? 3 Três pessoas que amam você deram o mesmo aviso. O que a história de Judá ensina? :: Parar e escutar | Rir dos conselhos | Fazer o contrário | Trocar de amigos :: Quem avisa com amor merece atenção.
 
 T retorno | De volta para casa | cidade | Pedra e Colher | engrenagem
@@ -224,7 +224,7 @@ A Ler e explicar :: Esdras leu a Lei em voz alta, e os levitas ajudavam o povo a
 ? 2 No reinado de quem o Templo ficou pronto? :: Dario | Davi | Acabe | Faraó :: Foi terminado apesar das paradas e da oposição. :: Esdras 6:15
 ? 2 O que os levitas faziam durante a leitura? :: Explicavam para todos entenderem | Tocavam trombetas sem parar | Vendiam cópias do livro | Contavam quem estava ali :: Entender é mais do que ouvir. :: Neemias 8:7–8
 ? 2 O povo chorou ao ouvir a Lei. O que os líderes disseram? :: Que a alegria do Senhor é a força | Que era para chorar o dia todo | Que voltassem à Babilônia | Que jogassem o livro fora :: Aprender de Deus termina em alegria e partilha. :: Neemias 8:10
-O 2 Coloque em ordem. :: Ciro autoriza a volta > O altar é reconstruído > Colocam os alicerces > O Templo fica pronto :: Um passo de cada vez. :: Esdras 1–6
+O 2 Os judeus voltam para reconstruir o Templo. Coloque em ordem. {id:507b32} :: Ciro autoriza a volta > O altar é reconstruído > Colocam os alicerces > O Templo fica pronto :: Um passo de cada vez. :: Esdras 1–6
 ? 3 Sua unidade vai estudar a Bíblia com um visitante. O que imitar de Neemias 8? :: Ler e explicar com clareza | Usar só palavras difíceis | Ler bem depressa e calado | Rir se ele não entender :: O objetivo é todos entenderem.
 
 L neemias | O muro em 52 dias | II.3 | Caderno Pesquisador, p. 13; Neemias 1–2; 4; 6
@@ -251,5 +251,5 @@ A O livro do rei :: Numa noite sem sono, o rei descobriu que Mordecai o havia sa
 ? 2 Por que ir até o rei era perigoso? :: Ninguém entrava sem ser chamado | O palácio ficava muito longe | O rei estava muito doente | Havia leões na entrada :: Só vivia quem recebesse o cetro estendido. :: Ester 4:11
 ? 2 Como o rei soube da boa ação de Mordecai? :: Pelo livro de registros | Por um sonho com vacas | Por uma carta de Ester | Pelo canto dos guardas :: Ele não conseguia dormir e pediu que lessem. :: Ester 6:1–2
 ? 2 Quem teve de levar Mordecai com honra pela cidade? :: Hamã | O rei | Vasti | Ciro :: Ele pensava que a homenagem era para ele! :: Ester 6:6–11
-O 2 Coloque em ordem. :: Ester se torna rainha > Hamã faz o decreto > Ester jejua > O rei lê os registros > Um novo decreto protege os judeus :: Deus agiu até numa noite sem sono. :: Ester 2–8
+O 2 Coloque em ordem a história de Ester, que salvou o seu povo. {id:cf93ca} :: Ester se torna rainha > Hamã faz o decreto > Ester jejua > O rei lê os registros > Um novo decreto protege os judeus :: Deus agiu até numa noite sem sono. :: Ester 2–8
 ? 3 “Para um momento como este” combina com qual atitude? :: Defender um colega humilhado | Esperar alguém mais corajoso | Filmar e postar depois | Sair sem contar a ninguém :: O lugar onde você está pode ser sua missão. Chame um adulto se houver perigo. :: Ester 4:14

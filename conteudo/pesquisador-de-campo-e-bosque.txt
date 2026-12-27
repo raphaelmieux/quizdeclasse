@@ -31,11 +31,11 @@ A Fome de aprender :: J. N. Andrews nasceu no Maine, Estados Unidos, em 1829. Do
 A Outra escolha :: Um tio quis pagar seus estudos para ser advogado e político. Ele preferiu servir a Deus.
 A Um livro sobre o sábado :: Escreveu a História do Sábado, fruto de muita pesquisa.
 ? 1 Em que país J. N. Andrews nasceu? :: Estados Unidos | Suíça | Brasil | França :: Foi no estado do Maine.
-? 1 O que ele sempre levava consigo? :: Um livro | Uma bússola | Um violino | Um mapa :: Aprendia em qualquer lugar.
+? 1 O que J. N. Andrews sempre levava consigo? {id:c026dc} :: Um livro | Uma bússola | Um violino | Um mapa :: Aprendia em qualquer lugar.
 ? 2 Que proposta o tio Charles fez? :: Pagar estudos de advogado | Dar uma fazenda grande | Levá-lo para a guerra | Comprar um navio :: Andrews agradeceu e recusou.
 ? 2 Sobre que assunto Andrews escreveu seu livro mais conhecido? :: O sábado | As estrelas | A Suíça | A saúde :: Ele pesquisou a história do dia do Senhor através dos séculos.
-? 2 Como ele estudou, se deixou a escola cedo? :: Sozinho, com disciplina | Com professores do rei | Numa escola de noite | Só ouvindo os vizinhos :: Falta de escola não foi falta de estudo.
-O 2 Coloque em ordem. :: Nasce no Maine > Espera a volta de Jesus com 15 anos > Casa-se com Angeline > Escreve sobre o sábado :: Um passo depois do outro.
+? 2 Como J. N. Andrews estudou, se deixou a escola cedo? {id:628d0e} :: Sozinho, com disciplina | Com professores do rei | Numa escola de noite | Só ouvindo os vizinhos :: Falta de escola não foi falta de estudo.
+O 2 Coloque em ordem a vida de J. N. Andrews. {id:c069f2} :: Nasce no Maine > Espera a volta de Jesus com 15 anos > Casa-se com Angeline > Escreve sobre o sábado :: Um passo depois do outro.
 ? 3 O que a escolha de Andrews ensina sobre profissão? :: Perguntar primeiro o que Deus quer | Aceitar sempre o maior salário | Fazer só o que os tios mandam | Nunca estudar muito :: Advogado também pode servir a Deus. O segredo é a pergunta.
 
 L andrews2 | O primeiro missionário | AV.2 | Edmilson Marçal, “John Nevins Andrews: um legado de missão”, 2023
@@ -43,8 +43,8 @@ A Setembro de 1874 :: Viúvo, Andrews embarcou para a Europa com os filhos Charl
 A Só francês em casa! :: Para aprender logo, a família combinou por escrito falar francês, com uma hora de inglês por dia.
 A Uma revista em família :: Charles montava as páginas, Mary corrigia o francês. Nascia Os Sinais dos Tempos em francês.
 ? 1 Para qual país Andrews foi como missionário? :: Suíça | Brasil | Austrália | Índia :: Foi o primeiro missionário enviado oficialmente pela igreja para outro continente.
-? 1 Quem viajou com ele? :: Os filhos Charles e Mary | Os pais e o tio Charles | Tiago e Ellen White | Doze pastores jovens :: Eles tinham mais ou menos a sua idade!
-? 2 Em que ano eles viajaram? :: 1874 | 1844 | 1915 | 1822 :: O navio partiu em 15 de setembro.
+? 1 Quem viajou com J. N. Andrews para a Europa? {id:bfef07} :: Os filhos Charles e Mary | Os pais e o tio Charles | Tiago e Ellen White | Doze pastores jovens :: Eles tinham mais ou menos a sua idade!
+? 2 Em que ano J. N. Andrews e os filhos viajaram para a Europa? {id:c1832b} :: 1874 | 1844 | 1915 | 1822 :: O navio partiu em 15 de setembro.
 ? 2 Que regra a família criou para aprender a língua? :: Falar só francês, menos uma hora | Não falar nada durante o dia | Ler o dicionário inteiro por dia | Pagar moeda a cada palavra nova :: E assinaram o combinado.
 P 2 Ligue a pessoa à tarefa na revista. :: Andrews = Escrevia os artigos | Charles = Montava as páginas | Mary = Corrigia o francês :: Missão também é trabalho de equipe em casa.
 ? 2 Muitos dos primeiros guardadores do sábado na Suíça trabalhavam com: :: Relógios | Chapéus | Navios | Queijos :: Gente de trabalho bem cuidadoso.
@@ -59,7 +59,7 @@ A Convite simples :: O cartão pede convidar alguém para a igreja, o clube ou a
 ? 1 Que promessa acompanha a missão? :: Jesus estará sempre conosco | Todos vão aceitar logo | Nunca haverá problemas | A viagem será curta :: Ninguém vai sozinho. :: Mateus 28:20
 ? 2 Em nome de quem somos batizados? :: Pai, Filho e Espírito Santo | Pedro, Tiago e João | Moisés e Elias | Pastor e diretor :: Um só Deus, três pessoas. :: Mateus 28:19
 ? 2 Qual destes é o melhor convite? :: “Sábado, às 9h. Passo na sua casa?” | “Aparece lá um dia desses, se quiser.” | “Você precisa ir, porque está errado.” | “Todo mundo vai, só falta você.” :: Claro, gentil e com companhia.
-O 2 Convide alguém. :: Orar pela pessoa > Fazer o convite > Ir junto > Apresentar aos amigos :: Não a deixe sozinha no banco!
+O 2 Você vai convidar alguém para ir à igreja. Coloque os passos em ordem. {id:54efd7} :: Orar pela pessoa > Fazer o convite > Ir junto > Apresentar aos amigos :: Não a deixe sozinha no banco!
 ? 2 O visitante chegou. O que mais ajuda? :: Sentar com ele e explicar | Deixá-lo descobrir sozinho | Fazer perguntas difíceis | Pedir que fale no microfone :: Lembre do seu primeiro dia.
 ? 3 Seu amigo disse não ao convite. E agora? :: Continuo sendo amigo dele | Insisto todos os dias | Paro de falar com ele | Conto para a turma toda :: Amizade não é isca. É de verdade.
 
@@ -108,7 +108,7 @@ A Ritmo de conversa :: Se não dá para falar andando, o grupo está rápido dem
 ? 1 Quantos quilômetros tem a caminhada desta classe? :: 10 | 5 | 15 | 30 :: O dobro da caminhada de Amigo.
 ? 1 O que levar de reserva para os pés? :: Meias secas | Chinelo novo | Luvas | Talco de bebê :: Meia molhada faz bolha.
 ? 2 Por que a meia não pode ter dobras? :: A dobra esfrega e faz bolha | A dobra gasta a sola | A dobra esfria o pé | A dobra pesa muito :: Pare e arrume assim que incomodar.
-O 2 Prepare a caminhada. :: Escolher a rota > Conferir a previsão do tempo > Avisar os responsáveis > Conferir água e lanche > Partir :: E conte as pessoas na saída e em cada parada.
+O 2 A unidade vai caminhar bastante. Coloque o preparo em ordem. {id:6dcf79} :: Escolher a rota > Conferir a previsão do tempo > Avisar os responsáveis > Conferir água e lanche > Partir :: E conte as pessoas na saída e em cada parada.
 ? 2 Como saber se o ritmo está bom? :: Todos conseguem conversar | Todos chegam ofegantes | O primeiro some da vista | Ninguém quer parar :: O mais lento marca o passo.
 ? 2 A 10 minutos por parada, 3 paradas dão quanto tempo? :: 30 minutos | 13 minutos | 1 hora | 10 minutos :: Conte as pausas no horário de chegada.
 ? 3 No quilômetro 6, um amigo está mancando. O que fazer? :: Parar, olhar o pé e avisar o líder | Mandar ele correr até o fim | Seguir e buscá-lo na volta | Trocar o calçado dele pelo seu :: Meta é voltar todo mundo bem.
@@ -119,7 +119,7 @@ A A sombra :: Marque a ponta da sombra de uma vara. Espere e marque de novo. A l
 A De noite :: O Cruzeiro do Sul ajuda a achar o sul.
 ? 1 De manhã cedo, o Sol está mais ou menos em que direção? :: Leste | Oeste | Sul | Zênite :: Do lado onde ele nasce.
 ? 2 Na sombra da vara, qual lado mostra a primeira marca? :: Oeste | Leste | Norte | Sul :: O Sol vai para oeste, e a sombra anda para leste.
-O 2 Faça o método da sombra. :: Fincar a vara > Marcar a ponta da sombra > Esperar uns 15 minutos > Marcar de novo > Ligar as marcas :: Treine no pátio e confira com a bússola.
+O 2 Você quer achar o rumo pela sombra de uma vara. Coloque os passos em ordem. {id:617592} :: Fincar a vara > Marcar a ponta da sombra > Esperar uns 15 minutos > Marcar de novo > Ligar as marcas :: Treine no pátio e confira com a bússola.
 ? 2 Com o leste à sua direita e o oeste à esquerda, o que está à frente? :: Norte | Sul | Leste | Zênite :: E o sul fica às suas costas.
 V 2 Esses métodos são tão exatos quanto uma bússola. :: F :: Eles dão uma ideia da direção. Não confie só neles.
 ? 2 À noite, qual constelação serve para achar o sul? :: Cruzeiro do Sul | Touro | Cão Maior | Órion :: Prolongue o braço maior da cruz e desça até o horizonte.
@@ -134,7 +134,7 @@ A Circular e contínua :: A circular une varas lado a lado. A contínua prende v
 P 2 Ligue a amarra ao uso. :: Quadrada = Varas em cruz reta | Diagonal = Varas em X | Circular = Varas paralelas | Contínua = Muitas varetas em série :: Treine com lápis e barbante!
 ? 2 Com que nó começa a amarra quadrada? :: Volta do fiel | Volta da ribeira | Lais de guia | Escota :: Ela também termina assim.
 ? 2 Com que nó começa a amarra diagonal? :: Volta da ribeira | Volta do fiel | Pescador | Catau :: Ela aproxima as varas que querem se separar.
-O 2 Faça a amarra quadrada. :: Volta do fiel na vara em pé > Três voltas em torno das duas > Duas voltas de aperto entre elas > Volta do fiel no fim :: Volta frouxa, móvel bambo.
+O 2 Como fazer uma amarra quadrada, que une duas varas? Coloque em ordem. {id:fb2863} :: Volta do fiel na vara em pé > Três voltas em torno das duas > Duas voltas de aperto entre elas > Volta do fiel no fim :: Volta frouxa, móvel bambo.
 ? 2 Para que servem as voltas de aperto? :: Firmar as voltas entre as varas | Enfeitar a ponta da corda | Encurtar o tamanho da vara | Proteger a madeira da chuva :: Elas passam no meio, entre as duas varas.
 ? 3 Você precisa de uma vara mais comprida, juntando duas. O que usar? :: Duas amarras circulares | Uma amarra quadrada | Uma amarra contínua | Um nó simples :: Uma perto de cada ponta da emenda.
 
@@ -144,7 +144,7 @@ A Miniatura vale :: Sem madeira grande, dá para fazer o móvel pequeno, com pal
 A Teste com cuidado :: Ninguém sobe. Teste aos poucos e confira cada amarra.
 ? 1 O que vem antes de cortar a madeira? :: O desenho | A pintura | O teste | A foto :: Planejar economiza corda e trabalho.
 ? 1 Qual base costuma ficar firme até em chão irregular? :: A de três pés | A de um pé | A de dois pés | A sem pés :: Por isso o tripé é tão usado.
-O 2 Coloque em ordem. :: Definir a função > Desenhar > Juntar o material > Amarrar > Testar aos poucos :: E no fim, desmontar sem deixar marcas.
+O 2 Você vai fazer um móvel de varas para o acampamento. Coloque em ordem. {id:36d3f6} :: Definir a função > Desenhar > Juntar o material > Amarrar > Testar aos poucos :: E no fim, desmontar sem deixar marcas.
 ? 2 Que madeira não serve? :: Rachada ou podre | Reta e seca | Limpa e firme | Lisa e caída :: Ela quebra sem avisar.
 ? 2 De onde pegar os galhos? :: Do chão, com autorização | Da árvore mais nova | Da cerca do vizinho | Da área protegida :: Árvore viva fica como está.
 P 2 Ligue o móvel à utilidade. :: Sapateira = Tira o calçado do chão molhado | Mesa = Apoia a comida limpa | Varal = Seca roupas | Pia de campo = Ajuda a lavar as mãos :: Qual falta no seu acampamento?
@@ -191,7 +191,7 @@ L morse2 | Mensagem na lanterna | AV.10 | Caderno Pesquisador, p. 53–54; Encic
 A Letras em dupla :: D é – • • e U é • • – : uma é a outra ao contrário. O mesmo com G – – • e W • – –
 A Espaço é parte da mensagem :: Entre letras, espere três tempos. Entre palavras, sete.
 P 2 Ligue a letra ao código. :: D = – • • | U = • • – | G = – – • | R = • – • :: Bata na mesa para sentir o ritmo.
-P 2 Ligue mais quatro. :: B = – • • • | L = • – • • | C = – • – • | F = • • – • :: Repare onde o traço aparece em cada uma.
+P 2 Ligue estas quatro letras ao código Morse delas. {id:73ae47} :: B = – • • • | L = • – • • | C = – • – • | F = • • – • :: Repare onde o traço aparece em cada uma.
 ? 2 Que palavra é esta: • • • – – – • – • • :: SOL | MAR | LUA | SUL :: S, O, L.
 ? 2 Que palavra é esta: • – • • • • – • – :: LUA | SOL | RUA | AVE :: L, U, A.
 ? 3 Que palavra é esta: – – • • • – • • • – :: GUIA | AGUA | GATO | DEUS :: G, U, I, A.

@@ -34,7 +34,7 @@ A Palavras difíceis :: Adulterar: trair o casamento. Falso testemunho: mentir s
 ? 1 Pegar dinheiro da mochila do colega quebra qual mandamento? :: O oitavo | O sexto | O nono | O quarto :: “Não furte” é bem curto e bem claro. :: Êxodo 20:15 {NVI}
 ? 1 Qual mandamento protege a vida? :: O sexto | O terceiro | O oitavo | O décimo :: O sexto é “não matar”.
 P 2 Ligue o mandamento ao que ele protege. :: Quinto = A família | Sexto = A vida | Oitavo = Os bens | Nono = A verdade :: Cada mandamento é como uma cerca que protege algo precioso.
-O 2 Coloque em ordem, do 5º ao 10º. :: Honrar pai e mãe > Não matar > Não adulterar > Não furtar > Não dar falso testemunho > Não cobiçar :: Família, vida, casamento, bens, verdade e pensamentos.
+O 2 Coloque estes mandamentos em ordem, do 5º ao 10º. {id:76995b} :: Honrar pai e mãe > Não matar > Não adulterar > Não furtar > Não dar falso testemunho > Não cobiçar :: Família, vida, casamento, bens, verdade e pensamentos.
 ? 2 Espalhar uma mentira sobre um colega quebra qual mandamento? :: O nono | O quinto | O oitavo | O segundo :: Falso testemunho é mentir sobre alguém.
 ? 2 Qual mandamento acontece primeiro dentro do coração? :: Não cobiçar | Não furtar | Não matar | Lembrar do sábado :: Ninguém vê a cobiça, mas Deus conhece o coração.
 ? 3 Qual a diferença entre cobiçar e admirar? :: Quem cobiça quer tomar o que é do outro | Quem cobiça só acha bonito | Não existe diferença | Quem admira sente inveja :: Você pode achar a bicicleta do amigo linda e ficar feliz por ele.
@@ -71,7 +71,7 @@ A Cartas para igrejas :: Romanos, 1 e 2 Coríntios, Gálatas, Efésios, Filipens
 A Cartas para pessoas :: 1 e 2 Timóteo, Tito e Filemom. São nomes de gente!
 ? 1 O que quer dizer epístola? :: Carta | Canção | Oração | Lista :: Quase todo o Novo Testamento foi escrito em forma de carta.
 ? 1 Qual carta vem logo depois de Atos? :: Romanos | Gálatas | Tiago | Hebreus :: Romanos abre as cartas.
-O 2 Coloque as cartas em ordem. :: Romanos > 1 Coríntios > Gálatas > Efésios > Filipenses > Colossenses :: Dica: depois de Coríntios vem G, E, F, C.
+O 2 Coloque estas cartas de Paulo na ordem em que aparecem na Bíblia. {id:9812ff} :: Romanos > 1 Coríntios > Gálatas > Efésios > Filipenses > Colossenses :: Dica: depois de Coríntios vem G, E, F, C.
 ? 2 Qual destas cartas foi escrita para uma pessoa? :: Tito | Efésios | Romanos | Gálatas :: Timóteo, Tito e Filemom eram pessoas.
 ? 2 Que carta vem logo depois de Efésios? :: Filipenses | Colossenses | Gálatas | Tito :: Efésios, Filipenses, Colossenses.
 ? 2 Qual destes tem dois livros? :: Tessalonicenses | Efésios | Tito | Filemom :: Há 1 e 2 Tessalonicenses, assim como 1 e 2 Coríntios e 1 e 2 Timóteo.
@@ -84,13 +84,13 @@ A O livro profético :: Apocalipse fecha a Bíblia com a vitória de Jesus, a Su
 A Achar rápido :: Abra a Bíblia mais perto do fim. Evangelhos vêm primeiro, cartas no meio, Apocalipse na última parte.
 ? 1 Qual é o último livro da Bíblia? :: Apocalipse | Judas | Atos | Hebreus :: É também o único livro profético do Novo Testamento.
 ? 1 A que grupo pertence Apocalipse? :: Profético | Evangelho | Histórico | Carta :: Ele mostra em símbolos a vitória final de Jesus.
-O 2 Coloque em ordem. :: Hebreus > Tiago > 1 Pedro > 1 João > Judas > Apocalipse :: Judas é o vizinho de Apocalipse.
+O 2 Coloque estes livros do fim da Bíblia na ordem em que aparecem. {id:486875} :: Hebreus > Tiago > 1 Pedro > 1 João > Judas > Apocalipse :: Judas é o vizinho de Apocalipse.
 ? 2 Quantas cartas de João existem? :: 3 | 1 | 2 | 4 :: E ainda o Evangelho de João, que não é carta.
 ? 2 Qual livro vem logo antes de Apocalipse? :: Judas | 3 João | Tiago | Hebreus :: Judas tem só um capítulo.
 ? 2 Qual destes NÃO está no Novo Testamento? :: Jonas | Judas | Tiago | Tito :: Jonas é um dos profetas do Antigo Testamento.
 P 3 Ligue o livro ao grupo. :: Marcos = Evangelho | Atos = Histórico | Colossenses = Carta | Apocalipse = Profético :: Agora os 27 estão arrumados na sua cabeça.
 ? 3 Você abriu em Tiago e procura Filipenses. Para que lado vai? :: Para trás, em direção aos Evangelhos | Para a frente, rumo a Apocalipse | Para o Antigo Testamento | Já está na página certa :: Filipenses vem bem antes de Tiago.
-O 3 Desafio: ache a ordem. :: Lucas > Atos > Gálatas > Tito > Hebreus > 2 Pedro :: Evangelho, história, cartas de Paulo e as últimas cartas.
+O 3 Desafio: ponha estes livros do Novo Testamento na ordem da Bíblia. {id:aa11b2} :: Lucas > Atos > Gálatas > Tito > Hebreus > 2 Pedro :: Evangelho, história, cartas de Paulo e as últimas cartas.
 
 T guardados | Versos no coração | noite | Palavra Viva | estrela
 L versos2 | Proteção e confiança | II.2 | Caderno Companheiro, p. 10
@@ -153,10 +153,10 @@ A Dois relatórios :: Dez disseram: “os inimigos são gigantes!” Josué e Ca
 A O resultado :: O povo acreditou no medo. Ficaram 40 anos no deserto, um ano para cada dia de exploração.
 ? 1 Quantos espias foram a Canaã? :: 12 | 10 | 2 | 7 :: Um de cada tribo. :: Números 13
 ? 1 Quais espias confiaram em Deus? :: Josué e Calebe | Moisés e Arão | Datã e Abirão | Corá e Calebe :: Os outros dez espalharam medo. :: Números 14
-? 1 Que fruta gigante eles trouxeram? :: Um cacho de uvas | Uma melancia | Um figo | Uma maçã :: Foi preciso carregar numa vara entre dois homens. :: Números 13:23
+? 1 Que fruta gigante os espias trouxeram de Canaã? {id:883146} :: Um cacho de uvas | Uma melancia | Um figo | Uma maçã :: Foi preciso carregar numa vara entre dois homens. :: Números 13:23
 ? 2 Quantos dias durou a exploração? :: 40 | 12 | 7 | 70 :: E o povo ficou 40 anos no deserto. :: Números 13–14
 ? 2 Por que a geração adulta não entrou em Canaã? :: Porque não confiou em Deus | Porque se perdeu | Porque não havia comida | Porque a ponte caiu :: O medo falou mais alto do que a promessa. :: Números 14
-O 2 Coloque em ordem. :: Doze homens partem > Exploram por 40 dias > Trazem as uvas > Dez espalham medo > O povo fica 40 anos no deserto :: Uma escolha mudou o rumo do povo. :: Números 13–14
+O 2 Moisés mandou espiar a terra de Canaã. Coloque a história em ordem. {id:cbae85} :: Doze homens partem > Exploram por 40 dias > Trazem as uvas > Dez espalham medo > O povo fica 40 anos no deserto :: Uma escolha mudou o rumo do povo. :: Números 13–14
 ? 3 Todos na unidade dizem “não vai dar”. O que Josué e Calebe fariam? :: Lembrariam que Deus está junto e animariam o grupo | Diriam o mesmo que todos, para não ter briga | Sairiam sozinhos sem falar com ninguém | Esperariam calados os outros decidirem :: Ser minoria não quer dizer estar errado. :: Números 14:6–9
 
 L cora | A vara que floresceu | II.3 | Números 16–17
@@ -181,7 +181,7 @@ A A serpente de bronze :: Serpentes picaram o povo. Moisés ergueu uma serpente 
 P 2 Ligue a pessoa ao acontecimento. :: Miriã = Morre em Cades | Arão = Morre no monte Hor | Moisés = Bate na rocha | Eleazar = Veste as roupas do sacerdote :: Uma geração se despede. :: Números 20
 ? 3 O que a serpente de bronze ensina sobre Jesus? :: Quem olha para Ele com fé recebe vida | Ele tinha medo de cobras | Metal tem poder de cura | Basta ser forte :: Em João 3:14, Jesus Se compara com ela. :: João 3:14–15; Números 21
 ? 3 Moisés errou por qual motivo? :: Deixou a raiva falar mais alto | Não ouviu a ordem | Tinha perdido a vara | Estava com pressa para dormir :: Mansidão também se treina. :: Números 20:10–12
-O 3 Coloque em ordem. :: Miriã morre > Moisés bate na rocha > Arão morre no monte Hor > Moisés ergue a serpente de bronze :: Tudo em Números 20 e 21. :: Números 20–21
+O 3 Israel está perto do fim da viagem no deserto. Coloque a história em ordem. {id:739c38} :: Miriã morre > Moisés bate na rocha > Arão morre no monte Hor > Moisés ergue a serpente de bronze :: Tudo em Números 20 e 21. :: Números 20–21
 
 L balaao | Balaão e a jumenta | II.3 | Números 22–24
 A O plano do rei :: Balaque, rei de Moabe, tinha medo de Israel. Chamou Balaão para amaldiçoar o povo e ofereceu riquezas.

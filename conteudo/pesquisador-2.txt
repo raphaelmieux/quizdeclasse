@@ -61,7 +61,7 @@ N João 3:3 :: Em resposta, Jesus declarou: Em verdade lhe digo que ninguém pod
 A Como o vento :: Não vemos o vento, só o que ele faz. O Espírito Santo muda a pessoa por dentro.
 ? 1 Quando Nicodemos procurou Jesus? :: À noite | Ao meio-dia | No sábado cedo | Na Páscoa, à tarde :: Talvez não quisesse ser visto. :: João 3:2
 ? 1 O que Jesus disse que era preciso? :: Nascer de novo | Ficar rico | Mudar de país | Saber tudo de cor :: É uma vida nova que Deus dá. :: João 3:3
-? 2 Nicodemos entendeu errado. O que ele perguntou? :: Se podia voltar ao ventre da mãe | Se podia viver mais mil anos | Se podia nascer noutro país | Se podia trocar de nome :: Jesus falava de nascer da água e do Espírito. :: João 3:4–5
+? 2 Jesus falou em nascer de novo. O que Nicodemos perguntou, sem entender? {id:ea24cf} :: Se podia voltar ao ventre da mãe | Se podia viver mais mil anos | Se podia nascer noutro país | Se podia trocar de nome :: Jesus falava de nascer da água e do Espírito. :: João 3:4–5
 ? 2 Com que Jesus comparou a ação do Espírito? :: Com o vento | Com a chuva | Com o fogo | Com o sol :: Você não vê, mas percebe o efeito. :: João 3:8
 ? 2 O que Moisés levantou no deserto, como figura de Jesus? :: Uma serpente | Uma coluna | Uma bandeira | Uma lâmpada :: Quem olhava com fé, vivia. Quem crê em Jesus, também. :: João 3:14–15
 ? 2 Mais tarde, o que Nicodemos fez por Jesus? :: Ajudou a sepultá-Lo | Entregou-O aos soldados | Fugiu para a Galileia | Escreveu um evangelho :: Quem veio à noite acabou aparecendo à luz do dia. :: João 19:39
@@ -74,8 +74,8 @@ N João 4:24 :: Deus é espírito, e é necessário que os seus adoradores o ado
 ? 1 O que Jesus pediu à mulher? :: Água | Pão | Peixe | Sombra :: E ofereceu algo muito melhor. :: João 4:7
 ? 1 De quem era o poço? :: De Jacó | De Davi | De Moisés | De Acabe :: Ficava perto da cidade de Sicar. :: João 4:5–6
 ? 2 Por que a mulher se espantou? :: Judeus não se davam com samaritanos | Jesus não trazia nenhuma moeda | O poço estava seco havia anos | Os discípulos riam ao lado dela :: Jesus passou por cima da barreira. :: João 4:9
-? 2 O que ela deixou para trás ao correr para a cidade? :: O jarro | O filho | As sandálias | O dinheiro :: A notícia era mais importante que a água. :: João 4:28
-? 2 O que aconteceu quando ela contou na cidade? :: Muitos creram em Jesus | Ninguém quis escutar | Prenderam a mulher | Fecharam o poço :: Uma conversa alcançou uma cidade. :: João 4:39–42
+? 2 O que a mulher samaritana deixou para trás ao correr para a cidade? {id:2be6d2} :: O jarro | O filho | As sandálias | O dinheiro :: A notícia era mais importante que a água. :: João 4:28
+? 2 O que aconteceu quando a samaritana falou de Jesus na cidade? {id:606ede} :: Muitos creram em Jesus | Ninguém quis escutar | Prenderam a mulher | Fecharam o poço :: Uma conversa alcançou uma cidade. :: João 4:39–42
 P 2 Ligue a palavra ao que Jesus ensinou. :: Água do poço = Mata a sede por pouco tempo | Água viva = Vida que Jesus dá | Adorar em espírito = De coração sincero :: Jesus usava coisas comuns para explicar as eternas. :: João 4
 V 1 Jesus conhecia os erros da mulher e mesmo assim conversou com ela. :: V :: Ele fala a verdade e acolhe. :: João 4:16–18
 ? 3 Ninguém senta com a aluna nova. O que Jesus faria? :: Puxaria conversa com respeito | Esperaria ela falar primeiro | Perguntaria aos outros dela | Olharia de longe com pena :: Um “oi” já derruba um muro.
@@ -88,7 +88,7 @@ A Ajuda completa :: O samaritano parou, fez curativo, levou à hospedaria e pago
 ? 1 Para onde o ferido estava indo? :: Jericó | Belém | Nazaré | Damasco :: A estrada descia de Jerusalém. :: Lucas 10:30
 ? 2 O que o sacerdote e o levita fizeram? :: Passaram pelo outro lado | Chamaram os guardas | Deram algumas moedas | Oraram junto com ele :: Saber a Lei não bastou. :: Lucas 10:31–32
 ? 2 O que o samaritano usou nas feridas? :: Óleo e vinho | Leite e mel | Água e sal | Barro e folhas :: Era o cuidado conhecido naquela época. :: Lucas 10:34
-O 2 Coloque em ordem. :: O homem é assaltado > O sacerdote passa > O levita passa > O samaritano cuida dele > A hospedaria o recebe :: O amor para, chega perto e continua. :: Lucas 10:30–35
+O 2 Coloque em ordem a parábola do bom samaritano. {id:e07563} :: O homem é assaltado > O sacerdote passa > O levita passa > O samaritano cuida dele > A hospedaria o recebe :: O amor para, chega perto e continua. :: Lucas 10:30–35
 ? 2 Que frase Jesus disse no fim? :: “Vá e faça o mesmo” | “Fique em sua casa” | “Conte aos sacerdotes” | “Cuide só dos seus” :: A história virou missão. :: Lucas 10:37
 ? 2 Segundo a história, quem é o próximo? :: Quem precisa de mim | Só quem mora ao lado | Só quem é da igreja | Quem pode retribuir :: Próximo é quem eu posso ajudar.
 ? 3 Um menino do time rival torceu o pé e está sozinho. O que fazer? :: Ficar com ele e chamar ajuda | Avisar que o jogo acabou | Esperar o time dele aparecer | Tirar uma foto e ir embora :: Isso é ser o samaritano de hoje.
@@ -110,7 +110,7 @@ A Rico e sozinho :: Zaqueu chefiava os cobradores de impostos em Jericó. Muita 
 A Sinal de mudança :: Depois de receber Jesus em casa, quis devolver o que tinha tirado dos outros.
 N Lucas 19:10 :: Pois o Filho do homem veio buscar e salvar o que estava perdido.
 ? 1 Por que Zaqueu subiu na árvore? :: Era baixo e queria ver Jesus | Queria colher frutas maduras | Fugia de um animal bravo | Fazia uma aposta com amigos :: Ele não deixou a multidão atrapalhar. :: Lucas 19:3–4
-? 1 Em que árvore ele subiu? :: Sicômoro | Oliveira | Cedro | Palmeira :: É uma figueira brava, de galhos baixos e largos. :: Lucas 19:4
+? 1 Em que árvore Zaqueu subiu para ver Jesus? {id:256506} :: Sicômoro | Oliveira | Cedro | Palmeira :: É uma figueira brava, de galhos baixos e largos. :: Lucas 19:4
 ? 2 Em que cidade isso aconteceu? :: Jericó | Nazaré | Belém | Tiro :: A mesma das muralhas de Josué! :: Lucas 19:1
 ? 2 Quanto Zaqueu prometeu dar aos pobres? :: Metade dos bens | A décima parte | Uma moeda | Um saco de trigo :: E devolver quatro vezes o que tivesse tirado errado. :: Lucas 19:8
 ? 2 O que veio primeiro? :: Jesus aceitou Zaqueu | Zaqueu devolveu tudo | O povo elogiou Zaqueu | Zaqueu ficou famoso :: Amor primeiro, mudança depois. :: Lucas 19:5–8
@@ -138,7 +138,7 @@ A O segredo do livro :: O misterioso livro de capa preta era a Bíblia.
 A Magia ou milagre? :: O avô mostrou a Pedro que as maravilhas da Bíblia vêm de Deus e se chamam milagres.
 ? 1 O que era o livro de capa preta? :: A Bíblia | Um diário | Um dicionário | Um gibi raro :: O avô o chamava de livro sobre todos os assuntos do mundo.
 ? 1 Como a Bíblia chama as coisas incríveis que Deus faz? :: Milagres | Feitiços | Truques | Sorte :: Quem age é Deus, não uma varinha.
-? 2 Tiago levou uma falta feia de Marcos. O que disse a ele depois? :: “Você está bem?” | “Vou me vingar!” | “Saia do time!” | “A culpa é sua!” :: A pergunta deixou o goleiro sem palavras.
+? 2 No jogo da escola, Tiago levou uma falta feia de Marcos. O que Tiago disse a ele depois? {id:575d36} :: “Você está bem?” | “Vou me vingar!” | “Saia do time!” | “A culpa é sua!” :: A pergunta deixou o goleiro sem palavras.
 ? 2 Que lição Tiago tinha aprendido com o avô sobre o futebol? :: O caráter aparece na quadra | Ganhar é o que importa | Falta faz parte da vida | Goleiro não se machuca :: Você é você também quando está perdendo.
 ? 2 Por que Tiago não contou logo que era cristão? :: Tinha medo de ser rejeitado | Tinha esquecido a resposta | Achava que ninguém ouviria | Queria fazer uma surpresa :: Ele foi sincero e contou a verdade ao amigo.
 ? 2 A viagem à praia com os pais de Pedro foi cancelada. O que Tiago fez? :: Convidou Pedro para o sábado | Mandou um livro de magia | Riu da tristeza do amigo | Contou para toda a escola :: Convite na hora certa muda um dia.
@@ -168,7 +168,7 @@ A Esperança na despedida :: O avô José morreu. Mesmo triste, Tiago falou da r
 ? 2 Que pedido do avô Deus tinha atendido? :: Viver para falar de Jesus a mais alguém | Voltar a andar e a jogar futebol | Ficar rico para ajudar a família | Conhecer o mundo inteiro de navio :: Os três amigos eram a resposta daquela oração.
 ? 2 Que presente os três receberam no batismo? :: Uma Bíblia de capa preta | Um livro de aventuras | Uma varinha de enfeite | Uma camisa do time :: O avô tinha deixado com uma dedicatória para cada um.
 ? 2 O que mudou na casa de Pedro? :: Os pais também foram à igreja | Compraram muitos livros de magia | Mandaram Cida embora de casa | Mudaram para outra cidade :: Cida ajudou, contando o que Deus fez por outras famílias.
-O 2 Coloque em ordem. :: Pedro quer ser bruxo > Descobre o livro de capa preta > Faz a primeira oração > Perde o amigo José > É batizado :: Que caminho!
+O 2 Coloque em ordem a história de Pedro no livro Além da Magia. {id:209e4f} :: Pedro quer ser bruxo > Descobre o livro de capa preta > Faz a primeira oração > Perde o amigo José > É batizado :: Que caminho!
 ? 3 Pedro separou os livros que não combinavam com sua fé. Que pergunta ajuda a escolher o que ler e ver? :: Isto me aproxima de Deus? | Quantos amigos já viram? | A capa é a mais bonita? | Faz muito sucesso na rede? :: O que entra pelos olhos mexe com o coração. :: Provérbios 4:23
 
 L ano4 | Léo e as pequenas escolhas | I.4 | Servo de Deus e Amigo de Todos
@@ -180,5 +180,5 @@ A Antes da aventura :: O passeio de caiaque só aconteceu depois de reunião, li
 ? 2 Quantos quilômetros teria o passeio inteiro? :: 40 | 23 | 17 | 100 :: 23 no primeiro dia e 17 no segundo. :: Servo de Deus e Amigo de Todos, cap. 1
 ? 2 Por que Vanessa pediu oração? :: A prima faria uma cirurgia | O irmão ia viajar sozinho | Ela tinha prova de História | O clube perdeu os caiaques :: Orar pelos outros também é servir. :: Servo de Deus e Amigo de Todos, cap. 5
 ? 2 Depois da briga na escola, o que a professora de História recomendou? :: Autocontrole | Vingança | Silêncio total | Trocar de sala :: E aprender com os erros do passado. :: Servo de Deus e Amigo de Todos, cap. 5
-O 2 Coloque o começo da história em ordem. :: Léo mente para Daniel > Os dois param de se falar > Léo pede desculpas > A amizade volta :: Pedir perdão abre caminho. :: Servo de Deus e Amigo de Todos, cap. 1–3
+O 2 Coloque em ordem o começo da história de Léo e Daniel. {id:d8ca6f} :: Léo mente para Daniel > Os dois param de se falar > Léo pede desculpas > A amizade volta :: Pedir perdão abre caminho. :: Servo de Deus e Amigo de Todos, cap. 1–3
 ? 3 O que Léo e Pedro, de Além da Magia, têm em comum? :: Os dois mudam ao conhecer melhor Jesus | Os dois fogem de casa para sempre | Os dois ganham um campeonato | Os dois deixam de ter amigos :: Um era do clube, outro nem conhecia a Bíblia. Jesus alcança os dois.

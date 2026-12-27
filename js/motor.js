@@ -218,5 +218,6 @@ export function mesclar(a, b) {
   for (const [k, v] of Object.entries(b.dist || {})) r.dist[k] = Math.min(v, r.dist[k] ?? Infinity);
   r.dias = [...new Set([...(a.dias || []), ...(b.dias || [])])].sort((x, y) => x - y);
   r.seq = Math.max(a.seq || 0, b.seq || 0);
+  r.pend = a.pend || []; // o que falta corrigir é da partida deste aparelho
   return r;
 }
