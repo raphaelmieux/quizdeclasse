@@ -1,6 +1,6 @@
 @font-face{font-family:Pixel;src:url(../fonts/jersey.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Arcade;src:url(../fonts/pressstart.woff2) format("woff2");font-display:swap}
-:root{--tinta:#35180C;--ouro:#FBBA00;--cobre:#C18010;--papel:#fff8e6;--ceu:#a9e1ff;--bom:#1c8a3c;--ruim:#c22f13;--c:#0a4da3;--cs:#033a7e;--ct:#fff;--nav:72px}
+:root{--tinta:#35180C;--ouro:#FBBA00;--cobre:#C18010;--papel:#fff8e6;--ceu:#a9e1ff;--bom:#1c8a3c;--ruim:#c22f13;--c:#0a4da3;--cs:#033a7e;--ct:#fff;--cl:#0a4da3;--cls:#033a7e;--nav:72px}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--ceu)}
 body{font:400 21px/1.35 Pixel,Arcade,monospace;color:var(--tinta);min-height:100dvh;overflow-x:hidden;touch-action:manipulation}
@@ -27,7 +27,7 @@ main{max-width:520px;margin:0 auto;padding:20px 20px calc(var(--nav) + 36px);pos
 /* navegação */
 nav{position:fixed;z-index:60;bottom:0;left:0;right:0;height:calc(var(--nav) + env(safe-area-inset-bottom));padding:0 8px env(safe-area-inset-bottom);background:#fff;border-top:4px solid var(--tinta);display:flex;justify-content:center}
 nav button{flex:1;max-width:130px;display:grid;justify-items:center;align-content:center;gap:2px;font-size:15px;font-weight:400;color:#6b5243;position:relative}
-nav [aria-current]{color:var(--c)}
+nav [aria-current]{color:var(--cl)}
 nav [aria-current]::before{content:"";position:absolute;top:0;width:44px;height:5px;background:var(--c)}
 .pingo{position:absolute;top:7px;left:calc(50% + 6px);min-width:21px;height:21px;padding:0 5px;background:var(--ruim);color:#fff;font:400 12.5px/21px Pixel,Arcade,monospace;text-align:center}
 
@@ -61,7 +61,7 @@ dialog[open]>div{animation:subir .22s ease-out}
 .relogio{display:flex;align-items:center;gap:6px;font:400 28px/1 Pixel,Arcade,monospace;font-variant-numeric:tabular-nums}
 .relogio.pouco{color:var(--ruim)}
 .q{flex:1;width:100%;padding:8px 20px 28px;display:flex;flex-direction:column;gap:16px}
-.etq{color:var(--cs);font-weight:400;font-size:18px}
+.etq{color:var(--cls);font-weight:400;font-size:18px}
 .fala{display:grid;grid-template-columns:88px 1fr;align-items:end;gap:8px}
 .fala>h1,.fala>p{background:#fff;border:3px solid #e5d6b0;padding:15px 16px;font-size:26px;overflow-wrap:anywhere}
 .fala>p{font:400 22px/1.45 Pixel,Arcade,monospace}

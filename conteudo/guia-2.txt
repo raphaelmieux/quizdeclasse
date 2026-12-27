@@ -1,0 +1,380 @@
+T brasilg | A mensagem chega ao Brasil | rio | Semente no Sul | folha
+L brasil1 | O pacote de Brusque | I.4 | Pioneiros Adventistas; Nossa Herança, cap. 14
+A Antes dos missionários :: Primeiro chegou papel. Por volta de 1884, um pacote de revistas em alemão veio parar em Brusque, Santa Catarina.
+A Uma família que leu :: Entre os que leram a mensagem estava Guilherme Belz, de Gaspar Alto. Ele encontrou o sábado na Bíblia.
+? 1 Como a mensagem adventista chegou primeiro ao Brasil? :: Por revistas | Por rádio | Por um navio de médicos | Por uma escola :: O papel chegou antes dos pregadores.
+? 1 Em que estado fica Brusque? :: Santa Catarina | Bahia | Pará | Goiás :: Muitos imigrantes alemães moravam lá.
+? 2 Em que língua estavam as primeiras revistas? :: Alemão | Português | Inglês | Espanhol :: O nome era “A Voz da Verdade”.
+? 2 Onde o pacote foi aberto? :: Numa venda | Num navio | Num templo | Numa prisão :: Na loja de Davi Hort.
+? 2 Quem começou a guardar o sábado em Gaspar Alto? :: Guilherme Belz | Carlos Dreefke | Henry Bergh | Davi Hort :: Ele leu e conferiu na Bíblia.
+V 2 O pacote foi enviado a Carlos Dreefke, que já era adventista. :: F :: Ele nem sabia do que se tratava.
+O 2 Coloque a história em ordem. :: O pacote chega ao porto > É aberto na venda > As revistas passam de mão em mão > Belz descobre o sábado :: Uma semente achou terra boa.
+? 3 Você deixa uma revista de esperança com um vizinho e ele não diz nada. O que a história de Brusque lembra? :: A semente pode brotar mais tarde | Não adiantou nada ter entregado | Só vale se ele responder no dia | É melhor cobrar uma resposta logo :: Deus continua o trabalho.
+
+L brasil2 | Primeiros batismos | I.4 | Pioneiros Adventistas; Nossa Herança, cap. 14
+A Gente com mala e livros :: Colportores vendiam livros de porta em porta. Albert Stauffer foi o primeiro no Brasil, em 1893.
+A O pastor chega :: Em 1895, o pastor Westphal fez os primeiros batismos adventistas do país.
+? 1 O que faz um colportor? :: Leva livros de casa em casa | Constrói barcos de madeira | Toca órgão nos cultos | Conserta relógios :: Muita gente conheceu a mensagem assim.
+? 2 Quem foi o primeiro colportor adventista no Brasil? :: Albert Stauffer | Guilherme Stein Jr. | Leo Halliwell | F. A. Stahl :: Chegou em 1893.
+? 2 Quem foi o primeiro batizado no Brasil, em 1895? :: Guilherme Stein Jr. | Guilherme Belz | Albert Stauffer | Tiago White :: Foi em abril, no interior de São Paulo.
+? 2 Que pastor fez os primeiros batismos no Brasil? :: Westphal | Byington | Prescott | Wheeler :: Ele viajava pela América do Sul.
+? 2 Onde foi construído o primeiro templo adventista do Brasil? :: Gaspar Alto | Brasília | Rio de Janeiro | Manaus :: Foi em 1896, em Santa Catarina.
+O 2 Coloque os fatos em ordem. :: Pacote em Brusque > Stauffer vende livros > Primeiros batismos > Primeiro templo :: De 1884 a 1896.
+V 2 Uma das primeiras escolas adventistas do Brasil foi aberta em Curitiba. :: V :: O Colégio Internacional, em 1896.
+? 3 Que atitude de hoje parece com a de um colportor antigo? :: Oferecer um bom livro com respeito | Insistir até a pessoa comprar | Deixar folhetos jogados na calçada | Enganar para entrar na casa :: Respeito abre portas.
+
+L brasil3 | Barcos, montanhas e poços | I.4 | Nossa Herança, cap. 14
+A Luzeiro no Amazonas :: Leo e Jessie Halliwell navegavam numa lancha, levando remédio e esperança aos ribeirinhos.
+A Junto ao Titicaca :: F. A. Stahl e sua esposa, Ana, abriram escolas e cuidaram de doentes entre povos indígenas do Peru e da Bolívia.
+? 1 Como se chamava a lancha dos Halliwell? :: Luzeiro | Pitcairn | Aurora | Esperança :: Começou em 1931.
+? 1 Em que rio a Luzeiro trabalhava? :: Amazonas | São Francisco | Nilo | Paraná :: As estradas lá eram de água.
+? 2 Que tipo de ajuda a Luzeiro levava? :: Cuidado de saúde e a Bíblia | Madeira e minério | Gado e sementes | Móveis e roupas de festa :: Corpo e coração, juntos.
+? 2 Perto de que lago F. A. Stahl trabalhou? :: Titicaca | Genesaré | Vitória | Nicarágua :: Fica entre o Peru e a Bolívia.
+? 2 Por que Jorge Riffel voltou dos Estados Unidos para a Argentina? :: Para contar a mensagem aos vizinhos | Para comprar uma fazenda maior | Para fugir de uma guerra no norte | Para tocar numa orquestra famosa :: Ele não quis guardar só para si.
+P 2 Ligue a pessoa ao lugar. :: Halliwell = Rio Amazonas | Stahl = Lago Titicaca | Riffel = Argentina | Belz = Santa Catarina :: A América do Sul inteira tem essa história.
+V 2 A família Peverini se interessou depois de ler uma crítica aos adventistas. :: V :: Até uma zombaria virou convite.
+? 3 Sua cidade tem um bairro difícil de alcançar. Como os Halliwell fariam? :: Achariam um jeito de ir até lá | Esperariam o bairro mudar | Mandariam só um cartaz bonito | Escolheriam um lugar mais fácil :: A estrada era de rio? Então, barco!
+
+L brasil4 | A Igreja se organiza aqui | I.4 | Nossa Herança, cap. 14; Caderno Guia, p. 37
+A Divisão Sul-Americana :: Foi organizada em 1916. Hoje a sede fica em Brasília.
+A Linha do tempo :: Organizar datas ajuda a ver a mão de Deus na história.
+? 1 Em que cidade fica a sede da Divisão Sul-Americana? :: Brasília | Lima | Buenos Aires | Santiago :: Antes, já esteve em outros países.
+? 2 Em que ano a Divisão Sul-Americana foi organizada? :: 1916 | 1844 | 1863 | 1980 :: Pouco mais de 30 anos depois do pacote de Brusque.
+O 2 Coloque a linha do tempo em ordem. :: Pacote em Brusque > Primeiro templo no Brasil > Divisão Sul-Americana > Lancha Luzeiro > Primeiro clube no Peru :: De 1884 a 1955.
+? 2 O que a Igreja começou a fazer no Brasil em 1900? :: Publicar em português | Transmitir pela TV | Construir navios | Imprimir a Bíblia NVI :: A mensagem começou a falar a nossa língua.
+V 2 No começo, muitos adventistas do Brasil falavam alemão em casa. :: V :: Eram famílias de imigrantes.
+? 2 Que tipo de fonte ajuda a contar a história da sua igreja local? :: Atas, fotos e entrevistas | Boatos e apelidos | Horóscopo e sorte | Propagandas de loja :: Pergunte aos mais velhos!
+? 3 Você vai contar três histórias de pioneiros ao clube. Como preparar? :: Escolher, conferir a fonte e treinar | Inventar partes para ficar emocionante | Ler tudo sem olhar para ninguém | Decorar só os nomes e as datas :: História verdadeira já emociona.
+
+T paulo1 | Paulo encontra Jesus | deserto | Estrada de Damasco | sol
+L at9 | Luz no caminho | II.6 | Atos 9
+A Saulo :: Ele perseguia os cristãos. No caminho de Damasco, uma luz o derrubou, e ele ouviu a voz de Jesus.
+A Ananias :: Deus pediu a um cristão que ajudasse o perseguidor. Ele teve medo e foi assim mesmo.
+N Atos 9:15 :: O Senhor, porém, disse a Ananias: ― Vá! Este homem é o instrumento que escolhi para levar o meu nome diante dos gentios e dos seus reis, bem como diante do povo de Israel.
+? 1 Para que cidade Saulo ia quando viu a luz? :: Damasco | Roma | Belém | Éfeso :: Ele queria prender cristãos. :: Atos 9:2–3
+? 1 Quantos dias Saulo ficou sem enxergar? :: Três | Sete | Um | Quarenta :: Também não comeu nem bebeu. :: Atos 9:9
+? 2 Quem orou por Saulo para ele voltar a ver? :: Ananias | Barnabé | Pedro | Silas :: E o chamou de irmão. :: Atos 9:17
+? 2 Como Saulo escapou de Damasco? :: Num cesto, pelo muro | Num barco, pelo rio | Num carro, pelo portão | Vestido de soldado :: Os amigos o desceram à noite. :: Atos 9:25
+? 2 Quem apresentou Saulo aos apóstolos em Jerusalém? :: Barnabé | Ananias | Lucas | Timóteo :: Todos tinham medo dele. :: Atos 9:27
+? 2 Quem fazia roupas para as viúvas e voltou a viver em Jope? :: Dorcas | Lídia | Priscila | Rode :: Pedro orou, e ela abriu os olhos. :: Atos 9:36–41
+V 2 Ananias foi logo, porque não sabia quem era Saulo. :: F :: Ele sabia, teve medo e obedeceu. :: Atos 9:13–17
+? 3 Um colega que zombava de você quer conhecer o clube. O que Barnabé faria? :: Ficaria do lado dele e o apresentaria | Mandaria ele provar que mudou antes | Contaria a todos o que ele já fez | Deixaria que ele ficasse sozinho :: Alguém precisa dar o primeiro voto de confiança.
+
+L at10 | Deus não tem favoritos | II.6 | Atos 10–12
+A Cornélio :: Era um oficial romano que orava e ajudava os pobres. Um anjo mandou chamar Pedro.
+A O lençol :: Pedro viu animais num lençol. O recado era sobre gente: ninguém deve ser chamado de impuro.
+N Atos 10:34–35 :: Agora percebo verdadeiramente que Deus não trata as pessoas com parcialidade, mas de todas as nações aceita todo aquele que o teme e faz o que é justo.
+? 1 Que profissão Cornélio tinha? :: Oficial do exército | Pescador | Cobrador de impostos | Carpinteiro :: Um centurião romano. :: Atos 10:1
+? 2 O que Pedro entendeu com a visão do lençol? :: Não chamar ninguém de impuro | Que podia comer qualquer animal | Que devia virar soldado romano | Que era hora de voltar a pescar :: Ele mesmo explica o sentido. :: Atos 10:28
+? 2 Complete: “Deus não trata as pessoas com ____”. :: parcialidade | carinho | paciência | verdade :: Não há preferidos. :: Atos 10:34 {NVI}
+? 2 Em que cidade os discípulos foram chamados de cristãos pela primeira vez? :: Antioquia | Jerusalém | Roma | Jope :: O apelido pegou. :: Atos 11:26
+? 2 O que a igreja fazia enquanto Pedro estava preso? :: Orava muito | Juntava armas | Fugia da cidade | Escrevia ao rei :: E um anjo abriu a prisão. :: Atos 12:5–7
+? 2 Quem reconheceu a voz de Pedro e esqueceu de abrir a porta? :: Rode | Marta | Lídia | Safira :: De tanta alegria! :: Atos 12:13–14
+V 2 A visão do lençol foi dada para mudar a lista de alimentos de Pedro. :: F :: O assunto eram as pessoas que ele evitava. :: Atos 10:28
+? 3 Ninguém quer a aluna estrangeira no grupo de trabalho. O que Atos 10 manda fazer? :: Convidar e tratar como igual | Esperar a professora decidir | Aceitar se ela fizer tudo sozinha | Dizer que o grupo já está cheio :: Deus não tem favoritos. Você também não.
+
+L at13 | Primeira viagem | II.6 | Atos 13–14
+A Enviados :: Em Antioquia, a igreja jejuou, orou e enviou Barnabé e Saulo.
+A Aplausos perigosos :: Em Listra, quiseram adorar os dois como deuses. Eles rasgaram as roupas e disseram: somos gente como vocês.
+N Atos 13:47 :: Pois assim o Senhor nos ordenou: “Eu fiz de você uma luz para os gentios, para que você leve a salvação até os confins da terra”.
+? 1 Quem viajou com Paulo na primeira viagem missionária? :: Barnabé | Silas | Lucas | Apolo :: João Marcos foi junto no começo. :: Atos 13:2–5
+? 1 Que cidade enviou Paulo e Barnabé? :: Antioquia | Belém | Atenas | Corinto :: Depois de orar e jejuar. :: Atos 13:1–3
+? 2 Em que ilha eles pregaram primeiro? :: Chipre | Malta | Patmos | Creta :: Era a terra de Barnabé. :: Atos 13:4
+? 2 O que aconteceu com o homem que nunca tinha andado, em Listra? :: Levantou e andou | Fugiu da cidade | Foi preso | Ficou rico :: Ele estava ouvindo Paulo com fé. :: Atos 14:8–10
+? 2 O que a multidão de Listra pensou de Paulo e Barnabé? :: Que eram deuses | Que eram ladrões | Que eram reis | Que eram loucos :: Eles recusaram na hora. :: Atos 14:11–15
+V 2 Em Listra, a mesma multidão que aplaudiu depois apedrejou Paulo. :: V :: Aplauso muda rápido. :: Atos 14:19
+O 2 Coloque os fatos em ordem. :: A igreja ora e envia > Pregam em Chipre > Curam um homem em Listra > Voltam e animam as igrejas :: Missão também é voltar para cuidar. :: Atos 13–14
+? 3 Você foi muito elogiado por um projeto do clube. O que Paulo e Barnabé ensinam? :: Agradecer e dar o crédito a Deus | Aceitar tudo como mérito próprio | Pedir um prêmio maior na próxima vez | Fingir que não gostou do elogio :: Elogio é bom. Trono é só de Deus.
+
+L at16 | Cantando à meia-noite | II.6 | Atos 16
+A Um pedido em sonho :: Paulo viu um homem da Macedônia pedindo ajuda. Foi assim que o evangelho entrou na Europa.
+A Canção na prisão :: Paulo e Silas apanharam, foram presos e, à meia-noite, cantavam.
+N Atos 16:31 :: Eles responderam: ― Creia no Senhor Jesus e serão salvos, você e os da sua casa.
+? 1 O que Paulo e Silas faziam à meia-noite na prisão? :: Oravam e cantavam | Dormiam | Cavavam um túnel | Reclamavam :: Os outros presos ouviam. :: Atos 16:25
+? 1 Complete: “Creia no Senhor Jesus e ____”. :: serão salvos | terão ouro | verão a luz | serão livres :: E a família inteira ouviu. :: Atos 16:31 {NVI}
+? 2 O que Lídia vendia? :: Tecido de púrpura | Peixe salgado | Óleo de oliva | Vasos de barro :: Ela abriu a casa para os missionários. :: Atos 16:14–15
+? 2 Que jovem se juntou a Paulo em Listra? :: Timóteo | Tito | Marcos | Êutico :: Todos falavam bem dele. :: Atos 16:1–3
+? 2 O que abriu as portas da prisão? :: Um terremoto | Uma chave roubada | Um guarda amigo | Uma ordem do rei :: E ninguém fugiu. :: Atos 16:26–28
+O 2 Coloque a noite em ordem. :: Cantam na prisão > Vem o terremoto > O carcereiro pergunta como ser salvo > A família é batizada :: Uma noite mudou uma casa inteira. :: Atos 16:25–33
+? 2 O que o carcereiro fez com as feridas dos missionários? :: Lavou | Ignorou | Cobriu com areia | Mostrou ao juiz :: O coração mudou, e as mãos também. :: Atos 16:33
+? 3 O passeio foi cancelado pela chuva e todos estão bravos. O que a prisão de Filipos inspira? :: Puxar uma canção e animar o grupo | Procurar quem é o culpado da chuva | Ir embora sem falar com ninguém | Reclamar até o diretor desistir :: Quem canta no aperto muda o ambiente.
+
+T paulo2 | Até Roma | mar | Coragem no Mar | onda
+L at17 | Um Deus desconhecido | II.6 | Atos 17–18
+A Os de Bereia :: Ouviam com alegria e conferiam tudo na Bíblia, todos os dias.
+A Em Atenas :: Paulo viu um altar “ao Deus desconhecido” e começou a conversa por ali.
+N Atos 17:11 :: Os bereianos eram mais nobres do que os de Tessalônica, pois receberam a mensagem com grande interesse, examinando todos os dias as Escrituras, para ver se era verdade o que eles anunciavam.
+N Atos 18:9 :: Certa noite, o Senhor falou a Paulo em visão: ― Não tenha medo, continue falando e não fique calado.
+? 1 O que os bereianos faziam todos os dias? :: Examinavam as Escrituras | Vendiam livros na praça | Construíam tendas | Cantavam no templo :: Ouvir bem é também conferir. :: Atos 17:11 {NVI}
+? 1 O que estava escrito no altar que Paulo viu em Atenas? :: Ao Deus desconhecido | Ao rei dos mares | À deusa Diana | Ao povo de Atenas :: Um bom começo de conversa. :: Atos 17:23
+? 2 Que ofício Paulo tinha em comum com Áquila e Priscila? :: Fazer tendas | Pescar | Pintar vasos | Criar ovelhas :: Trabalhavam e pregavam juntos. :: Atos 18:2–3
+? 2 Quem Áquila e Priscila ajudaram a entender melhor a mensagem? :: Apolo | Demétrio | Agripa | Festo :: Chamaram para casa e explicaram com carinho. :: Atos 18:26
+? 2 O que muitos atenienses estranharam na pregação de Paulo? :: A ressurreição | O sotaque | As viagens | O batismo :: Alguns riram, outros creram. :: Atos 17:32–34
+? 2 Complete: “Não tenha medo, continue ____ e não fique calado”. :: falando | andando | orando | viajando :: Deus animou Paulo em Corinto. :: Atos 18:9 {NVI}
+V 2 Paulo começou a conversa em Atenas xingando os deuses deles. :: F :: Ele começou por algo que eles já conheciam. :: Atos 17:22–23
+? 3 Um vídeo religioso emocionante chega no grupo. O que faz um bereiano de hoje? :: Confere na Bíblia antes de repassar | Repassa rápido, porque emocionou | Acredita, porque tem muitas curtidas | Discute sem assistir até o fim :: Coração aberto e Bíblia aberta.
+
+L at19 | Fogo em Éfeso, sono em Trôade | II.6 | Atos 19–20
+A Livros na fogueira :: Em Éfeso, muita gente que fazia magia queimou os próprios livros. Escolheram Jesus.
+A Dar é melhor :: Paulo lembrou uma frase de Jesus: há mais felicidade em dar do que em receber.
+? 1 O que muitos de Éfeso queimaram ao crer em Jesus? :: Livros de magia | Barcos velhos | Cartas de Paulo | Tendas rasgadas :: Valiam uma fortuna. :: Atos 19:19
+? 1 Quem dormiu e caiu da janela durante o sermão? :: Êutico | Timóteo | Demétrio | Apolo :: Paulo falou até a meia-noite! :: Atos 20:9
+? 2 Que deusa era adorada em Éfeso? :: Ártemis | Ísis | Vênus | Atena :: Também chamada de Diana. :: Atos 19:28
+? 2 Por que o ourives Demétrio ficou bravo com Paulo? :: Vendia menos imagens | Perdeu o navio | Não foi convidado | Teve a casa roubada :: O problema era o bolso. :: Atos 19:24–27
+? 2 De que cidade eram os líderes que se despediram de Paulo em Mileto? :: Éfeso | Roma | Corinto | Damasco :: Choraram e oraram de joelhos. :: Atos 20:17, 36–37
+O 2 Coloque a noite de Trôade em ordem. :: Paulo fala até tarde > Êutico dorme na janela > Ele cai do terceiro andar > Volta vivo para casa :: Todos ficaram muito aliviados. :: Atos 20:7–12
+V 2 Paulo trabalhava com as próprias mãos para não pesar para ninguém. :: V :: E ainda ajudava os fracos. :: Atos 20:34–35
+? 3 Você deixou um hábito ruim, mas ainda guarda algo que puxa de volta. O que os de Éfeso fariam? :: Livrar-se disso de uma vez | Guardar num lugar escondido | Usar só no fim de semana | Emprestar para um amigo :: Cortar o caminho de volta ajuda.
+
+L at21 | Diante de reis | II.6 | Atos 21–26
+A Preso em Jerusalém :: Uma confusão no templo levou Paulo à prisão. Ele usou cada julgamento para falar de Jesus.
+A Um sobrinho atento :: Um rapaz ouviu um plano para matar Paulo e avisou o comandante. Salvou o tio.
+? 1 Quem avisou Paulo de um plano para matá-lo? :: O sobrinho | O irmão | Um soldado | Silas :: Coragem de jovem. :: Atos 23:16
+? 1 O que Paulo contava em suas defesas? :: Como encontrou Jesus | Como fugiu de Damasco | Como fazia tendas | Como ficou famoso :: O testemunho dele era a própria vida. :: Atos 22:6–10; 26:12–18
+P 2 Ligue a autoridade à cena. :: Félix = Adiou a decisão | Festo = Disse que Paulo estava louco | Agripa = Quase se convenceu :: Três ouvintes, três desculpas. :: Atos 24:25; 26:24, 28
+? 2 A quem Paulo pediu para ser julgado? :: A César | A Herodes | A Pilatos | Ao Sinédrio :: Era direito de cidadão romano. :: Atos 25:11
+? 2 Que língua Paulo usou para falar à multidão em Jerusalém? :: A dos judeus | A dos romanos | A dos egípcios | A dos persas :: Fizeram silêncio na hora. :: Atos 21:40
+? 2 O que Paulo desejava para todos que o ouviam? :: Que fossem cristãos como ele | Que também ficassem presos | Que lhe dessem dinheiro | Que deixassem Roma :: “Menos estas algemas”, ele disse. :: Atos 26:29
+V 2 Félix disse que ouviria Paulo de novo quando fosse mais fácil. :: V :: Adiar também é escolher. :: Atos 24:25
+? 3 Você ouve um grupo combinando de machucar alguém da escola. O que o sobrinho de Paulo faria? :: Avisar logo um adulto responsável | Fingir que não ouviu a conversa | Enfrentar o grupo sozinho no recreio | Contar só depois que acontecer :: Avisar não é fofoca. É proteger.
+
+L at27 | Tempestade e Roma | II.6 | Atos 27–28
+A O naufrágio :: Depois de catorze dias de tempestade, o navio se quebrou. Todos chegaram vivos à praia.
+A Portas abertas :: Em Roma, mesmo preso numa casa alugada, Paulo ensinava quem chegava.
+N Atos 27:25 :: Assim, tenham ânimo, senhores! Creio em Deus que acontecerá conforme me foi dito.
+? 1 Quantas pessoas estavam no navio de Paulo? :: 276 | 12 | 70 | 1.000 :: Nenhuma morreu. :: Atos 27:37, 44
+? 1 Em que ilha chegaram depois do naufrágio? :: Malta | Chipre | Patmos | Creta :: O povo da ilha foi muito bondoso. :: Atos 28:1–2
+? 2 Que animal mordeu a mão de Paulo na ilha? :: Uma cobra | Um cão | Um escorpião | Um caranguejo :: Estava na lenha, e ele não sofreu nada. :: Atos 28:3–5
+? 2 De onde vinha a calma de Paulo na tempestade? :: Da promessa de Deus | Do tamanho do navio | Da experiência do piloto | Da ilha que já via :: Ele disse isso em voz alta para todos. :: Atos 27:23–25
+? 2 Complete: “tenham ____, senhores! Creio em Deus”. :: ânimo | pressa | cuidado | silêncio :: Fé que anima os outros. :: Atos 27:25 {NVI}
+? 2 O que Paulo fez em Roma por dois anos? :: Ensinou em casa quem o visitava | Escondeu-se dos soldados | Trabalhou no palácio | Voltou a perseguir :: Falava abertamente do reino. :: Atos 28:30–31
+V 2 Paulo mandou todos comerem antes do naufrágio. :: V :: Ele deu graças e comeu primeiro. :: Atos 27:33–36
+? 3 Numa trilha, começa um temporal e o grupo se assusta. O que imitar de Paulo? :: Ter calma, orar e seguir o líder | Correr na frente para sair logo | Culpar quem escolheu o dia | Gritar para todos ouvirem :: Fé e juízo andam juntos.
+
+T cartasg1 | Cartas para viver bem | campo | Carta Aberta | livro
+L rm12 | Vencer o mal com o bem | II.6 | Romanos 12–14
+A Mente nova :: Paulo pede que a gente não copie o mundo. Deus muda primeiro o jeito de pensar.
+A Sem revanche :: Se depender de você, viva em paz. O bem é mais forte.
+N Romanos 12:21 :: Não se deixem vencer pelo mal, mas vençam o mal com o bem.
+N Romanos 13:8 :: Não devam nada a ninguém, a não ser o amor de uns pelos outros, pois aquele que ama ao seu próximo cumpriu a lei.
+? 1 Complete: “vençam o mal com o ____”. :: bem | medo | grito | tempo :: É a melhor resposta. :: Romanos 12:21 {NVI}
+? 2 O que Paulo diz para fazer se o inimigo tiver fome? :: Dar comida | Virar as costas | Fazer uma troca | Contar a todos :: Bondade surpreende. :: Romanos 12:20
+? 2 Qual é a única dívida que devemos ter sempre? :: O amor | O dízimo | O silêncio | A saudade :: Nunca termina de pagar! :: Romanos 13:8
+? 2 Segundo Romanos 14, o que evitar com o irmão que pensa diferente? :: Julgar e desprezar | Conversar e ouvir | Orar e ajudar | Convidar e visitar :: Cada um responderá a Deus. :: Romanos 14:10–12
+P 2 Ligue o conselho de Romanos 12 à cena. :: Alegrar-se com os que se alegram = Comemorar o prêmio do colega | Chorar com os que choram = Ficar perto de quem perdeu alguém | Não se vingar = Contar ao professor em vez de bater :: Paulo pensa na escola também. :: Romanos 12:15, 19
+V 2 “Não pôr tropeço” é cuidar para o meu costume não derrubar o outro. :: V :: Amor pensa em quem está vendo. :: Romanos 14:13
+? 2 O que é renovar a mente? :: Deixar Deus mudar o jeito de pensar | Esquecer tudo o que já aprendeu | Decorar um capítulo por semana | Trocar de amigos todos os anos :: De dentro para fora. :: Romanos 12:2
+? 3 Um colega espalhou uma mentira sobre você. O que Romanos 12 ensina? :: Dizer a verdade com calma e pedir ajuda | Inventar uma mentira pior sobre ele | Quebrar algo dele e não contar | Fingir que está bem e guardar raiva :: Bem não é ficar calado diante do mal. É responder sem virar igual.
+
+L co2 | Tudo novo e força na fraqueza | II.6 | 2 Coríntios 5; 11–12
+A Embaixadores :: Deus nos fez as pazes com Ele e nos manda dar esse recado aos outros.
+A O espinho :: Paulo pediu três vezes para um sofrimento sair. Deus respondeu: minha graça basta.
+? 1 Quantas vezes Paulo pediu que o espinho saísse? :: Três | Uma | Sete | Dez :: E recebeu uma resposta diferente. :: 2 Coríntios 12:8
+? 1 O que Deus disse que era suficiente para Paulo? :: A graça dEle | A força dele | A sorte | A coragem :: O poder aparece na fraqueza. :: 2 Coríntios 12:9
+? 2 De quem somos embaixadores, segundo 2 Coríntios 5:20? :: De Cristo | De Roma | De Israel | Do clube :: Falamos em nome dEle. :: 2 Coríntios 5:20
+? 2 Qual destes perigos Paulo enfrentou? :: Naufrágios | Dragões | Erupções | Nevascas no Ártico :: Foram três, e a lista é longa. :: 2 Coríntios 11:25–27
+V 2 A Bíblia conta exatamente qual era o espinho de Paulo. :: F :: Há várias ideias, mas o texto não diz. :: 2 Coríntios 12:7
+? 2 O que é reconciliação? :: Fazer as pazes de novo | Vencer uma discussão | Esquecer um nome | Pagar uma multa :: Deus deu o primeiro passo. :: 2 Coríntios 5:18
+? 2 O que Deus mostrou a Paulo com a resposta sobre o espinho? :: Que Ele age também na fraqueza | Que Paulo tinha orado errado | Que sofrer é sempre castigo | Que não adianta pedir nada :: Às vezes a resposta é força, e não troca.
+? 3 Você gagueja e tem de falar no culto jovem. O que 2 Coríntios 12 lembra? :: Deus pode usar você do seu jeito | Só quem fala bem deve servir | É melhor esperar ficar perfeito | Fingir doença é a saída :: Moisés também achava que falava mal. :: 2 Coríntios 12:9–10; Êxodo 4:10
+
+L galg | Plantar e colher | II.6 | Gálatas 5:16–26; 6:1–10
+A Duas listas :: Paulo compara as obras da carne com o fruto do Espírito. Uma lista destrói. A outra dá vida.
+A Lei da semente :: Quem planta milho não colhe uva. Com as escolhas também é assim.
+N Gálatas 6:2 :: Levem os fardos uns dos outros e, assim, cumpram a lei de Cristo.
+N Gálatas 6:9 :: Não nos cansemos de fazer o bem, pois no tempo próprio colheremos se não desistirmos.
+? 1 Complete: “Levem os ____ uns dos outros”. :: fardos | livros | nomes | sonhos :: Peso dividido fica leve. :: Gálatas 6:2 {NVI}
+? 1 Segundo Paulo, o que a pessoa vai colher? :: O que plantou | O que pediu | O que viu | O que comprou :: Vale para tudo na vida. :: Gálatas 6:7
+? 2 Como ajudar quem caiu num erro, segundo Gálatas 6:1? :: Com mansidão | Com castigo | Com silêncio | Com risadas :: E cuidando de si também. :: Gálatas 6:1
+? 2 Qual destas é obra da carne em Gálatas 5? :: Ciúme | Paciência | Mansidão | Fidelidade :: As outras três são do fruto. :: Gálatas 5:19–23
+V 2 O fruto do Espírito nasce só do nosso esforço. :: F :: Ele cresce quando vivemos pelo Espírito. :: Gálatas 5:16, 22
+P 2 Ligue a semente à colheita. :: Estudar um pouco todo dia = Prova mais tranquila | Mentir sempre = Ninguém acredita mais | Ser gentil = Amizades fortes | Dormir tarde = Sono na aula :: Escolha a semente pensando na colheita.
+? 2 Quando colhemos o bem que fizemos? :: No tempo certo, sem desistir | No mesmo minuto, sempre | Só se alguém estiver vendo | Nunca, por isso não adianta :: Lavrador sabe esperar. :: Gálatas 6:9
+? 3 Um membro da unidade está sobrecarregado com a mochila e com problemas em casa. O que é levar o fardo? :: Dividir o peso, ouvir e chamar o conselheiro | Dizer que cada um tem os próprios problemas | Fazer piada para ele esquecer de tudo | Prometer guardar segredo e não contar a ninguém :: Se alguém está em perigo, um adulto precisa saber.
+
+L efesiosg | Armadura completa | II.6 | Efésios 5:1–21; 6
+A Filhos da luz :: Quem é luz não precisa se esconder. Vive em amor, sabedoria e gratidão.
+A Seis peças :: Cinto, couraça, calçado, escudo, capacete e espada. E oração o tempo todo.
+N Efésios 6:11 :: Vistam‑se de toda a armadura de Deus para poderem ficar firmes contra as ciladas do Diabo
+? 1 Qual peça da armadura é a Palavra de Deus? :: A espada | O escudo | O capacete | O cinto :: A espada do Espírito. :: Efésios 6:17
+? 1 Qual peça da armadura representa a fé? :: O escudo | A espada | O calçado | A couraça :: Apaga as flechas de fogo. :: Efésios 6:16
+P 2 Ligue a peça ao que ela representa. :: Cinto = Verdade | Couraça = Justiça | Calçado = Evangelho da paz | Capacete = Salvação :: Vista tudo antes de sair. :: Efésios 6:14–17
+? 2 Contra quem é a luta de Efésios 6? :: Forças do mal, não pessoas | Povos de outras terras | Vizinhos difíceis | Soldados romanos :: Gente não é o inimigo. :: Efésios 6:12
+? 2 De quem devemos ser imitadores, segundo Efésios 5:1? :: De Deus | De Paulo | Dos anjos | Dos famosos :: Como filhos que copiam o pai. :: Efésios 5:1
+? 2 O que Paulo diz para fazer em vez de se embriagar? :: Encher-se do Espírito | Dormir bem cedo | Beber só na festa | Viajar com amigos :: E cantar com o coração. :: Efésios 5:18–19
+V 2 Dá para ir só com o capacete e deixar o resto da armadura em casa. :: F :: Paulo diz “toda a armadura”. :: Efésios 6:11
+? 3 Você vai a uma festa onde pode haver bebida. Como se vestir da armadura? :: Orar, decidir antes e combinar a carona de volta | Ir sem pensar e resolver na hora do aperto | Provar um pouco para não ficar diferente | Mentir aos pais sobre onde vai estar :: A decisão tomada antes protege na hora. :: Efésios 6:11–18
+
+T cartasg2 | Cartas para o coração | praia | Alegria em Correntes | coracao
+L fpcl | Alegria e roupa nova | II.6 | Filipenses 4; Colossenses 3
+A Alegria na prisão :: Paulo escreveu Filipenses preso. A palavra alegria aparece o tempo todo.
+A Guarda-roupa :: Em Colossenses 3, a gente tira raiva e mentira e veste compaixão e perdão.
+N Filipenses 4:6–7 :: Não andem ansiosos por coisa alguma, mas em tudo, por meio da oração e da súplica, com ação de graças, apresentem os seus pedidos a Deus. Então, a paz de Deus, que excede todo o entendimento, guardará o coração e os pensamentos de vocês em Cristo Jesus.
+N Colossenses 3:13 :: Suportem uns aos outros e perdoem as queixas que tiverem uns contra os outros. Perdoem como o Senhor os perdoou.
+? 1 Onde Paulo estava quando escreveu aos filipenses? :: Na prisão | Num navio | No palácio | No deserto :: E mesmo assim falava de alegria. :: Filipenses 1:13
+? 1 Complete: “Perdoem como o Senhor os ____”. :: perdoou | chamou | amou | viu :: É a medida do perdão. :: Colossenses 3:13 {NVI}
+? 2 O que fazer com a ansiedade, segundo Filipenses 4:6? :: Levar os pedidos a Deus com gratidão | Esconder até ela ir embora sozinha | Descontar em quem está por perto | Fingir que nada está acontecendo :: Orar ajuda. Conversar com alguém de confiança também.
+? 2 O que guarda o coração de quem ora? :: A paz de Deus | A sorte | O silêncio | A força :: Paz maior do que dá para explicar. :: Filipenses 4:7
+? 2 O que “Tudo posso naquele que me fortalece” quer dizer? :: Com Cristo, aguento fartura e falta | Com fé, ganho todos os jogos | Posso fazer o que eu quiser | Não preciso da ajuda de ninguém :: Leia os versos de antes. :: Filipenses 4:11–13
+P 2 Ligue o que tirar ao que vestir. :: Raiva = Paciência | Mentira = Verdade | Mágoa = Perdão | Orgulho = Humildade :: Troca de roupa por dentro. :: Colossenses 3:8–13
+V 2 O amor é a peça que junta todas as outras em Colossenses 3. :: V :: Paulo o chama de elo perfeito. :: Colossenses 3:14
+? 3 Você passou a semana com aperto no peito por causa da escola. O que Filipenses 4 inspira? :: Orar, agradecer algo e falar com um adulto | Guardar segredo para não dar trabalho | Ficar no celular até de madrugada | Achar que quem tem fé nunca sente isso :: Fé e ajuda andam juntas.
+
+L tsg | Trabalho e esperança | II.6 | 1 Tessalonicenses 4:13–18; 5; 2 Tessalonicenses 2–3
+A Esperança com braços :: Alguns pararam de trabalhar esperando Jesus. Paulo disse: esperem trabalhando.
+A Conforto :: Os que morreram em Cristo vão ressuscitar. A saudade tem prazo.
+N 2 Tessalonicenses 3:13 :: Quanto a vocês, irmãos, nunca se cansem de fazer o bem.
+? 1 Complete: “nunca se cansem de fazer o ____”. :: bem | jejum | barulho | novo :: É um recado para quem espera Jesus. :: 2 Tessalonicenses 3:13 {NVI}
+? 2 Quem ressuscita primeiro quando Jesus voltar? :: Os mortos em Cristo | Os reis da Terra | Os doze apóstolos | Os que nunca erraram :: Depois, todos juntos encontram o Senhor. :: 1 Tessalonicenses 4:16–17
+? 2 O que Paulo disse a quem não queria trabalhar? :: Que também não comesse | Que mudasse de cidade | Que virasse pastor | Que esperasse sentado :: Ele falava de quem podia e não queria. :: 2 Tessalonicenses 3:10
+? 2 Como virá o dia do Senhor para quem não espera? :: Como ladrão de noite | Como chuva de verão | Como festa marcada | Como trem atrasado :: Quem vive acordado não se assusta. :: 1 Tessalonicenses 5:2–6
+V 2 Os tessalonicenses deviam acreditar em qualquer boato sobre a volta de Jesus. :: F :: Paulo pediu que não se assustassem com boatos. :: 2 Tessalonicenses 2:1–2
+O 2 Coloque os fatos da volta de Jesus em ordem. :: Jesus desce do céu > Os mortos em Cristo ressuscitam > Os vivos se juntam a eles > Ficam para sempre com o Senhor :: “Consolem-se” com isso, diz Paulo. :: 1 Tessalonicenses 4:16–18
+? 2 O que fazer com um ensino novo, segundo 1 Tessalonicenses 5:21? :: Examinar e ficar com o que é bom | Aceitar tudo sem perguntar nada | Recusar tudo só porque é novo | Esperar que os outros decidam :: Cabeça e fé juntas. :: 1 Tessalonicenses 5:21
+? 3 Um amigo quer largar a escola porque “Jesus já vai voltar”. O que Paulo diria? :: Espere por Jesus estudando e servindo | Largue tudo e fique olhando o céu | Descubra a data primeiro e depois decida | Estude só se o mundo continuar igual :: Quem espera bem vive bem hoje. :: 2 Tessalonicenses 3:11–13
+
+L timg | Conselhos a Timóteo | II.6 | 1 Timóteo 4–6; 2 Timóteo 2–3
+A Líder jovem :: Timóteo era novo. Paulo pediu que ele fosse exemplo na fala, na vida, no amor, na fé e na pureza.
+A Três exemplos :: O soldado, o atleta e o lavrador. Todos precisam de disciplina.
+N 2 Timóteo 2:15 :: Procure apresentar‑se a Deus aprovado, como trabalhador que não tem do que se envergonhar e que maneja corretamente a palavra da verdade.
+? 1 Quem escreveu as duas cartas a Timóteo? :: Paulo | Pedro | João | Lucas :: Ele o chamava de filho na fé. :: 1 Timóteo 1:1–2
+P 2 Ligue o exemplo ao que ele ensina. :: Soldado = Não se distrair | Atleta = Seguir as regras | Lavrador = Esperar a colheita :: Três profissões, um conselho. :: 2 Timóteo 2:3–6
+? 2 Com quem Timóteo aprendeu a fé quando era pequeno? :: Com a mãe e a avó | Com o rei Agripa | Com os soldados | Com um vizinho grego :: Eunice e Loide. :: 2 Timóteo 1:5; 3:15
+? 2 De que o amor ao dinheiro é raiz, segundo 1 Timóteo 6:10? :: De todo tipo de mal | De toda coragem | De boas amizades | De mais sabedoria :: O problema é o amor, não a moeda. :: 1 Timóteo 6:10
+? 2 O que Paulo manda os ricos fazerem? :: Repartir e fazer o bem | Esconder a riqueza | Comprar mais terras | Mandar nos pobres :: É o tesouro que dura. :: 1 Timóteo 6:17–19
+V 2 Cuidar da própria família faz parte da fé, segundo 1 Timóteo 5. :: V :: Paulo fala sério sobre isso. :: 1 Timóteo 5:8
+? 2 O que é manejar bem a Palavra? :: Estudar e explicar com cuidado | Ganhar discussões com versículos | Citar textos sem ler o que vem antes | Guardar a Bíblia sem usar :: Leia o capítulo inteiro! :: 2 Timóteo 2:15
+? 3 Riem de você por liderar uma unidade tão jovem. O que Timóteo faria? :: Responderia com bom exemplo | Desistiria até ficar mais velho | Daria ordens mais altas | Riria dos outros também :: O exemplo fala mais do que a idade. :: 1 Timóteo 4:12
+
+L filemom | Não mais escravo: irmão | II.6 | Filemom
+A Uma carta curtinha :: Onésimo fugiu do seu senhor, Filemom, e conheceu Jesus com Paulo. Paulo o mandou de volta com um pedido.
+A O pedido :: Receba-o como irmão amado. Se deve algo, ponha na minha conta.
+N Filemom 1:16 :: não mais como escravo, mas, muito além de escravo, como irmão amado. Ele é para mim um irmão muito amado, mas para você ainda mais, tanto como homem quanto como irmão no Senhor.
+? 1 Quantos capítulos tem a carta a Filemom? :: Um | Três | Cinco | Dez :: Dá para ler em três minutos.
+? 1 Quem voltou para casa levando a carta? :: Onésimo | Timóteo | Demas | Epafras :: O nome dele quer dizer “útil”. :: Filemom 1:10–12
+? 2 Como Paulo pediu que Onésimo fosse recebido? :: Como irmão amado | Como hóspede pago | Como soldado novo | Como devedor :: Isso muda tudo entre os dois. :: Filemom 1:16
+? 2 O que Paulo prometeu sobre a dívida de Onésimo? :: Que ele mesmo pagaria | Que ficaria esquecida | Que o rei cobraria | Que seria dobrada :: É o que Jesus fez por nós. :: Filemom 1:18–19
+V 2 A carta a Filemom prova que Deus aprova a escravidão. :: F :: Ela mina a escravidão por dentro: ninguém é dono de um irmão.
+O 2 Coloque a história em ordem. :: Onésimo foge > Conhece Jesus com Paulo > Paulo escreve a carta > Onésimo volta como irmão :: Um recomeço para os dois. :: Filemom 1:10–17
+? 2 Por que Paulo pede em vez de mandar? :: Queria um bem feito de coração | Tinha medo de Filemom | Não conhecia Filemom | Não sabia escrever ordens :: Amor obrigado não é amor. :: Filemom 1:8–9, 14
+? 3 Dois amigos seus brigaram e você gosta dos dois. Como agir como Paulo? :: Ajudar os dois a se ouvirem | Escolher um lado e espalhar | Sair de perto dos dois | Inventar que um pediu perdão :: Quem faz a paz se parece com Jesus.
+
+T cartasg3 | Fé que anda | montanha | Fé de Hebreus 11 | escudo
+L hb11 | Galeria da fé | II.6 | Hebreus 11
+A Gente que confiou :: Abel, Enoque, Noé, Abraão, Sara, Moisés, Raabe. Cada um acreditou em algo que ainda não via.
+A Nem sempre foi fácil :: Uns venceram exércitos. Outros sofreram. Todos ficaram com Deus.
+N Hebreus 11:1 :: Ora, a fé é a confiança daquilo que esperamos e a certeza das coisas que não vemos.
+N Hebreus 11:6 :: Sem fé é impossível agradar a Deus, pois quem dele se aproxima precisa crer que ele existe e que recompensa aqueles que o buscam.
+? 1 Complete: “a fé é a confiança daquilo que esperamos e a certeza das coisas que não ____”. :: vemos | temos | sabemos | ouvimos :: É a definição mais conhecida. :: Hebreus 11:1 {NVI}
+? 1 Quem construiu uma arca pela fé? :: Noé | Abel | Isaque | José :: Ele nunca tinha visto um dilúvio. :: Hebreus 11:7
+P 2 Ligue a pessoa ao que ela fez pela fé. :: Abraão = Saiu sem saber para onde | Moisés = Deixou o palácio | Raabe = Recebeu os espias | Enoque = Agradou a Deus e foi levado :: Uma galeria de verdade. :: Hebreus 11:5–31
+? 2 O que Moisés preferiu, em vez do luxo do Egito? :: Sofrer com o povo de Deus | Ser rei em outra terra | Virar comerciante | Viver sozinho na serra :: Ele olhava para a recompensa. :: Hebreus 11:24–26
+? 2 O que Abraão esperava, morando em tendas? :: A cidade feita por Deus | Um palácio no Egito | Um barco para o mar | A volta para Ur :: O melhor ainda estava por vir. :: Hebreus 11:9–10
+V 2 Todos os heróis de Hebreus 11 receberam em vida tudo o que Deus prometeu. :: F :: Eles viram de longe e continuaram crendo. :: Hebreus 11:13, 39
+? 2 Quem de Hebreus 11 morava em Jericó? :: Raabe | Sara | Abel | Jacó :: A fé dela salvou a família. :: Hebreus 11:31
+? 3 Você orou e a resposta ainda não chegou. O que essa galeria ensina? :: Continuar confiando no caminho | Achar que Deus esqueceu de você | Orar só quando tiver certeza | Trocar a fé por sorte :: Fé é andar antes de ver.
+
+L tiagog | Língua, prova e prática | II.6 | Tiago 1; 3; 5:7–20
+A Fé com mãos :: Tiago não aguenta fé só de boca. Ele quer ver a fé trabalhando.
+A Faísca :: Uma palavra pode incendiar um grupo inteiro. Ou acalmar.
+N Tiago 1:22 :: Sejam praticantes da palavra, não apenas ouvintes, enganando a vocês mesmos.
+N Tiago 1:5 :: Se algum de vocês tem falta de sabedoria, peça‑a a Deus, que a todos dá generosamente sem reprovar ninguém, e lhe será concedida.
+? 1 Complete: “Sejam ____ da palavra, não apenas ouvintes”. :: praticantes | leitores | donos | alunos :: Ouvir é o começo. :: Tiago 1:22 {NVI}
+? 1 O que pedir a Deus quando falta sabedoria? :: A própria sabedoria | Mais dinheiro | Um sinal no céu | Boa sorte :: Ele dá com generosidade. :: Tiago 1:5
+? 2 A que Tiago compara a língua? :: A um leme e a uma faísca | A uma flor e a uma folha | A um poço e a um balde | A uma ponte e a um rio :: Pequena e poderosa. :: Tiago 3:4–5
+? 2 De que profeta Tiago fala para mostrar o poder da oração? :: Elias | Jonas | Isaías | Samuel :: Era gente como nós. :: Tiago 5:17–18
+? 2 A que se parece quem ouve e não pratica? :: A quem se olha no espelho e esquece | A quem planta e não rega o vaso | A quem corre e perde o ônibus | A quem canta e perde a voz :: Viu, saiu e não mudou nada. :: Tiago 1:23–24
+V 2 Da mesma boca que louva a Deus não deveriam sair ofensas. :: V :: Fonte boa não dá água amarga. :: Tiago 3:10–11
+O 2 Coloque o conselho de Tiago 1:19 em ordem. :: Pronto para ouvir > Tardio para falar > Tardio para se irar :: Dois ouvidos, uma boca. :: Tiago 1:19
+? 3 No grupo da escola, alguém posta uma foto para humilhar um colega. O que Tiago faria? :: Não repassar, apoiar o colega e avisar | Repassar só para os mais chegados | Rir, já que não foi você que postou | Ficar vendo para saber como acaba :: Não alimente a faísca. :: Tiago 3:5–6
+
+L pedrog | Esperança viva | II.6 | 1 Pedro 1; 5:1–11; 2 Pedro 3
+A Do medo à rocha :: Pedro já tinha negado Jesus. Agora anima os outros a ficar firmes.
+A Por que a demora? :: Deus não está atrasado. Ele está esperando mais gente chegar.
+N 1 Pedro 5:7 :: Lancem sobre ele toda a sua ansiedade, porque ele cuida de vocês.
+N 2 Pedro 3:9 :: O Senhor não demora em cumprir a sua promessa, como alguns julgam. Ao contrário, ele é paciente com vocês e não quer que ninguém pereça, mas que todos cheguem ao arrependimento.
+? 1 Complete: “Lancem sobre ele toda a sua ansiedade, porque ele ____ de vocês”. :: cuida | lembra | gosta | sabe :: Pode jogar o peso todo. :: 1 Pedro 5:7 {NVI}
+? 2 Por que Jesus ainda não voltou, segundo 2 Pedro 3:9? :: Deus é paciente e quer salvar mais gente | Deus mudou de ideia sobre a promessa | Deus esqueceu a data que tinha marcado | Deus está esperando o mundo ficar perfeito :: Cada dia é uma chance.
+? 2 A que animal Pedro compara o inimigo? :: Leão que ruge | Lobo que uiva | Águia que voa | Cobra que dorme :: Por isso, fique atento. :: 1 Pedro 5:8
+? 2 Como o líder deve cuidar do grupo, segundo 1 Pedro 5? :: Sendo exemplo | Dando ordens | Cobrando caro | Ficando longe :: Não como dono. :: 1 Pedro 5:2–3
+? 2 O que nasce da ressurreição de Jesus, segundo 1 Pedro 1:3? :: Esperança viva | Um novo templo | Um reino terreno | Uma festa anual :: Ele vive, nós esperamos. :: 1 Pedro 1:3
+V 2 Para Pedro, crescer é parte da vida cristã. :: V :: “Cresçam na graça e no conhecimento.” :: 2 Pedro 3:18
+? 2 O que esperamos, segundo 2 Pedro 3:13? :: Novos céus e nova terra | Um templo em Roma | O fim sem recomeço | Uma viagem às estrelas :: Onde mora a justiça. :: 2 Pedro 3:13
+? 3 Você é líder e o grupo não obedece. O que Pedro sugere? :: Fazer primeiro o que você pede | Gritar até todos ficarem quietos | Ameaçar tirar pontos de todo mundo | Fazer tudo sozinho e reclamar :: Exemplo puxa mais do que grito. :: 1 Pedro 5:3
+
+L joaog | Deus é amor | II.6 | 1 João 2–5; Judas 17–25
+A O velho amigo de Jesus :: João já estava idoso. O assunto preferido dele era amor de verdade.
+A Teste simples :: Quem diz que ama a Deus e odeia o irmão está mentindo.
+N 1 João 4:19 :: Nós amamos porque ele nos amou primeiro.
+N 1 João 3:18 :: Filhinhos, não amemos de palavra nem da boca para fora, mas em ação e em verdade.
+? 1 Complete: “Nós amamos porque ele nos amou ____”. :: primeiro | sempre | muito | juntos :: O amor começa nEle. :: 1 João 4:19 {NVI}
+? 1 O que João diz que Deus é? :: Amor | Trovão | Mistério | Silêncio :: Três palavras que mudam tudo. :: 1 João 4:8
+? 2 O que o perfeito amor expulsa? :: O medo | O sono | A saudade | A fome :: Quem é amado não vive assustado. :: 1 João 4:18
+? 2 Quem é nosso Advogado junto ao Pai? :: Jesus Cristo | João | O anjo Gabriel | Moisés :: Ele defende quem erra e se arrepende. :: 1 João 2:1
+? 2 Como João quer que a gente ame? :: Com atitudes | Com discursos | Com presentes caros | Com postagens :: Não só da boca para fora. :: 1 João 3:18
+V 2 Para João, dá para amar a Deus e odiar o irmão ao mesmo tempo. :: F :: Quem não ama quem vê, como ama quem não vê? :: 1 João 4:20
+? 2 O que Judas diz que Deus pode fazer por nós? :: Guardar de tropeçar | Tirar toda a memória | Dar fama na cidade | Deixar sempre rico :: É o final mais lindo de uma carta. :: Judas 1:24
+? 3 Você posta versos de amor, mas não fala com sua irmã há dias. O que João diria? :: Ame em ação: procure sua irmã | Poste mais versos por semana | Espere ela falar primeiro | Ame os de longe, que é mais fácil :: O amor começa em casa. :: 1 João 3:18
+
+T apocg | O final feliz | noite | Nova Jerusalém | estrela
+L ap1 | A ilha e a multidão | II.6 | Apocalipse 1; 7:9–17
+A Patmos :: João estava preso numa ilha quando viu Jesus glorioso, andando entre candelabros.
+A Gente de todo lugar :: No capítulo 7, uma multidão enorme canta diante do trono, com roupas brancas e palmas.
+? 1 Em que ilha João recebeu as visões? :: Patmos | Malta | Chipre | Creta :: Por causa da fé, foi mandado para lá. :: Apocalipse 1:9
+? 1 De onde vem a grande multidão de Apocalipse 7? :: De todas as nações | Só de Israel | Só de Roma | De sete cidades :: Povos, tribos e línguas. :: Apocalipse 7:9
+? 2 O que os sete candelabros representam? :: As sete igrejas | Os sete mares | Os sete reis | Os sete dias :: E Jesus anda no meio delas. :: Apocalipse 1:20
+? 2 O que a multidão tem nas mãos? :: Palmas | Espadas | Livros | Pedras :: Sinal de festa e vitória. :: Apocalipse 7:9
+? 2 Como as roupas da multidão ficaram brancas? :: Lavadas no sangue do Cordeiro | Guardadas em arcas de ouro | Compradas de um rei | Tecidas pelos anjos :: É Jesus quem limpa. :: Apocalipse 7:14
+V 2 Quando João viu Jesus glorioso, Jesus disse: “Não tenha medo”. :: V :: O Apocalipse começa com carinho. :: Apocalipse 1:17
+? 2 O que Deus fará com as lágrimas dessa multidão? :: Enxugará | Contará | Guardará | Esquecerá :: Ele mesmo faz isso. :: Apocalipse 7:17
+? 3 Alguém diz que no Céu só entra gente do país dele. Que texto responde? :: Apocalipse 7:9 | Apocalipse 1:9 | Apocalipse 2:4 | Apocalipse 9:1 :: Todas as nações, tribos, povos e línguas.
+
+L ap12 | O conflito | II.6 | Apocalipse 12
+A Uma guerra antiga :: O dragão é Satanás. Ele lutou no Céu, perdeu e veio perturbar a Terra.
+A Quem vence :: O povo de Deus vence pelo sangue do Cordeiro e pelo testemunho.
+N Apocalipse 12:11 :: Eles o venceram pelo sangue do Cordeiro e pela palavra do testemunho que deram; diante da morte, não amaram a própria vida.
+? 1 Quem é o dragão de Apocalipse 12? :: Satanás | Um rei antigo | Um animal do mar | Um anjo bom :: O próprio texto explica. :: Apocalipse 12:9
+? 1 Quem lutou contra o dragão no Céu? :: Miguel e seus anjos | João e os apóstolos | Moisés e Arão | Davi e seus valentes :: E o dragão não venceu. :: Apocalipse 12:7–8
+? 2 Quem é o filho que nasce em Apocalipse 12? :: Jesus | João Batista | Moisés | Davi :: Ele foi levado para o trono de Deus. :: Apocalipse 12:5
+? 2 O que a mulher vestida de sol representa? :: O povo de Deus | Uma rainha de Roma | A cidade de Atenas | A lua cheia :: Ela é cuidada no deserto. :: Apocalipse 12:1, 6
+? 2 Complete: “Eles o venceram pelo sangue do ____”. :: Cordeiro | soldado | profeta | rei :: A vitória é de Jesus. :: Apocalipse 12:11 {NVI}
+V 2 O dragão está zangado porque sabe que tem pouco tempo. :: V :: Ele já perdeu a guerra. :: Apocalipse 12:12
+? 2 Quais são as marcas do povo fiel no fim, em Apocalipse 12:17? :: Mandamentos e testemunho de Jesus | Riqueza e poder nas cidades | Silêncio e vida nas montanhas | Força e exércitos próprios :: Lei e Jesus outra vez juntos. :: Apocalipse 12:17
+? 3 Uma pessoa mais nova está com medo do dragão do Apocalipse. O que dizer? :: Jesus já venceu, e estamos do lado dEle | Leia mais sobre o dragão à noite | Não leia nunca mais esse livro | O dragão e Jesus têm a mesma força :: O herói do livro é o Cordeiro.
+
+L ap13 | O Cordeiro e os fiéis | II.6 | Apocalipse 13–14
+A Símbolos :: Bestas, marca e número são símbolos de um poder que quer a adoração que só Deus merece.
+A Sem pânico :: A pergunta não é “que objeto é a marca?”, e sim “a quem eu sou fiel?”.
+? 1 Que animal representa Jesus no monte Sião? :: Cordeiro | Leopardo | Águia | Cavalo :: Ele está de pé, vencedor. :: Apocalipse 14:1
+? 2 Quantos estão com o Cordeiro no monte Sião? :: 144 mil | 666 | 12 mil | 7 mil :: Com o nome de Deus na testa. :: Apocalipse 14:1
+? 2 O que os símbolos de Apocalipse 13 disputam com Deus? :: A adoração | O dinheiro | As cidades | O mar :: É o assunto dos capítulos 13 e 14. :: Apocalipse 13:4, 8
+V 2 Apocalipse 13 foi escrito para a gente apontar o dedo para os vizinhos. :: F :: Foi escrito para nos manter fiéis e com esperança.
+? 2 Que grande cena fecha Apocalipse 14? :: A colheita da Terra | O dilúvio | A torre de Babel | A Páscoa :: O trigo está maduro. :: Apocalipse 14:14–16
+? 2 Que cântico cantam os que estão com o Cordeiro? :: Um cântico novo | Um hino de guerra | Uma canção triste | Um canto de Roma :: Só eles podem aprender. :: Apocalipse 14:3
+? 2 O que significa ter o nome de Deus na testa? :: Pertencer a Ele de mente e coração | Ter uma tatuagem especial | Ser famoso em todo lugar | Usar um boné do clube :: É símbolo de fidelidade. :: Apocalipse 14:1
+? 3 Circula um áudio dizendo que um cartão ou chip é a marca da besta. O que fazer? :: Não repassar e estudar o texto com calma | Mandar para todos, por garantia | Quebrar o celular e fugir para o mato | Brigar com quem usa cartão :: Boato espalha medo. A Bíblia traz esperança.
+
+L ap20 | Mil anos | II.6 | Apocalipse 19–20
+A O Rei chega :: João vê Jesus num cavalo branco. O nome dEle é Fiel e Verdadeiro.
+A Depois da volta :: Os salvos ficam com Cristo mil anos. No fim, o mal acaba para sempre.
+? 1 Qual é o nome do cavaleiro do cavalo branco? :: Fiel e Verdadeiro | Forte e Veloz | Alto e Poderoso | Justo e Severo :: É Jesus, o Rei dos reis. :: Apocalipse 19:11, 16
+? 1 Quanto tempo Satanás fica preso? :: Mil anos | Sete dias | Cem anos | Quarenta anos :: Sem ninguém para enganar. :: Apocalipse 20:2–3
+O 2 Coloque os fatos em ordem. :: Jesus volta > Os salvos passam mil anos com Ele > A cidade santa desce > O mal é destruído > Deus faz tudo novo :: O final é vida. :: Apocalipse 19–21
+? 2 Que festa Apocalipse 19 anuncia? :: O casamento do Cordeiro | A Páscoa judaica | A coroação de Davi | A inauguração do templo :: E você está convidado. :: Apocalipse 19:7–9
+? 2 O que os salvos fazem durante os mil anos? :: Reinam com Cristo | Dormem na Terra | Constroem Roma | Esperam sozinhos :: Tiram suas dúvidas e julgam com Ele. :: Apocalipse 20:4, 6
+V 2 No fim, até a morte acaba. :: V :: Ela é o último inimigo. :: Apocalipse 20:14; 1 Coríntios 15:26
+? 2 Segundo a compreensão adventista, onde os salvos passam os mil anos? :: No Céu | Em Jerusalém | No deserto | Numa ilha :: Jesus foi preparar esse lugar. :: João 14:2–3; Apocalipse 20:4
+? 3 Um colega diz que Deus gosta de fazer sofrer. O que Apocalipse 20–21 mostra? :: Deus põe fim ao mal e à dor | Deus quer que a dor nunca acabe | Deus não liga para o que acontece | Deus perdeu o controle do mundo :: Ele acaba com o sofrimento, e não o contrário.
+
+L ap21 | Tudo novo | II.6 | Apocalipse 21
+A Deus muda de endereço :: A cidade santa desce, e Deus vem morar com a gente.
+A O que não terá :: Sem morte, tristeza, choro, dor ou noite.
+N Apocalipse 21:3 :: Ouvi uma alta voz que vinha do trono e dizia: ― Eis que o tabernáculo de Deus está com os homens, com os quais ele viverá. Eles serão os seus povos; o próprio Deus estará com eles e será o Deus deles.
+? 1 Como se chama a cidade santa? :: Nova Jerusalém | Nova Roma | Nova Éfeso | Novo Egito :: Desce do Céu, linda como noiva. :: Apocalipse 21:2
+? 1 Qual destas coisas não vai existir na nova Terra? :: Dor | Luz | Água | Música :: Nem morte, nem choro. :: Apocalipse 21:4
+? 2 Por que não há templo na cidade? :: Deus e o Cordeiro são o templo | Faltou espaço para construir | O povo não quer mais adorar | Os anjos levaram embora :: Presença direta. :: Apocalipse 21:22
+? 2 De onde vem a luz da cidade? :: Da glória de Deus | Do Sol | De mil tochas | Da Lua cheia :: E o Cordeiro é a lâmpada. :: Apocalipse 21:23
+? 2 De que é feita a rua principal da cidade? :: Ouro puro | Prata | Mármore | Pedra lisa :: Transparente como vidro. :: Apocalipse 21:21
+V 2 As portas da cidade ficam sempre abertas. :: V :: Não há noite nem perigo. :: Apocalipse 21:25
+P 2 Ligue o começo ao fim da Bíblia. :: Árvore da vida no Éden = Árvore da vida na cidade | Entra a morte = Acaba a morte | Expulsos do jardim = Deus mora com a gente :: O final conserta o começo. :: Gênesis 3; Apocalipse 21–22
+? 3 Um amigo está de luto. Qual texto de Apocalipse 21 pode consolar, na hora certa? :: Deus enxugará toda lágrima | A cidade tem doze portas | O muro é feito de jaspe | A cidade é quadrada :: Primeiro o abraço. Depois a promessa. :: Apocalipse 21:4

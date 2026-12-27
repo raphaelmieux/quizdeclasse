@@ -14,8 +14,10 @@ Jogo de perguntas para Desbravadores estudarem o cartão da classe. É um site e
 - Pioneiro de Novas Fronteiras: 5 trechos, 22 lições e 153 perguntas
 - Excursionista: 17 trechos, 67 lições e 523 perguntas
 - Excursionista na Mata: 5 trechos, 22 lições e 166 perguntas
+- Guia: 19 trechos, 85 lições e 680 perguntas
+- Guia de Exploração: 5 trechos, 20 lições e 160 perguntas
 
-As outras classes aparecem como "Em breve".
+Todas as doze classes estão prontas.
 
 ## Como funciona
 
