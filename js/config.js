@@ -1,6 +1,6 @@
 // Backup opcional na conta Google. Deixe vazio para esconder o recurso.
 // O passo a passo para criar o código está em docs/backup-google.md.
-export const GOOGLE_CLIENT_ID = '';
+export const GOOGLE_CLIENT_ID = '487496342661-evp7qm403vhjlagl0uquohkhe3ve2eu3.apps.googleusercontent.com';
 
 // Matiz oficial de cada classe, com saturação e contraste ajustados à tela.
 // Oficiais: 033A7E, B70B28, 007D54, A39B98, 820247, EAC600.
