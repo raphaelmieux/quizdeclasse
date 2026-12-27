@@ -5,7 +5,7 @@ A Pentateuco :: Gênesis, Êxodo, Levítico, Números e Deuteronômio. “Penta�
 A Históricos :: Josué, Juízes, Rute, 1 e 2 Samuel, 1 e 2 Reis, 1 e 2 Crônicas, Esdras, Neemias e Ester.
 ? 1 Quantos livros tem o Antigo Testamento? :: 39 | 27 | 66 | 12 :: São 39 no Antigo e 27 no Novo: 66 na Bíblia toda.
 ? 1 Qual é o primeiro livro da Bíblia? :: Gênesis | Êxodo | Salmos | Mateus :: Gênesis conta o começo de tudo.
-O 2 O Pentateuco são os cinco primeiros livros da Bíblia. Coloque em ordem. {id:702450} :: Gênesis > Êxodo > Levítico > Números > Deuteronômio :: São os cinco livros da Lei.
+O 2 Coloque em ordem os livros da Lei, os primeiros da Bíblia. {id:702450} :: Gênesis > Êxodo > Levítico > Números > Deuteronômio :: São os cinco livros da Lei.
 ? 2 Qual destes é um livro histórico? :: Josué | Jó | Isaías | Levítico :: Josué abre os 12 livros históricos.
 O 3 Coloque estes livros históricos em ordem. :: Josué > Juízes > Rute > 1 Samuel > 1 Reis :: Depois vêm as Crônicas, Esdras, Neemias e Ester.
 ? 2 Qual livro histórico tem nome de uma rainha? :: Ester | Rute | Neemias | Juízes :: Ester foi rainha da Pérsia. É o último dos históricos.
@@ -19,7 +19,7 @@ A Profetas menores :: Oseias, Joel, Amós, Obadias, Jonas, Miqueias, Naum, Habac
 ? 1 Qual é o último livro do Antigo Testamento? :: Malaquias | Daniel | Zacarias | Ester :: Malaquias fecha os profetas menores.
 O 2 Coloque os livros poéticos em ordem. :: Jó > Salmos > Provérbios > Eclesiastes > Cânticos :: São cinco livros cheios de poesia e sabedoria.
 O 2 Coloque os profetas maiores em ordem. :: Isaías > Jeremias > Lamentações > Ezequiel > Daniel :: São cinco livros.
-P 2 Ligue o livro ao grupo. :: Êxodo = Pentateuco | Rute = Históricos | Provérbios = Poéticos | Ezequiel = Profetas maiores | Jonas = Profetas menores :: Um livro de cada estante da biblioteca.
+P 2 Ligue cada livro do Antigo Testamento ao seu grupo. {id:257f5a} :: Êxodo = Pentateuco | Rute = Históricos | Provérbios = Poéticos | Ezequiel = Profetas maiores | Jonas = Profetas menores :: Um livro de cada estante da biblioteca.
 ? 2 Quantos são os profetas menores? :: 12 | 5 | 7 | 10 :: De Oseias a Malaquias são doze.
 V 3 Os profetas menores são chamados assim porque são menos importantes. :: F :: O nome fala só do tamanho dos livros.
 ? 3 Qual destes NÃO é um profeta menor? :: Isaías | Amós | Jonas | Ageu :: Isaías é o primeiro dos profetas maiores.
@@ -30,22 +30,22 @@ A E os territórios? :: Na divisão de Canaã, a tribo de Levi não recebeu terr
 ? 1 As doze tribos vieram dos filhos de quem? :: Jacó | Abraão | Moisés | Noé :: Jacó também se chamava Israel. Por isso, “tribos de Israel”.
 ? 1 Qual destas é uma das tribos de Israel? :: Judá | Labão | Jetro | Ló :: Judá era filho de Jacó.
 ? 2 Qual tribo não recebeu território? :: Levi | Dã | Aser | Judá :: Os levitas serviam a Deus no santuário e viviam em cidades espalhadas. :: Josué 13:33; Caderno Amigo, p. 13
-? 2 Quantas cidades os levitas receberam? :: 48 | 12 | 39 | 70 :: Foram 48 cidades entre as outras tribos. :: Josué 21:41
+? 2 Quantas cidades foram dadas aos levitas para morar? {id:e53c63} :: 48 | 12 | 39 | 70 :: Foram 48 cidades entre as outras tribos. :: Josué 21:41
 ? 2 Quais filhos de José deram nome a territórios? :: Efraim e Manassés | Simeão e Levi | Esaú e Jacó | Gade e Aser :: Com os dois, continuaram sendo doze partes. :: Josué 14:4
 ? 3 Qual destes NÃO era filho de Jacó? :: Efraim | Naftali | Issacar | Zebulom :: Efraim era neto: filho de José.
-Q 3 Que tribo sou eu? :: Meu nome é de um filho de Jacó. / Meu povo cuidava do santuário. / Não ganhei um pedaço de terra só meu. :: Levi | Benjamim | Rúben | Dã :: Deus era a herança dos levitas. :: Números 18:20
+Q 2 Que tribo de Israel sou eu? :: Meu nome é do irmão mais novo de José. / O rei Saul veio da minha família. / O apóstolo Paulo também. :: Benjamim | Judá | Efraim | Levi :: Saul e Paulo eram da tribo de Benjamim, o filho mais novo de Jacó. :: 1 Samuel 9:1–2 e Filipenses 3:5
 
 L versos | Versos para guardar | II.5 | Caderno Amigo, p. 15
 N João 3:16 :: Porque Deus tanto amou o mundo que deu o seu Filho Unigênito, para que todo aquele que nele crer não pereça, mas tenha a vida eterna.
 N Efésios 6:1 :: Filhos, obedeçam aos seus pais no Senhor, pois isso é justo.
 N 2 Timóteo 3:16 :: Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça
 N Salmos 1:3 :: É como árvore plantada junto a ribeiros: dá fruto no tempo certo e as suas folhas não murcham. Tudo o que ele faz prospera.
-? 1 Em João 3:16, o que Deus deu por amor ao mundo? :: O seu Filho | Uma lei | Um reino | Um profeta :: Jesus é o maior presente. :: João 3:16
+? 1 O versículo mais conhecido da Bíblia fala do amor de Deus pelo mundo. O que Ele deu? {id:2c23a1} :: O seu Filho | Uma lei | Um reino | Um profeta :: Jesus é o maior presente. :: João 3:16
 ? 1 Qual versículo diz “Porque Deus tanto amou o mundo”? :: João 3:16 | Salmos 1:3 | Efésios 6:1 | 2 Timóteo 3:16 :: Talvez seja o versículo mais conhecido da Bíblia. :: João 3:16 {NVI}
-? 2 Complete: “Toda a Escritura é ____ por Deus”. :: inspirada | copiada | escondida | cantada :: Inspirada quer dizer que a mensagem veio de Deus. :: 2 Timóteo 3:16 {NVI}
+? 2 Complete 2 Timóteo 3:16: “Toda a Escritura é ____ por Deus”. {id:856b51} :: inspirada | copiada | escondida | cantada :: Inspirada quer dizer que a mensagem veio de Deus. :: 2 Timóteo 3:16 {NVI}
 ? 2 O Salmo 1 compara quem ama a lei de Deus a quê? :: Uma árvore perto da água | Uma casa na areia | Um leão forte | Uma estrela :: Quem medita na Palavra tem raiz firme e dá fruto. :: Salmos 1:2–3
 ? 2 Segundo Efésios 6, qual mandamento vem com promessa? :: Honrar pai e mãe | Não furtar | Não mentir | Guardar o sábado :: A promessa é de que tudo corra bem e de vida longa. :: Efésios 6:2–3
-P 2 Ligue a referência ao assunto. :: João 3:16 = Amor de Deus | Efésios 6:1 = Obedecer aos pais | 2 Timóteo 3:16 = Bíblia inspirada | Salmos 1 = O justo e o ímpio :: Quatro textos para levar no coração.
+P 2 Ligue cada versículo de Amigo ao seu assunto. {id:9ac724} :: João 3:16 = Amor de Deus | Efésios 6:1 = Obedecer aos pais | 2 Timóteo 3:16 = Bíblia inspirada | Salmos 1 = O justo e o ímpio :: Quatro textos para levar no coração.
 ? 3 Segundo o Salmo 1, em que o justo pensa dia e noite? :: Na lei do Senhor | Nas riquezas | Nos inimigos | Nas viagens :: Ele tem prazer na lei de Deus e medita nela. :: Salmos 1:2
 
 T servir | Servir e ser amigo | campo | Mãos que Ajudam | coracao
@@ -58,7 +58,7 @@ A Deus e a pátria :: Jesus ensinou a dar a César o que é de César e a Deus o
 ? 1 Qual atitude é de bom cidadão? :: Devolver a carteira que encontrou | Riscar a parede da escola | Furar a fila | Jogar lixo na rua :: Honestidade é parte da cidadania.
 ? 2 Quem disse para dar a César o que é de César e a Deus o que é de Deus? :: Jesus | Paulo | Moisés | Pedro :: Jesus respondeu assim a quem queria pegá-lo numa armadilha. :: Mateus 22:21
 ? 2 Antes de ajudar uma família, qual é o primeiro passo de um bom projeto? :: Descobrir do que ela precisa | Tirar fotos | Comprar qualquer coisa | Contar para todos :: Servir bem começa por ouvir. :: Enciclopédia, item SOC-01
-P 2 Ligue a qualidade ao exemplo. :: Responsabilidade = Cumprir a tarefa no prazo | Cooperação = Trabalhar junto na limpeza | Respeito = Ouvir sem interromper | Civismo = Cuidar da praça :: Cidadania se aprende praticando.
+P 2 Ligue a qualidade do bom cidadão ao exemplo. {id:eb6054} :: Responsabilidade = Cumprir a tarefa no prazo | Cooperação = Trabalhar junto na limpeza | Respeito = Ouvir sem interromper | Civismo = Cuidar da praça :: Cidadania se aprende praticando.
 ? 3 Sua unidade vai entregar cestas de alimento. Qual é a melhor atitude? :: Entregar com respeito, sem expor a família | Postar uma foto com o rosto de todos | Exigir que a família venha ao clube | Entregar só a quem agradecer primeiro :: Quem serve cuida também da dignidade da pessoa. :: Enciclopédia, item SOC-01
 
 L regra | A Regra Áurea | IV.1 | Caderno Amigo, p. 20
@@ -89,11 +89,11 @@ L daniel | A decisão de Daniel | V.2 | Caderno Amigo, p. 26–27
 N Daniel 1:8 :: Daniel, contudo, decidiu não se tornar impuro com a comida e o vinho do rei e pediu ao chefe dos oficiais permissão para se abster deles.
 A O teste dos dez dias :: Daniel e os amigos pediram para comer vegetais e beber água por dez dias. No fim, estavam mais saudáveis que os outros.
 A Temperança :: É ficar longe do que faz mal e usar com equilíbrio o que é bom.
-? 1 O que Daniel recusou? :: A comida e o vinho do rei | A roupa do rei | O estudo na Babilônia | A viagem :: Daniel decidiu ser fiel a Deus também na mesa. :: Daniel 1:8
-? 1 Quantos dias durou o teste de Daniel? :: 10 | 3 | 7 | 40 :: Depois de dez dias, eles pareciam melhores que os demais. :: Daniel 1:12–15
-? 2 O que Daniel e os amigos pediram para comer e beber? :: Vegetais e água | Peixe e leite | Pão e vinho | Carne e suco :: Comida simples, e deu certo! :: Daniel 1:12
+? 1 O que Daniel recusou no palácio da Babilônia? {id:23a710} :: A comida e o vinho do rei | A roupa do rei | O estudo na Babilônia | A viagem :: Daniel decidiu ser fiel a Deus também na mesa. :: Daniel 1:8
+? 1 Quantos dias durou o teste de alimentação que Daniel propôs? {id:652aee} :: 10 | 3 | 7 | 40 :: Depois de dez dias, eles pareciam melhores que os demais. :: Daniel 1:12–15
+? 2 No teste feito no palácio, o que Daniel e os amigos pediram para comer e beber? {id:278d20} :: Vegetais e água | Peixe e leite | Pão e vinho | Carne e suco :: Comida simples, e deu certo! :: Daniel 1:12
 ? 2 O que é temperança? :: Evitar o que faz mal e usar bem o que é bom | Comer de tudo, na quantidade que quiser | Pôr bastante tempero em toda a comida | Trabalhar sempre, sem nunca descansar :: Temperança é domínio próprio. :: Enciclopédia, 15.8
-? 2 Como Daniel fez o pedido? :: Com educação, pedindo permissão | Gritando com o rei no banquete | Fugindo do palácio à noite | Escondendo a comida debaixo da mesa :: Dá para ser firme e cortês ao mesmo tempo. :: Daniel 1:8
+? 2 Daniel queria ser fiel a Deus no palácio. Como ele falou com o chefe dos oficiais? {id:4ab95d} :: Com educação, pedindo permissão | Gritando com o rei no banquete | Fugindo do palácio à noite | Escondendo a comida debaixo da mesa :: Dá para ser firme e cortês ao mesmo tempo. :: Daniel 1:8
 ? 3 Um primo mais velho oferece cigarro eletrônico e diz que “não vicia”. O que é verdade? :: Pode causar dependência e danos | É só vapor de água com sabor | Faz bem para limpar o pulmão | Só vicia quem já é adulto :: Os dispositivos eletrônicos também podem ter nicotina. Diga não e conte a um adulto de confiança. :: Enciclopédia, 15.8
 ? 3 O que respirar a fumaça do cigarro dos outros se chama? :: Tabagismo passivo | Temperança | Desidratação | Aquecimento :: A fumaça também prejudica quem está por perto. :: Enciclopédia, 15.8
 
@@ -117,17 +117,17 @@ A Antes e depois :: Aqueça aos poucos antes e diminua o ritmo aos poucos no fim
 ? 1 Qual destes é um dos oito remédios naturais? :: Descanso | Café | Refrigerante | Televisão :: Descansar também é cuidar do corpo.
 ? 1 Para que serve o aquecimento? :: Preparar o corpo para o esforço | Secar o suor depois do jogo | Fazer a pessoa dormir melhor | Dar tempo de trocar de roupa :: O corpo entra no ritmo aos poucos.
 ? 2 Caminhada longa é exercício: :: Aeróbico | Isométrico | Anaeróbico | Parado :: Aeróbico é contínuo e usa bastante oxigênio.
-? 2 Fazer prancha, sem se mexer, é exercício: :: Isométrico | Aeróbico | Isotônico | De corrida :: O músculo faz força, mas não muda de tamanho.
+? 2 Fazer força com o corpo parado, sem mudar de posição, é exercício: {id:03135f} :: Isométrico | Aeróbico | Isotônico | De corrida :: O músculo faz força, mas não muda de tamanho.
 P 3 Ligue o exercício ao tipo. :: Prancha = Isométrico | Agachamento = Isotônico | Bicicleta por meia hora = Aeróbico | Corrida curta e forte = Anaeróbico :: Cada tipo treina o corpo de um jeito.
 ? 2 Durante a corrida, o que acontece com as batidas do coração? :: Aumentam | Param | Diminuem | Ficam iguais :: O coração leva mais oxigênio aos músculos. Depois volta ao normal.
-V 2 Confiança em Deus faz parte dos oito remédios naturais. :: V :: Corpo, mente e fé andam juntos. Confiar em Deus combina com ir ao médico quando é preciso.
+V 1 Dormir bem ajuda o corpo a se recuperar depois do exercício. :: V :: É no descanso que os músculos se recuperam. Por isso o repouso faz parte dos remédios naturais.
 
 L agua | Segurança na água | V.1 | Enciclopédia, 15.14; Caderno Amigo, p. 25
 SEG
 A Regra número um :: Nunca entre na água sem um adulto responsável olhando de perto.
 A Se alguém estiver se afogando :: Grite por ajuda. Estenda algo ou jogue um objeto que flutue. Não entre na água: você também pode se afogar.
 A Colete :: O colete precisa ser do seu tamanho, estar ajustado e vestido antes de entrar no barco. Nadar se aprende com um instrutor.
-? 1 Quando o colete deve ser vestido? :: Antes de começar o passeio na água | Quando o barco já estiver virando | Só se começar a chover forte | Depois que terminar de nadar :: No fundo do barco ele não protege ninguém.
+? 1 Num passeio de barco ou caiaque, quando o colete salva-vidas deve ser vestido? {id:9d7143} :: Antes de começar o passeio na água | Quando o barco já estiver virando | Só se começar a chover forte | Depois que terminar de nadar :: No fundo do barco ele não protege ninguém.
 ? 1 Seu amigo está se afogando. O que você faz primeiro? :: Chama um adulto e pede socorro | Pula na água para buscá-lo | Espera um pouco para ver se passa | Filma para mostrar depois :: Pular sem treino pode fazer duas vítimas.
 ? 2 Qual é um jeito mais seguro de ajudar enquanto o socorro vem? :: Jogar algo que flutue, sem entrar na água | Nadar até a pessoa | Puxar pelo cabelo | Fazer uma corrente de crianças na água :: Alcançar ou lançar, sem se colocar em perigo.
 ? 2 Dá para mergulhar de cabeça num rio que você não conhece? :: Não: pode ser raso ou ter pedras | Sim, se for rápido | Sim, se for bonito | Sim, se um amigo pular antes :: Mergulho em lugar desconhecido causa acidentes graves.

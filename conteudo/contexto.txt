@@ -420,7 +420,7 @@ dons3 | Dons espirituais no livro de Atos
 dons4 | 1 Coríntios 12: a igreja e seus membros
 sant1 | O santuário que Israel levava no deserto: as partes
 sant2 | O santuário de Israel: o que cada objeto ensinava
-sant3 | Levítico 16: o Dia da Expiação, feito uma vez no ano
+sant3 | Levítico 16: o Dia da Expiação
 sant4 | Êxodo 28: as roupas de quem servia no santuário
 sant5 | Hebreus: o Sumo Sacerdote que cuida de nós hoje
 miller | Livro Nossa Herança: Guilherme Miller, pregador da volta de Jesus | @heranca Tudo começa com Guilherme Miller, que estudava as profecias da Bíblia.

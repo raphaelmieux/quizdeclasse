@@ -5,26 +5,26 @@ L emblema | O que o emblema diz | AV.1 | Significado do emblema, Desbravadores d
 A Cores que falam :: Vermelho lembra o sacrifício de Cristo. Dourado, excelência. Branco, pureza. Azul, lealdade.
 A Escudo e espada :: O escudo fala da proteção de Deus. A espada é a Bíblia, a Palavra de Deus.
 A Triângulo de ponta para baixo :: Mostra o jeito de Jesus: colocar os outros antes de si mesmo.
-P 1 Ligue a cor ao significado. :: Vermelho = Sacrifício | Dourado = Excelência | Branco = Pureza | Azul = Lealdade :: Tente explicar as quatro sem olhar.
-? 1 O que a espada representa? :: A Bíblia | A guerra | A coragem | O líder :: Efésios 6 chama a Palavra de Deus de espada do Espírito. :: Efésios 6:17
-? 1 O que o escudo representa? :: Proteção de Deus | Força do clube | Vitória no jogo | Idade do clube :: Deus disse a Abraão que era o escudo dele. :: Gênesis 15:1
-? 2 Por que o triângulo aponta para baixo? :: Jesus ensinou a servir primeiro | Fica mais fácil de costurar | Lembra a forma de uma tenda | Mostra o caminho do sul :: O mundo diz “eu primeiro”. Jesus ensina o contrário.
-? 2 Os três lados do triângulo lembram Pai, Filho e: :: Espírito Santo | Anjo Gabriel | Povo de Israel | Profetas :: E também três cuidados: mente, corpo e vida com Deus.
-? 2 Azul é lealdade. A quem? :: A Deus, aos pais e à igreja | Só ao capitão da unidade | A quem é mais popular | A quem dá mais presentes :: Leal é quem fica firme mesmo sem plateia.
+P 1 Ligue cada cor do emblema dos Desbravadores ao significado. {id:5ff555} :: Vermelho = Sacrifício | Dourado = Excelência | Branco = Pureza | Azul = Lealdade :: Tente explicar as quatro sem olhar.
+? 1 O que a espada do emblema dos Desbravadores representa? {id:431dea} :: A Bíblia | A guerra | A coragem | O líder :: Efésios 6 chama a Palavra de Deus de espada do Espírito. :: Efésios 6:17
+? 1 O que o escudo do emblema dos Desbravadores representa? {id:a9d6b0} :: Proteção de Deus | Força do clube | Vitória no jogo | Idade do clube :: Deus disse a Abraão que era o escudo dele. :: Gênesis 15:1
+? 2 No emblema dos Desbravadores, por que o triângulo aponta para baixo? {id:7922c9} :: Jesus ensinou a servir primeiro | Fica mais fácil de costurar | Lembra a forma de uma tenda | Mostra o caminho do sul :: O mundo diz “eu primeiro”. Jesus ensina o contrário.
+? 2 Os três lados do triângulo do emblema lembram Pai, Filho e: {id:e3779d} :: Espírito Santo | Anjo Gabriel | Povo de Israel | Profetas :: E também três cuidados: mente, corpo e vida com Deus.
+? 2 No emblema dos Desbravadores, azul é lealdade. A quem? {id:ff92e5} :: A Deus, aos pais e à igreja | Só ao capitão da unidade | A quem é mais popular | A quem dá mais presentes :: Leal é quem fica firme mesmo sem plateia.
 ? 3 Qual atitude combina com o vermelho do emblema? :: Dar seu tempo para ajudar alguém | Ganhar todas as provas do dia | Ter o uniforme mais novo | Falar mais alto que os outros :: Sacrifício é amor que custa alguma coisa. :: João 3:16
 
 L ordemunida | Ordem unida e bandeirim | AV.1 | Caderno Pesquisador, p. 39–40; Enciclopédia, 15.13
 A O bandeirim :: É a bandeirinha da unidade. Ele mostra nome e símbolo e acompanha o grupo.
 A Duas partes da ordem :: “Direita” avisa. “Volver!” manda fazer. Só se mexa na segunda.
 A Por que treinar? :: Atenção, respeito e um corpo que trabalha junto com os outros.
-? 1 O que o bandeirim representa? :: A unidade | O país | A cidade | A escola :: Cuide dele como cuida do nome do grupo.
-? 1 Em “Direita, volver!”, quando se vira? :: No “volver!” | No “direita” | Antes da ordem | Depois de contar três :: A primeira parte só prepara.
-P 2 Ligue o comando ao movimento. :: Direita, volver = Giro de 90° | Meia-volta, volver = Giro de 180° | Alto = Parar | Marcar passo = Marchar no lugar :: Treine devagar e depois no ritmo.
-? 2 Qual é a diferença entre linha e coluna? :: Linha é lado a lado; coluna, um atrás do outro | Linha é para meninos; coluna, para meninas | Linha é parada; coluna é sempre correndo | Linha tem dois; coluna tem mais de vinte :: Imagine a fila da cantina: é uma coluna.
-? 2 O que é “cobrir” na formação? :: Alinhar-se atrás do colega da frente | Pôr o boné na cabeça | Segurar o bandeirim no alto | Falar mais alto que o instrutor :: Só a nuca do colega deve aparecer à sua frente.
-? 2 O que é cadência? :: O ritmo dos passos | A altura do grupo | A voz do líder | A cor do lenço :: Todos juntos, como uma música.
-V 1 Quem erra um comando deve parar e rir para disfarçar. :: F :: Corrija em silêncio e siga com o grupo.
-? 3 Um colega novo sempre vira para o lado errado. O que fazer? :: Treinar com ele antes da reunião | Mandar ele ficar no fundo | Apontar o erro para todos | Pedir para ele não desfilar :: Unidade tem esse nome por um bom motivo.
+? 1 O que o bandeirim representa na ordem unida? {id:d6c5a5} :: A unidade | O país | A cidade | A escola :: Cuide dele como cuida do nome do grupo.
+? 1 No comando “Direita, volver!”, quando se vira? {id:c1fa1d} :: No “volver!” | No “direita” | Antes da ordem | Depois de contar três :: A primeira parte só prepara.
+P 2 Ligue cada comando da ordem unida ao movimento. {id:29d2f3} :: Direita, volver = Giro de 90° | Meia-volta, volver = Giro de 180° | Alto = Parar | Marcar passo = Marchar no lugar :: Treine devagar e depois no ritmo.
+? 2 Na ordem unida, qual é a diferença entre linha e coluna? {id:3e0a98} :: Linha é lado a lado; coluna, um atrás do outro | Linha é para meninos; coluna, para meninas | Linha é parada; coluna é sempre correndo | Linha tem dois; coluna tem mais de vinte :: Imagine a fila da cantina: é uma coluna.
+? 2 O que é “cobrir” na ordem unida? {id:0d4957} :: Alinhar-se atrás do colega da frente | Pôr o boné na cabeça | Segurar o bandeirim no alto | Falar mais alto que o instrutor :: Só a nuca do colega deve aparecer à sua frente.
+? 2 Na ordem unida, o que é cadência? {id:40a671} :: O ritmo dos passos | A altura do grupo | A voz do líder | A cor do lenço :: Todos juntos, como uma música.
+V 1 Quem erra um comando de ordem unida deve parar e rir para disfarçar. {id:fa5fa9} :: F :: Corrija em silêncio e siga com o grupo.
+? 3 Um colega novo sempre vira para o lado errado na ordem unida. O que fazer? {id:3b55b0} :: Treinar com ele antes da reunião | Mandar ele ficar no fundo | Apontar o erro para todos | Pedir para ele não desfilar :: Unidade tem esse nome por um bom motivo.
 
 L andrews1 | O menino que levava um livro | AV.2 | Edmilson Marçal, “John Nevins Andrews: um legado de missão”, 2023
 A Fome de aprender :: J. N. Andrews nasceu no Maine, Estados Unidos, em 1829. Doente, deixou a escola cedo, mas estudava sozinho.
@@ -32,36 +32,36 @@ A Outra escolha :: Um tio quis pagar seus estudos para ser advogado e político.
 A Um livro sobre o sábado :: Escreveu a História do Sábado, fruto de muita pesquisa.
 ? 1 Em que país J. N. Andrews nasceu? :: Estados Unidos | Suíça | Brasil | França :: Foi no estado do Maine.
 ? 1 O que J. N. Andrews sempre levava consigo? {id:c026dc} :: Um livro | Uma bússola | Um violino | Um mapa :: Aprendia em qualquer lugar.
-? 2 Que proposta o tio Charles fez? :: Pagar estudos de advogado | Dar uma fazenda grande | Levá-lo para a guerra | Comprar um navio :: Andrews agradeceu e recusou.
-? 2 Sobre que assunto Andrews escreveu seu livro mais conhecido? :: O sábado | As estrelas | A Suíça | A saúde :: Ele pesquisou a história do dia do Senhor através dos séculos.
+? 2 O tio Charles queria ajudar o jovem J. N. Andrews. Que proposta fez? {id:0f4c0f} :: Pagar estudos de advogado | Dar uma fazenda grande | Levá-lo para a guerra | Comprar um navio :: Andrews agradeceu e recusou.
+? 2 Sobre que assunto J. N. Andrews escreveu sua obra mais conhecida? {id:f2bb48} :: O sábado | As estrelas | A Suíça | A saúde :: Ele pesquisou a história do dia do Senhor através dos séculos.
 ? 2 Como J. N. Andrews estudou, se deixou a escola cedo? {id:628d0e} :: Sozinho, com disciplina | Com professores do rei | Numa escola de noite | Só ouvindo os vizinhos :: Falta de escola não foi falta de estudo.
 O 2 Coloque em ordem a vida de J. N. Andrews. {id:c069f2} :: Nasce no Maine > Espera a volta de Jesus com 15 anos > Casa-se com Angeline > Escreve sobre o sábado :: Um passo depois do outro.
-? 3 O que a escolha de Andrews ensina sobre profissão? :: Perguntar primeiro o que Deus quer | Aceitar sempre o maior salário | Fazer só o que os tios mandam | Nunca estudar muito :: Advogado também pode servir a Deus. O segredo é a pergunta.
+? 3 J. N. Andrews deixou o plano de ser advogado para servir a Deus. O que isso ensina sobre profissão? {id:4761d6} :: Perguntar primeiro o que Deus quer | Aceitar sempre o maior salário | Fazer só o que os tios mandam | Nunca estudar muito :: Advogado também pode servir a Deus. O segredo é a pergunta.
 
 L andrews2 | O primeiro missionário | AV.2 | Edmilson Marçal, “John Nevins Andrews: um legado de missão”, 2023
 A Setembro de 1874 :: Viúvo, Andrews embarcou para a Europa com os filhos Charles, de 16 anos, e Mary, de 12.
 A Só francês em casa! :: Para aprender logo, a família combinou por escrito falar francês, com uma hora de inglês por dia.
 A Uma revista em família :: Charles montava as páginas, Mary corrigia o francês. Nascia Os Sinais dos Tempos em francês.
-? 1 Para qual país Andrews foi como missionário? :: Suíça | Brasil | Austrália | Índia :: Foi o primeiro missionário enviado oficialmente pela igreja para outro continente.
+? 1 Para qual país J. N. Andrews foi como missionário? {id:81c7a5} :: Suíça | Brasil | Austrália | Índia :: Foi o primeiro missionário enviado oficialmente pela igreja para outro continente.
 ? 1 Quem viajou com J. N. Andrews para a Europa? {id:bfef07} :: Os filhos Charles e Mary | Os pais e o tio Charles | Tiago e Ellen White | Doze pastores jovens :: Eles tinham mais ou menos a sua idade!
 ? 2 Em que ano J. N. Andrews e os filhos viajaram para a Europa? {id:c1832b} :: 1874 | 1844 | 1915 | 1822 :: O navio partiu em 15 de setembro.
-? 2 Que regra a família criou para aprender a língua? :: Falar só francês, menos uma hora | Não falar nada durante o dia | Ler o dicionário inteiro por dia | Pagar moeda a cada palavra nova :: E assinaram o combinado.
-P 2 Ligue a pessoa à tarefa na revista. :: Andrews = Escrevia os artigos | Charles = Montava as páginas | Mary = Corrigia o francês :: Missão também é trabalho de equipe em casa.
+? 2 Na Europa, que regra a família Andrews criou para aprender a língua? {id:9025a2} :: Falar só francês, menos uma hora | Não falar nada durante o dia | Ler o dicionário inteiro por dia | Pagar moeda a cada palavra nova :: E assinaram o combinado.
+P 2 Na revista que a família Andrews fazia na Europa, ligue cada pessoa à sua tarefa. {id:b3f092} :: Andrews = Escrevia os artigos | Charles = Montava as páginas | Mary = Corrigia o francês :: Missão também é trabalho de equipe em casa.
 ? 2 Muitos dos primeiros guardadores do sábado na Suíça trabalhavam com: :: Relógios | Chapéus | Navios | Queijos :: Gente de trabalho bem cuidadoso.
-V 2 Mary viveu até ficar bem velhinha. :: F :: Ela morreu aos 16 anos, de tuberculose. Sua vida curta deixou muito fruto.
-? 3 O que você pode imitar de Charles e Mary agora? :: Usar um talento na igreja | Esperar virar adulto | Viajar sem os pais | Deixar a escola :: Eles serviram com o que sabiam fazer.
+V 2 Mary, filha de J. N. Andrews, viveu até ficar bem velhinha. {id:eccd0d} :: F :: Ela morreu aos 16 anos, de tuberculose. Sua vida curta deixou muito fruto.
+? 3 O que você pode imitar agora dos jovens que viajaram com J. N. Andrews? {id:3247f2} :: Usar um talento na igreja | Esperar virar adulto | Viajar sem os pais | Deixar a escola :: Eles serviram com o que sabiam fazer.
 
 L comissao | Vão! | AV.2–3 | Caderno Pesquisador, p. 41–42; Mateus 28:18–20
 A O último pedido :: Antes de subir ao Céu, Jesus deu uma missão e uma promessa.
 N Mateus 28:19–20 :: Portanto, vão e façam discípulos de todas as nações, batizando-os em nome do Pai, do Filho e do Espírito Santo, ensinando-os a obedecer a tudo o que eu ordenei a vocês. E eu estarei sempre com vocês, até o fim dos tempos.
 A Convite simples :: O cartão pede convidar alguém para a igreja, o clube ou a classe bíblica. Um bom convite tem dia, hora e companhia.
-? 1 Complete: “façam ____ de todas as nações”. :: discípulos | soldados | amigos | reis :: Discípulo é quem aprende e segue. :: Mateus 28:19 {NVI}
-? 1 Que promessa acompanha a missão? :: Jesus estará sempre conosco | Todos vão aceitar logo | Nunca haverá problemas | A viagem será curta :: Ninguém vai sozinho. :: Mateus 28:20
+? 1 Complete a missão que Jesus deu em Mateus 28: “façam ____ de todas as nações”. {id:44debe} :: discípulos | soldados | amigos | reis :: Discípulo é quem aprende e segue. :: Mateus 28:19 {NVI}
+? 1 Jesus mandou pregar a todas as nações. Que promessa Ele fez junto? {id:686335} :: Jesus estará sempre conosco | Todos vão aceitar logo | Nunca haverá problemas | A viagem será curta :: Ninguém vai sozinho. :: Mateus 28:20
 ? 2 Em nome de quem somos batizados? :: Pai, Filho e Espírito Santo | Pedro, Tiago e João | Moisés e Elias | Pastor e diretor :: Um só Deus, três pessoas. :: Mateus 28:19
-? 2 Qual destes é o melhor convite? :: “Sábado, às 9h. Passo na sua casa?” | “Aparece lá um dia desses, se quiser.” | “Você precisa ir, porque está errado.” | “Todo mundo vai, só falta você.” :: Claro, gentil e com companhia.
+? 2 Qual destes é o melhor convite para levar um amigo à igreja? {id:e8b9ea} :: “Sábado, às 9h. Passo na sua casa?” | “Aparece lá um dia desses, se quiser.” | “Você precisa ir, porque está errado.” | “Todo mundo vai, só falta você.” :: Claro, gentil e com companhia.
 O 2 Você vai convidar alguém para ir à igreja. Coloque os passos em ordem. {id:54efd7} :: Orar pela pessoa > Fazer o convite > Ir junto > Apresentar aos amigos :: Não a deixe sozinha no banco!
-? 2 O visitante chegou. O que mais ajuda? :: Sentar com ele e explicar | Deixá-lo descobrir sozinho | Fazer perguntas difíceis | Pedir que fale no microfone :: Lembre do seu primeiro dia.
-? 3 Seu amigo disse não ao convite. E agora? :: Continuo sendo amigo dele | Insisto todos os dias | Paro de falar com ele | Conto para a turma toda :: Amizade não é isca. É de verdade.
+? 2 O amigo que você convidou chegou à igreja. O que mais ajuda? {id:f67321} :: Sentar com ele e explicar | Deixá-lo descobrir sozinho | Fazer perguntas difíceis | Pedir que fale no microfone :: Lembre do seu primeiro dia.
+? 3 Você convidou um amigo para a igreja, e ele disse não. E agora? {id:db3a7f} :: Continuo sendo amigo dele | Insisto todos os dias | Paro de falar com ele | Conto para a turma toda :: Amizade não é isca. É de verdade.
 
 T gentileza | Gente que cuida | cidade | Coração Cortês | coracao
 L cortesia | Você tem valor | AV.4 | Caderno Pesquisador, p. 42–44; Enciclopédia, 15.7
@@ -83,9 +83,9 @@ A Mudança é normal :: Na adolescência o corpo sua mais. Pais e responsáveis 
 ? 1 Quando é essencial lavar as mãos? :: Antes de comer | Só no banho | Uma vez por dia | Só se estiver sujo de barro :: E depois de usar o banheiro.
 ? 1 O que combate o mau hálito? :: Escovar dentes e língua | Mascar chiclete doce | Falar bem baixinho | Beber refrigerante :: Use também o fio dental.
 ? 2 Por que lavar a camiseta depois do treino? :: O suor alimenta bactérias que cheiram | A cor sai se não lavar | O tecido encolhe sozinho | O perfume estraga o tecido :: Perfume por cima só mistura os cheiros.
-P 2 Ligue o cuidado ao motivo. :: Unha curta = Junta menos sujeira | Fio dental = Limpa entre os dentes | Sono regular = Recupera corpo e mente | Postura reta = Ajuda a respirar :: Cuidar de si também é gratidão.
+P 2 Ligue cada cuidado com o corpo ao motivo. {id:484b34} :: Unha curta = Junta menos sujeira | Fio dental = Limpa entre os dentes | Sono regular = Recupera corpo e mente | Postura reta = Ajuda a respirar :: Cuidar de si também é gratidão.
 V 1 Para estar bem-arrumado é preciso roupa cara. :: F :: Limpa, passada e adequada já está ótimo.
-? 2 À mesa, o que é boa educação? :: Mastigar de boca fechada | Começar antes de todos | Falar com a boca cheia | Pegar o maior pedaço :: E agradecer a quem cozinhou.
+? 2 À mesa, o que é sinal de boa educação? {id:8f77e9} :: Mastigar de boca fechada | Começar antes de todos | Falar com a boca cheia | Pegar o maior pedaço :: E agradecer a quem cozinhou.
 ? 3 Seu melhor amigo está com cheiro forte e ninguém fala com ele. O que fazer? :: Contar a ele em particular, com carinho | Deixar um desodorante com bilhete anônimo | Fazer uma piada para ele perceber | Sentar mais longe e não falar nada :: Amigo fala com jeito, longe dos outros.
 
 L familia2 | Vida em família | AV.4 | Caderno Pesquisador, p. 42–44; Enciclopédia, 15.7
@@ -93,7 +93,7 @@ A Cada um ajuda :: Família funciona melhor quando todos têm uma tarefa e um te
 A Famílias da Bíblia :: Tinham brigas, saudades e recomeços. Deus trabalhou com elas mesmo assim.
 A Pôr do sol de sexta :: Receber o sábado juntos, com canto, leitura e oração, é um presente da semana.
 ? 1 Quando começa o sábado bíblico? :: No pôr do sol de sexta | À meia-noite de sexta | No nascer do sol de sábado | No fim do almoço :: De uma tarde à outra tarde. :: Levítico 23:32
-P 2 Ligue a família à história. :: Jacó e Esaú = Irmãos que fizeram as pazes | Rute e Noemi = Nora fiel à sogra | Ana e Samuel = Mãe que orou por um filho | Moisés e Miriã = Irmã que cuidou do bebê :: Qual delas lembra a sua?
+P 2 Ligue cada família da Bíblia à sua história. {id:7e0078} :: Jacó e Esaú = Irmãos que fizeram as pazes | Rute e Noemi = Nora fiel à sogra | Ana e Samuel = Mãe que orou por um filho | Moisés e Miriã = Irmã que cuidou do bebê :: Qual delas lembra a sua?
 ? 2 Dois irmãos brigam pelo computador. Qual solução é melhor? :: Combinar horários para cada um | Ganhar quem gritar mais | Esconder o teclado do outro | Quebrar para ninguém usar :: Combinado escrito evita briga nova.
 ? 2 O dinheiro da família apertou. Como você pode ajudar? :: Economizar luz e pedir menos | Reclamar até mudarem de ideia | Contar para os vizinhos | Comprar escondido :: Necessidade vem antes do desejo.
 ? 2 O que não pode faltar num culto familiar? :: Bíblia, oração e participação | Microfone e caixa de som | Sermão de uma hora | Roupa de festa :: Curto e alegre é melhor.
@@ -105,71 +105,71 @@ L dezkm | Dez quilômetros | AV.5 e 11 | Caderno Pesquisador, p. 45–47 e 55–
 A O dobro do Amigo :: A caminhada desta classe tem 10 km. Vá com adultos, água e rota combinada.
 A Pés primeiro :: Calçado já usado, meia seca e sem dobras. Leve um par de reserva.
 A Ritmo de conversa :: Se não dá para falar andando, o grupo está rápido demais.
-? 1 Quantos quilômetros tem a caminhada desta classe? :: 10 | 5 | 15 | 30 :: O dobro da caminhada de Amigo.
-? 1 O que levar de reserva para os pés? :: Meias secas | Chinelo novo | Luvas | Talco de bebê :: Meia molhada faz bolha.
+? 1 Quantos quilômetros tem a caminhada da classe de Pesquisador? {id:f4f7f8} :: 10 | 5 | 15 | 30 :: O dobro da caminhada de Amigo.
+? 1 Numa caminhada longa, o que levar de reserva para os pés? {id:9db342} :: Meias secas | Chinelo novo | Luvas | Talco de bebê :: Meia molhada faz bolha.
 ? 2 Por que a meia não pode ter dobras? :: A dobra esfrega e faz bolha | A dobra gasta a sola | A dobra esfria o pé | A dobra pesa muito :: Pare e arrume assim que incomodar.
-O 2 A unidade vai caminhar bastante. Coloque o preparo em ordem. {id:6dcf79} :: Escolher a rota > Conferir a previsão do tempo > Avisar os responsáveis > Conferir água e lanche > Partir :: E conte as pessoas na saída e em cada parada.
-? 2 Como saber se o ritmo está bom? :: Todos conseguem conversar | Todos chegam ofegantes | O primeiro some da vista | Ninguém quer parar :: O mais lento marca o passo.
-? 2 A 10 minutos por parada, 3 paradas dão quanto tempo? :: 30 minutos | 13 minutos | 1 hora | 10 minutos :: Conte as pausas no horário de chegada.
-? 3 No quilômetro 6, um amigo está mancando. O que fazer? :: Parar, olhar o pé e avisar o líder | Mandar ele correr até o fim | Seguir e buscá-lo na volta | Trocar o calçado dele pelo seu :: Meta é voltar todo mundo bem.
+O 2 A unidade vai fazer uma caminhada longa. Coloque o preparo em ordem. {id:6dcf79} :: Escolher a rota > Conferir a previsão do tempo > Avisar os responsáveis > Conferir água e lanche > Partir :: E conte as pessoas na saída e em cada parada.
+? 2 Na caminhada em grupo, como saber se o ritmo está bom? {id:44c287} :: Todos conseguem conversar | Todos chegam ofegantes | O primeiro some da vista | Ninguém quer parar :: O mais lento marca o passo.
+? 2 Na caminhada, a 10 minutos por parada, 3 paradas dão quanto tempo? {id:1d42c4} :: 30 minutos | 13 minutos | 1 hora | 10 minutos :: Conte as pausas no horário de chegada.
+? 3 No quilômetro 6 da caminhada, um amigo está mancando. O que fazer? {id:6a1128} :: Parar, olhar o pé e avisar o líder | Mandar ele correr até o fim | Seguir e buscá-lo na volta | Trocar o calçado dele pelo seu :: Meta é voltar todo mundo bem.
 
 L semagulha | Rumo sem bússola | AV.11 | Caderno Pesquisador, p. 55–56; Enciclopédia, 15.13
 A O Sol :: Nasce mais ou menos a leste e se põe mais ou menos a oeste.
 A A sombra :: Marque a ponta da sombra de uma vara. Espere e marque de novo. A linha entre as marcas dá leste e oeste, por aproximação.
 A De noite :: O Cruzeiro do Sul ajuda a achar o sul.
 ? 1 De manhã cedo, o Sol está mais ou menos em que direção? :: Leste | Oeste | Sul | Zênite :: Do lado onde ele nasce.
-? 2 Na sombra da vara, qual lado mostra a primeira marca? :: Oeste | Leste | Norte | Sul :: O Sol vai para oeste, e a sombra anda para leste.
+? 2 Para achar o rumo pela sombra de uma vara, você marca a ponta da sombra duas vezes. Que lado mostra a primeira marca? {id:43e47f} :: Oeste | Leste | Norte | Sul :: O Sol vai para oeste, e a sombra anda para leste.
 O 2 Você quer achar o rumo pela sombra de uma vara. Coloque os passos em ordem. {id:617592} :: Fincar a vara > Marcar a ponta da sombra > Esperar uns 15 minutos > Marcar de novo > Ligar as marcas :: Treine no pátio e confira com a bússola.
-? 2 Com o leste à sua direita e o oeste à esquerda, o que está à frente? :: Norte | Sul | Leste | Zênite :: E o sul fica às suas costas.
-V 2 Esses métodos são tão exatos quanto uma bússola. :: F :: Eles dão uma ideia da direção. Não confie só neles.
-? 2 À noite, qual constelação serve para achar o sul? :: Cruzeiro do Sul | Touro | Cão Maior | Órion :: Prolongue o braço maior da cruz e desça até o horizonte.
+? 3 São seis da manhã e o sol acabou de nascer às suas costas. Para que direção você olha? :: Oeste | Leste | Norte | Sul :: O sol nasce no leste. Se ele está atrás de você, à frente fica o oeste.
+V 2 Achar o rumo pelo sol e pelas estrelas é tão exato quanto usar uma bússola. {id:463a5c} :: F :: Eles dão uma ideia da direção. Não confie só neles.
+? 2 No Cruzeiro do Sul, qual parte você prolonga para achar o sul? :: O braço maior, descendo até o horizonte | O braço menor, subindo no céu | A estrela mais fraca, sozinha | A linha que passa pela Lua :: Prolongue o braço maior umas quatro vezes e meia e desça até o horizonte: ali é o sul.
 ? 3 Está nublado e o grupo perdeu a trilha. O que é mais seguro? :: Parar juntos e pedir ajuda | Andar rápido para qualquer lado | Mandar o menor procurar | Descer pelo rio à noite :: Direção “no palpite” piora tudo.
 
 L amarras | Quatro amarras | AV.8 | Caderno Pesquisador, p. 49; Enciclopédia, 15.11
 A Quadrada :: Une varas em ângulo reto. Começa e termina com volta do fiel.
 A Diagonal :: Une varas que se cruzam em X e tendem a se separar. Começa com volta da ribeira.
 A Circular e contínua :: A circular une varas lado a lado. A contínua prende varetas em série, como um tampo de mesa.
-? 1 Qual amarra une duas varas em ângulo reto? :: Quadrada | Contínua | Circular | Diagonal :: É a mais usada em móveis de campo.
+? 2 Por que a corda de uma amarra não pode ficar frouxa? :: As varas escorregam e a obra cai | A madeira muda de cor com o sol | A corda fica mais comprida | O nó fica bonito demais :: Aperte bem cada volta. Confira de novo antes de usar a construção.
 ? 1 Qual amarra serve para fazer um tampo de mesa com varetas? :: Contínua | Circular | Diagonal | Quadrada :: Uma corda só prende todas elas.
-P 2 Ligue a amarra ao uso. :: Quadrada = Varas em cruz reta | Diagonal = Varas em X | Circular = Varas paralelas | Contínua = Muitas varetas em série :: Treine com lápis e barbante!
-? 2 Com que nó começa a amarra quadrada? :: Volta do fiel | Volta da ribeira | Lais de guia | Escota :: Ela também termina assim.
-? 2 Com que nó começa a amarra diagonal? :: Volta da ribeira | Volta do fiel | Pescador | Catau :: Ela aproxima as varas que querem se separar.
+P 2 Ligue cada amarra ao seu uso. {id:801d9e} :: Quadrada = Varas em cruz reta | Diagonal = Varas em X | Circular = Varas paralelas | Contínua = Muitas varetas em série :: Treine com lápis e barbante!
+? 2 Com que nó começa a amarra quadrada, que une varas em cruz? {id:f124df} :: Volta do fiel | Volta da ribeira | Lais de guia | Escota :: Ela também termina assim.
+? 2 Com que nó começa a amarra diagonal, que une varas em X? {id:adc1fb} :: Volta da ribeira | Volta do fiel | Pescador | Catau :: Ela aproxima as varas que querem se separar.
 O 2 Como fazer uma amarra quadrada, que une duas varas? Coloque em ordem. {id:fb2863} :: Volta do fiel na vara em pé > Três voltas em torno das duas > Duas voltas de aperto entre elas > Volta do fiel no fim :: Volta frouxa, móvel bambo.
-? 2 Para que servem as voltas de aperto? :: Firmar as voltas entre as varas | Enfeitar a ponta da corda | Encurtar o tamanho da vara | Proteger a madeira da chuva :: Elas passam no meio, entre as duas varas.
+? 2 Numa amarra, para que servem as voltas de aperto? {id:7d55af} :: Firmar as voltas entre as varas | Enfeitar a ponta da corda | Encurtar o tamanho da vara | Proteger a madeira da chuva :: Elas passam no meio, entre as duas varas.
 ? 3 Você precisa de uma vara mais comprida, juntando duas. O que usar? :: Duas amarras circulares | Uma amarra quadrada | Uma amarra contínua | Um nó simples :: Uma perto de cada ponta da emenda.
 
 L moveis | Móveis do campo | AV.8 | Caderno Pesquisador, p. 49; Enciclopédia, 15.11
 A Primeiro o desenho :: Para que serve? Quanto peso aguenta? Onde ficam os apoios?
 A Miniatura vale :: Sem madeira grande, dá para fazer o móvel pequeno, com palitos ou galhinhos caídos.
 A Teste com cuidado :: Ninguém sobe. Teste aos poucos e confira cada amarra.
-? 1 O que vem antes de cortar a madeira? :: O desenho | A pintura | O teste | A foto :: Planejar economiza corda e trabalho.
-? 1 Qual base costuma ficar firme até em chão irregular? :: A de três pés | A de um pé | A de dois pés | A sem pés :: Por isso o tripé é tão usado.
+? 1 Para fazer um móvel de acampamento, o que vem antes de cortar a madeira? {id:a90dd9} :: O desenho | A pintura | O teste | A foto :: Planejar economiza corda e trabalho.
+? 1 Num móvel de varas, qual base costuma ficar firme até em chão irregular? {id:64d16c} :: A de três pés | A de um pé | A de dois pés | A sem pés :: Por isso o tripé é tão usado.
 O 2 Você vai fazer um móvel de varas para o acampamento. Coloque em ordem. {id:36d3f6} :: Definir a função > Desenhar > Juntar o material > Amarrar > Testar aos poucos :: E no fim, desmontar sem deixar marcas.
-? 2 Que madeira não serve? :: Rachada ou podre | Reta e seca | Limpa e firme | Lisa e caída :: Ela quebra sem avisar.
-? 2 De onde pegar os galhos? :: Do chão, com autorização | Da árvore mais nova | Da cerca do vizinho | Da área protegida :: Árvore viva fica como está.
-P 2 Ligue o móvel à utilidade. :: Sapateira = Tira o calçado do chão molhado | Mesa = Apoia a comida limpa | Varal = Seca roupas | Pia de campo = Ajuda a lavar as mãos :: Qual falta no seu acampamento?
-? 3 A mesa balança para os lados. O que falta? :: Uma vara em diagonal | Uma toalha pesada | Mais varetas no tampo | Um pé mais curto :: A diagonal forma triângulos, que não entortam.
+? 2 Que madeira não serve para um móvel de acampamento? {id:b7e522} :: Rachada ou podre | Reta e seca | Limpa e firme | Lisa e caída :: Ela quebra sem avisar.
+? 2 De onde pegar os galhos para um móvel de acampamento? {id:66a1a3} :: Do chão, com autorização | Da árvore mais nova | Da cerca do vizinho | Da área protegida :: Árvore viva fica como está.
+P 2 Ligue cada móvel de acampamento à sua utilidade. {id:466e0e} :: Sapateira = Tira o calçado do chão molhado | Mesa = Apoia a comida limpa | Varal = Seca roupas | Pia de campo = Ajuda a lavar as mãos :: Qual falta no seu acampamento?
+? 3 A mesa de varas que vocês fizeram balança para os lados. O que falta? {id:85064c} :: Uma vara em diagonal | Uma toalha pesada | Mais varetas no tampo | Um pé mais curto :: A diagonal forma triângulos, que não entortam.
 
 L cardapio2 | Sete refeições | AV.9 | Caderno Pesquisador, p. 50–52; Enciclopédia, 15.7, 15.8 e 15.12
 A Do almoço de sexta ao de domingo :: São três dias e sete refeições, sem carne.
 A Prato completo :: Grão com feijão, verduras coloridas e fruta.
 A Conta certa :: Quantidade vezes preço dá o valor de cada item. A soma dá o total.
-? 1 Quantas refeições o cardápio precisa ter? :: 7 | 3 | 9 | 5 :: Duas na sexta, três no sábado e duas no domingo.
-? 1 Qual destes dá proteína sem carne? :: Lentilha | Alface | Laranja | Batata :: Feijão, grão-de-bico, soja, ovos e leite também.
+? 1 O cartão pede um cardápio para um acampamento de fim de semana. Quantas refeições ele precisa ter? {id:4b0447} :: 7 | 3 | 9 | 5 :: Duas na sexta, três no sábado e duas no domingo.
+? 1 Qual destes alimentos dá proteína sem carne? {id:77b151} :: Lentilha | Alface | Laranja | Batata :: Feijão, grão-de-bico, soja, ovos e leite também.
 ? 2 5 pacotes de aveia a R$ 6 cada custam: :: R$ 30 | R$ 11 | R$ 56 | R$ 25 :: Quantidade vezes preço.
-? 2 O orçamento é R$ 200 e a lista deu R$ 170. Quanto sobra? :: R$ 30 | R$ 370 | R$ 70 | R$ 27 :: Guarde para uma emergência.
-? 2 Por que perguntar sobre alergias antes de comprar? :: Pode salvar uma vida | Deixa a compra mais bonita | Faz a comida render mais | É só um costume antigo :: Anote o nome e avise quem cozinha.
-? 2 Qual jantar vegetariano combina com o frio? :: Sopa de lentilha com pão | Só gelatina gelada | Refrigerante com biscoito | Bala e chocolate :: Quente, nutritivo e fácil.
+? 2 O orçamento da comida é R$ 200 e a lista deu R$ 170. Quanto sobra? {id:7b5090} :: R$ 30 | R$ 370 | R$ 70 | R$ 27 :: Guarde para uma emergência.
+? 2 Por que perguntar sobre alergias antes de comprar a comida do acampamento? {id:0346ba} :: Pode salvar uma vida | Deixa a compra mais bonita | Faz a comida render mais | É só um costume antigo :: Anote o nome e avise quem cozinha.
+? 2 Qual jantar vegetariano combina com uma noite fria? {id:56b85d} :: Sopa de lentilha com pão | Só gelatina gelada | Refrigerante com biscoito | Bala e chocolate :: Quente, nutritivo e fácil.
 ? 2 O que preparar na sexta para guardar melhor o sábado? :: As refeições que dá para adiantar | A lista de reclamações do grupo | O campeonato de sábado cedo | Uma ida ao mercado no sábado :: A Bíblia chama a sexta de dia da preparação. :: Lucas 23:54
 ? 3 Você planejou iogurte para domingo, mas não há geladeira. O que fazer? :: Trocar por castanhas e fruta seca | Levar e torcer para dar certo | Guardar no sol, bem fechado | Comer mesmo que cheire mal :: Domingo pede comida que não estraga.
 
 L cerimonias2 | Cerimônia com sentido | AV.6 | Caderno Pesquisador, p. 48; Enciclopédia, 15.7
 A Mais do que protocolo :: Admissão, investidura e fogueira contam uma história: de onde viemos e a quem servimos.
 A Quatro ideias :: O cartão pede participar de cerimônias e sugerir melhorias.
-? 1 Qual sugestão ajuda de verdade? :: “Podemos ensaiar a entrada antes?” | “Foi chato, não gostei de nada.” | “Da próxima vez eu não venho.” | “O outro clube faz bem melhor.” :: Crítica boa traz ideia.
+? 1 O cartão pede uma sugestão para melhorar as cerimônias do clube. Qual destas ajuda de verdade? {id:eba364} :: “Podemos ensaiar a entrada antes?” | “Foi chato, não gostei de nada.” | “Da próxima vez eu não venho.” | “O outro clube faz bem melhor.” :: Crítica boa traz ideia.
 ? 1 O que toda cerimônia do clube deve honrar? :: Deus | O diretor | O uniforme | O fotógrafo :: O resto é moldura.
-P 2 Ligue o papel à pessoa. :: Diretor = Coordena o clube | Secretário = Registra | Tesoureiro = Cuida das finanças | Capitão = Lidera a unidade :: Numa cerimônia, todos trabalham.
-? 2 A família vai assistir pela primeira vez. O que ajuda? :: Explicar o que cada parte significa | Usar só siglas do clube | Deixar que adivinhem tudo | Pedir silêncio e nada mais :: Quem entende participa.
+P 2 Ligue cada função do clube ao que a pessoa faz. {id:2f8f68} :: Diretor = Coordena o clube | Secretário = Registra | Tesoureiro = Cuida das finanças | Capitão = Lidera a unidade :: Numa cerimônia, todos trabalham.
+? 2 Uma família vai assistir a uma cerimônia do clube pela primeira vez. O que ajuda? {id:2aaf57} :: Explicar o que cada parte significa | Usar só siglas do clube | Deixar que adivinhem tudo | Pedir silêncio e nada mais :: Quem entende participa.
 ? 2 O que combina com a cerimônia da fogueira? :: História, canto e reflexão | Corrida em volta do fogo | Música alta e gritaria | Cada um no seu celular :: Fogo seguro e adultos por perto.
 ? 3 Choveu na hora da investidura ao ar livre. Qual é o melhor líder? :: O que já tinha um lugar coberto | O que cancela e vai embora | O que culpa quem marcou | O que manda todos se molharem :: Plano B é parte do plano A.
 
@@ -178,35 +178,35 @@ L morse1 | Ponto e traço | AV.10 | Caderno Pesquisador, p. 53–54; Enciclopéd
 A Curto e longo :: No Morse, cada letra é feita de sinais curtos (pontos) e longos (traços). O traço dura três pontos.
 A Comece pelas fáceis :: E é um ponto. T é um traço. I são dois pontos. M são dois traços.
 A SOS :: Três pontos, três traços, três pontos. É só para emergência de verdade.
-? 1 Como se faz a letra E? :: Um ponto | Um traço | Dois pontos | Dois traços :: A mais curtinha de todas.
-? 1 Como se faz a letra T? :: Um traço | Um ponto | Três traços | Dois pontos :: T de traço!
+? 1 Em código Morse, como se faz a letra E? {id:11902a} :: Um ponto | Um traço | Dois pontos | Dois traços :: A mais curtinha de todas.
+? 1 Em código Morse, como se faz a letra T? {id:02698a} :: Um traço | Um ponto | Três traços | Dois pontos :: T de traço!
 ? 1 Qual é o sinal de SOS? :: • • • – – – • • • | – – – • • • – – – | • • • • • • • • • | • – – • • – :: Curto, longo, curto.
-P 2 Ligue a letra ao código. :: S = • • • | O = – – – | A = • – | N = – • :: A e N são espelho um do outro.
-? 2 Quanto dura o traço? :: Três pontos | Dois pontos | Dez pontos | Meio ponto :: Conte “um, dois, três”.
-? 2 Que letra é – – (dois traços)? :: M | I | T | O :: O tem três traços.
-? 2 Que palavra é esta: • – – – • • – – • – – – :: AMIGO | GUIA | ANDAR | AMOR :: Leia letra por letra: A, M, I, G, O.
+P 2 Ligue as letras S, O, A e N ao código Morse delas. {id:de5e25} :: S = • • • | O = – – – | A = • – | N = – • :: A e N são espelho um do outro.
+? 2 Em código Morse, quanto dura o traço? {id:6ab923} :: Três pontos | Dois pontos | Dez pontos | Meio ponto :: Conte “um, dois, três”.
+? 2 Em código Morse, que letra é – – (dois traços)? {id:608c4f} :: M | I | T | O :: O tem três traços.
+? 2 Que palavra em código Morse é esta: • – – – • • – – • – – – {id:d065dc} :: AMIGO | GUIA | ANDAR | AMOR :: Leia letra por letra: A, M, I, G, O.
 ? 3 Como mandar Morse com lanterna? :: Piscadas curtas e longas | Mudando a cor da luz | Girando bem depressa | Apontando para o chão :: Combine antes e nunca mire nos olhos.
 
 L morse2 | Mensagem na lanterna | AV.10 | Caderno Pesquisador, p. 53–54; Enciclopédia, 15.13
 A Letras em dupla :: D é – • • e U é • • – : uma é a outra ao contrário. O mesmo com G – – • e W • – –
 A Espaço é parte da mensagem :: Entre letras, espere três tempos. Entre palavras, sete.
-P 2 Ligue a letra ao código. :: D = – • • | U = • • – | G = – – • | R = • – • :: Bata na mesa para sentir o ritmo.
-P 2 Ligue estas quatro letras ao código Morse delas. {id:73ae47} :: B = – • • • | L = • – • • | C = – • – • | F = • • – • :: Repare onde o traço aparece em cada uma.
-? 2 Que palavra é esta: • • • – – – • – • • :: SOL | MAR | LUA | SUL :: S, O, L.
-? 2 Que palavra é esta: • – • • • • – • – :: LUA | SOL | RUA | AVE :: L, U, A.
-? 3 Que palavra é esta: – – • • • – • • • – :: GUIA | AGUA | GATO | DEUS :: G, U, I, A.
-? 2 Qual letra são quatro pontos? :: H | S | I | E :: Um E, dois I, três S, quatro H.
-? 2 Quanto se espera entre duas palavras? :: Sete pontos | Um ponto | Três pontos | Vinte pontos :: Sem espaço, vira tudo uma palavra só.
-? 3 Que código é a palavra FÉ (F e E)? :: • • – • • | • – • • • | – – • – | – • • • • :: Uma palavra pequena que cabe em cinco sinais.
+P 2 Ligue as letras D, U, G e R ao código Morse delas. {id:62caff} :: D = – • • | U = • • – | G = – – • | R = • – • :: Bata na mesa para sentir o ritmo.
+P 2 Ligue as letras B, L, C e F ao código Morse delas. {id:73ae47} :: B = – • • • | L = • – • • | C = – • – • | F = • • – • :: Repare onde o traço aparece em cada uma.
+? 2 Que palavra de três letras está em Morse: • • • – – – • – • • {id:16d935} :: SOL | MAR | LUA | SUL :: S, O, L.
+? 2 Que palavra do céu da noite está em Morse: • – • • • • – • – {id:9d1536} :: LUA | SOL | RUA | AVE :: L, U, A.
+? 3 Que palavra do nosso clube está em Morse: – – • • • – • • • – {id:9bff53} :: GUIA | AGUA | GATO | DEUS :: G, U, I, A.
+? 2 Em código Morse, qual letra são quatro pontos? {id:7496e3} :: H | S | I | E :: Um E, dois I, três S, quatro H.
+? 2 Em código Morse, quanto se espera entre duas palavras? {id:d1c189} :: Sete pontos | Um ponto | Três pontos | Vinte pontos :: Sem espaço, vira tudo uma palavra só.
+? 3 Em Morse, que código é a palavra FÉ (F e E)? {id:90e013} :: • • – • • | • – • • • | – – • – | – • • • • :: Uma palavra pequena que cabe em cinco sinais.
 
 L braille | Ler com os dedos | AV.10 | Caderno Pesquisador, p. 55; Enciclopédia, 15.13
 A Seis pontinhos :: Cada letra usa uma célula com duas colunas de três pontos. À esquerda 1, 2, 3. À direita 4, 5, 6.
 A Primeiras letras :: A é o ponto 1. B são os pontos 1 e 2. C são 1 e 4.
 A Números :: Um sinal especial antes das letras de A a J faz virar número.
 ? 1 Quantos pontos tem a célula Braille? :: Seis | Quatro | Oito | Dez :: Duas colunas de três.
-? 1 Que letra é só o ponto 1? :: A | B | E | Z :: O começo do alfabeto e o começo da célula.
-P 2 Ligue a letra aos pontos. :: B = 1 e 2 | C = 1 e 4 | K = 1 e 3 | E = 1 e 5 :: Desenhe seis bolinhas e pinte.
-? 2 Que letra usa os pontos 1, 2 e 3? :: L | A | C | M :: A coluna da esquerda inteira.
+? 1 Em Braille, que letra é só o ponto 1? {id:3a2c97} :: A | B | E | Z :: O começo do alfabeto e o começo da célula.
+P 2 Ligue cada letra aos seus pontos em Braille. {id:ff6aa4} :: B = 1 e 2 | C = 1 e 4 | K = 1 e 3 | E = 1 e 5 :: Desenhe seis bolinhas e pinte.
+? 2 Em Braille, que letra usa os pontos 1, 2 e 3? {id:fbe25d} :: L | A | C | M :: A coluna da esquerda inteira.
 ? 2 Braille é: :: Um sistema de escrita | Uma língua falada | Um tipo de desenho | Um código secreto :: Dá para escrever português, inglês e música.
 V 1 Para ler Braille, usa-se o tato. :: V :: Os pontos ficam em relevo.
 ? 2 Onde é comum achar Braille no dia a dia? :: Elevador e caixa de remédio | Nuvens e montanhas | Tela lisa do celular | Placa pintada na rua :: Procure hoje na sua casa!
@@ -220,7 +220,7 @@ A Semáfora :: Cada letra é uma posição de dois braços com bandeiras. Vê-se
 V 2 Libras é só português feito com as mãos. :: F :: É uma língua completa, com regras próprias.
 ? 2 Para que serve o alfabeto manual? :: Soletrar nomes e palavras | Contar piadas em grupo | Marcar o ritmo da música | Escrever números no papel :: Aprenda a soletrar seu nome!
 ? 2 Além das mãos, o que faz parte da Libras? :: A expressão do rosto | A altura da voz | A cor da roupa | O tipo de sapato :: Uma sobrancelha pode virar pergunta.
-P 2 Ligue o código ao modo. :: Morse = Sinais curtos e longos | Braille = Pontos em relevo | Libras = Mãos, rosto e corpo | Semáfora = Dois braços com bandeiras :: Quatro jeitos de vencer a distância.
-? 2 Na semáfora, por que usar bandeiras coloridas? :: Para enxergar de longe | Para fazer mais barulho | Para se proteger do sol | Para ficar mais leve :: O fundo precisa contrastar também.
+P 2 Ligue cada forma de comunicação ao seu modo. {id:e385a5} :: Morse = Sinais curtos e longos | Braille = Pontos em relevo | Libras = Mãos, rosto e corpo | Semáfora = Dois braços com bandeiras :: Quatro jeitos de vencer a distância.
+? 2 Na semáfora, a pessoa manda mensagens com os braços. Por que usar bandeiras coloridas? {id:dc06df} :: Para enxergar de longe | Para fazer mais barulho | Para se proteger do sol | Para ficar mais leve :: O fundo precisa contrastar também.
 ? 2 Com quem é melhor aprender Libras? :: Com pessoas surdas e professores | Só com um desenho no papel | Inventando os próprios sinais | Copiando gestos de filmes :: Os vídeos ajudam, mas a conversa ensina.
 ? 3 Chegou uma visitante surda e ninguém sabe Libras. O que fazer? :: Olhar para ela, sorrir e escrever | Gritar bem perto do ouvido | Falar só com a mãe dela | Fingir que não percebeu :: E que tal aprender o sinal de “bem-vinda” para a próxima vez?

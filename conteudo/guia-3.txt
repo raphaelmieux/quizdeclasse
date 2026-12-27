@@ -3,25 +3,25 @@ L visitag | Visita que faz bem | III.1 | Caderno Guia, p. 20
 A Três caminhos :: Visitar um doente, adotar uma família em necessidade ou ajudar num projeto da igreja. Escolha um e combine com o líder.
 A Visita curta :: Ligue antes, lave as mãos, fale baixo, ouça mais do que fala e ore se a pessoa quiser.
 ? 1 O que fazer antes de visitar alguém no hospital? :: Perguntar se pode e qual o horário | Chegar de surpresa com a turma | Levar qualquer comida de casa | Ir mesmo com gripe :: Cada hospital tem suas regras.
-? 1 Você acordou gripado no dia da visita. O que fazer? :: Remarcar | Ir e ficar pouco | Ir e não contar | Mandar um primo gripado :: O doente já está fraco. Mande um recado carinhoso.
-O 2 Coloque o plano de ajudar uma família em ordem. :: Conversar com o líder > Ouvir do que a família precisa > Juntar a ajuda > Entregar com respeito > Voltar para saber como estão :: Quem ouve antes ajuda melhor.
-? 2 Por que ouvir a família antes de juntar doações? :: Para levar o que ela precisa mesmo | Para saber se ela merece ajuda | Para contar a história nas redes | Para gastar menos do que o combinado :: Às vezes falta gás, e não arroz.
+? 1 Você acordou gripado no dia de visitar um doente. O que fazer? {id:7c3cdd} :: Remarcar | Ir e ficar pouco | Ir e não contar | Mandar um primo gripado :: O doente já está fraco. Mande um recado carinhoso.
+O 2 O clube quer ajudar uma família. Coloque o plano em ordem. {id:93ffe2} :: Conversar com o líder > Ouvir do que a família precisa > Juntar a ajuda > Entregar com respeito > Voltar para saber como estão :: Quem ouve antes ajuda melhor.
+? 2 Antes de juntar doações, por que ouvir a família que vai receber? {id:2a1657} :: Para levar o que ela precisa mesmo | Para saber se ela merece ajuda | Para contar a história nas redes | Para gastar menos do que o combinado :: Às vezes falta gás, e não arroz.
 ? 2 Que frase ajuda uma pessoa doente? :: “Estou aqui com você” | “Isso não é nada” | “Conheço um caso pior” | “Você devia ter se cuidado” :: Presença vale mais do que conselho.
-V 2 Postar a foto da família recebendo a cesta é a melhor parte do projeto. :: F :: Dignidade vem primeiro. Ajuda não precisa de plateia. :: Mateus 6:3–4
+V 2 Postar a foto da família recebendo a cesta é a melhor parte de um projeto de ajuda. {id:36e33a} :: F :: Dignidade vem primeiro. Ajuda não precisa de plateia. :: Mateus 6:3–4
 ? 2 Quem deve ir com você numa visita a uma família? :: Um adulto do clube | Ninguém | Só amigos da sua idade | Um desconhecido da rua :: Segurança também é cuidado.
-? 3 Na visita, a pessoa começa a chorar. O que fazer? :: Ficar perto e deixar que ela chore | Mudar de assunto rápido com piadas | Sair do quarto para não atrapalhar | Pedir que ela pare de chorar :: Lágrima não precisa de resposta pronta.
+? 3 Na visita, a pessoa doente começa a chorar. O que fazer? {id:b33d95} :: Ficar perto e deixar que ela chore | Mudar de assunto rápido com piadas | Sair do quarto para não atrapalhar | Pedir que ela pare de chorar :: Lágrima não precisa de resposta pronta.
 
 L evang1 | Jovem fala com jovem | III.2 | Caderno Guia, p. 20–21
 A Sua voz conta :: O caderno lembra que os jovens influenciam outros jovens mais do que muita gente grande.
 A O primeiro sermão :: É a sua vida. Depois vêm as palavras.
 N João 1:41 :: O primeiro que ele encontrou foi Simão, o seu irmão, e lhe disse: ― Achamos o Messias — que quer dizer “Cristo”.
-? 1 Quem André levou a Jesus? :: Simão, seu irmão | Tiago, seu primo | Mateus, seu vizinho | João, seu pai :: Começou pela própria casa. :: João 1:41–42
+? 2 Quando os gregos queriam ver Jesus, Filipe contou a André. O que os dois fizeram? :: Foram juntos falar com Jesus | Mandaram os gregos embora | Pediram dinheiro pela visita | Esperaram a festa acabar :: Às vezes, levar alguém a Jesus é trabalho em dupla. :: João 12:20–22
 ? 1 O que é evangelismo pessoal? :: Falar de Jesus de pessoa a pessoa | Fazer um show para milhares | Escrever um livro bem grosso | Discutir até o outro desistir :: Conversa, amizade e exemplo.
 ? 2 O que Filipe respondeu às dúvidas de Natanael? :: “Venha e veja” | “Você está errado” | “Estude mais” | “Deixe para lá” :: Convite é melhor do que discussão. :: João 1:46
-? 2 Por que o exemplo é tão forte? :: As pessoas veem antes de ouvir | As palavras não servem para nada | Ninguém presta atenção na gente | O exemplo dispensa a Bíblia :: Vida e fala precisam combinar.
-P 2 Ligue o texto à ajuda que ele dá. :: João 3:16 = Deus ama você | 1 João 1:9 = Há perdão | João 14:1–3 = Jesus vai voltar :: Três versos na ponta da língua.
+? 2 Para falar de Jesus, por que o exemplo é tão forte? {id:69fadd} :: As pessoas veem antes de ouvir | As palavras não servem para nada | Ninguém presta atenção na gente | O exemplo dispensa a Bíblia :: Vida e fala precisam combinar.
+P 2 Um amigo precisa de esperança. Ligue cada texto à ajuda que ele dá. {id:67030c} :: João 3:16 = Deus ama você | 1 João 1:9 = Há perdão | João 14:1–3 = Jesus vai voltar :: Três versos na ponta da língua.
 V 2 Para falar de Jesus é preciso saber responder tudo. :: F :: “Não sei, vamos procurar juntos” é uma ótima resposta.
-? 2 Qual destes é um bom começo de conversa? :: “Posso orar por você?” | “Sua igreja está errada” | “Você precisa mudar já” | “Só eu sei a verdade” :: Interesse sincero abre portas.
+? 2 Qual destes é um bom começo de conversa para falar de Jesus? {id:ade645} :: “Posso orar por você?” | “Sua igreja está errada” | “Você precisa mudar já” | “Só eu sei a verdade” :: Interesse sincero abre portas.
 ? 3 Seu amigo não quer falar de religião agora. O que faz um bom Guia? :: Respeita, continua amigo e ora por ele | Insiste todo dia no intervalo | Corta a amizade até ele aceitar | Manda vídeos escondidos no celular dele :: Amizade não é isca. É amor de verdade.
 
 L evang2 | E agora, o que eu digo? | III.2 | Caderno Guia, p. 21
@@ -29,11 +29,11 @@ SEG
 A Situação por situação :: Um bom missionário escuta primeiro e só depois escolhe o verso.
 A Conte a sua história :: Como era, o que Jesus fez e como está. Dois minutos bastam.
 O 1 Coloque um testemunho curto em ordem. :: Como eu era > Como conheci Jesus > O que mudou em mim :: Simples e verdadeiro.
-P 2 Ligue a situação ao texto que ajuda. :: Medo do futuro = Mateus 6:34 | Culpa por um erro = 1 João 1:9 | Saudade de quem morreu = 1 Tessalonicenses 4:16 | Cansaço = Mateus 11:28 :: Cada dor tem uma promessa.
+P 2 Para ajudar um amigo, ligue cada situação ao texto da Bíblia. {id:5f9452} :: Medo do futuro = Mateus 6:34 | Culpa por um erro = 1 João 1:9 | Saudade de quem morreu = 1 Tessalonicenses 4:16 | Cansaço = Mateus 11:28 :: Cada dor tem uma promessa.
 ? 2 Uma colega diz: “Deus não me perdoa”. Que texto ajuda? :: 1 João 1:9 | Gênesis 1:1 | Êxodo 20:8 | Atos 27:37 :: Ele é fiel e justo para perdoar.
 ? 2 Alguém pergunta por que você guarda o sábado. Qual resposta é melhor? :: “É meu dia com Deus. Quer saber mais?” | “Porque quem não guarda está perdido.” | “Não sei, meus pais é que mandam.” | “Prefiro não falar desse assunto.” :: Curta, alegre e com convite.
 V 2 Aumentar a história deixa o testemunho melhor. :: F :: A verdade simples tem mais força.
-? 2 O que fazer se a pessoa fizer uma pergunta difícil? :: Dizer que vai estudar e voltar com ela | Inventar uma resposta que pareça boa | Mudar de assunto e sair de perto | Dizer que essa pergunta é proibida :: Honestidade gera confiança.
+? 2 Você fala de Jesus, e a pessoa faz uma pergunta difícil. O que fazer? {id:dff01c} :: Dizer que vai estudar e voltar com ela | Inventar uma resposta que pareça boa | Mudar de assunto e sair de perto | Dizer que essa pergunta é proibida :: Honestidade gera confiança.
 ? 2 Depois de levar alguém ao culto, qual é o próximo passo? :: Ficar por perto e continuar a amizade | Anotar o nome e partir para outro | Esperar que ela volte sozinha | Cobrar que ela se batize na semana :: Ninguém deve se sentir um número.
 ? 3 Um amigo conta que alguém em casa o machuca e pede segredo. O que é amar de verdade? :: Ouvir, acreditar e buscar um adulto de confiança | Guardar segredo, porque você prometeu | Dizer para orar e aguentar calado | Contar para a turma decidir :: Esse segredo não se guarda. O Disque 100 também atende.
 
@@ -43,9 +43,9 @@ A Desde o Éden :: O trabalho existia antes do pecado. Deus deu um jardim para c
 A Três bênçãos :: Trabalhar dá sustento, satisfação e a chance de servir.
 N Gênesis 2:15 :: O SENHOR Deus tomou o homem e o pôs no jardim do Éden para cultivá‑lo e guardá‑lo.
 ? 1 Que trabalho Deus deu a Adão? :: Cuidar do jardim | Construir um barco | Pescar no rio | Fazer tendas :: Trabalho é ideia de Deus. :: Gênesis 2:15
-? 1 Complete: “o pôs no jardim do Éden para cultivá-lo e ____”. :: guardá-lo | vendê-lo | medi-lo | pintá-lo :: Cuidar faz parte. :: Gênesis 2:15 {NVI}
-P 2 Ligue o interesse à profissão. :: Ideias = Arquiteto | Pessoas = Enfermeiro | Coisas = Eletricista :: Do que você gosta mais?
-? 2 Qual destes combina com quem gosta de lidar com pessoas? :: Professor | Relojoeiro | Marceneiro | Programador :: Mas toda profissão serve a alguém.
+? 1 Complete Gênesis 2:15: “o pôs no jardim do Éden para cultivá-lo e ____”. {id:cff406} :: guardá-lo | vendê-lo | medi-lo | pintá-lo :: Cuidar faz parte. :: Gênesis 2:15 {NVI}
+P 2 Ligue cada interesse a uma profissão. {id:64c1bf} :: Ideias = Arquiteto | Pessoas = Enfermeiro | Coisas = Eletricista :: Do que você gosta mais?
+? 2 Qual destas profissões combina com quem gosta de lidar com pessoas? {id:599e70} :: Professor | Relojoeiro | Marceneiro | Programador :: Mas toda profissão serve a alguém.
 ? 2 O que é integridade no trabalho? :: Fazer o certo sem ninguém olhando | Chegar antes de todo mundo | Ganhar mais que os colegas | Saber conversar com o chefe :: É ser inteiro: o mesmo por dentro e por fora.
 V 2 Uma profissão só agrada a Deus se for dentro da igreja. :: F :: Todo trabalho honesto pode servir a Deus. :: Colossenses 3:23
 ? 2 Segundo o caderno de Guia, qual é a obra mais elevada que alguém pode fazer? {id:2b439f} :: Ajudar a salvar pessoas | Governar um país | Descobrir um remédio | Escrever um livro :: Dá para fazer isso em qualquer profissão.
@@ -56,12 +56,12 @@ A Olhe para dentro e para fora :: Veja o que você faz bem. Ouça professores, p
 A Ore e pesquise :: Deus guia quem se mexe. Converse com quem já trabalha na área.
 N Provérbios 21:5 :: Os planos do diligente levam à fartura, mas o apressado sempre acaba na miséria.
 ? 1 Qual é um bom jeito de conhecer uma profissão? :: Conversar com quem trabalha nela | Escolher pelo uniforme | Copiar a escolha de um amigo | Sortear num papel :: Pergunte também o que é difícil.
-O 2 Coloque os passos da escolha em ordem. :: Orar e se conhecer > Pesquisar profissões > Conversar com profissionais > Preparar-se com estudo :: Um passo por vez.
-? 2 Complete: “Os planos do ____ levam à fartura”. :: diligente | sortudo | rico | forte :: Capricho e constância. :: Provérbios 21:5 {NVI}
+O 2 Como escolher uma profissão? Coloque os passos em ordem. {id:ab508f} :: Orar e se conhecer > Pesquisar profissões > Conversar com profissionais > Preparar-se com estudo :: Um passo por vez.
+? 2 Complete Provérbios 21:5: “Os planos do ____ levam à fartura”. {id:93abe3} :: diligente | sortudo | rico | forte :: Capricho e constância. :: Provérbios 21:5 {NVI}
 ? 2 Por que ouvir outras pessoas sobre seus talentos? :: Elas veem o que você não percebe | Elas devem decidir no seu lugar | Elas sempre acertam a profissão | Elas vão pagar o seu curso :: A decisão continua sendo sua.
-P 2 Ligue a qualidade à atitude. :: Pontualidade = Chegar na hora | Perseverança = Não largar no meio | Estabilidade = Manter a calma no aperto | Honestidade = Devolver o troco a mais :: Isso vale em qualquer trabalho.
+P 2 Ligue cada qualidade de um bom profissional à atitude. {id:6c3a22} :: Pontualidade = Chegar na hora | Perseverança = Não largar no meio | Estabilidade = Manter a calma no aperto | Honestidade = Devolver o troco a mais :: Isso vale em qualquer trabalho.
 V 2 Aos 15 anos você precisa ter certeza da profissão para a vida toda. :: F :: Muita gente muda. Agora é tempo de explorar.
-? 2 Qual destas é uma pergunta boa sobre o futuro? :: “Como isso vai ajudar alguém?” | “Quem vai me achar importante?” | “Qual dá menos trabalho?” | “Qual tem mais férias?” :: Propósito sustenta nos dias difíceis.
+? 2 Pensando na profissão, qual destas é uma boa pergunta sobre o futuro? {id:43c967} :: “Como isso vai ajudar alguém?” | “Quem vai me achar importante?” | “Qual dá menos trabalho?” | “Qual tem mais férias?” :: Propósito sustenta nos dias difíceis.
 ? 3 Seus pais sonham com um curso e você com outro. Qual é o melhor caminho? :: Conversar com respeito e mostrar sua pesquisa | Fingir que aceita e desistir depois | Brigar até que eles se cansem | Sair de casa para decidir sozinho :: Ouça de verdade e peça que ouçam também.
 
 L paisg | Eu e meus pais | IV | Caderno Guia, p. 24–25
@@ -69,13 +69,13 @@ SEG
 A Ponte de dois lados :: Falar e ouvir. Contar o seu dia já é um bom começo.
 A Honrar :: É tratar com respeito, mesmo quando a gente discorda.
 N Provérbios 23:22 :: Ouça o seu pai, que o gerou, e não despreze a sua mãe quando ela envelhecer.
-? 1 Que mandamento fala dos pais? :: O quinto | O primeiro | O sétimo | O décimo :: É o primeiro com promessa. :: Êxodo 20:12; Efésios 6:2
-? 1 Complete: “____ o seu pai, que o gerou”. :: Ouça | Siga | Ajude | Veja :: Ouvir já é honrar. :: Provérbios 23:22 {NVI}
+? 1 Que mandamento da Lei de Deus fala dos pais? {id:1d157c} :: O quinto | O primeiro | O sétimo | O décimo :: É o primeiro com promessa. :: Êxodo 20:12; Efésios 6:2
+? 1 Complete Provérbios 23:22: “____ o seu pai, que o gerou”. {id:27693d} :: Ouça | Siga | Ajude | Veja :: Ouvir já é honrar. :: Provérbios 23:22 {NVI}
 ? 2 Qual destas frases abre conversa com os pais? :: “Posso pedir um conselho?” | “Vocês nunca me entendem!” | “Deixa, não é nada.” | “Todo mundo pode, menos eu.” :: Quase todo pai gosta de ser perguntado.
-? 2 Quando é a melhor hora para falar de um assunto difícil? :: Quando todos estão calmos | No meio de uma briga | Quando eles estão saindo | Pela porta fechada :: Combine um momento.
+? 2 Quando é a melhor hora para falar de um assunto difícil com os pais? {id:ebc1a1} :: Quando todos estão calmos | No meio de uma briga | Quando eles estão saindo | Pela porta fechada :: Combine um momento.
 V 2 Honrar os pais é concordar com tudo o que eles pensam. :: F :: Dá para discordar com carinho e respeito.
-? 2 O que mais faz os pais confiarem? :: Cumprir o combinado | Prometer bastante | Reclamar menos | Tirar boas fotos :: Confiança se junta aos poucos.
-P 2 Ligue a situação à atitude de honra. :: Mãe cansada = Lavar a louça sem ela pedir | Pai preocupado = Avisar que chegou bem | Avó esquecida = Repetir com paciência :: Pequenas coisas, grande honra.
+? 2 O que mais faz os pais confiarem nos filhos? {id:1db5bd} :: Cumprir o combinado | Prometer bastante | Reclamar menos | Tirar boas fotos :: Confiança se junta aos poucos.
+P 2 Ligue cada situação em casa à atitude que honra os pais. {id:1d6489} :: Mãe cansada = Lavar a louça sem ela pedir | Pai preocupado = Avisar que chegou bem | Avó esquecida = Repetir com paciência :: Pequenas coisas, grande honra.
 ? 3 Um adulto da família manda você fazer algo que machuca ou dá medo. O que “honrar” quer dizer aqui? :: Buscar ajuda de outro adulto de confiança | Obedecer sem contar a ninguém | Guardar segredo para não dar briga | Achar que a culpa é sua :: Honrar não é aceitar maldade. O Disque 100 ajuda.
 
 L namorog | Amizade, paixão e amor | IV | Caderno Guia, p. 25–27
@@ -84,10 +84,10 @@ A Sem pressa :: Na adolescência, o melhor é conviver em grupo e fazer bons ami
 A Paixão e amor :: Paixão chega rápido e pode ir embora rápido. Amor cresce devagar e pensa no outro.
 ? 1 O que o caderno de Guia sugere para o começo da adolescência, em vez de namoro? {id:5bc0f4} :: Amizades em grupo | Namoro escondido | Casamento cedo | Ficar sozinho :: Dá para rir muito sem pressa.
 ? 2 Qual é uma diferença entre paixão e amor? :: O amor precisa de tempo | A paixão é sempre pecado | O amor só pensa em si | A paixão nunca acaba :: O tempo mostra o que é.
-P 2 Ligue o teste do amor à pergunta. :: Tempo = O sentimento continua depois de meses? | Separação = A distância apaga ou fortalece? | Companheirismo = Gostamos de conversar e fazer coisas juntos? :: Três testes, nenhuma pressa.
+P 2 O sentimento é amor mesmo? Ligue cada teste à sua pergunta. {id:88ce84} :: Tempo = O sentimento continua depois de meses? | Separação = A distância apaga ou fortalece? | Companheirismo = Gostamos de conversar e fazer coisas juntos? :: Três testes, nenhuma pressa.
 ? 2 Com quem o caderno manda conversar sobre namoro? :: Com Deus e com os pais | Só com amigos da internet | Com ninguém | Com quem já terminou :: Quem ama você quer ajudar.
-V 2 É melhor procurar a pessoa certa do que se tornar a pessoa certa. :: F :: Comece por você: caráter, fé e bondade.
-? 2 Qual destes é sinal de alerta num relacionamento? :: Controlar roupas, senhas e amigos | Respeitar quando o outro diz não | Conhecer a família um do outro | Conversar sobre planos e fé :: Ciúme que controla não é amor. Conte a um adulto.
+V 2 No namoro, é melhor procurar a pessoa certa do que se tornar a pessoa certa. {id:356812} :: F :: Comece por você: caráter, fé e bondade.
+? 2 Qual destes é sinal de alerta num namoro? {id:26f6fb} :: Controlar roupas, senhas e amigos | Respeitar quando o outro diz não | Conhecer a família um do outro | Conversar sobre planos e fé :: Ciúme que controla não é amor. Conte a um adulto.
 ? 2 Como terminar um namoro com respeito? :: Falar pessoalmente, com verdade e bondade | Sumir sem dar nenhuma explicação | Mandar um amigo avisar no recreio | Contar os defeitos do outro para todos :: E guarde para você o que era dos dois.
 ? 3 A pessoa de quem você gosta pressiona: “Se me ama, prova”. O que fazer? :: Dizer não e procurar um adulto de confiança | Ceder para não perder a pessoa | Aceitar só desta vez em segredo | Achar que todo mundo faz igual :: Quem ama não pressiona. O seu não vale.
 
@@ -97,48 +97,48 @@ A Tudo normal :: Na puberdade, o corpo cresce, a voz muda e aparecem pelos e esp
 A Criação boa :: O corpo é presente de Deus. Merece cuidado e respeito, o seu e o do outro.
 N Mateus 5:8 :: Bem-aventurados os puros de coração, pois verão a Deus.
 ? 1 Como se chama a fase em que o corpo da criança começa a virar adulto? :: Puberdade | Infância | Velhice | Gestação :: Não começa no mesmo dia para todos.
-? 1 Complete: “Bem-aventurados os ____ de coração, pois verão a Deus”. :: puros | fortes | novos | firmes :: Pureza começa por dentro. :: Mateus 5:8 {NVI}
-V 2 Quem começa a puberdade mais tarde que os amigos tem algum problema. :: F :: Os ritmos variam. Se ficar preocupado, converse com os pais ou um médico.
-? 2 Que ajuda dá Filipenses 4:8 na hora de escolher o que ver? :: Pensar no que é verdadeiro e puro | Ver só o que está na moda | Ver tudo para saber opinar | Não ver nada nunca mais :: É um filtro para a mente. :: Filipenses 4:8
+V 2 Mudanças de humor podem acontecer na adolescência e fazem parte do crescimento. :: V :: O corpo e o cérebro estão mudando. Se a tristeza durar muito, converse com um adulto.
+V 2 Quem começa a mudar de corpo mais tarde que os amigos tem algum problema. {id:3cc567} :: F :: Os ritmos variam. Se ficar preocupado, converse com os pais ou um médico.
+? 2 Que ajuda dá Filipenses 4:8 na hora de escolher o que ver na internet? {id:bc2646} :: Pensar no que é verdadeiro e puro | Ver só o que está na moda | Ver tudo para saber opinar | Não ver nada nunca mais :: É um filtro para a mente. :: Filipenses 4:8
 ? 2 Por que a propaganda usa corpos “perfeitos”? :: Para vender | Para ensinar saúde | Para ajudar os jovens | Para contar a verdade :: Muitas fotos são retocadas.
 ? 2 Com quem tirar dúvidas sobre o corpo? :: Pais, médico ou líder de confiança | Desconhecidos em bate-papo | Vídeos sem autor | Piadas dos colegas :: Pergunta boa merece resposta boa.
 ? 2 O que ajuda a cuidar do corpo na adolescência? {id:a3e1d0} :: Banho, sono, comida boa e exercício | Pular refeições para mudar rápido | Comparar-se com fotos todo dia | Ficar sem dormir no fim de semana :: Seu corpo está em obra. Dê bom material!
-? 3 Alguém pede uma foto íntima sua pela internet. O que fazer? :: Não mandar, guardar a conversa e contar a um adulto | Mandar uma só para a pessoa parar de pedir | Apagar tudo e não contar para ninguém | Pedir uma foto em troca primeiro :: A culpa nunca é sua. O Disque 100 recebe denúncias.
+? 3 Um adulto que você conheceu num jogo pede segredo e quer marcar um encontro. O que fazer? :: Não ir e contar logo a um adulto da família | Ir só se for num lugar bem bonito | Levar um amigo e não contar em casa | Mandar o endereço para ele vir :: Pedir segredo é sinal de perigo. Guarde a conversa, bloqueie e peça ajuda. O Disque 100 recebe denúncias.
 
 T saudeguia | Força e equilíbrio | praia | Templo Cuidado | sol
 L oitorem | Oito remédios para ensinar | V.1 | Caderno Guia, p. 29; A Ciência do Bom Viver, p. 127
 A A lista :: Ar puro, luz solar, domínio próprio, repouso, exercício, alimentação, água e confiança em Deus.
 A Você ensina :: O requisito pede uma apresentação para crianças. Seja curto, mostre objetos e faça todos se mexerem.
-? 1 Quantos são os remédios naturais? :: Oito | Três | Doze | Cinco :: Todos vêm das mãos do Criador.
-? 1 Qual destes está entre os oito? :: Repouso | Perfume | Açúcar | Café :: Dormir bem é remédio.
-P 2 Ligue o remédio à atividade com crianças. :: Ar puro = Respirar fundo junto à janela | Água = Encher a garrafinha | Exercício = Brincar de estátua | Alimentação = Montar um prato colorido :: Quem faz aprende.
-? 2 O que quer dizer domínio próprio na saúde? :: Evitar o que faz mal e não exagerar no bom | Comer só o que os outros mandarem | Fazer tudo o que dá vontade na hora | Nunca comer nada gostoso :: É a velha temperança.
-? 2 Qual exercício simples move quase todos os músculos do corpo? {id:6cac33} :: Caminhar | Digitar | Bocejar | Assistir a jogos :: Barato e para quase todo mundo.
-V 2 Confiar em Deus é um motivo para não ir ao médico. :: F :: Deus também cuida por meio dos profissionais de saúde.
-? 2 O que prende melhor a atenção de crianças numa apresentação? :: Objetos, perguntas e movimento | Um texto longo lido em pé | Palavras difíceis de médico | Vinte minutos de silêncio :: Dez minutos bem usados valem ouro.
-? 3 Uma criança diz: “Na minha casa quase não tem fruta”. Como responder? :: Com carinho, mostrando opções simples e avisando o líder | Dizendo que a família dela está errada | Mudando de assunto depressa na frente de todos | Dizendo que sem fruta não há saúde :: Ninguém deve sair envergonhado.
+? 2 Você vai ensinar o repouso a crianças. Qual atividade combina? :: Montar uma rotina para dormir cedo | Fazer uma corrida no fim da noite | Contar quem fica acordado mais tempo | Ver desenhos até o sono chegar :: Criança aprende fazendo: banho, história curta e luz apagada viram hábito.
+? 2 Para mostrar às crianças a importância da água, qual experiência é simples e segura? :: Comparar uma planta regada e uma seca | Ficar um dia inteiro sem beber | Beber dois litros de uma só vez | Provar a água de um rio :: Ver a planta murchar ajuda a entender o que a falta de água faz.
+P 2 Ligue cada remédio natural à atividade com crianças. {id:14cbe2} :: Ar puro = Respirar fundo junto à janela | Água = Encher a garrafinha | Exercício = Brincar de estátua | Alimentação = Montar um prato colorido :: Quem faz aprende.
+? 2 Como explicar “abstinência do que faz mal” a crianças pequenas? :: Dizer não ao que machuca o corpo | Ficar sem comer o dia inteiro | Tomar remédio sem precisar | Comer só o que é doce :: É um dos oito remédios naturais. Exemplos: cigarro, bebida alcoólica e exagero de doce.
+? 2 Na aula de saúde, você ensina um exercício simples que move quase todos os músculos. Qual? {id:6cac33} :: Caminhar | Digitar | Bocejar | Assistir a jogos :: Barato e para quase todo mundo.
+V 2 Numa aula de saúde para crianças, assustar é o melhor jeito de ensinar. :: F :: O medo afasta. Exemplo, brincadeira e carinho ensinam melhor.
+? 2 Numa aula sobre saúde, o que prende melhor a atenção das crianças? {id:428019} :: Objetos, perguntas e movimento | Um texto longo lido em pé | Palavras difíceis de médico | Vinte minutos de silêncio :: Dez minutos bem usados valem ouro.
+? 3 Na aula sobre saúde, uma criança diz: “Na minha casa quase não tem fruta”. Como responder? {id:bde323} :: Com carinho, mostrando opções simples e avisando o líder | Dizendo que a família dela está errada | Mudando de assunto depressa na frente de todos | Dizendo que sem fruta não há saúde :: Ninguém deve sair envergonhado.
 
 L vontade | A chave da vontade | V.2 | Temperança, p. 102–125
 A Um livro antigo :: Ellen White escreveu sobre vencer hábitos ruins. A chave é a vontade entregue a Deus.
 A Deus e eu :: Cristo dá o poder. A escolha é minha, todos os dias.
 N 1 Coríntios 10:13 :: Não sobreveio a vocês tentação que não fosse comum aos homens. Mas Deus é fiel; ele não permitirá que vocês sejam tentados além do que podem suportar.
-? 1 Quem escreveu o livro Temperança? :: Ellen G. White | John Byington | W. W. Prescott | Hiram Edson :: É uma coleção de conselhos dela.
-? 2 No livro, o que é chamado de chave para o êxito? :: A vontade | O dinheiro | A fama | A sorte :: É o poder de escolher.
-? 2 Segundo o livro, de onde vem o poder para vencer um vício? :: De Cristo | Do tempo | Da vergonha | Do medo :: Promessa sem Ele não dura.
-V 2 Deus muda a pessoa mesmo que ela não queira. :: F :: Ele respeita a escolha de cada um.
-? 2 Complete: “Mas Deus é ____; ele não permitirá que vocês sejam tentados além do que podem suportar”. :: fiel | justo | forte | santo :: Ele prepara a saída. :: 1 Coríntios 10:13 {NVI}
-? 2 O que acontece com quem ajuda outro a vencer, segundo o livro? :: Também fica mais forte | Perde a própria força | Fica com o vício do outro | Não ganha nada :: Ajudar faz bem aos dois.
+? 2 No livro Temperança, por que Ellen White fala tanto de saúde ao tratar da fé? :: O corpo e a mente trabalham juntos | A fé só existe em pessoas fortes | A comida é mais importante que Deus | Os médicos pediram isso a ela :: Um corpo maltratado deixa mais difícil pensar bem e ouvir a voz de Deus.
+? 2 No livro Temperança, o que é chamado de chave para o êxito? {id:a15e99} :: A vontade | O dinheiro | A fama | A sorte :: É o poder de escolher.
+? 2 Segundo o livro Temperança, de onde vem o poder para vencer um vício? {id:aed49f} :: De Cristo | Do tempo | Da vergonha | Do medo :: Promessa sem Ele não dura.
+V 2 Para vencer um mau hábito, Deus muda a pessoa mesmo que ela não queira. {id:8a7728} :: F :: Ele respeita a escolha de cada um.
+? 2 Complete 1 Coríntios 10:13: “Mas Deus é ____; ele não permitirá que vocês sejam tentados além do que podem suportar”. {id:46cf34} :: fiel | justo | forte | santo :: Ele prepara a saída. :: 1 Coríntios 10:13 {NVI}
+? 2 Segundo o livro Temperança, o que acontece com quem ajuda outro a vencer um vício? {id:c3e7cd} :: Também fica mais forte | Perde a própria força | Fica com o vício do outro | Não ganha nada :: Ajudar faz bem aos dois.
 ? 2 Como tratar quem luta contra um vício? :: Com respeito e ajuda de verdade | Com piadas para ele acordar | Com segredo, para ninguém saber | Com distância, para não pegar :: Vício é problema de saúde também. Há tratamento.
 ? 3 Você decidiu largar o jogo de madrugada e recaiu. O que fazer? :: Recomeçar hoje e pedir ajuda em casa | Desistir, porque ficou provado que não dá | Esconder a recaída e fingir que venceu | Esperar o mês que vem para tentar :: Queda não é o fim da corrida.
 
 L nutri1 | Três times no prato | V.2 | Caderno Guia, p. 31–33
 A Energéticos, construtores e reguladores :: Uns dão energia, outros constroem o corpo e outros cuidam do funcionamento.
 A Prato equilibrado :: Variedade e cor. Nenhum alimento faz tudo sozinho.
-? 1 Qual grupo dá energia? :: Arroz, pão e mandioca | Alface, laranja e couve | Feijão, ovo e leite | Água, sal e chá :: São os energéticos.
-P 2 Ligue o grupo ao exemplo. :: Energéticos = Batata e aveia | Construtores = Feijão e ovo | Reguladores = Frutas e verduras :: Chame os três times.
-? 2 Para que servem as proteínas? :: Construir e consertar o corpo | Dar cor aos olhos | Matar a sede | Guardar calor nos ossos :: Por isso são construtoras.
+? 1 Qual destes grupos de alimentos dá mais energia? {id:bf7d8c} :: Arroz, pão e mandioca | Alface, laranja e couve | Feijão, ovo e leite | Água, sal e chá :: São os energéticos.
+P 2 Ligue cada grupo de alimentos ao exemplo. {id:d6310c} :: Energéticos = Batata e aveia | Construtores = Feijão e ovo | Reguladores = Frutas e verduras :: Chame os três times.
+? 2 No prato colorido, para que servem os alimentos reguladores, como frutas e verduras? :: Ajudar o corpo a funcionar bem | Dar toda a energia do dia | Trocar o lugar da água | Fazer dormir depois do almoço :: Eles têm vitaminas, minerais e fibras, que protegem e organizam o corpo.
 ? 2 Que dupla brasileira combina bem as proteínas? :: Arroz e feijão | Pão e manteiga | Café e açúcar | Batata e óleo :: Um completa o outro.
-P 2 Ligue o tipo de alimentação ao que ela inclui. :: Ovolactovegetariana = Ovos e leite | Ovovegetariana = Ovos, sem leite | Vegetariana estrita = Só alimentos vegetais :: Todas pedem planejamento.
+P 2 Ligue cada tipo de alimentação ao que ela inclui. {id:7b7dfc} :: Ovolactovegetariana = Ovos e leite | Ovovegetariana = Ovos, sem leite | Vegetariana estrita = Só alimentos vegetais :: Todas pedem planejamento.
 ? 2 Que vitamina pede atenção especial de quem não come nada de origem animal? :: B12 | C | K | A :: É preciso ter uma fonte confiável, com orientação.
 V 2 Cortar refeições por conta própria é um bom jeito de cuidar do corpo na adolescência. :: F :: Você está crescendo. Mudança grande se faz com a família e um profissional.
 ? 3 Você vai planejar o cardápio de dois dias do acampamento. O que não pode faltar? :: Os três grupos, água e atenção às alergias | Só o que é mais rápido de abrir | Muito doce para dar energia | Só o prato preferido do líder :: Pergunte antes quem tem alergia.
@@ -146,12 +146,12 @@ V 2 Cortar refeições por conta própria é um bom jeito de cuidar do corpo na 
 L nutri2 | Vitaminas e minerais | V.2 | Caderno Guia, p. 33–34
 A Pequenas e poderosas :: O corpo usa pouquinho de cada vitamina e mineral, mas sente muito a falta.
 A Dica do ferro :: Laranja com feijão: a vitamina C ajuda o corpo a aproveitar o ferro.
-P 1 Ligue a vitamina ao que ela ajuda. :: A = Visão | C = Defesa e cicatrização | D = Ossos | K = Coagulação do sangue :: Quatro letras, quatro tarefas.
-P 2 Ligue o mineral ao que ele faz. :: Cálcio = Ossos e dentes | Ferro = Leva oxigênio no sangue | Iodo = Tireoide | Potássio = Músculos :: Trabalho de equipe.
-? 1 Qual destes é rico em vitamina C? :: Acerola | Arroz | Azeite | Pão :: Goiaba e laranja também.
+P 1 Ligue cada vitamina ao que ela ajuda no corpo. {id:911b6c} :: A = Visão | C = Defesa e cicatrização | D = Ossos | K = Coagulação do sangue :: Quatro letras, quatro tarefas.
+P 2 Ligue cada mineral ao que ele faz no corpo. {id:ee8ca4} :: Cálcio = Ossos e dentes | Ferro = Leva oxigênio no sangue | Iodo = Tireoide | Potássio = Músculos :: Trabalho de equipe.
+? 1 Qual destes alimentos é rico em vitamina C? {id:457878} :: Acerola | Arroz | Azeite | Pão :: Goiaba e laranja também.
 ? 2 A luz do sol ajuda o corpo a produzir qual vitamina? :: D | A | B12 | E :: Com cuidado: nada de queimar a pele.
 ? 2 O que a falta de ferro pode causar? :: Anemia | Cárie | Miopia | Soluço :: Dá cansaço. O médico confirma com exame.
-? 2 Onde encontrar bastante cálcio? :: Leite e folhas verdes | Bala e refrigerante | Arroz branco e óleo | Café e chá preto :: Tofu feito com cálcio também.
+? 2 Em que alimentos encontrar bastante cálcio? {id:0c2dc7} :: Leite e folhas verdes | Bala e refrigerante | Arroz branco e óleo | Café e chá preto :: Tofu feito com cálcio também.
 V 2 Como vitamina faz bem, quanto mais comprimido, melhor. :: F :: Excesso também faz mal. Suplemento, só com orientação.
 ? 3 Sua amiga vive cansada e quer tomar um suplemento visto na internet. O que você diz? :: Fale com seus pais e um médico antes | Tome o dobro para ver se funciona | Troque o almoço pelo suplemento | Compre o que tem mais curtidas :: Primeiro descobrir a causa.
 
@@ -160,23 +160,23 @@ A Leia o verso :: A frente do pacote faz propaganda. O verso conta a verdade.
 A Farinha e sal fortificados :: No Brasil, a farinha de trigo recebe ferro e ácido fólico. O sal recebe iodo.
 ? 1 O que é colocado no sal de cozinha para proteger a tireoide? :: Iodo | Ferro | Flúor | Cálcio :: É lei no Brasil.
 ? 2 O que quer dizer “light” no rótulo? :: Tem menos de algum item | Não tem açúcar nenhum | Pode comer sem limite | É feito só de verdura :: Compare com o produto normal.
-? 2 O que quer dizer “diet”? :: Foi feito sem um certo nutriente | Ajuda sempre a emagrecer | É mais natural que os outros | Tem poucas calorias em todos os casos :: Pode ser sem açúcar e ter mais gordura.
-? 2 Qual é a vantagem do arroz integral? :: Mais fibras | Mais sal | Mais açúcar | Cozinha em um minuto :: O grão fica inteiro.
+? 2 O que quer dizer “diet” no rótulo? {id:a71c75} :: Foi feito sem um certo nutriente | Ajuda sempre a emagrecer | É mais natural que os outros | Tem poucas calorias em todos os casos :: Pode ser sem açúcar e ter mais gordura.
+? 2 Qual é a vantagem do arroz integral sobre o branco? {id:b8bf0c} :: Mais fibras | Mais sal | Mais açúcar | Cozinha em um minuto :: O grão fica inteiro.
 ? 2 Leite desnatado tem menos do quê? :: Gordura | Cálcio | Água | Proteína :: O cálcio continua lá.
 V 2 Beber água demais, muito rápido, pode fazer mal. :: V :: O corpo precisa de equilíbrio. Beba aos poucos, ao longo do dia.
-P 2 Ligue a fortificação ao benefício. :: Iodo no sal = Protege a tireoide | Ferro na farinha = Combate a anemia | Flúor na água = Protege os dentes | Ácido fólico na farinha = Ajuda na formação do bebê :: Cuidado com um país inteiro.
+P 2 Alguns produtos recebem nutrientes a mais. Ligue cada um ao benefício. {id:f77632} :: Iodo no sal = Protege a tireoide | Ferro na farinha = Combate a anemia | Flúor na água = Protege os dentes | Ácido fólico na farinha = Ajuda na formação do bebê :: Cuidado com um país inteiro.
 ? 3 Dois biscoitos: um tem “integral” bem grande na frente. Como decidir? :: Ler os ingredientes atrás | Escolher pela cor do pacote | Confiar na palavra grande | Pegar o mais barato sempre :: O primeiro ingrediente da lista é o que vem em maior quantidade.
 
 L cultfis | Cultura física | V.2 | Caderno Guia, p. 35–37
 SEG
 A Tipos de exercício :: Aeróbio é longo e constante. Anaeróbio é curto e intenso. Isométrico é força sem movimento.
 A Começo, meio e fim :: Aquecer, treinar e desacelerar.
-? 1 Qual destes é um exercício aeróbio? :: Pedalar meia hora | Levantar um peso uma vez | Segurar a prancha | Correr só 50 metros :: O fôlego trabalha o tempo todo.
-P 2 Ligue o tipo ao exemplo. :: Isométrico = Prancha parada | Isotônico = Agachamento | Aeróbio = Natação contínua | Anaeróbio = Corrida de 100 metros :: Um bom programa mistura tipos.
+? 2 No exercício aeróbio, dá para perceber que o ritmo está bom quando você: :: consegue falar, mas não cantar | não consegue dizer uma palavra | canta sem nenhum esforço | sente dor forte no peito :: É o teste da conversa. Se falta ar até para falar, diminua.
+? 2 Para fortalecer os músculos, qual cuidado vem primeiro? :: Aprender o movimento certo | Pegar o peso mais pesado | Treinar o mesmo músculo todo dia | Prender a respiração :: Técnica boa evita lesão. O peso aumenta depois, com orientação.
 O 1 Coloque em ordem as partes de um bom treino físico. {id:26507d} :: Aquecimento > Exercício principal > Desaceleração > Descanso e água :: O corpo agradece.
-? 2 Como medir a frequência cardíaca? :: Contar as batidas em um minuto | Contar os passos em uma hora | Medir a altura antes do treino | Ver a cor do rosto no espelho :: Pode contar 30 segundos e dobrar.
+? 2 Para acompanhar o exercício, como medir a frequência cardíaca? {id:e56326} :: Contar as batidas em um minuto | Contar os passos em uma hora | Medir a altura antes do treino | Ver a cor do rosto no espelho :: Pode contar 30 segundos e dobrar.
 ? 2 O que acontece com o coração depois do exercício? :: Volta aos poucos ao ritmo de repouso | Para de bater por um instante | Fica acelerado o dia inteiro | Bate mais devagar que dormindo :: Com treino, ele se recupera mais rápido.
-? 2 Qual destes é um benefício do exercício regular? :: Dormir melhor | Não precisar de água | Nunca ficar doente | Crescer dez centímetros :: Também melhora humor e fôlego.
+? 2 Com semanas de exercício regular, o que costuma acontecer com o coração em repouso? :: Bate mais devagar | Bate cada vez mais rápido | Para de bater à noite | Muda de lado no peito :: Mais forte, ele manda mais sangue em cada batida e precisa bater menos vezes.
 V 2 Dor forte no peito durante o treino é sinal de que está funcionando. :: F :: Pare na hora e avise um adulto. Dor forte pede socorro.
 ? 3 Você quer correr 5 km e nunca treinou. Qual plano é bom? :: Alternar caminhada e corrida, aumentando aos poucos | Correr os 5 km amanhã, sem parar nem beber água | Treinar todos os dias até doer bastante | Assistir a vídeos de corrida por um mês :: Quatro vezes por semana, com descanso no meio.
 
@@ -184,49 +184,49 @@ T organizag | Organizar e liderar | cidade | Bom Administrador | engrenagem
 L organog | Como a Igreja se organiza | VI.1 | Caderno Guia, p. 37
 A De baixo para cima :: Igreja local, Associação ou Missão, União, Divisão e Associação Geral.
 A Para servir :: Organização não é para mandar mais. É para ninguém ficar esquecido.
-O 1 Coloque a organização em ordem, da menor para a maior. :: Igreja local > Associação ou Missão > União > Divisão > Associação Geral :: Sua igreja está ligada ao mundo todo.
-? 1 Qual é o nível que reúne a Igreja no mundo inteiro? :: Associação Geral | União | Divisão | Distrito :: Dela fazem parte todas as divisões.
-? 2 O que uma Associação ou Missão reúne? :: Igrejas de uma região | Países de um continente | Alunos de uma escola | Só os clubes de um bairro :: Várias delas formam uma União.
-? 2 A qual Divisão o Brasil pertence? :: Sul-Americana | Norte-Americana | Interamericana | Trans-Europeia :: Junto com países vizinhos.
+O 1 Coloque a organização da Igreja Adventista em ordem, da menor para a maior. {id:9e9140} :: Igreja local > Associação ou Missão > União > Divisão > Associação Geral :: Sua igreja está ligada ao mundo todo.
+? 1 Qual é o nível que reúne a Igreja Adventista no mundo inteiro? {id:1ec5d5} :: Associação Geral | União | Divisão | Distrito :: Dela fazem parte todas as divisões.
+? 2 Na Igreja Adventista, o que uma Associação ou Missão reúne? {id:28e007} :: Igrejas de uma região | Países de um continente | Alunos de uma escola | Só os clubes de um bairro :: Várias delas formam uma União.
+? 2 A qual Divisão da Igreja Adventista o Brasil pertence? {id:587b4a} :: Sul-Americana | Norte-Americana | Interamericana | Trans-Europeia :: Junto com países vizinhos.
 ? 2 Quem costuma planejar as atividades do clube? :: A diretoria do clube | O prefeito da cidade | A Associação Geral | Um visitante :: Com aprovação da comissão da igreja.
 V 2 O Clube de Desbravadores funciona sem ligação com a igreja local. :: F :: Ele é um ministério da igreja.
-? 2 Para que serve a reunião de diretoria? :: Planejar, avaliar e dividir tarefas | Escolher o melhor desbravador | Dar bronca em quem faltou | Fazer o lanche da semana :: Reunião boa tem pauta e hora de acabar.
-? 3 Você vai ajudar numa reunião de diretoria pela primeira vez. Como agir? :: Ouvir, anotar e cumprir a sua parte | Falar o tempo todo para ser notado | Contar depois os segredos da reunião | Ficar no celular até acabar :: Discrição também é liderança.
+? 2 Para que serve a reunião de diretoria do clube? {id:a1f5e4} :: Planejar, avaliar e dividir tarefas | Escolher o melhor desbravador | Dar bronca em quem faltou | Fazer o lanche da semana :: Reunião boa tem pauta e hora de acabar.
+? 3 Você vai ajudar numa reunião da diretoria do clube pela primeira vez. Como agir? {id:052e16} :: Ouvir, anotar e cumprir a sua parte | Falar o tempo todo para ser notado | Contar depois os segredos da reunião | Ficar no celular até acabar :: Discrição também é liderança.
 
 L orca1 | O dinheiro da casa | VI.3 | Caderno Guia, p. 38–39
 A Orçamento :: É um plano: quanto entra, quanto sai e para quê.
 A Três gavetas :: Necessário, útil e supérfluo. A ordem de cuidar é essa.
-? 1 Qual destes gastos é necessário? :: Conta de água | Capinha nova | Terceiro boné | Figurinha de jogo :: Sem água não dá.
+? 1 No orçamento da casa, qual destes gastos é necessário? {id:6f29db} :: Conta de água | Capinha nova | Terceiro boné | Figurinha de jogo :: Sem água não dá.
 ? 1 O que é receita num orçamento? :: O dinheiro que entra | O dinheiro que sai | A lista de compras | O troco da feira :: Salário, por exemplo.
-P 2 Ligue o gasto à gaveta. :: Aluguel = Necessário | Ventilador novo = Útil | Quinto par de tênis = Supérfluo :: Cada família pesa de um jeito.
+P 2 Ligue cada gasto da família à sua gaveta. {id:b4c36f} :: Aluguel = Necessário | Ventilador novo = Útil | Quinto par de tênis = Supérfluo :: Cada família pesa de um jeito.
 O 2 Como montar o orçamento de uma casa? Coloque em ordem. {id:a43fa7} :: Anotar o que entra > Listar os gastos > Comparar os dois > Cortar o que sobra :: E rever todo mês.
 ? 2 O que ajuda a gastar menos no mercado? :: Ir com lista e comparar preços | Ir com fome e sem pressa | Comprar tudo o que está na ponta | Levar sempre a maior embalagem :: Olhe o preço por quilo ou litro.
 ? 2 Qual atitude economiza luz em casa? :: Apagar a luz ao sair do quarto | Deixar a geladeira aberta | Tomar banho mais demorado | Carregar o celular sem precisar :: A conta e a natureza agradecem.
 V 2 Inflação é quando os preços, em geral, vão subindo. :: V :: O mesmo dinheiro compra menos.
-? 3 O dinheiro da família apertou este mês. Como você pode ajudar? :: Gastar menos e propor ideias | Pedir algo caro antes que acabe | Fingir que não sabe de nada | Reclamar da comida mais simples :: Família é time.
+? 2 No fim do mês, a família gastou mais do que ganhou. O que o orçamento ajuda a ver? :: Onde dá para gastar menos | Quem merece levar a culpa | Que vizinho tem mais dinheiro | Como esconder as contas :: Com os números na mesa, a conversa vira plano, e não briga.
 
 L orca2 | Juros e dívidas | VI.3 | Caderno Guia, p. 39
 A Juro :: É o preço de usar o dinheiro dos outros. Quem demora paga mais.
 A Cuidado com o fácil :: Pagar só o mínimo do cartão faz a dívida crescer rápido.
-? 1 O que é juro numa dívida? :: Um valor a mais que se paga | Um desconto para quem atrasa | Um prêmio do banco | Um tipo de moeda :: Por isso a dívida cresce.
-? 2 Um celular custa R$ 1.000 à vista ou 12 vezes de R$ 110. Quanto a mais custa a prazo? :: R$ 320 | R$ 110 | R$ 12 | R$ 1.320 :: 12 vezes 110 dá 1.320.
-? 2 O que acontece com quem paga só o mínimo do cartão? :: Fica devendo com juros altos | Ganha desconto no mês seguinte | Quita tudo sem perceber | Recebe o dinheiro de volta :: O resto vira uma dívida cara.
+? 1 Numa dívida, o que é juro? {id:5bf7b4} :: Um valor a mais que se paga | Um desconto para quem atrasa | Um prêmio do banco | Um tipo de moeda :: Por isso a dívida cresce.
+? 2 Um celular custa R$ 1.000 à vista ou 12 vezes de R$ 110. Quanto a mais se paga a prazo? {id:b49943} :: R$ 320 | R$ 110 | R$ 12 | R$ 1.320 :: 12 vezes 110 dá 1.320.
+? 2 O que acontece com quem paga só o mínimo da fatura do cartão? {id:385533} :: Fica devendo com juros altos | Ganha desconto no mês seguinte | Quita tudo sem perceber | Recebe o dinheiro de volta :: O resto vira uma dívida cara.
 ? 2 O que é o cheque especial? :: Um empréstimo do banco, com juro alto | Um presente para bons clientes | Um dinheiro que já é seu | Um cheque com desenho bonito :: Aparece no saldo, mas não é seu.
 ? 2 Qual é a melhor reserva para emergências? :: Um dinheiro guardado aos poucos | O limite do cartão | O empréstimo do vizinho | A sorte na rifa :: Um pouco por mês faz diferença.
 V 2 Investimento que promete dobrar o dinheiro em uma semana é confiável. :: F :: É sinal clássico de golpe. Conte a um adulto.
-P 2 Ligue a palavra ao sentido. :: À vista = Pagar tudo na hora | A prazo = Pagar em partes | Poupança = Guardar para depois | Dívida = O que ainda falta pagar :: Palavras do dia a dia do dinheiro.
+P 2 Ligue cada palavra do mundo do dinheiro ao seu sentido. {id:68978a} :: À vista = Pagar tudo na hora | A prazo = Pagar em partes | Poupança = Guardar para depois | Dívida = O que ainda falta pagar :: Palavras do dia a dia do dinheiro.
 ? 3 Um amigo quer dinheiro emprestado para apostar num jogo da internet. O que dizer? :: Não empresto para isso, mas ajudo você a parar | Empresto, se dividir o prêmio | Empresto e não conto a ninguém | Vou apostar junto, dá mais sorte :: Aposta é feita para você perder. E é proibida para menores.
 
 L orca3 | Papéis que protegem | VI.3 | Caderno Guia, p. 39
 A Guarde a prova :: Recibo e comprovante mostram que você pagou.
 A Mordomo fiel :: Quem ama a Deus separa primeiro o que é dEle e cuida bem do resto.
-P 1 Ligue o papel ao que ele faz. :: Recibo = Prova que alguém recebeu | Boleto = Mostra o que pagar e até quando | Extrato = Lista o que entrou e saiu da conta :: Três papéis, três usos.
+P 1 Ligue cada papel do banco ou do comércio ao que ele faz. {id:bf12a9} :: Recibo = Prova que alguém recebeu | Boleto = Mostra o que pagar e até quando | Extrato = Lista o que entrou e saiu da conta :: Três papéis, três usos.
 ? 1 O que significa a data de vencimento de um boleto? :: O último dia para pagar sem multa | O dia em que a loja abriu | O dia em que o produto chega | O aniversário do cliente :: Depois dela, fica mais caro.
 ? 2 O que é endossar um cheque? :: Assinar atrás para passar a outra pessoa | Rasgar para ninguém usar mais | Tirar uma cópia para guardar em casa | Trocar o valor escrito à caneta :: Hoje se usa pouco, mas o caderno pede.
 ? 2 O que conferir antes de pagar um boleto ou Pix? :: Nome de quem recebe e valor | Cor da tela e do botão | Horário do almoço | Tamanho do código :: Golpes contam com a pressa.
 V 2 Senha do banco pode ser passada por telefone se a pessoa disser que é do banco. :: F :: Banco não pede senha. Desligue e avise um adulto.
-? 2 A especialidade pede para anotar o orçamento da família. Por quanto tempo? {id:e703d9} :: Seis meses | Um dia | Dez anos | Uma semana :: Assim dá para ver os costumes.
-? 2 Segundo Malaquias 3:10, o que levar à casa de Deus? :: O dízimo | O ouro do rei | O cordeiro mais velho | A espada :: E Deus promete bênçãos. :: Malaquias 3:10
+? 2 A especialidade de Orçamento familiar pede para anotar as contas da casa. Por quanto tempo? {id:e703d9} :: Seis meses | Um dia | Dez anos | Uma semana :: Assim dá para ver os costumes.
+? 2 Segundo Malaquias 3:10, que parte da renda a família leva à casa de Deus? {id:7d2d8e} :: O dízimo | O ouro do rei | O cordeiro mais velho | A espada :: E Deus promete bênçãos. :: Malaquias 3:10
 ? 3 Chega mensagem: “Você ganhou um prêmio, pague só uma taxa”. O que fazer? :: Não pagar nem clicar, e mostrar a um adulto | Pagar rápido, antes que o prêmio acabe | Mandar para os amigos ganharem também | Responder com seus dados para conferir :: Prêmio de verdade não cobra taxa.
 
 L ensinar2 | Ensinar uma especialidade | VI.2 | Caderno Guia, p. 38
@@ -234,12 +234,12 @@ A Aula de desbravador :: Pouca fala, muita mão na massa.
 A Plano de aula :: O que quero que aprendam? Com que material? Em quanto tempo? Como vou saber se aprenderam?
 O 1 Você vai ensinar um nó a colegas mais novos. Coloque os passos da aula em ordem. {id:4bf355} :: Planejar e juntar o material > Mostrar como se faz > Deixar que tentem > Corrigir com paciência :: Eu faço, nós fazemos, você faz.
 ? 1 Qual é o jeito mais forte de aprender um nó? :: Fazendo várias vezes | Vendo uma foto | Copiando o nome | Ouvindo falar :: A mão também aprende.
-? 2 O que fazer se um aluno não entende? :: Explicar de outro jeito | Repetir igual e mais alto | Pular para o próximo | Fazer no lugar dele :: O erro pode ser da explicação.
-? 2 Por que testar a atividade antes? :: Para saber se funciona e quanto demora | Para contar o resultado aos alunos | Para gastar todo o material | Para não precisar ensinar :: Surpresa boa é a planejada.
-V 2 Bom instrutor é o que nunca é interrompido por perguntas. :: F :: Pergunta mostra que estão pensando.
-? 2 Que elogio ajuda mais? :: “Você apertou bem a volta final” | “Você é o melhor do mundo” | “Até que ficou bom para você” | “Ficou melhor que o do João” :: Diga exatamente o que ficou bom.
-? 2 Como começar uma aula de 20 minutos? :: Com uma pergunta ou um desafio | Com a chamada mais longa | Com desculpas por estar nervoso | Com a regra mais difícil :: Curiosidade abre a porta.
-? 3 Dois alunos terminam rápido e atrapalham. O que fazer? :: Pedir que ajudem os colegas | Mandar os dois embora | Parar a aula para dar bronca | Deixar, já que terminaram :: Quem ensina aprende duas vezes.
+? 2 Você ensina um nó, e um aluno não entende. O que fazer? {id:3d2f99} :: Explicar de outro jeito | Repetir igual e mais alto | Pular para o próximo | Fazer no lugar dele :: O erro pode ser da explicação.
+? 2 Antes da aula, por que testar a atividade? {id:4cee28} :: Para saber se funciona e quanto demora | Para contar o resultado aos alunos | Para gastar todo o material | Para não precisar ensinar :: Surpresa boa é a planejada.
+V 2 Bom instrutor de especialidade é o que nunca é interrompido por perguntas. {id:b52a20} :: F :: Pergunta mostra que estão pensando.
+? 2 Um aluno acertou o nó. Que elogio ajuda mais? {id:2230bb} :: “Você apertou bem a volta final” | “Você é o melhor do mundo” | “Até que ficou bom para você” | “Ficou melhor que o do João” :: Diga exatamente o que ficou bom.
+? 2 Como começar bem uma aula de 20 minutos sobre uma especialidade? {id:456158} :: Com uma pergunta ou um desafio | Com a chamada mais longa | Com desculpas por estar nervoso | Com a regra mais difícil :: Curiosidade abre a porta.
+? 3 Na sua aula, dois alunos terminam rápido e atrapalham. O que fazer? {id:ec1bed} :: Pedir que ajudem os colegas | Mandar os dois embora | Parar a aula para dar bronca | Deixar, já que terminaram :: Quem ensina aprende duas vezes.
 
 T naturezag | O livro da natureza | floresta | Guardião da Criação | folha
 L infancia | O menino de Nazaré | VII.1 | O Desejado de Todas as Nações, cap. 7
@@ -248,23 +248,23 @@ A Aprendiz de carpinteiro :: Na oficina de José, fazia tudo com capricho.
 N Lucas 2:40 :: O menino crescia, se fortalecia e se enchia de sabedoria; e a graça de Deus estava sobre ele.
 ? 1 Em que cidade Jesus passou a infância? :: Nazaré | Belém | Jerusalém | Jericó :: Uma cidade pequena da Galileia. :: Lucas 2:39–40
 ? 1 Que ofício Jesus aprendeu com José? :: Carpintaria | Pesca | Pastoreio | Olaria :: Mãos que criaram o mundo, lixando madeira. :: Marcos 6:3
-? 2 Quem foi a primeira professora de Jesus, segundo o livro? :: Maria, sua mãe | Ana, a profetisa | Marta, a amiga | Isabel, a parente :: Ela ensinava com a Palavra.
+? 2 Segundo O Desejado de Todas as Nações, quem foi a primeira professora de Jesus? {id:4ac361} :: Maria, sua mãe | Ana, a profetisa | Marta, a amiga | Isabel, a parente :: Ela ensinava com a Palavra.
 ? 2 De onde Jesus tirou exemplos para as parábolas? :: Da natureza e do dia a dia | Dos palácios de Roma | Das batalhas de Davi | Dos contos gregos :: Semente, ave, lírio, ovelha.
-? 2 Complete: “O menino crescia, se ____ e se enchia de sabedoria”. :: fortalecia | alegrava | escondia | cansava :: Corpo, mente e fé juntos. :: Lucas 2:40 {NVI}
-? 2 O que Jesus fazia quando via um animal ferido, segundo o livro? :: Parava para ajudar | Chamava os amigos | Seguia seu caminho | Fazia um milagre :: Ele cuidava com carinho.
-V 2 O livro conta que Jesus fazia milagres em Nazaré para impressionar os amigos. :: F :: Ele viveu simples, sem buscar atenção. O primeiro milagre foi em Caná. :: João 2:11
-? 3 Como estudar a natureza do jeito que Jesus fazia? :: Observar com calma e pensar em Deus | Decorar nomes em latim no quarto | Levar tudo o que achar para casa | Tirar mil fotos sem parar para olhar :: Escolha uma árvore e visite-a toda semana.
+? 2 Complete Lucas 2:40, sobre Jesus: “O menino crescia, se ____ e se enchia de sabedoria”. {id:e3a938} :: fortalecia | alegrava | escondia | cansava :: Corpo, mente e fé juntos. :: Lucas 2:40 {NVI}
+? 2 Segundo O Desejado de Todas as Nações, o que o menino Jesus fazia ao ver um animal ferido? {id:c78e85} :: Parava para ajudar | Chamava os amigos | Seguia seu caminho | Fazia um milagre :: Ele cuidava com carinho.
+V 2 O Desejado de Todas as Nações conta que o menino Jesus fazia milagres para impressionar os amigos. {id:46b6cf} :: F :: Ele viveu simples, sem buscar atenção. O primeiro milagre foi em Caná. :: João 2:11
+? 3 Como estudar a natureza do jeito que o menino Jesus fazia? {id:bcef48} :: Observar com calma e pensar em Deus | Decorar nomes em latim no quarto | Levar tudo o que achar para casa | Tirar mil fotos sem parar para olhar :: Escolha uma árvore e visite-a toda semana.
 
 L ecog1 | Palavras da ecologia | VII.2 | Caderno Guia, p. 40–41
 A Do pequeno ao grande :: População, comunidade, ecossistema, bioma. Cada nível cabe dentro do outro.
 A Vivos e não vivos :: Biótico é o que tem vida. Abiótico é água, luz, solo, temperatura.
 O 1 A ecologia estuda grupos de seres vivos. Coloque do menor para o maior. {id:cf10c0} :: Indivíduo > População > Comunidade > Ecossistema > Bioma :: Um peixe, o cardume, o lago inteiro.
 ? 1 O que é uma população, em ecologia? :: Seres da mesma espécie num lugar | Todos os seres vivos do planeta | Os moradores de uma cidade | As plantas e as pedras do rio :: Todos os sapos da lagoa, por exemplo.
-P 2 Ligue a palavra ao sentido. :: Habitat = Lugar onde vive | Plâncton = Seres que flutuam na água | Sucessão = Mudança da vegetação com o tempo | Bioma = Grande região com clima e vida parecidos :: Palavras para usar na trilha.
-? 2 Qual destes é um fator abiótico? :: Temperatura | Formiga | Fungo | Capim :: Os outros três estão vivos.
-? 2 O que faz um ser autótrofo? :: Faz o próprio alimento | Caça durante a noite | Come restos | Vive sem água :: As plantas fazem isso com a luz.
+P 2 Ligue cada palavra da ecologia ao seu sentido. {id:b1b33e} :: Habitat = Lugar onde vive | Plâncton = Seres que flutuam na água | Sucessão = Mudança da vegetação com o tempo | Bioma = Grande região com clima e vida parecidos :: Palavras para usar na trilha.
+? 2 Na ecologia, qual destes é um fator abiótico, isto é, sem vida? {id:539155} :: Temperatura | Formiga | Fungo | Capim :: Os outros três estão vivos.
+? 2 Na ecologia, o que faz um ser autótrofo? {id:4f21fb} :: Faz o próprio alimento | Caça durante a noite | Come restos | Vive sem água :: As plantas fazem isso com a luz.
 ? 2 O peixinho que viaja com o tubarão e come as sobras é exemplo de: :: comensalismo | sucessão | predação | poluição :: Um ganha e o outro não perde.
-V 2 Comunidade clímax é a mata que já chegou a um equilíbrio. :: V :: Depois de muitos anos de sucessão.
+V 2 Na ecologia, comunidade clímax é a mata que já chegou a um equilíbrio. {id:a92293} :: V :: Depois de muitos anos de sucessão.
 ? 3 Depois de uma queimada, nascem capins, arbustos e só depois árvores. O que você está vendo? :: Sucessão ecológica | Cadeia alimentar | Comensalismo | Migração :: A mata volta em etapas, se deixarem.
 
 L ecog2 | Quem come quem | VII.2 | Caderno Guia, p. 41
@@ -272,10 +272,10 @@ A Cadeia alimentar :: A energia passa da planta para quem a come e para quem vem
 A Pirâmide :: Embaixo há muitas plantas. No alto, poucos caçadores.
 O 1 Quem come quem? Monte a cadeia alimentar, começando pela planta. {id:773be5} :: Capim > Gafanhoto > Sapo > Cobra > Gavião :: Tudo começou com o Sol no capim.
 ? 1 Quem começa quase toda cadeia alimentar? :: As plantas | Os gaviões | Os sapos | Os fungos :: São os produtores.
-? 2 O que fazem os decompositores? :: Devolvem nutrientes ao solo | Caçam os maiores animais | Produzem luz para as plantas | Guardam sementes no inverno :: Fungos e bactérias trabalham em silêncio.
+? 2 Na natureza, o que fazem os decompositores, como os fungos? {id:8c440f} :: Devolvem nutrientes ao solo | Caçam os maiores animais | Produzem luz para as plantas | Guardam sementes no inverno :: Fungos e bactérias trabalham em silêncio.
 ? 2 Se todas as cobras sumirem de um campo, o que pode acontecer? :: Aumentam os ratos | Somem os ratos | Nasce uma floresta | Nada muda :: Cada um segura o outro.
-? 2 Por que há menos gaviões do que gafanhotos? :: Sobra pouca energia no topo | Gaviões têm medo de voar | Gafanhotos comem gaviões | Gaviões vivem só um dia :: Em cada degrau, parte da energia se perde.
-P 2 Ligue o ser ao papel. :: Aguapé = Produtor | Capivara = Consumidor de plantas | Onça = Predador | Cogumelo = Decompositor :: Todos fazem falta.
+? 2 Na cadeia alimentar, por que há menos gaviões do que gafanhotos? {id:bf81eb} :: Sobra pouca energia no topo | Gaviões têm medo de voar | Gafanhotos comem gaviões | Gaviões vivem só um dia :: Em cada degrau, parte da energia se perde.
+P 2 Ligue cada ser vivo ao seu papel na cadeia alimentar. {id:ca857a} :: Aguapé = Produtor | Capivara = Consumidor de plantas | Onça = Predador | Cogumelo = Decompositor :: Todos fazem falta.
 V 2 Tirar uma espécie só não muda nada no ambiente. :: F :: É como tirar uma peça da torre.
 ? 3 Um vizinho quer matar todos os morcegos da região. O que você explica? :: Muitos comem insetos e espalham sementes | Todos atacam pessoas à noite | Eles não servem para nada | São pássaros que perderam as penas :: Morcego no chão ou ferido: não toque e avise um adulto.
 
@@ -286,18 +286,18 @@ A Sinais de doença :: Espuma, lixo, óleo, cheiro podre e muita alga escura.
 ? 1 Qual é um sinal de rio doente? :: Espuma e mau cheiro | Tartarugas ao sol | Plantas na margem | Libélulas voando :: Pode ser esgoto ou sabão.
 ? 2 Por que excesso de alga faz mal ao lago? :: Falta oxigênio para os peixes | A água fica fria demais | As algas comem os peixes | O lago fica salgado :: Esgoto e adubo alimentam as algas.
 ? 2 O que acontece quando tiram a mata da beira do rio? :: A terra escorre para dentro da água | A água fica mais limpa e mais funda | Os peixes ganham mais lugar para nadar | O rio deixa de encher para sempre :: A mata segura o barranco, como cílios.
-P 2 Ligue a causa ao efeito. :: Esgoto sem tratamento = Doenças na água | Óleo derramado = Aves com penas coladas | Desmatamento = Barranco caindo | Lixo na rua = Bueiro entupido :: O que se joga aqui aparece lá.
+P 2 Ligue cada causa de poluição da água ao seu efeito. {id:f0703d} :: Esgoto sem tratamento = Doenças na água | Óleo derramado = Aves com penas coladas | Desmatamento = Barranco caindo | Lixo na rua = Bueiro entupido :: O que se joga aqui aparece lá.
 ? 2 Qual é a diferença entre ecologia e conservação? :: Uma estuda; a outra cuida | Uma é do mar; a outra é do mato | Uma é nova; a outra acabou | Não há diferença nenhuma :: Conhecer para proteger.
-V 2 Água clarinha pode ser bebida sem tratar. :: F :: Micróbio não aparece a olho nu. Filtre e ferva, ou trate.
+V 2 Água de rio bem clarinha pode ser bebida sem tratar. {id:cd55e8} :: F :: Micróbio não aparece a olho nu. Filtre e ferva, ou trate.
 ? 3 Sua unidade vê canos soltando esgoto num riacho. O que fazer? :: Anotar, fotografar de longe e avisar com um adulto | Entrar na água para tentar tapar o cano | Achar feio e voltar outro dia | Jogar terra em cima e contar aos amigos :: O órgão ambiental da cidade recebe denúncias.
 
 L conservag | Dez atitudes que contam | VII.2 | Caderno Guia, p. 42–43
 A Começa em casa :: Água, luz, lixo e compras. Escolha pequena, repetida, vira grande.
 A Dono é Deus :: Nós cuidamos do que é dEle.
 ? 1 Que ordem evita mais lixo? :: Reduzir, reutilizar, reciclar | Comprar, usar, jogar | Queimar, enterrar, esquecer | Juntar, esconder, trocar :: O melhor lixo é o que não nasce.
-P 1 Ligue a cor da lixeira ao material. :: Azul = Papel | Vermelho = Plástico | Verde = Vidro | Amarelo = Metal :: Lave antes de separar.
+P 1 Na coleta seletiva, ligue cada cor de lixeira ao material. {id:779e0e} :: Azul = Papel | Vermelho = Plástico | Verde = Vidro | Amarelo = Metal :: Lave antes de separar.
 ? 2 O que é um aterro sanitário? :: Lugar preparado para o lixo, com proteção do solo | Terreno qualquer onde se joga lixo à noite | Rio que leva o lixo para longe da cidade | Fábrica que transforma lixo em ouro :: O lixão a céu aberto não tem proteção.
-O 2 Coloque o tratamento da água em ordem. :: Captação no rio > A sujeira se junta em flocos > Filtração > Cloro > Casa das pessoas :: Dá trabalho! Não desperdice.
+O 2 Como a água do rio fica boa para beber? Coloque o tratamento em ordem. {id:0ac394} :: Captação no rio > A sujeira se junta em flocos > Filtração > Cloro > Casa das pessoas :: Dá trabalho! Não desperdice.
 ? 2 Qual é uma grande causa da extinção de animais? :: Perda do lugar onde vivem | Excesso de chuva à noite | Falta de nomes científicos | Barulho das ondas :: Sem casa, não há bicho.
 ? 2 O que mais solta fumaça poluente nas cidades grandes? :: Carros e caminhões | Bicicletas | Árvores | Pipas :: Carona, ônibus e bicicleta ajudam.
 V 2 Queimar o lixo no quintal é uma boa solução. :: F :: Solta fumaça tóxica, causa incêndio e é proibido.
@@ -310,33 +310,33 @@ A O desafio :: Participar de um acampamento com pioneiria, ajudar a planejar e c
 A Antes da mochila :: Autorização, lista, cardápio, tarefas e previsão do tempo.
 ? 1 O que pegar primeiro ao planejar um acampamento com menores? :: Autorização dos responsáveis | Lenha para a fogueira | Músicas para a noite | Bexigas para a festa :: Sem ela, ninguém sai.
 O 2 Você vai liderar um acampamento. Coloque o planejamento em ordem. {id:ff18fb} :: Visitar o local > Fazer cardápio e tarefas > Conferir o equipamento > Viajar e montar tudo > Deixar o lugar limpo :: Acampamento bom começa semanas antes.
-? 2 Por que chegar antes do pôr do sol de sexta? :: Montar tudo e receber o sábado em paz | Ter mais tempo para brincar no escuro | Escolher a barraca de outra unidade | Jantar duas vezes :: Sábado começa ao pôr do sol. :: Levítico 23:32
-? 2 Qual refeição deixar quase pronta para o sábado? :: Todas | Só o lanche | Só a janta | Nenhuma :: Sexta é o dia da preparação. :: Êxodo 16:23
-P 2 Ligue o item à função. :: Lona = Proteger da chuva | Sisal = Fazer amarras | Lanterna = Enxergar à noite | Cantil = Levar água :: Confira duas vezes.
-V 2 Quem está no comando não precisa ajudar na louça. :: F :: Líder serve primeiro. :: Marcos 10:45
+? 2 No acampamento de fim de semana, por que chegar antes do pôr do sol de sexta? {id:1fccbe} :: Montar tudo e receber o sábado em paz | Ter mais tempo para brincar no escuro | Escolher a barraca de outra unidade | Jantar duas vezes :: Sábado começa ao pôr do sol. :: Levítico 23:32
+? 2 No acampamento, qual refeição de sábado deixar quase pronta na sexta? {id:f7930e} :: Todas | Só o lanche | Só a janta | Nenhuma :: Sexta é o dia da preparação. :: Êxodo 16:23
+P 2 Ligue cada item do acampamento à sua função. {id:663500} :: Lona = Proteger da chuva | Sisal = Fazer amarras | Lanterna = Enxergar à noite | Cantil = Levar água :: Confira duas vezes.
+V 2 Quem lidera o acampamento não precisa ajudar na louça. {id:bf5013} :: F :: Líder serve primeiro. :: Marcos 10:45
 ? 2 Para que serve a pioneiria no acampamento? :: Construir móveis úteis com madeira e cordas | Cavar túneis entre as barracas | Decorar as árvores com pregos | Fazer fogueiras maiores que o portal :: Mesa, banco, porta-panelas.
-? 3 Falta uma hora para sair, e a previsão mudou para temporal com raios. O que o líder decide? :: Adiar ou mudar para um lugar seguro | Ir assim mesmo, porque já pagaram | Ir e montar tudo sob as árvores altas | Deixar cada um decidir sozinho :: Coragem inclui saber adiar.
+? 3 Falta uma hora para sair para o acampamento, e a previsão mudou para temporal com raios. O que o líder decide? {id:3d9c3e} :: Adiar ou mudar para um lugar seguro | Ir assim mesmo, porque já pagaram | Ir e montar tudo sob as árvores altas | Deixar cada um decidir sozinho :: Coragem inclui saber adiar.
 
 L perdidog | Calma na mata | VIII.4 | Caderno Guia, p. 45; Manual de Especialidades, Liderança campestre
 SEG
 A PARE :: Pare, respire, pense e fique num lugar seguro. Quem anda sem rumo se perde mais.
 A Três é socorro :: Três sinais repetidos, com apito, luz ou fumaça feita por adultos, pedem ajuda.
-? 1 Qual é a primeira coisa a fazer ao perceber que se perdeu? :: Parar e se acalmar | Correr morro abaixo | Subir numa árvore alta | Atravessar o rio :: Quem fica parado é achado mais cedo.
-? 1 Quantos apitos seguidos pedem socorro? :: Três | Um | Dois | Dez :: Descanse um pouco e repita.
-P 2 Ligue o sinal ao melhor momento. :: Apito = Mata fechada | Espelho = Dia de sol | Lanterna = Noite | Roupa colorida = Clareira :: Tenha apito e lanterna no bolso.
-? 2 O que ajuda a vencer o medo enquanto espera? :: Orar, cantar e fazer tarefas pequenas | Pensar em tudo o que pode dar errado | Gritar sem parar até perder a voz | Andar no escuro para se distrair :: Medo diminui com a mente ocupada.
+? 2 Seu grupo se perdeu na mata. O que o líder deve decidir primeiro com a turma? :: Parar e ficar todos juntos | Mandar cada um para um lado | Correr até achar uma estrada | Seguir pelo rio no escuro :: Grupo junto se aquece, se acalma e é achado mais rápido.
+? 1 Perdido na mata, quantos apitos seguidos pedem socorro? {id:e6ba69} :: Três | Um | Dois | Dez :: Descanse um pouco e repita.
+P 2 Ligue cada sinal de socorro ao melhor momento para usar. {id:962c5c} :: Apito = Mata fechada | Espelho = Dia de sol | Lanterna = Noite | Roupa colorida = Clareira :: Tenha apito e lanterna no bolso.
+? 2 Perdido na mata, o que ajuda a vencer o medo enquanto espera? {id:8f9362} :: Orar, cantar e fazer tarefas pequenas | Pensar em tudo o que pode dar errado | Gritar sem parar até perder a voz | Andar no escuro para se distrair :: Medo diminui com a mente ocupada.
 V 2 Deus está com você mesmo quando ninguém sabe onde você está. :: V :: Não há lugar longe demais para Ele. :: Salmos 139:7–10
 ? 2 Que informação o líder deve ter antes do acampamento? :: Hospital, polícia e telefones da região | Resultado dos jogos do domingo | Nome de todas as árvores | Preço da gasolina :: SAMU 192, Bombeiros 193, Polícia 190.
-? 2 Quem deve saber para onde a unidade foi? :: O líder que ficou no acampamento | Ninguém, para ser surpresa | Só o membro mais novo | Quem perguntar depois :: Diga o caminho e a hora da volta.
+? 2 A unidade saiu para uma trilha. Quem deve saber para onde ela foi? {id:fc8e5e} :: O líder que ficou no acampamento | Ninguém, para ser surpresa | Só o membro mais novo | Quem perguntar depois :: Diga o caminho e a hora da volta.
 ? 3 Sua unidade se perdeu e já está escurecendo. O que o líder faz? :: Reúne todos, abriga o grupo e sinaliza | Manda os mais rápidos buscarem ajuda | Divide o grupo para achar a trilha | Segue o barulho de água no escuro :: Ninguém se separa.
 
 L sabcampo | Sábado e chuva no campo | VIII.4 | Caderno Guia, p. 45–46
 A Dia diferente :: No sábado, o campo vira igreja: caminhada na natureza, histórias, cânticos e serviço.
 A Plano B :: Chuva não cancela a alegria. Tenha atividades prontas para a lona.
 ? 1 Qual atividade combina com o sábado no acampamento? :: Trilha para ver a criação | Campeonato de futebol | Corrida de obstáculos | Construção do portal :: O dia é de encontro com Deus.
-P 2 Ligue a atividade ao momento. :: Gincana de nós = Domingo de manhã | Trilha bíblica = Sábado à tarde | Fogo do conselho = Sábado após o pôr do sol | Culto de recepção = Sexta ao anoitecer :: Cada hora com seu clima.
-? 2 Chove no sábado à tarde. Qual é uma boa ideia? :: Encenar histórias da Bíblia sob a lona | Ficar cada um no seu celular | Voltar para casa sem avisar | Cavar valas correndo na lama :: Mímica de personagens faz sucesso.
-? 2 Que atividade serve para o domingo? :: Jogo de pistas com bússola | Culto do pôr do sol de sexta | Escola Sabatina | Santa Ceia :: Brincar também faz parte!
+P 2 No acampamento, ligue cada atividade ao seu momento. {id:93d8ee} :: Gincana de nós = Domingo de manhã | Trilha bíblica = Sábado à tarde | Fogo do conselho = Sábado após o pôr do sol | Culto de recepção = Sexta ao anoitecer :: Cada hora com seu clima.
+? 2 Chove no sábado à tarde, no acampamento. Qual é uma boa ideia? {id:81ceb3} :: Encenar histórias da Bíblia sob a lona | Ficar cada um no seu celular | Voltar para casa sem avisar | Cavar valas correndo na lama :: Mímica de personagens faz sucesso.
+? 2 No acampamento, que atividade é melhor deixar para o domingo? {id:0120fa} :: Jogo de pistas com bússola | Culto do pôr do sol de sexta | Escola Sabatina | Santa Ceia :: Brincar também faz parte!
 ? 2 O que torna o sábado no campo mais tranquilo? :: Deixar tudo pronto na sexta | Cozinhar o dia inteiro | Montar as barracas de manhã | Fazer compras no caminho :: Preparação é um presente.
 V 2 No sábado do acampamento é proibido rir e se divertir. :: F :: Sábado é alegria! :: Isaías 58:13–14
 ? 2 O que levar para um sábado de observação? :: Bíblia, caderno e olhos atentos | Machado, corda e pregos | Bola, apito e cronômetro | Rede para prender pássaros :: Olhe, ouça e agradeça.
@@ -345,23 +345,23 @@ V 2 No sábado do acampamento é proibido rir e se divertir. :: F :: Sábado é 
 L arlivre | Gente que Deus formou lá fora | VIII.4 | Caderno Guia, p. 46
 A Escola ao ar livre :: Moisés cuidou de ovelhas. Davi também. Elias ouviu Deus no monte. João Batista viveu no deserto.
 A E Jesus :: Ele subia ao monte para orar e ensinava à beira do lago.
-P 1 Ligue a pessoa ao lugar. :: Moisés = Sarça no monte Horebe | Davi = Campos de Belém | Elias = Riacho de Querite | João Batista = Deserto da Judeia :: Deus dá aula em qualquer lugar. :: Êxodo 3:1; 1 Samuel 16:11; 1 Reis 17:3; Mateus 3:1
-? 1 O que Davi fazia no campo quando jovem? :: Cuidava de ovelhas | Plantava uvas | Pescava | Fazia tijolos :: Ali aprendeu a confiar. :: 1 Samuel 17:34–37
-? 2 Quem levava comida a Elias no riacho de Querite? :: Corvos | Pombas | Pastores | Soldados :: Pão e carne, de manhã e à tarde. :: 1 Reis 17:4–6
-? 2 O que João Batista comia no deserto? :: Gafanhotos e mel | Pão e peixe | Figos e uvas | Maná e codornas :: Vida simples, mensagem forte. :: Mateus 3:4
+P 1 Ligue cada pessoa da Bíblia ao lugar onde esteve. {id:e42fed} :: Moisés = Sarça no monte Horebe | Davi = Campos de Belém | Elias = Riacho de Querite | João Batista = Deserto da Judeia :: Deus dá aula em qualquer lugar. :: Êxodo 3:1; 1 Samuel 16:11; 1 Reis 17:3; Mateus 3:1
+? 2 Perseguido pelo rei Saul no deserto de En-Gedi, onde Davi se escondeu? :: Numa caverna | Num barco | Numa torre | Num celeiro :: Ali ele teve a chance de atacar Saul e escolheu não fazer mal a ele. :: 1 Samuel 24:3–7
+? 2 Na caverna, Elias viu vento forte, terremoto e fogo. Como percebeu que Deus falava? :: Numa brisa suave | Num trovão forte | Num raio de sol | Num canto de pássaro :: Às vezes é no silêncio que ouvimos melhor. :: 1 Reis 19:11–13
+? 2 João Batista vivia no deserto. De que era feita a sua roupa? :: Pelos de camelo | Seda do Egito | Lã de carneiro | Folhas de palmeira :: Ele vivia com simplicidade, para que a mensagem aparecesse mais do que ele. :: Mateus 3:4
 ? 2 Quantos anos Moisés passou como pastor em Midiã? :: 40 | 7 | 3 | 100 :: Deus não tem pressa para formar líderes. :: Atos 7:29–30
-Q 2 Quem é? :: Subia ao monte para orar / Ensinava num barco / Dormiu durante a tempestade :: Jesus | Elias | Jonas | Pedro :: O ar livre era a sala de aula dEle. :: Marcos 4:1, 38; Lucas 6:12
+Q 2 Que pessoa da Bíblia, que vivia ao ar livre, sou eu? {id:371f5b} :: Subia ao monte para orar / Ensinava num barco / Dormiu durante a tempestade :: Jesus | Elias | Jonas | Pedro :: O ar livre era a sala de aula dEle. :: Marcos 4:1, 38; Lucas 6:12
 V 2 Na Bíblia, Deus só fala dentro do templo. :: F :: Falou numa sarça, num monte, num riacho e num barco.
-? 3 Seu dia anda cheio de tela e barulho. O que esses personagens inspiram? :: Um tempo a sós com Deus ao ar livre | Mudar-se sozinho para o deserto | Trocar uma tela por outra maior | Fazer mais barulho para não pensar :: Comece com dez minutos no quintal ou na praça.
+? 3 Seu dia anda cheio de tela e barulho. O que inspiram Moisés, Elias e João Batista? {id:3828fe} :: Um tempo a sós com Deus ao ar livre | Mudar-se sozinho para o deserto | Trocar uma tela por outra maior | Fazer mais barulho para não pensar :: Comece com dez minutos no quintal ou na praça.
 
 L liderja | Líder que inspira | VIII.4 | Caderno Guia, p. 46–47
 A Qualidades :: Calmo, justo, alegre, pontual, preparado, humilde. Ninguém nasce pronto.
 A Lugar mais bonito :: O bom líder deixa o campo melhor do que encontrou.
 ? 1 Qual destas é qualidade de um bom líder? :: Ouvir a equipe | Nunca pedir ajuda | Gritar mais alto | Ter favoritos :: Quem ouve decide melhor.
 ? 2 Qual atitude mantém a natureza linda no acampamento? :: Levar o lixo de volta | Riscar o nome na árvore | Arrancar flores para a mesa | Lavar panela com sabão no rio :: Leve só fotos e lembranças.
-P 2 Ligue a cena à qualidade. :: Admite que errou = Humildade | Chega antes de todos = Pontualidade | Trata todos igual = Justiça | Tem um plano B = Preparo :: Qual você já tem?
+P 2 Ligue cada cena à qualidade de um bom líder. {id:596c19} :: Admite que errou = Humildade | Chega antes de todos = Pontualidade | Trata todos igual = Justiça | Tem um plano B = Preparo :: Qual você já tem?
 ? 2 Um líder deve corrigir alguém: :: em particular e com respeito | na frente de todos | pelo grupo de mensagens | com apelidos engraçados :: Elogio em público, correção em particular.
-V 2 Regras de segurança valem também para o líder. :: V :: Colete, horário e cinto: ele dá o exemplo.
-? 2 O que fazer com a fogueira antes de dormir? :: Um adulto apaga com água até esfriar | Deixar acesa para espantar o frio | Cobrir com folhas secas | Pedir ao mais novo que vigie :: Se ainda está quente, ainda é fogo.
-O 2 Coloque o jeito de resolver uma briga na unidade em ordem. :: Separar e acalmar > Ouvir os dois lados > Procurar um acordo > Acompanhar depois :: Sem pressa e sem plateia.
-? 3 Um membro da unidade nunca é escolhido nas brincadeiras. O que faz o líder? :: Monta grupos de um jeito que inclua todos | Espera que ele aprenda a se enturmar | Diz ao grupo que tenha pena dele | Deixa que ele fique cuidando das mochilas :: Líder enxerga quem ninguém vê.
+V 2 No acampamento, regras de segurança valem também para o líder. {id:b7523f} :: V :: Colete, horário e cinto: ele dá o exemplo.
+? 2 No acampamento, o que fazer com a fogueira antes de dormir? {id:36d3df} :: Um adulto apaga com água até esfriar | Deixar acesa para espantar o frio | Cobrir com folhas secas | Pedir ao mais novo que vigie :: Se ainda está quente, ainda é fogo.
+O 2 Dois da unidade brigaram. Coloque em ordem o que o líder faz. {id:cd541c} :: Separar e acalmar > Ouvir os dois lados > Procurar um acordo > Acompanhar depois :: Sem pressa e sem plateia.
+? 3 Alguém da unidade nunca é escolhido nas brincadeiras. O que faz o líder? {id:73fe46} :: Monta grupos de um jeito que inclua todos | Espera que ele aprenda a se enturmar | Diz ao grupo que tenha pena dele | Deixa que ele fique cuidando das mochilas :: Líder enxerga quem ninguém vê.

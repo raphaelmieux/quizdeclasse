@@ -6,9 +6,9 @@ N Mateus 22:21 :: Deem a César o que é de César e a Deus o que é de Deus.
 N Filipenses 3:20 :: A nossa cidadania, porém, está nos céus, de onde esperamos ansiosamente o Salvador, o Senhor Jesus Cristo.
 A O que é cidadania :: É fazer parte de um país, com direitos e deveres. O cristão é cidadão aqui e também do Reino de Deus.
 ? 1 O que é cidadania? :: Fazer parte de um país, com direitos e deveres | Morar numa cidade grande, com prédios e metrô | Ter muitos amigos, com festas e passeios | Conhecer outros países, com guia e mapa :: Direitos e deveres andam juntos.
-? 1 Segundo Paulo, onde está a nossa cidadania? :: Nos céus | Em Roma | Em Tarso | No deserto :: E de lá esperamos o Salvador. :: Filipenses 3:20
-? 2 Que objeto Jesus pediu para ver antes de responder sobre o imposto? :: Uma moeda | Uma espada | Um rolo | Um anel :: Era um denário, com a imagem de César. :: Mateus 22:19–20
-? 2 De quem era a imagem na moeda? :: De César | De Moisés | De Herodes | De Davi :: A moeda tinha a imagem do imperador. E nós? Fomos feitos à imagem de Deus! :: Mateus 22:20–21; Gênesis 1:27
+? 1 Segundo Paulo, em Filipenses 3, onde está a nossa cidadania? {id:44c29e} :: Nos céus | Em Roma | Em Tarso | No deserto :: E de lá esperamos o Salvador. :: Filipenses 3:20
+? 2 Jesus mandou dar “a César o que é de César”. O que isso ensina sobre os impostos? :: O cristão paga o que é justo | O cristão não paga imposto | Só os ricos devem pagar | Imposto se paga na igreja :: Jesus ensinou a cumprir os deveres com o país sem esquecer de Deus. :: Mateus 22:21
+? 3 Segundo 1 Timóteo 2, o que o cristão faz pelos que governam? :: Ora por eles | Finge concordar | Fala mal deles | Pede favores :: Podemos discordar com respeito e, mesmo assim, orar pelas autoridades. :: 1 Timóteo 2:1–2
 ? 2 Proibidos de falar de Jesus, o que os apóstolos responderam? :: Que obedecem antes a Deus | Que iam pensar no assunto | Que mudariam de cidade | Que só falariam à noite :: Foi com coragem e sem violência. :: Atos 5:29
 V 1 O cristão deve cumprir as leis do seu país. :: V :: Só quando uma lei manda desobedecer a Deus, Deus vem primeiro. :: Mateus 22:21; Atos 5:29
 ? 3 Um chefe manda alguém mentir num documento. O que faz o cidadão do céu? :: Recusa com respeito | Mente só desta vez | Rasga o documento | Grita com o chefe :: Obedecer antes a Deus também é falar a verdade. :: Atos 5:29
@@ -17,13 +17,13 @@ L cidadania2 | Bandeiras com respeito | AV.1 | Lei 5.700/1971; Caderno Pioneiro,
 A De noite, com luz :: A Bandeira Nacional pode ser hasteada a qualquer hora. À noite, precisa ficar iluminada.
 A Luto :: Em funeral ela fica a meio mastro. Mas antes sobe até o topo.
 A Bandeira gasta :: É entregue numa unidade militar, que faz uma cerimônia no Dia da Bandeira, 19 de novembro.
-? 1 O que é preciso para a bandeira ficar hasteada à noite? :: Estar iluminada | Estar dobrada | Estar molhada | Estar sozinha :: A luz mostra respeito.
-? 1 Qual é o Dia da Bandeira? :: 19 de novembro | 7 de setembro | 21 de abril | 15 de novembro :: Foi a data em que a bandeira atual foi adotada, em 1889.
-? 2 Várias bandeiras sobem juntas. Qual chega primeiro ao topo? :: A Nacional | A do estado | A do município | A do clube :: E na hora de descer, ela é a última. :: Lei 5.700/1971, art. 16
-O 2 Bandeira a meio mastro: coloque em ordem. :: Prender a bandeira na corda > Subir até o topo > Descer até o meio do mastro :: Primeiro a honra, depois o luto. :: Lei 5.700/1971, art. 17
-? 2 A bandeira do clube rasgou de tão velha. Para onde vai a Bandeira Nacional gasta? :: Para uma unidade militar | Para o lixo da cozinha | Para a caixa de panos | Para o fundo do rio :: Lá ela é queimada numa cerimônia, com respeito. :: Lei 5.700/1971, art. 32
-? 2 Onde guardar a bandeira que não está em uso? :: Num lugar digno | No porta-malas sujo | Embaixo da barraca | No chão do depósito :: A lei fala em “local digno”. :: Lei 5.700/1971, art. 20
-V 2 Nas escolas, a bandeira deve ser hasteada pelo menos uma vez por semana no ano letivo. :: V :: Vale para escolas públicas e particulares. :: Lei 5.700/1971, art. 14
+? 1 O que é preciso para a Bandeira do Brasil ficar hasteada à noite? {id:9ebede} :: Estar iluminada | Estar dobrada | Estar molhada | Estar sozinha :: A luz mostra respeito.
+? 1 Em que dia se comemora o Dia da Bandeira? {id:dc1096} :: 19 de novembro | 7 de setembro | 21 de abril | 15 de novembro :: Foi a data em que a bandeira atual foi adotada, em 1889.
+? 2 Várias bandeiras são hasteadas juntas. Qual chega primeiro ao topo? {id:c8cbaf} :: A Nacional | A do estado | A do município | A do clube :: E na hora de descer, ela é a última. :: Lei 5.700/1971, art. 16
+O 2 Para deixar a Bandeira Nacional a meio mastro, coloque os passos em ordem. {id:dfa5bc} :: Prender a bandeira na corda > Subir até o topo > Descer até o meio do mastro :: Primeiro a honra, depois o luto. :: Lei 5.700/1971, art. 17
+? 2 A Bandeira Nacional do clube rasgou de tão velha. Para onde ela deve ir? {id:d7cdee} :: Para uma unidade militar | Para o lixo da cozinha | Para a caixa de panos | Para o fundo do rio :: Lá ela é queimada numa cerimônia, com respeito. :: Lei 5.700/1971, art. 32
+? 2 Onde guardar a Bandeira Nacional que não está em uso? {id:37370c} :: Num lugar digno | No porta-malas sujo | Embaixo da barraca | No chão do depósito :: A lei fala em “local digno”. :: Lei 5.700/1971, art. 20
+V 2 Nas escolas, a Bandeira Nacional deve ser hasteada pelo menos uma vez por semana no ano letivo. {id:b1ae75} :: V :: Vale para escolas públicas e particulares. :: Lei 5.700/1971, art. 14
 ? 3 O hino começa e seu colega está de boné, rindo. O que você faz? :: Fica firme e, com calma, dá o exemplo | Arranca o boné dele e joga longe | Ri também para ele não ficar só | Sai andando para comprar água :: Atitude de respeito: de pé e em silêncio. :: Lei 5.700/1971, art. 30
 
 L cidadania3 | Leis que protegem | AV.1 | Caderno Pioneiro, p. 35–36; Constituição Federal, art. 5º e 6º; Enciclopédia, 15.1
@@ -31,9 +31,9 @@ A Três poderes :: O Legislativo faz as leis. O Executivo administra. O Judiciá
 A Constituição :: É a lei maior do país. Ela garante direitos como vida, liberdade, educação e saúde.
 A Virar brasileiro :: Quem nasceu em outro país pode pedir a naturalização. Em geral, precisa morar aqui por 4 anos e se comunicar em português.
 ? 1 Qual é a lei maior do país? :: A Constituição | O regimento | O contrato | O jornal :: Nenhuma outra lei pode ir contra ela.
-P 1 Ligue o poder ao trabalho. :: Legislativo = Faz as leis | Executivo = Administra | Judiciário = Julga :: Cada um cuida de uma parte.
+? 2 Por que o Brasil divide o governo em três poderes? :: Para um fiscalizar o outro | Para ter mais feriados | Para cada um mandar num estado | Para as leis saírem mais curtas :: Assim ninguém manda sozinho. A Constituição diz que são independentes e harmônicos entre si. :: Constituição Federal, art. 2º
 ? 2 Quem governa uma cidade? :: O prefeito | O governador | O juiz | O senador :: E os vereadores fazem as leis do município.
-P 2 Ligue o lugar a quem governa. :: País = Presidente | Estado = Governador | Município = Prefeito :: Os três são do Poder Executivo.
+P 2 Ligue cada lugar a quem governa. {id:2f4e98} :: País = Presidente | Estado = Governador | Município = Prefeito :: Os três são do Poder Executivo.
 ? 2 Qual destes é um direito garantido na Constituição? :: Educação | Nota dez | Celular novo | Feriado toda semana :: Saúde, moradia e liberdade de crença também estão lá. :: Constituição Federal, art. 5º e 6º
 ? 2 O que é naturalização? :: Tornar-se cidadão de um país onde não nasceu | Morar no meio do mato sem precisar de casa | Visitar um parque natural durante as férias | Trocar o nome do país escrito no passaporte :: Em geral, são 4 anos de residência, entre outras exigências. :: Lei 13.445/2017, art. 65
 ? 2 Para que servem as leis? :: Para proteger e organizar a vida de todos | Para enfeitar as paredes dos prédios antigos | Para dar mais trabalho a quem já trabalha | Para ajudar somente as pessoas mais ricas :: Sem regra, o mais forte passa por cima.
@@ -43,49 +43,49 @@ L cidadania4 | Servir a pátria e a igreja | AV.1 | Caderno Pioneiro, p. 35–36
 A Direito e dever :: Ter escola é um direito. Cuidar dela é um dever.
 A Nas eleições :: Votar é escolher com consciência, sem vender o voto e sem brigar.
 A Maranata :: É uma expressão aramaica do tempo dos primeiros cristãos. Fala da vinda do Senhor.
-P 1 Direito ou dever? Ligue os pares. :: Ter escola = Cuidar da escola | Ter ruas limpas = Não jogar lixo | Ser ouvido = Ouvir os outros :: Um lado puxa o outro.
-? 1 O que quer dizer “Maranata”? :: Fala da vinda do Senhor | Fala do fim da reunião | Fala da hora do almoço | Fala do nome de um rio :: Uma palavra cheia de esperança. :: 1 Coríntios 16:22
+P 1 Ligue cada direito ao dever que combina com ele. {id:352bc2} :: Ter escola = Cuidar da escola | Ter ruas limpas = Não jogar lixo | Ser ouvido = Ouvir os outros :: Um lado puxa o outro.
+? 1 Os primeiros cristãos usavam a palavra “Maranata”. O que ela diz? {id:807e1d} :: Fala da vinda do Senhor | Fala do fim da reunião | Fala da hora do almoço | Fala do nome de um rio :: Uma palavra cheia de esperança. :: 1 Coríntios 16:22
 V 1 Vender o voto é errado, mesmo por um presente pequeno. :: V :: É crime, e prejudica a cidade toda.
 ? 2 Que atitude serve à igreja e ao país ao mesmo tempo? :: Um mutirão para doar alimentos | Um concurso de roupa mais cara | Um passeio só para os amigos | Uma lista de defeitos do vizinho :: Fé que ajuda gente de verdade.
 ? 2 Você vai entrevistar uma autoridade da cidade. O que fazer antes? :: Marcar horário e preparar perguntas | Chegar de surpresa e com pressa | Escrever as respostas no lugar dela | Levar um presente para ela gostar :: Uma boa conversa começa com respeito.
-? 2 Quem vai mais longe na cidadania? :: Quem faz o certo sem ninguém ver | Quem só obedece se houver multa | Quem reclama e nunca ajuda | Quem espera que os outros façam :: Deus vê também o que é feito em silêncio.
+? 2 Quem leva mais a sério a cidadania? {id:e6cfe6} :: Quem faz o certo sem ninguém ver | Quem só obedece se houver multa | Quem reclama e nunca ajuda | Quem espera que os outros façam :: Deus vê também o que é feito em silêncio.
 ? 3 Um grupo pichou o muro da praça. O que a unidade pode fazer? :: Pedir autorização e pintar o muro | Pichar por cima com outra cor | Procurar o grupo para brigar | Mudar a reunião para outra praça :: Pedir licença também é cidadania.
-Q 2 Quem sou eu? :: Tenho CPF e também um lar no céu / Pago imposto e faço oração / Obedeço às leis e a Deus primeiro :: O cidadão cristão | O turista perdido | O rei de Roma | O dono da praça :: Duas cidadanias, uma só vida.
+Q 2 Que tipo de cidadão sou eu? {id:52ab20} :: Tenho CPF e também um lar no céu / Pago imposto e faço oração / Obedeço às leis e a Deus primeiro :: O cidadão cristão | O turista perdido | O rei de Roma | O dono da praça :: Duas cidadanias, uma só vida.
 
 T samaritano | Vá e faça | rio | Coração Samaritano | coracao
 L samaritano1 | O bom samaritano | AV.2 | Lucas 10:25–37; Caderno Pioneiro, p. 37
 N Lucas 10:37 :: Vá e faça o mesmo.
 A A pergunta :: Um perito na lei quis saber: “E quem é o meu próximo?”. Jesus respondeu com uma história.
 A O herói inesperado :: Judeus e samaritanos não se davam bem. Mesmo assim, foi o samaritano que parou.
-? 1 Para onde o homem ferido estava indo? :: Jericó | Belém | Nazaré | Damasco :: Ele descia de Jerusalém. :: Lucas 10:30
-? 1 Quem parou para ajudar? :: O samaritano | O sacerdote | O levita | O soldado :: Os outros passaram pelo outro lado. :: Lucas 10:31–33
-O 2 Coloque em ordem a parábola do bom samaritano. {id:3b6c61} :: Ladrões atacam o viajante > Passa o sacerdote > Passa o levita > Para o samaritano > Os dois chegam à hospedaria :: Só o último fez diferença. :: Lucas 10:30–34
-? 2 O que o samaritano pôs nas feridas? :: Óleo e vinho | Água e sal | Mel e barro | Leite e figo :: Era o cuidado que se conhecia na época. :: Lucas 10:34
-? 2 Quanto o samaritano pagou ao dono da hospedaria? {id:f0b922} :: Dois denários | Trinta moedas | Um anel de ouro | Nada, saiu escondido :: E prometeu pagar o resto na volta. :: Lucas 10:35
-? 2 Por que a história surpreendeu quem ouvia? :: O herói era de um povo rejeitado | O ladrão devolveu o dinheiro | O viajante era um rei disfarçado | O burro sabia o caminho de casa :: Amor não pergunta de onde a pessoa é.
+? 2 Na parábola do bom samaritano, de onde o homem ferido vinha descendo? :: De Jerusalém | De Nazaré | De Damasco | De Belém :: A estrada de Jerusalém a Jericó descia por um lugar deserto, bom para ladrões. :: Lucas 10:30
+? 2 Na parábola de Lucas 10, para onde o samaritano levou o homem ferido? :: Uma hospedaria | O Templo | A casa dele | O palácio :: Levou no próprio animal e cuidou dele a noite toda. :: Lucas 10:34
+? 2 O sacerdote e o levita da parábola trabalhavam no Templo. Por que isso chama a atenção? :: Conheciam a lei do amor e não ajudaram | Eram fracos demais para carregar alguém | Estavam feridos pelos mesmos ladrões | Não sabiam o caminho para a cidade :: Saber o que é certo não basta: amar é parar e ajudar. :: Lucas 10:31–32
+? 3 O que a ajuda do samaritano custou a ele? :: Tempo, dinheiro e segurança | Só umas palavras bonitas | Nada, porque era rico | A amizade do sacerdote :: Ele parou numa estrada perigosa, usou o que tinha e ainda pagou a hospedagem. :: Lucas 10:33–35
+? 2 Quanto o bom samaritano pagou para cuidarem do homem ferido? {id:f0b922} :: Dois denários | Trinta moedas | Um anel de ouro | Nada, saiu escondido :: E prometeu pagar o resto na volta. :: Lucas 10:35
+? 2 Por que a parábola do bom samaritano surpreendeu quem ouvia? {id:f540d3} :: O herói era de um povo rejeitado | O ladrão devolveu o dinheiro | O viajante era um rei disfarçado | O burro sabia o caminho de casa :: Amor não pergunta de onde a pessoa é.
 ? 3 Quem é o seu próximo hoje? :: Quem precisa e está ao meu alcance | Só quem frequenta a minha igreja | Só quem mora na minha casa | Só quem já me deu um presente :: Foi essa a lição de Jesus. :: Lucas 10:36–37
 
 L samaritano2 | Ajuda de verdade | AV.2 | Caderno Pioneiro, p. 37–38; Enciclopédia, 15.1
 A Três pessoas :: O requisito pede auxílio prático a três pessoas ou mais.
 A Antes de ajudar :: Fale com seus pais ou líder e pergunte à pessoa do que ela precisa.
 ? 1 Antes de cortar a grama do vizinho idoso, o que fazer? :: Perguntar se ele quer ajuda | Começar logo, de surpresa | Cobrar um preço bem alto | Pular o muro bem cedinho :: Ajuda boa começa ouvindo.
-? 1 Qual destas ajudas está no caderno? :: Cuidar das plantas de quem viajou | Fazer a prova no lugar do colega | Dirigir o carro do vizinho | Emprestar a senha do celular :: Também vale guardar a correspondência e ajudar numa mudança.
-P 2 Ligue a pessoa à ajuda. :: Idoso com jardim = Varrer as folhas | Família de mudança = Encaixotar objetos | Vizinho em viagem = Cuidar das plantas :: Cada pessoa, um cuidado.
-? 2 Como ajudar com segurança? :: Com a família sabendo e um adulto por perto | Sozinho, sem contar para ninguém de casa | De noite, para ninguém descobrir a ajuda | Na casa de um estranho que chamou na rua :: Bondade e cuidado andam juntos.
-? 2 O que o samaritano fez que a gente às vezes esquece? :: Voltou a cuidar no dia seguinte | Contou para todo mundo que ajudou | Pediu uma moeda de recompensa | Deu bronca no homem machucado :: Ele acompanhou até o fim. :: Lucas 10:35
+? 1 Qual destas ajudas aos vizinhos está no caderno? {id:c73e24} :: Cuidar das plantas de quem viajou | Fazer a prova no lugar do colega | Dirigir o carro do vizinho | Emprestar a senha do celular :: Também vale guardar a correspondência e ajudar numa mudança.
+P 2 Ligue cada vizinho à ajuda que combina. {id:a022b8} :: Idoso com jardim = Varrer as folhas | Família de mudança = Encaixotar objetos | Vizinho em viagem = Cuidar das plantas :: Cada pessoa, um cuidado.
+? 2 Você quer ajudar um vizinho. Como fazer isso com segurança? {id:4ca322} :: Com a família sabendo e um adulto por perto | Sozinho, sem contar para ninguém de casa | De noite, para ninguém descobrir a ajuda | Na casa de um estranho que chamou na rua :: Bondade e cuidado andam juntos.
+? 2 O bom samaritano fez algo que a gente às vezes esquece. O quê? {id:97b434} :: Voltou a cuidar no dia seguinte | Contou para todo mundo que ajudou | Pediu uma moeda de recompensa | Deu bronca no homem machucado :: Ele acompanhou até o fim. :: Lucas 10:35
 ? 3 Você ajudou uma família, e alguém quer postar a foto dela chorando. O que você diz? :: Melhor não: é o momento difícil dela | Pode, assim o clube fica famoso | Pode, se a foto ficar bonita | Só se ganhar muitas curtidas :: Dignidade vem antes da curtida.
 V 1 Ajudar só vale se a pessoa agradecer. :: F :: A gente ajuda por amor, não pelo aplauso.
 
 L aventura1 | Escolha sua aventura | AV.3 | Caderno Pioneiro, p. 38; Enciclopédia, 15.12
 A Escolha uma :: Caminhar 10 km, cavalgar 2 km, canoa por 2 horas, bicicleta 15 km, nadar 200 m, correr 1.500 m ou patins 2 km.
 A E escreva :: O relatório tem no mínimo duas páginas: lugar, data, quem foi, o que aconteceu e o que você aprendeu.
-P 1 Ligue a atividade à meta. :: Caminhada = 10 km | Bicicleta = 15 km | Natação = 200 m | Corrida = 1.500 m :: Escolha a que combina com você.
-? 1 Quantas páginas tem o relatório, no mínimo? :: Duas | Dez | Cinco | Vinte :: Dá para contar tudo e ainda pôr um desenho.
+P 1 O cartão deixa escolher a aventura. Ligue cada atividade à meta. {id:304c0d} :: Caminhada = 10 km | Bicicleta = 15 km | Natação = 200 m | Corrida = 1.500 m :: Escolha a que combina com você.
+? 1 O cartão pede um relatório da aventura. Quantas páginas, no mínimo? {id:843bc5} :: Duas | Dez | Cinco | Vinte :: Dá para contar tudo e ainda pôr um desenho.
 ? 2 Andando 4 km por hora, quanto tempo leva a caminhada de 10 km? :: Duas horas e meia | Uma hora e meia | Quatro horas | Dez horas :: 4 + 4 + 2 quilômetros. E ainda some as pausas.
-? 2 Quem dá o ritmo do grupo na caminhada? :: O mais lento | O mais rápido | O mais alto | O mais novo no clube :: Ninguém fica para trás.
-? 2 O que um bom relatório conta? :: O que aconteceu e o que você aprendeu | Só o nome de quem chegou por último | Uma viagem inventada para impressionar | Apenas o que foi servido no lanche :: Escreva logo, enquanto lembra.
-? 2 Qual destas é regra para as duas horas de canoa? :: Colete salva-vidas o tempo todo | Colete só para quem tem medo | Colete guardado no fundo da canoa | Colete só na hora da foto :: Vestido e fechado, com adulto treinado junto.
-? 3 No km 6, seu amigo está tonto e com muita sede. O que fazer? :: Parar na sombra, dar água e avisar o líder | Andar mais rápido para chegar logo | Deixá-lo descansando e seguir sem ele | Rir para ele ficar mais animado :: A meta pode esperar. O amigo, não.
+? 2 Numa trilha em fila, onde ficam os dois mais experientes do grupo? :: Um na frente e outro atrás | Os dois lá na frente | Os dois bem no meio | Cada um fora da trilha :: Quem vai na frente escolhe o caminho. Quem vai atrás não deixa ninguém para trás.
+? 2 O que conta um bom relatório da caminhada ou do passeio? {id:73ac1e} :: O que aconteceu e o que você aprendeu | Só o nome de quem chegou por último | Uma viagem inventada para impressionar | Apenas o que foi servido no lanche :: Escreva logo, enquanto lembra.
+? 2 Qual destas é regra para as duas horas de canoa do cartão? {id:ae16f4} :: Colete salva-vidas o tempo todo | Colete só para quem tem medo | Colete guardado no fundo da canoa | Colete só na hora da foto :: Vestido e fechado, com adulto treinado junto.
+? 3 No km 6 da caminhada, seu amigo está tonto e com muita sede. O que fazer? {id:bef367} :: Parar na sombra, dar água e avisar o líder | Andar mais rápido para chegar logo | Deixá-lo descansando e seguir sem ele | Rir para ele ficar mais animado :: A meta pode esperar. O amigo, não.
 
 T mapabussola | Mestre do mapa | montanha | Navegador | bussola
 L mapa1 | Ler o relevo | AV.4 | Especialidade de Mapa e bússola; Caderno Pioneiro, p. 41; Enciclopédia, 15.13
@@ -93,21 +93,21 @@ A Mapa topográfico :: Mostra a forma do terreno: morros, vales, rios, estradas 
 A Curva de nível :: É uma linha que liga pontos da mesma altitude. Linhas juntinhas: subida forte. Linhas afastadas: terreno suave.
 A Ortofoto :: É uma foto aérea corrigida para ter medidas certas, como um mapa.
 ? 1 O que um mapa topográfico mostra bem? :: As formas do relevo | Os nomes das pessoas | O preço das casas | A previsão do tempo :: Serve para trilhas, obras e resgates.
-? 1 O que a curva de nível liga? :: Pontos da mesma altitude | Cidades do mesmo tamanho | Rios da mesma cor | Casas da mesma rua :: Andar em cima dela é andar no plano.
-? 2 Curvas de nível bem juntinhas indicam: :: Subida forte | Terreno plano | Lago fundo | Estrada larga :: Em pouco espaço, muda muita altura.
+? 1 No mapa topográfico, o que a curva de nível liga? {id:b66197} :: Pontos da mesma altitude | Cidades do mesmo tamanho | Rios da mesma cor | Casas da mesma rua :: Andar em cima dela é andar no plano.
+? 2 No mapa, curvas de nível bem juntinhas indicam: {id:d8dcf0} :: Subida forte | Terreno plano | Lago fundo | Estrada larga :: Em pouco espaço, muda muita altura.
 ? 2 O que é uma ortofoto? :: Foto aérea corrigida, com medidas certas | Foto antiga pintada à mão, com moldura | Desenho feito de memória, sem escala | Selfie tirada no topo do morro mais alto :: Dá para medir distâncias nela.
-? 2 As curvas estão de 20 em 20 metros. Você cruza 5 intervalos subindo. Quanto subiu? :: 100 metros | 20 metros | 25 metros | 500 metros :: 5 vezes 20.
-P 2 Ligue o símbolo à categoria. :: Ponte = Construção humana | Nascente = Lugar com água | Floresta = Vegetação :: Confira sempre a legenda do mapa.
-? 3 Duas trilhas chegam ao topo. Uma cruza curvas afastadas; a outra, bem juntas. Qual serve melhor ao grupo cansado? :: A das curvas afastadas | A das curvas juntas | As duas são iguais | Nenhuma chega ao topo :: É mais comprida, mas sobe devagar.
+? 2 No mapa, as curvas de nível estão de 20 em 20 metros. Você cruza 5 intervalos subindo. Quanto subiu? {id:33c1f6} :: 100 metros | 20 metros | 25 metros | 500 metros :: 5 vezes 20.
+P 2 Ligue cada símbolo do mapa à sua categoria. {id:ccee8d} :: Ponte = Construção humana | Nascente = Lugar com água | Floresta = Vegetação :: Confira sempre a legenda do mapa.
+? 3 No mapa, uma trilha cruza curvas afastadas; a outra, bem juntas. Qual serve melhor ao grupo cansado? {id:9fb4a5} :: A das curvas afastadas | A das curvas juntas | As duas são iguais | Nenhuma chega ao topo :: É mais comprida, mas sobe devagar.
 
 L mapa2 | Quanto falta? | AV.4 | Especialidade de Mapa e bússola; Caderno Pioneiro, p. 41; Enciclopédia, 15.13
 A Escala :: 1:50.000 quer dizer que 1 cm no mapa vale 50.000 cm no chão, ou 500 metros.
 A Truque :: Corte dois zeros e você tem metros: 25.000 cm são 250 m.
 A Trilha torta :: Ponha um barbante sobre a curva do caminho, estique e meça.
-? 1 Em 1:50.000, quanto vale 1 cm? :: 500 metros | 50 metros | 5 metros | 50 quilômetros :: Corte dois zeros.
-? 2 Em 1:50.000, 3 cm valem: :: 1,5 km | 3 km | 15 km | 150 m :: 3 vezes 500 metros.
-? 2 Em 1:25.000, 6 cm valem: :: 1,5 km | 6 km | 600 m | 25 km :: 6 vezes 250 metros.
-P 2 Ligue a escala ao valor de 1 cm. :: 1:10.000 = 100 m | 1:25.000 = 250 m | 1:50.000 = 500 m | 1:100.000 = 1 km :: Corte dois zeros e pronto.
+? 1 Num mapa de escala 1:50.000, quanto vale 1 cm? {id:fa3b47} :: 500 metros | 50 metros | 5 metros | 50 quilômetros :: Corte dois zeros.
+? 2 Qual destes mapas mostra uma área pequena com mais detalhes? :: 1:10.000 | 1:50.000 | 1:100.000 | 1:1.000.000 :: Quanto menor o número depois dos dois-pontos, maior o detalhe.
+? 2 Num mapa de escala 1:25.000, a trilha mede 6 cm. Ela tem, de verdade: {id:dc0289} :: 1,5 km | 6 km | 600 m | 25 km :: 6 vezes 250 metros.
+P 2 Ligue cada escala de mapa ao valor de 1 cm. {id:2b6671} :: 1:10.000 = 100 m | 1:25.000 = 250 m | 1:50.000 = 500 m | 1:100.000 = 1 km :: Corte dois zeros e pronto.
 ? 2 Como medir no mapa um caminho cheio de curvas? :: Com um barbante sobre o caminho | Com a régua de ponta a ponta | Contando as árvores do desenho | Dobrando o mapa em quatro :: Depois é só esticar e usar a escala.
 V 2 A distância pela trilha costuma ser maior do que em linha reta. :: V :: Curvas e subidas aumentam o caminho.
 ? 3 Faltam 8 cm num mapa 1:50.000. Vocês andam 4 km por hora. Quanto tempo falta? :: Uma hora | Duas horas | Meia hora | Quatro horas :: 8 vezes 500 m são 4 km.
@@ -118,43 +118,43 @@ A Grade UTM :: Divide o mundo em 60 fusos e mede em metros. O Brasil fica entre 
 A Primeiro para o lado, depois para cima :: Na grade, leia o leste e depois o norte.
 ? 1 Que linha divide a Terra em norte e sul? :: Equador | Greenwich | Trópico de Câncer | Linha do trem :: É a latitude zero.
 ? 1 Que linha marca a longitude zero? :: Greenwich | Equador | Trópico de Capricórnio | Rio Amazonas :: Ela passa por Londres.
-? 2 Em quantos fusos a grade UTM divide o mundo? :: 60 | 24 | 12 | 100 :: Cada um tem 6 graus: 60 vezes 6 dá 360.
-? 2 Na coordenada de 6 dígitos 345672, qual é a parte do norte? :: 672 | 345 | 456 | 34 :: Os três primeiros são o leste: 345.
-? 2 Na grade, o que se lê primeiro? :: O leste | O norte | A altitude | A data :: Primeiro para o lado, depois para cima.
+? 2 Em quantos fusos a grade UTM, usada nos mapas, divide o mundo? {id:b855bd} :: 60 | 24 | 12 | 100 :: Cada um tem 6 graus: 60 vezes 6 dá 360.
+? 2 Na coordenada de mapa 345672, qual é a parte do norte? {id:cf9655} :: 672 | 345 | 456 | 34 :: Os três primeiros são o leste: 345.
+? 2 Na grade do mapa, o que se lê primeiro? {id:9e2b9b} :: O leste | O norte | A altitude | A data :: Primeiro para o lado, depois para cima.
 V 2 Latitude e longitude são medidas em graus. :: V :: Já a grade UTM usa metros.
 ? 3 Você precisa dizer aos bombeiros onde está. O que ajuda mais? :: A coordenada e um ponto conhecido | Dizer que está perto de uma árvore | Contar a que horas saiu de casa | Falar o nome do seu colega de barraca :: Diga também quantas pessoas estão com você.
 
 L bussola1 | Rumo certo | AV.4 | Especialidade de Mapa e bússola; Caderno Pioneiro, p. 42; Enciclopédia, 15.13
 A Azimute :: É o ângulo entre o norte e o seu destino, medido no sentido do relógio, de 0° a 360°.
 A Contra-azimute :: É o caminho de volta. Menor que 180? Some 180. Maior? Tire 180.
-P 1 Ligue o ponto ao grau. :: Norte = 0° | Leste = 90° | Sul = 180° | Oeste = 270° :: De 90 em 90.
-P 2 Agora os pontos do meio. :: Nordeste = 45° | Sudeste = 135° | Sudoeste = 225° | Noroeste = 315° :: Cada um fica na metade do caminho.
+P 1 Ligue cada ponto cardeal ao seu grau na bússola. {id:1e7900} :: Norte = 0° | Leste = 90° | Sul = 180° | Oeste = 270° :: De 90 em 90.
+P 2 Ligue cada ponto colateral ao seu grau na bússola. {id:b09368} :: Nordeste = 45° | Sudeste = 135° | Sudoeste = 225° | Noroeste = 315° :: Cada um fica na metade do caminho.
 ? 1 O que é azimute? :: O ângulo entre o norte e o destino | O tamanho da agulha da bússola | A altura do morro em metros | A distância do carro até a trilha :: Medido no sentido do relógio.
-? 2 Você foi no azimute 45°. Qual é o de volta? :: 225° | 45° | 135° | 315° :: 45 + 180.
-? 2 Você foi no azimute 270°. Qual é o de volta? :: 90° | 270° | 180° | 360° :: 270 − 180.
-? 2 Que parte da bússola aponta para o norte magnético? :: A agulha | A régua | A base | O cordão :: Uma ponta dela é marcada, em geral de vermelho.
+? 2 Para achar o azimute de volta quando o da ida é maior que 180°, você: :: subtrai 180° | soma 180° | divide por 2 | soma 90° :: Se a ida é menor que 180°, some 180. Se é maior, subtraia.
+? 2 Seu azimute é 120°. Você está indo mais ou menos para onde? :: Entre leste e sul | Entre norte e leste | Entre sul e oeste | Entre oeste e norte :: O leste é 90° e o sul é 180°. O 120° fica entre os dois.
+? 2 Que peça da bússola gira até ficar alinhada com o norte magnético? {id:b82da5} :: A agulha | A régua | A base | O cordão :: Uma ponta dela é marcada, em geral de vermelho.
 ? 3 Você foi no azimute 350° e a neblina chegou. Que azimute leva de volta? :: 170° | 350° | 10° | 190° :: 350 − 180. Avise o líder e volte junto com o grupo.
 
 L bussola2 | Três nortes | AV.4 | Especialidade de Mapa e bússola; Caderno Pioneiro, p. 41–42; Enciclopédia, 15.13
 A Três nortes :: O verdadeiro aponta para o polo. O magnético é o da agulha. O da quadrícula segue as linhas do mapa.
 A Declinação magnética :: É o ângulo entre o norte verdadeiro e o magnético. Muda com o lugar e com o tempo.
 A Resseção :: Mire dois pontos que você conhece, trace as linhas no mapa e veja onde se cruzam. Você está ali!
-P 1 Ligue o norte ao que ele segue. :: Verdadeiro = O polo | Magnético = A agulha | Da quadrícula = As linhas do mapa :: Quase iguais, mas não iguais.
+P 1 Existem três nortes. Ligue cada um ao que ele segue. {id:21c777} :: Verdadeiro = O polo | Magnético = A agulha | Da quadrícula = As linhas do mapa :: Quase iguais, mas não iguais.
 ? 2 O que é declinação magnética? :: O ângulo entre o norte verdadeiro e o magnético | O defeito de uma bússola que caiu no chão duro | A descida de um morro até a beira de um rio | A hora em que a agulha para de se mexer :: O mapa informa o valor e o ano.
 V 2 A declinação magnética é a mesma no mundo todo. :: F :: Muda de lugar para lugar e com os anos.
-? 2 Para que serve a resseção? :: Descobrir onde você está | Saber que horas são | Medir a chuva do dia | Limpar a bússola :: Dois pontos conhecidos já bastam. Três dão mais certeza.
+? 2 Na orientação com mapa, para que serve a resseção? {id:94f6b6} :: Descobrir onde você está | Saber que horas são | Medir a chuva do dia | Limpar a bússola :: Dois pontos conhecidos já bastam. Três dão mais certeza.
 O 2 A resseção descobre onde você está no mapa. Coloque os passos em ordem. {id:16cbb6} :: Achar dois pontos conhecidos > Medir o azimute de cada um > Traçar as linhas no mapa > Ver onde elas se cruzam :: O cruzamento é você.
-? 3 Com três pontos, as linhas formaram um triângulo pequeno. O que isso quer dizer? :: Você está por ali, com um pequeno erro | O mapa está errado e deve ir para o lixo | A bússola quebrou e parou de funcionar | Você está em três lugares ao mesmo tempo :: É o triângulo de erro. Confira olhando o terreno.
+? 3 Na resseção com três pontos, as linhas formaram um triângulo pequeno. O que isso quer dizer? {id:0adabf} :: Você está por ali, com um pequeno erro | O mapa está errado e deve ir para o lixo | A bússola quebrou e parou de funcionar | Você está em três lugares ao mesmo tempo :: É o triângulo de erro. Confira olhando o terreno.
 ? 2 Como orientar o mapa sem bússola? :: Combinando o desenho com o que se vê | Virando o mapa até ficar bonito | Dobrando o mapa no meio | Esperando o vento parar :: Rio, morro e estrada servem de referência.
 
 L bussola3 | Sem agulha | AV.4 | Especialidade de Mapa e bússola; Caderno Pioneiro, p. 42; Enciclopédia, 15.13
 A Céu do sul :: O Cruzeiro do Sul ajuda a achar o sul. Alongue o braço maior quatro vezes e meia e desça até o horizonte.
 A Sombra :: Marque a ponta da sombra de uma vara, espere e marque de novo. A linha entre as marcas é quase leste–oeste.
 A São aproximados :: Ajudam, mas não têm a precisão da bússola.
-? 1 Que constelação aponta para o sul? :: Cruzeiro do Sul | Órion | Escorpião | Leão :: Ela está até na nossa bandeira.
-? 2 Quantas vezes se alonga o braço maior do Cruzeiro? :: Quatro e meia | Duas | Dez | Uma e meia :: Dali, desça reto até o horizonte.
-? 2 Na sombra da vara, o que a linha entre as marcas mostra? :: Leste e oeste | A altura do sol | A hora do almoço | A distância até o rio :: A primeira marca fica a oeste.
-V 1 Os métodos sem bússola são tão exatos quanto ela. :: F :: Eles dão uma boa ideia, não um grau certinho.
+? 2 Que estrelas perto do Cruzeiro do Sul ajudam a não confundi-lo com uma cruz falsa? :: Alfa e Beta Centauri | As Três Marias | Sírius e Canopus | As Plêiades :: As duas são brilhantes e ficam ao lado do Cruzeiro, apontando para ele.
+? 2 Para achar o sul, quantas vezes se alonga o braço maior do Cruzeiro do Sul? {id:9c39d6} :: Quatro e meia | Duas | Dez | Uma e meia :: Dali, desça reto até o horizonte.
+? 2 No método da sombra da vara, o que mostra a linha entre as duas marcas? {id:a085ed} :: Leste e oeste | A altura do sol | A hora do almoço | A distância até o rio :: A primeira marca fica a oeste.
+V 2 Combinar dois métodos sem bússola, como o sol e a sombra da vara, deixa o rumo mais confiável. :: V :: Cada método tem um pequeno erro. Se os dois concordam, a chance de acerto cresce.
 ? 2 Que estrelas em fila ajudam a reconhecer Órion? :: As Três Marias | As Sete Irmãs | A Estrela d’Alva | A cauda do Escorpião :: Elas formam o cinto do caçador.
 ? 2 Uma bússola de emergência usa uma agulha: :: Imantada e livre para girar | Quente e espetada no chão | Molhada e presa com fita | Torta e pintada de azul :: Ela pode flutuar numa folha, na água parada.
 ? 3 Está nublado, você não tem bússola e perdeu a trilha. O que fazer? :: Parar, ficar junto e fazer sinal | Correr até achar uma estrada | Descer o rio sozinho no escuro | Separar o grupo em quatro lados :: Pare, pense, observe e planeje.
@@ -167,9 +167,9 @@ A Antes de começar :: Cabo firme, lâmina sem dano, chão limpo e ninguém por 
 A Terminou? :: Lâmina na bainha, ferramenta guardada. Nunca largue no chão.
 ? 1 Quem deve estar ao lado quando se usa a machadinha? :: Um adulto habilitado | O amigo mais forte | O cachorro do clube | Ninguém, para não atrapalhar :: Sempre, em todo uso.
 ? 1 Como transportar a machadinha? :: Na bainha, com a lâmina coberta | Jogando para o colega pegar | Presa no cinto, sem proteção | No ombro, correndo na trilha :: Lâmina coberta não machuca.
-? 2 O cabo está balançando. O que fazer? :: Não usar e avisar o instrutor | Usar com mais força | Segurar mais perto da lâmina | Usar só mais uma vez :: A lâmina pode se soltar.
-? 2 Onde apoiar a madeira? :: Num bloco firme, em chão plano | No joelho, bem na frente | Na mão de um colega | Em cima de uma mesa bamba :: Nunca apoie no corpo.
-V 1 Quem está cansado deve parar de usar a ferramenta. :: V :: Cansaço tira a atenção.
+? 2 O cabo da machadinha está balançando. O que fazer? {id:86b6e5} :: Não usar e avisar o instrutor | Usar com mais força | Segurar mais perto da lâmina | Usar só mais uma vez :: A lâmina pode se soltar.
+? 2 Na hora de usar a machadinha, onde apoiar a madeira? {id:8b8b1f} :: Num bloco firme, em chão plano | No joelho, bem na frente | Na mão de um colega | Em cima de uma mesa bamba :: Nunca apoie no corpo.
+V 1 Quem está cansado deve parar de usar a machadinha. {id:f790d8} :: V :: Cansaço tira a atenção.
 ? 3 Um colega quer testar a machadinha numa árvore viva. O que dizer? :: Não: machuca a árvore e é perigoso | Pode, se for uma árvore bem velha | Pode, se ninguém estiver olhando | Só se eu puder bater também :: Avise o instrutor e guarde a ferramenta.
 
 L fogochuva | Fogo em dia de chuva | AV.6 | Caderno Pioneiro, p. 44; Enciclopédia, 15.12
@@ -182,50 +182,50 @@ A Nunca :: Nada de álcool, gasolina ou fogo dentro da barraca.
 V 1 Se a lenha está molhada, pode usar gasolina. :: F :: Nunca! O vapor pega fogo de uma vez e queima quem está perto.
 ? 2 Chove muito. Pode acender fogo dentro da barraca? :: Nunca: queima e intoxica | Pode, se for bem pequeno | Pode, com a porta aberta | Pode, se todos ficarem sentados :: A fumaça tem um gás que mata sem cheiro.
 ? 2 Como manter os gravetos secos? :: Guardados sob uma lona, longe do fogo | Espalhados na grama, a noite inteira | Dentro do rio, presos com uma pedra | Embaixo da panela, encostados na brasa :: Separe antes de a chuva chegar.
-? 3 A lenha não pega e todos estão com frio. Qual é a melhor saída? :: Trocar a roupa molhada e avisar o líder | Jogar álcool para acender mais depressa | Dormir com a roupa molhada mesmo assim | Sair sozinho no escuro para buscar lenha :: Roupa seca aquece mais do que teimosia.
+? 3 Choveu, a lenha não pega e todos estão com frio. Qual é a melhor saída? {id:859743} :: Trocar a roupa molhada e avisar o líder | Jogar álcool para acender mais depressa | Dormir com a roupa molhada mesmo assim | Sair sozinho no escuro para buscar lenha :: Roupa seca aquece mais do que teimosia.
 
 L fogoscozinha | Oito fogueiras | AV.10 | Especialidade de Fogueiras e cozinha ao ar livre; Caderno Pioneiro, p. 56; Enciclopédia, 15.12
 SEG
 A Cada fogo, uma função :: Fogo do conselho para reunir. Fogo de caçador e trincheira para cozinhar. Fogo refletor para mandar o calor para um lado.
 A Pedra de rio, não :: Pedra úmida pode estourar no calor.
-P 1 Ligue a fogueira à função. :: Conselho = Reunir o grupo | Caçador = Apoiar a panela | Refletor = Jogar o calor para um lado :: Escolha antes de acender.
+P 1 Ligue cada tipo de fogueira à sua função. {id:0efa1d} :: Conselho = Reunir o grupo | Caçador = Apoiar a panela | Refletor = Jogar o calor para um lado :: Escolha antes de acender.
 ? 1 Como são postas as toras no fogo estrela? :: Com as pontas juntas no centro | Empilhadas em forma de torre | Espalhadas longe umas das outras | Enterradas embaixo da areia :: O desenho lembra uma estrela vista de cima.
-? 2 Por que não usar pedra tirada do rio? :: Pode estourar no calor | Pode apagar o fogo | Pode manchar a panela | Pode atrair peixes :: A água presa dentro vira vapor.
+? 2 Por que não cercar a fogueira com pedra tirada do rio? {id:f1a102} :: Pode estourar no calor | Pode apagar o fogo | Pode manchar a panela | Pode atrair peixes :: A água presa dentro vira vapor.
 ? 2 Por que nem todo lugar permite o fogo de trincheira? :: Cavar pode estragar o solo | Ele faz barulho demais | Ele precisa de energia elétrica | Ele só funciona na praia :: Pergunte ao responsável pelo local.
-O 2 Coloque em ordem para apagar a fogueira. :: Parar de pôr lenha > Jogar água > Mexer as cinzas > Conferir se está tudo frio :: Um adulto confere no fim.
-? 3 Está ventando forte e o mato em volta está seco. O que fazer? :: Não acender e usar outro plano | Acender uma fogueira maior | Acender e ficar bem perto | Acender só depois do jantar :: Uma fagulha basta para um incêndio.
+? 2 Depois de apagar a fogueira, como conferir se dá para ir embora? :: Aproximar a mão e ver se está frio | Olhar de longe se há fumaça | Contar até dez e sair | Cobrir a brasa com folhas :: Se ainda está quente para a mão, está quente para ficar ali: jogue mais água.
+? 3 Vocês iam cozinhar na fogueira, mas venta forte e o mato está seco. O que fazer? {id:caa093} :: Não acender e usar outro plano | Acender uma fogueira maior | Acender e ficar bem perto | Acender só depois do jantar :: Uma fagulha basta para um incêndio.
 
 L cozinhacampo | Chef do acampamento | AV.10 | Especialidade de Fogueiras e cozinha ao ar livre; Caderno Pioneiro, p. 56; Enciclopédia, 15.12
 A Seis refeições :: O cardápio tem seis refeições equilibradas. Uma delas é leve e sem cozinhar, para o dia de caminhada.
 A Longe dos bichos :: Comida fechada, fora da barraca de dormir, e nada de restos no chão.
 ? 1 A especialidade pede um cardápio de acampamento. Com quantas refeições? {id:493e68} :: Seis | Duas | Doze | Vinte :: Depois vem a lista de compras.
 ? 1 Que lanche combina com o dia de caminhada? :: Frutas, castanhas e pão | Sopa quente de panela | Feijoada bem temperada | Sorvete de três sabores :: Leve, sem cozinhar e fácil de levar.
-P 2 Ligue o modo de cozinhar. :: Cozer = Na água | Fritar = Em bastante óleo | Refogar = Em pouco óleo | Assar = No calor seco :: Um acampamento, quatro jeitos.
-? 2 Por que lavar bem pratos e panelas? :: Restos juntam germes e atraem bichos | Panela limpa deixa a comida mais doce | A água fica mais bonita com o sabão | Assim o fogo acende mais depressa :: Lave longe do rio.
-? 2 Onde guardar a comida à noite? :: Fechada, fora da barraca de dormir | Aberta, ao lado do travesseiro | No chão, perto da fogueira | Dentro do saco de dormir :: Cheiro de comida traz visita!
-? 2 O que fazer com o lixo do acampamento? :: Separar e levar de volta | Enterrar perto do rio | Queimar o plástico | Esconder no mato :: Quem trouxe leva.
-? 3 O leite ficou a tarde toda no sol. O que fazer? :: Não beber e avisar a cozinha | Provar um gole para ver se está bom | Misturar com chocolate e servir | Guardar para o dia seguinte :: Comida estragada nem sempre tem gosto ruim.
+P 2 Ligue cada modo de cozinhar ao que se usa. {id:909686} :: Cozer = Na água | Fritar = Em bastante óleo | Refogar = Em pouco óleo | Assar = No calor seco :: Um acampamento, quatro jeitos.
+? 2 No acampamento, por que lavar bem pratos e panelas? {id:d0b666} :: Restos juntam germes e atraem bichos | Panela limpa deixa a comida mais doce | A água fica mais bonita com o sabão | Assim o fogo acende mais depressa :: Lave longe do rio.
+? 2 No acampamento, onde guardar a comida à noite? {id:3c9be1} :: Fechada, fora da barraca de dormir | Aberta, ao lado do travesseiro | No chão, perto da fogueira | Dentro do saco de dormir :: Cheiro de comida traz visita!
+? 2 Como produzir menos lixo na cozinha do acampamento? :: Levar porções certas, sem excesso de embalagem | Queimar os plásticos junto com a lenha | Enterrar as latas perto da barraca | Levar o dobro de comida, por garantia :: Menos embalagem na mala é menos lixo para carregar de volta. Plástico queimado solta fumaça tóxica.
+? 3 No acampamento, o leite ficou a tarde toda no sol. O que fazer? {id:aadabc} :: Não beber e avisar a cozinha | Provar um gole para ver se está bom | Misturar com chocolate e servir | Guardar para o dia seguinte :: Comida estragada nem sempre tem gosto ruim.
 
 L sinaleiro | Mensagem na bandeira | AV.7 | Caderno Pioneiro, p. 45–49; Enciclopédia, 15.13
 A Bandeirola em Morse :: Uma bandeira só. Inclinou para a direita, é ponto. Para a esquerda, é traço. Para a frente, fim de palavra.
 A Trabalho em dupla :: O sinaleiro faz os sinais. O registrador dita e anota.
 A Os combinados :: “K” quer dizer “pode mandar”. “R” quer dizer “recebi”.
-? 1 Na bandeirola, o que é inclinar para a direita? :: Ponto | Traço | Fim da mensagem | Pedido de água :: E para a esquerda, traço.
-P 2 Ligue a pessoa ao trabalho. :: Sinaleiro = Move a bandeira | Registrador = Dita e anota | Observador = Olha com binóculo :: Para longe, três olhos veem melhor.
+? 1 No Morse com bandeirola, o que quer dizer inclinar para a direita? {id:768ef0} :: Ponto | Traço | Fim da mensagem | Pedido de água :: E para a esquerda, traço.
+P 2 Na equipe de sinais com bandeirola, ligue cada pessoa ao trabalho. {id:555d34} :: Sinaleiro = Move a bandeira | Registrador = Dita e anota | Observador = Olha com binóculo :: Para longe, três olhos veem melhor.
 ? 2 Que bandeirola aparece melhor contra o verde das árvores? :: A branca | A verde | A marrom | A preta :: E a vermelha vai bem contra o céu azul.
-? 2 A outra equipe acenou “R”. O que quer dizer? :: Recebi a mensagem | Repita tudo de novo | Retire a bandeira | Rio à frente, cuidado :: Só então o sinaleiro sai da posição.
-? 2 O que vale mais ao mandar sinais? :: Exatidão | Velocidade | Força no braço | Bandeira cara :: A velocidade vem com o treino.
+? 2 Na troca de sinais, a outra equipe acenou “R”. O que quer dizer? {id:8e2f8d} :: Recebi a mensagem | Repita tudo de novo | Retire a bandeira | Rio à frente, cuidado :: Só então o sinaleiro sai da posição.
+? 2 O que vale mais ao mandar mensagens com bandeirola? {id:53e664} :: Exatidão | Velocidade | Força no braço | Bandeira cara :: A velocidade vem com o treino.
 O 2 Duas equipes conversam com bandeiras. Coloque em ordem. {id:1cf100} :: Escolher um lugar aberto > Chamar a outra equipe > Esperar o “K” > Mandar a mensagem > Receber o “R” :: Ninguém fala antes da hora.
-? 3 Você errou uma letra no meio da mensagem. O que fazer? :: Avisar o erro e recomeçar a palavra | Continuar e torcer para dar certo | Culpar o registrador e ir embora | Mandar o resto bem mais depressa :: Assumir o erro salva a mensagem.
+? 3 Você errou uma letra no meio da mensagem com bandeirola. O que fazer? {id:09a202} :: Avisar o erro e recomeçar a palavra | Continuar e torcer para dar certo | Culpar o registrador e ir embora | Mandar o resto bem mais depressa :: Assumir o erro salva a mensagem.
 
 L paratodos | Palavra para todos | AV.7 | Caderno Pioneiro, p. 45 e 50–51; Salmo 23; Mateus 24; Enciclopédia, 15.13
 N Salmos 23:1 :: O SENHOR é o meu pastor; de nada terei falta.
 N Mateus 24:42 :: Portanto, vigiem, porque vocês não sabem em que dia o seu Senhor virá.
 A Libras e Braille :: O caderno sugere Mateus 24 em Libras ou o Salmo 23 em Braille. É a Bíblia nas mãos e nos dedos.
-? 1 Que salmo o caderno sugere em Braille? :: Salmo 23 | Salmo 150 | Salmo 1 | Salmo 91 :: O do bom pastor.
-? 1 Quem é o pastor no Salmo 23? :: O SENHOR | O rei Saul | O profeta Samuel | O irmão de Davi :: Por isso nada falta. :: Salmo 23:1
+? 1 Que salmo o caderno sugere ler em Braille? {id:27c0af} :: Salmo 23 | Salmo 150 | Salmo 1 | Salmo 91 :: O do bom pastor.
+? 2 Por que apresentar um salmo em Libras ou em Braille no clube? :: Para que todos conheçam a Palavra | Para a reunião demorar mais | Para trocar a Bíblia em português | Para guardar segredo dos outros :: Deus fala com todos. Libras e Braille abrem a porta para quem não ouve ou não enxerga.
 ? 2 Sobre o que Jesus fala em Mateus 24? :: Os sinais e a Sua volta | A criação dos animais | A construção da arca | O nascimento de João :: E pede que a gente vigie. :: Mateus 24
-V 1 Sabemos o dia exato da volta de Jesus. :: F :: Ninguém sabe o dia. Por isso, vigiamos. :: Mateus 24:36, 42
+V 1 Jesus nos contou o dia exato da Sua volta. {id:4ae539} :: F :: Ninguém sabe o dia. Por isso, vigiamos. :: Mateus 24:36, 42
 ? 2 Libras é: :: Uma língua com regras próprias | Um conjunto de mímicas soltas | O português falado bem devagar | Um código igual no mundo todo :: O rosto e o movimento também falam.
 ? 2 No Braille, o que indica que a próxima letra é maiúscula? :: Um sinal antes da letra | Uma letra pintada de vermelho | Um ponto muito maior | Um espaço no fim da linha :: Os números também têm sinal próprio. :: Caderno Pioneiro, p. 51
 ? 3 Um menino surdo visita o clube. Como começar? :: Olhar para ele e tentar se comunicar | Falar só com a mãe, como se ele não ouvisse | Gritar bem perto do ouvido dele | Esperar que ele vá embora :: Um “oi” em Libras já abre um sorriso.
@@ -234,31 +234,31 @@ T colecao | Olho de naturalista | floresta | Colecionador do Criador | folha
 L folhas25 | Vinte e cinco folhas | AV.9 | Caderno Pioneiro, p. 52–55; Enciclopédia, 15.10
 A Escolha uma coleção :: 25 folhas de árvores, rochas e minerais, flores silvestres, borboletas e mariposas ou conchas.
 A Foto também vale :: Pode ser por fotografia, exposição ou ao vivo. Fotografar não machuca ninguém.
-? 1 Quantos itens tem a coleção? :: 25 | 5 | 10 | 100 :: Dá para fazer em vários passeios.
+? 1 Quantas folhas ou flores precisa ter a coleção da classe? {id:7214b4} :: 25 | 5 | 10 | 100 :: Dá para fazer em vários passeios.
 ? 1 Qual é o jeito mais gentil de colecionar flores? :: Fotografar | Arrancar com raiz | Pisar para marcar | Cortar o pé inteiro :: A flor fica para os insetos e para o próximo visitante.
-P 2 Ligue a árvore à dica. :: Araucária = Dá pinhão | Jabuticabeira = Fruto no tronco | Buriti = Folha em leque | Ipê-amarelo = Flor amarela :: Quantas você já viu?
-? 2 O que anotar junto da foto da folha? :: Nome, lugar e data | Preço e tamanho da foto | Nome do seu time e a nota | Senha e número do celular :: Naturalista anota tudo.
-? 2 Como se chama a parte larga da folha? :: Limbo | Pecíolo | Raiz | Semente :: O pecíolo é o cabinho.
+P 2 Ligue cada árvore à dica para reconhecê-la. {id:0adb62} :: Araucária = Dá pinhão | Jabuticabeira = Fruto no tronco | Buriti = Folha em leque | Ipê-amarelo = Flor amarela :: Quantas você já viu?
+? 2 Na coleção de folhas, o que anotar junto da foto? {id:1176c6} :: Nome, lugar e data | Preço e tamanho da foto | Nome do seu time e a nota | Senha e número do celular :: Naturalista anota tudo.
+? 2 Como secar uma folha para a coleção sem ela enrolar? :: Entre papéis, com um peso em cima | Dentro de um copo com água | Pendurada no sol forte | Num saco plástico fechado :: O papel puxa a umidade, e o peso deixa a folha lisa. Use folhas já caídas.
 ? 3 Você não sabe se uma planta do mato é venenosa. O que fazer? :: Não pôr na boca e só fotografar | Provar um pedacinho bem pequeno | Dar para um colega experimentar | Esfregar na pele para testar :: Provar para descobrir pode matar.
 
 L pedras25 | Pedras, asas e conchas | AV.9 | Caderno Pioneiro, p. 52–55; Enciclopédia, 15.9 e 15.10
 A Três famílias de rochas :: Ígneas nascem do magma. Sedimentares, de camadas prensadas. Metamórficas mudaram com calor e pressão.
 A Borboleta ou mariposa? :: Em geral, a borboleta voa de dia e tem a ponta da antena mais grossa.
-P 2 Ligue a rocha à família. :: Granito = Ígnea | Arenito = Sedimentar | Mármore = Metamórfica :: Cada uma tem uma história.
+P 2 Ligue cada rocha à sua família. {id:482ae7} :: Granito = Ígnea | Arenito = Sedimentar | Mármore = Metamórfica :: Cada uma tem uma história.
 ? 1 De onde vêm as rochas ígneas? :: Do magma que esfriou | De conchas pintadas | De folhas prensadas | De gelo derretido :: Granito e basalto são exemplos.
 ? 2 Qual é o mineral mais duro da escala de Mohs? :: Diamante | Talco | Quartzo | Calcita :: Ele é o 10. O talco é o 1.
-O 2 Coloque a vida da borboleta em ordem. :: Ovo > Lagarta > Pupa > Adulta :: Isso se chama metamorfose completa.
+? 2 Em geral, como diferenciar uma borboleta de uma mariposa pousada? :: A borboleta junta as asas para cima | A borboleta tem oito pernas | A mariposa não tem antenas | A mariposa nunca voa à noite :: A mariposa costuma pousar de asas abertas e tem antenas em forma de fio ou pena.
 ? 2 Em geral, como é a antena da borboleta? :: Mais grossa na ponta | Cheia de olhos | Curta e quadrada | Presa nas patas :: A da mariposa costuma ser fina ou parecer uma pena.
 ? 2 Rocha e mineral são a mesma coisa? :: Não: a rocha junta minerais | Sim: são dois nomes iguais | Não: a rocha é sempre líquida | Sim: só muda a cor :: O granito, por exemplo, tem quartzo, feldspato e mica.
 ? 3 A praia é área protegida e a concha é linda. O que você leva? :: Uma foto | Só as maiores | Uma para cada amigo | As que couberem no bolso :: Conchas viram casa para outros animais.
-Q 2 Que rocha sou eu? :: Já fui calcário / Mudei com calor e pressão / Escultores gostam de mim :: Mármore | Basalto | Granito | Arenito :: Metamórfica quer dizer “que mudou de forma”.
+Q 2 Que rocha famosa entre os escultores sou eu? {id:fb8e89} :: Já fui calcário / Mudei com calor e pressão / Escultores gostam de mim :: Mármore | Basalto | Granito | Arenito :: Metamórfica quer dizer “que mudou de forma”.
 
 L recreativa | Brincar também é classe | AV.8 | Caderno Pioneiro, p. 52; Enciclopédia, 15.12
 A Uma especialidade nova :: Escolha em Atividades recreativas uma que você ainda não fez.
 A Para que serve :: Lazer bom descansa a mente, junta os amigos e cuida do corpo que Deus deu.
 ? 1 O cartão pede uma especialidade recreativa. Ela precisa ser: {id:d0dc2c} :: Uma que você ainda não fez | A mesma do ano passado | A mais difícil de todas | A que o amigo já terminou :: Hora de tentar algo diferente!
 ? 1 Para que serve um bom lazer? :: Descansar e juntar os amigos | Provar que você é o melhor | Fugir das tarefas de casa | Ficar acordado a noite toda :: Jesus também chamou os discípulos para descansar. :: Marcos 6:31
-? 2 Como escolher bem? :: Ver o que gosto e o que posso aprender | Pegar a primeira da lista sem olhar | Escolher a que dá menos trabalho | Copiar a escolha do colega ao lado :: Converse com seu conselheiro.
+? 2 Como escolher bem uma especialidade recreativa nova? {id:e666ce} :: Ver o que gosto e o que posso aprender | Pegar a primeira da lista sem olhar | Escolher a que dá menos trabalho | Copiar a escolha do colega ao lado :: Converse com seu conselheiro.
 V 1 Quem não é bom num esporte não deve tentar. :: F :: Todo mundo começa do começo.
-? 2 O que olhar antes de uma atividade nova? :: Regras, equipamento e instrutor | A cor do uniforme e o prêmio | O número de fotos que dá | Quem vai perder primeiro :: Segurança deixa a diversão durar.
-? 3 Na aula, um colega erra e todos riem. O que você faz? :: Anima o colega e tenta com ele | Ri baixinho para não chamar atenção | Grava um vídeo para o grupo | Pede para ele sair do time :: Classe também é gentileza.
+? 2 O que olhar antes de começar uma atividade recreativa nova? {id:78c001} :: Regras, equipamento e instrutor | A cor do uniforme e o prêmio | O número de fotos que dá | Quem vai perder primeiro :: Segurança deixa a diversão durar.
+? 3 Na aula de uma atividade nova, um colega erra e todos riem. O que você faz? {id:3ec4e4} :: Anima o colega e tenta com ele | Ri baixinho para não chamar atenção | Grava um vídeo para o grupo | Pede para ele sair do time :: Classe também é gentileza.

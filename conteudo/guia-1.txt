@@ -4,51 +4,51 @@ T votobiblia | Fiel à Palavra | montanha | Voto Cumprido | livro
 L votob1 | Voto de Fidelidade à Bíblia | I.2 | Caderno Guia, p. 5
 A O voto :: “Prometo fidelidade à Bíblia, à sua mensagem de um Salvador crucificado, ressurreto e prestes a vir, doador de vida e liberdade a todos que nEle creem.”
 A Três momentos de Jesus :: Crucificado é o passado. Ressurreto é o presente: Ele vive! Prestes a vir é o futuro.
-? 1 A que prometemos fidelidade nesse voto? :: À Bíblia | Ao clube | À bandeira | À família :: E à mensagem que ela conta.
-? 1 Complete o voto: “um Salvador crucificado, ____ e prestes a vir”. :: ressurreto | coroado | batizado | escolhido :: A cruz não foi o fim.
-O 1 Coloque as palavras do voto na ordem certa. :: Crucificado > Ressurreto > Prestes a vir :: Passado, presente e futuro com Jesus.
-? 2 Segundo o voto, o que Jesus dá a quem crê nEle? :: Vida e liberdade | Fama e riqueza | Força e vitória | Saúde e sorte :: Ele é “doador de vida e liberdade”.
-P 2 Ligue a parte do voto ao texto que fala dela. :: Crucificado = Isaías 53:5 | Ressurreto = Mateus 28:6 | Prestes a vir = Apocalipse 22:20 :: O voto inteiro cabe na Bíblia.
-V 2 O voto diz que a mensagem central da Bíblia é uma lista de regras. :: F :: A mensagem é uma pessoa: Jesus, o Salvador.
-? 2 “Prestes a vir” lembra qual ensino da Bíblia? :: A segunda vinda | O nascimento em Belém | O batismo no Jordão | A entrada em Jerusalém :: Vivemos esperando por Ele.
-? 3 Você repetiu o voto na abertura e não abre a Bíblia há um mês. Qual passo combina com a promessa? :: Ler um trecho hoje e continuar amanhã | Repetir o voto mais alto na próxima vez | Esperar o clube marcar uma leitura | Deixar a Bíblia aberta na estante da sala :: Fidelidade aparece no dia a dia.
+? 2 O Voto de Fidelidade chama Jesus de “Salvador crucificado”. O que Ele fez por nós na cruz? :: Levou os nossos pecados | Mostrou que era forte | Fugiu dos inimigos | Escreveu os mandamentos :: Ele tomou o nosso lugar para nos dar vida. :: 1 Pedro 2:24
+? 1 Complete o Voto de Fidelidade: “um Salvador crucificado, ____ e prestes a vir”. {id:6a02f8} :: ressurreto | coroado | batizado | escolhido :: A cruz não foi o fim.
+? 3 Quem promete fidelidade à Bíblia deixa que ela guie a vida. Qual cena mostra isso? {id:f3da6f} :: Ver o que ela diz antes de decidir | Deixar a Bíblia bonita na estante | Ler só os versículos que me agradam | Seguir o que a maioria está fazendo :: Ser fiel à Bíblia é deixar que ela oriente as escolhas de verdade.
+? 2 Segundo o Voto de Fidelidade, o que Jesus dá a quem crê nEle? {id:d46ae0} :: Vida e liberdade | Fama e riqueza | Força e vitória | Saúde e sorte :: Ele é “doador de vida e liberdade”.
+P 2 Ligue cada parte do Voto de Fidelidade ao texto que fala dela. {id:fc6313} :: Crucificado = Isaías 53:5 | Ressurreto = Mateus 28:6 | Prestes a vir = Apocalipse 22:20 :: O voto inteiro cabe na Bíblia.
+V 2 O Voto de Fidelidade diz que a mensagem central da Bíblia é uma lista de regras. {id:21fb19} :: F :: A mensagem é uma pessoa: Jesus, o Salvador.
+? 2 No Voto de Fidelidade, “prestes a vir” lembra qual ensino da Bíblia? {id:470be9} :: A segunda vinda | O nascimento em Belém | O batismo no Jordão | A entrada em Jerusalém :: Vivemos esperando por Ele.
+? 3 Você repetiu o Voto de Fidelidade na abertura e não abre a Bíblia há um mês. Qual passo combina com a promessa? {id:db2691} :: Ler um trecho hoje e continuar amanhã | Repetir o voto mais alto na próxima vez | Esperar o clube marcar uma leitura | Deixar a Bíblia aberta na estante da sala :: Fidelidade aparece no dia a dia.
 
 L ano7 | Léo e as grandes perguntas | I.3 | Servo de Deus e Amigo de Todos, cap. 5
 A A pergunta de Diego :: No ônibus, Diego pergunta a Léo: para que você vive? Dinheiro e viagem não respondem isso sozinhos.
 A Um passo de cada vez :: Léo não muda num estalo. Ele pensa, conversa, ora e então decide.
-? 1 Que pergunta Diego diz que todos terão de responder um dia? :: Para que eu vivo? | Quanto eu ganho? | Onde eu moro? | O que eu visto? :: É a pergunta que organiza as outras.
-? 2 Diego acha errado ter um negócio e ganhar dinheiro? :: Não, mas pergunta para que ele serve | Sim, porque todo dinheiro estraga a pessoa | Sim, só quem é pastor agrada a Deus | Não, desde que a pessoa fique famosa :: O objetivo muda tudo.
-? 2 Segundo Diego, o que um cientista que ama Jesus não faria? :: Inventar algo para ferir pessoas | Estudar as estrelas e os planetas | Trabalhar com outros cientistas | Fazer perguntas difíceis em sala :: O conhecimento pode servir ou machucar.
-? 2 Que livro da Bíblia foi citado quando o clube falou dos planos de Deus? :: Jeremias | Gênesis | Marcos | Rute :: Alguém lembrou que o verso estava na lista de decorar.
-V 2 Diego diz que Deus força a pessoa a aceitar a amizade dEle. :: F :: Deus respeita a escolha. Ele espera o convite.
-? 2 Como Léo ficou depois de contar tudo a Deus em oração? :: Mais calmo | Mais confuso | Com raiva | Com fome :: Até o quarto escuro pareceu seguro. :: Servo de Deus e Amigo de Todos, cap. 6
-O 2 Como Léo mudou no fim do livro? Coloque em ordem. {id:c3f6b3} :: Vê a briga na escola > Pensa sozinho na represa > Ora no quarto à noite > Ouve o apelo no sábado do lenço :: Cada passo preparou o outro. :: Servo de Deus e Amigo de Todos, cap. 5–6
-? 3 Um amigo diz: “Nada faz sentido, para que estudar?”. O que Diego faria? :: Ouviria com calma e falaria do plano de Deus | Diria que ele está exagerando e mudaria de assunto | Mandaria o amigo parar de pensar nessas coisas | Contaria a conversa para o clube inteiro :: Ouvir vem primeiro. Se a tristeza durar, chame também um adulto.
+? 1 No livro do ano, que pergunta Diego diz que todos terão de responder um dia? {id:b48f41} :: Para que eu vivo? | Quanto eu ganho? | Onde eu moro? | O que eu visto? :: É a pergunta que organiza as outras.
+? 2 No livro do ano, Diego acha errado ter um negócio e ganhar dinheiro? {id:ff4d1b} :: Não, mas pergunta para que ele serve | Sim, porque todo dinheiro estraga a pessoa | Sim, só quem é pastor agrada a Deus | Não, desde que a pessoa fique famosa :: O objetivo muda tudo.
+? 2 Segundo Diego, no livro do ano, o que um cientista que ama Jesus não faria? {id:11777f} :: Inventar algo para ferir pessoas | Estudar as estrelas e os planetas | Trabalhar com outros cientistas | Fazer perguntas difíceis em sala :: O conhecimento pode servir ou machucar.
+? 2 No livro do ano, o clube falou dos planos de Deus. Que livro da Bíblia foi citado? {id:a4e925} :: Jeremias | Gênesis | Marcos | Rute :: Alguém lembrou que o verso estava na lista de decorar.
+V 2 No livro do ano, Diego diz que Deus força a pessoa a aceitar a amizade dEle. {id:52a208} :: F :: Deus respeita a escolha. Ele espera o convite.
+? 2 No livro do ano, como Léo ficou depois de contar tudo a Deus em oração? {id:77f378} :: Mais calmo | Mais confuso | Com raiva | Com fome :: Até o quarto escuro pareceu seguro. :: Servo de Deus e Amigo de Todos, cap. 6
+O 2 Como Léo mudou no fim do livro do ano? Coloque em ordem. {id:c3f6b3} :: Vê a briga na escola > Pensa sozinho na represa > Ora no quarto à noite > Ouve o apelo no sábado do lenço :: Cada passo preparou o outro. :: Servo de Deus e Amigo de Todos, cap. 5–6
+? 3 Um amigo diz: “Nada faz sentido, para que estudar?”. O que Diego, do livro do ano, faria? {id:9a0277} :: Ouviria com calma e falaria do plano de Deus | Diria que ele está exagerando e mudaria de assunto | Mandaria o amigo parar de pensar nessas coisas | Contaria a conversa para o clube inteiro :: Ouvir vem primeiro. Se a tristeza durar, chame também um adulto.
 
 L poder1 | Sermões na campal | I.4 | No Poder do Espírito
 A Uma campal na Austrália :: Em 1895, em Armadale, W. W. Prescott pregou 31 vezes. Os sermões viraram o livro No Poder do Espírito.
 A O assunto de sempre :: Lei, fé, sábado, volta de Jesus: em tudo, Prescott começava e terminava em Cristo.
 N 1 João 2:6 :: quem afirma que permanece nele deve andar como ele andou.
 ? 1 Quem pregou os sermões reunidos em No Poder do Espírito? :: W. W. Prescott | Guilherme Miller | José Bates | Hiram Edson :: Era educador e pregador.
-? 1 Em que país aconteceu a campal de Armadale? :: Austrália | Brasil | Suíça | Canadá :: Foi em 1895, perto de Melbourne.
-? 2 Qual era o centro de todos os sermões de Prescott? :: Jesus Cristo | O fim do mundo | A história da Igreja | As leis do país :: Até ao falar da lei, ele falava de Cristo.
-? 2 Complete: “quem afirma que permanece nele deve ____ como ele andou”. :: andar | falar | cantar | vencer :: Viver perto de Jesus muda os passos. :: 1 João 2:6 {NVI}
-? 2 No livro, o que vem primeiro: ficar ligado a Cristo ou andar como Ele? :: Ficar ligado a Cristo | Andar como Ele andou | Tanto faz a ordem | Nenhum dos dois :: O fruto nasce do galho que está na videira.
-V 2 Para Prescott, aprendemos como Jesus viveu lendo a Palavra. :: V :: Não pelo que imaginamos dEle.
-? 2 Como a fé cresce, segundo o sermão sobre Apocalipse 14:12? :: Quando é usada | Quando é escondida | Quando é comprada | Quando é decorada :: Como um músculo com exercício.
-? 3 Você quer ser paciente como Jesus e vive falhando. O que o livro sugere primeiro? :: Aproximar-se dEle todos os dias | Fingir calma na frente dos outros | Fazer força sem pedir ajuda | Desistir, porque só Ele conseguia :: Primeiro a ligação, depois o fruto.
+? 1 Os sermões de No Poder do Espírito foram pregados na campal de Armadale. Em que país? {id:b4a955} :: Austrália | Brasil | Suíça | Canadá :: Foi em 1895, perto de Melbourne.
+? 2 Qual era o centro de todos os sermões de No Poder do Espírito? {id:0c2bc1} :: Jesus Cristo | O fim do mundo | A história da Igreja | As leis do país :: Até ao falar da lei, ele falava de Cristo.
+? 2 Complete 1 João 2:6: “quem afirma que permanece nele deve ____ como ele andou”. {id:661f52} :: andar | falar | cantar | vencer :: Viver perto de Jesus muda os passos. :: 1 João 2:6 {NVI}
+? 2 Em No Poder do Espírito, o que vem primeiro na vida cristã? {id:250437} :: Ficar ligado a Cristo | Andar como Ele andou | Tanto faz a ordem | Nenhum dos dois :: O fruto nasce do galho que está na videira.
+V 2 Segundo No Poder do Espírito, aprendemos como Jesus viveu lendo a Palavra. {id:e91f7e} :: V :: Não pelo que imaginamos dEle.
+? 2 Em No Poder do Espírito, um sermão fala de Apocalipse 14:12. Como a fé cresce, segundo ele? {id:41de11} :: Quando é usada | Quando é escondida | Quando é comprada | Quando é decorada :: Como um músculo com exercício.
+? 3 Você quer ser paciente como Jesus e vive falhando. O que No Poder do Espírito sugere primeiro? {id:bdb9dc} :: Aproximar-se dEle todos os dias | Fingir calma na frente dos outros | Fazer força sem pedir ajuda | Desistir, porque só Ele conseguia :: Primeiro a ligação, depois o fruto.
 
 L poder2 | Pedra, moeda e jugo | I.4 | No Poder do Espírito
 A Sermões em pedra :: Prescott juntou histórias com pedras: a de Moisés no monte, a de Davi no rio. Todas apontam para Cristo, a Rocha.
 A Deus ou César? :: O governo cuida das ações entre as pessoas. A consciência pertence a Deus.
-? 1 Quem sentou numa pedra enquanto Israel lutava contra Amaleque? :: Moisés | Davi | Elias | Pedro :: Arão e Hur seguravam as mãos dele. :: Êxodo 17:12
-? 1 Quantas pedras lisas Davi escolheu para enfrentar Golias? :: Cinco | Uma | Doze | Sete :: E usou só uma. :: 1 Samuel 17:40
-P 2 Ligue o título do sermão ao assunto. :: Sermões em Pedra = Cristo, a Rocha | O Verbo Se Fez Carne = Jesus vira gente como nós | Deus ou César = Religião e governo | O Grande Conflito = A luta do bem contra o mal :: São quatro dos oito sermões do livro.
-? 2 No sermão “Deus ou César”, o que fica fora do poder do governo? :: A consciência | O trânsito | Os impostos | As estradas :: Ninguém pode obrigar outro a adorar.
+? 2 Na batalha contra Amaleque, por que Arão e Hur seguraram os braços de Moisés? :: Ele ficou cansado | Ele estava ferido | Ele queria fugir | Ele tinha dormido :: Com as mãos erguidas, Israel vencia. Até um grande líder precisa de ajuda. :: Êxodo 17:11–12
+? 2 Diante da espada de Golias, Davi disse em nome de quem lutava. De quem? :: Do SENHOR dos Exércitos | Do rei Saul | Dos seus irmãos | Do profeta Samuel :: A vitória veio de Deus, e não do tamanho da arma. :: 1 Samuel 17:45
+P 2 Ligue cada sermão de Prescott ao assunto. {id:cbe687} :: Sermões em Pedra = Cristo, a Rocha | O Verbo Se Fez Carne = Jesus vira gente como nós | Deus ou César = Religião e governo | O Grande Conflito = A luta do bem contra o mal :: São quatro dos oito sermões do livro.
+? 2 No sermão “Deus ou César”, de Prescott, o que fica fora do poder do governo? {id:c246d7} :: A consciência | O trânsito | Os impostos | As estradas :: Ninguém pode obrigar outro a adorar.
 ? 2 Que sentimento de Satanás começou a guerra no Céu, segundo Prescott? :: Inveja | Medo | Tristeza | Preguiça :: Ele queria o lugar que era de Cristo.
 V 2 Para Prescott, uma lei que obriga todos a ter a mesma religião é uma boa ideia. :: F :: Amor não nasce de ordem. Liberdade religiosa é para todos.
-? 2 Em “Cristo, Nosso Exemplo”, que convite de Jesus é explicado? :: “Vinde a Mim” | “Sai do barco” | “Lança a rede” | “Levanta e anda” :: Está em Mateus 11:28–30.
-? 3 Colegas zombam de um aluno de outra religião. O que combina com “Deus ou César”? :: Defender o direito dele de crer | Rir, já que ele não é da sua fé | Exigir que ele mude de religião | Ficar longe para não se envolver :: Liberdade vale para todo mundo.
+? 2 No sermão “Cristo, Nosso Exemplo”, de Prescott, que convite de Jesus é explicado? {id:62d6ec} :: “Vinde a Mim” | “Sai do barco” | “Lança a rede” | “Levanta e anda” :: Está em Mateus 11:28–30.
+? 3 Colegas zombam de um aluno de outra religião. O que combina com o sermão “Deus ou César”? {id:873842} :: Defender o direito dele de crer | Rir, já que ele não é da sua fé | Exigir que ele mude de religião | Ficar longe para não se envolver :: Liberdade vale para todo mundo.
 
 T anjosigrejas | Recado para as igrejas | noite | Vigia da Esperança | estrela
 L anjos1 | O primeiro anjo | II.1 | Caderno Guia, p. 6–8
@@ -57,64 +57,64 @@ A O primeiro recado :: Boas-novas eternas, hora do juízo e um convite: adorem o
 N Apocalipse 14:7 :: Esse anjo disse em alta voz: ― Temam a Deus e glorifiquem‑no, pois a hora do juízo dele chegou. Adorem aquele que fez os céus, a terra, o mar e as fontes das águas.
 ? 1 Em que capítulo do Apocalipse estão as três mensagens angélicas? :: 14 | 3 | 21 | 1 :: Versículos 6 a 12.
 ? 1 Que nome recebe a mensagem que o primeiro anjo leva? :: Evangelho eterno | Livro selado | Cântico novo | Voz do trovão :: A boa notícia é a mesma desde o começo. :: Apocalipse 14:6
-? 1 Complete: “Adorem aquele que ____ os céus, a terra, o mar e as fontes das águas”. :: fez | viu | mediu | guardou :: É um convite para adorar o Criador. :: Apocalipse 14:7 {NVI}
+? 1 Complete a mensagem do primeiro anjo: “Adorem aquele que ____ os céus, a terra, o mar e as fontes das águas”. {id:12bce2} :: fez | viu | mediu | guardou :: É um convite para adorar o Criador. :: Apocalipse 14:7 {NVI}
 ? 2 Para quem é a mensagem do primeiro anjo? :: Toda nação, tribo, língua e povo | Só os habitantes de Jerusalém | Apenas os reis e governantes | Somente quem já é batizado :: Ninguém fica de fora. :: Apocalipse 14:6
 ? 2 Que mandamento usa palavras parecidas com “fez os céus, a terra, o mar”? :: O do sábado | O do roubo | O dos pais | O da mentira :: O sábado lembra quem nos criou. :: Êxodo 20:11
-? 2 “Temam a Deus”, nesse texto, quer dizer: :: tratar Deus com respeito e amor | ter pavor de Deus | esconder-se de Deus | ficar calado sobre Deus :: Quem respeita chega perto.
-V 2 O juízo é má notícia para quem confia em Jesus. :: F :: Nosso Advogado é o próprio Jesus. :: 1 João 2:1
-? 3 Alguém pergunta se o mundo tem dono. Como a primeira mensagem ajuda? :: Mostra que há um Criador que nos ama | Diz que o mundo surgiu sem motivo | Ensina a data em que tudo acaba | Prova que só alguns foram feitos por Deus :: Ele fez tudo e nos convida a adorá-lo.
+? 2 Na mensagem do primeiro anjo, “Temam a Deus” quer dizer: {id:a1c387} :: tratar Deus com respeito e amor | ter pavor de Deus | esconder-se de Deus | ficar calado sobre Deus :: Quem respeita chega perto.
+? 2 O primeiro anjo anuncia “a hora do seu juízo”. Para os adventistas, esse juízo já começou? :: Sim, no Céu, desde 1844 | Não, só daqui a mil anos | Sim, e terminou em 1900 | Não, porque ele não existe :: Ele acontece antes da volta de Jesus. Quem confia nEle tem um Advogado. :: Apocalipse 14:7; Daniel 8:14
+? 3 Alguém pergunta se o mundo tem dono. Como a mensagem do primeiro anjo ajuda? {id:b93d5c} :: Mostra que há um Criador que nos ama | Diz que o mundo surgiu sem motivo | Ensina a data em que tudo acaba | Prova que só alguns foram feitos por Deus :: Ele fez tudo e nos convida a adorá-lo.
 
 L anjos2 | O segundo e o terceiro | II.1 | Caderno Guia, p. 6–8; Apocalipse 14:8–12
 A Babilônia :: Na Bíblia, Babilônia é símbolo de confusão religiosa: ensinos que tomam o lugar da Palavra de Deus. Não é um xingamento para pessoas.
 A O terceiro recado :: É um alerta sobre adoração. No fim, todos escolhem a quem ser fiéis.
 N Apocalipse 14:12 :: Aqui está a perseverança dos santos, os que obedecem aos mandamentos de Deus e permanecem fiéis a Jesus.
-? 1 O que o segundo anjo anuncia? :: Caiu Babilônia | Nasceu o Rei | Abriu-se o mar | Voltou Elias :: É o fim da confusão. :: Apocalipse 14:8
-O 1 Coloque os recados dos três anjos em ordem. :: Adorem o Criador > Caiu Babilônia > Não adorem a besta :: Convite, aviso e alerta. :: Apocalipse 14:6–11
-? 2 Sobre que assunto é o alerta do terceiro anjo? :: Adoração | Dinheiro | Viagens | Alimentos :: A pergunta é a quem você é fiel. :: Apocalipse 14:9
-? 2 Complete: “os que obedecem aos mandamentos de Deus e permanecem ____ a Jesus”. :: fiéis | perto | iguais | unidos :: Lei e fé andam juntas. :: Apocalipse 14:12 {NVI}
+? 1 O que o segundo anjo de Apocalipse 14 anuncia? {id:067d67} :: Caiu Babilônia | Nasceu o Rei | Abriu-se o mar | Voltou Elias :: É o fim da confusão. :: Apocalipse 14:8
+O 1 Coloque os recados dos três anjos de Apocalipse 14 em ordem. {id:d22525} :: Adorem o Criador > Caiu Babilônia > Não adorem a besta :: Convite, aviso e alerta. :: Apocalipse 14:6–11
+? 2 Sobre que assunto é o alerta do terceiro anjo de Apocalipse 14? {id:bbc833} :: Adoração | Dinheiro | Viagens | Alimentos :: A pergunta é a quem você é fiel. :: Apocalipse 14:9
+? 2 Complete Apocalipse 14:12: “os que obedecem aos mandamentos de Deus e permanecem ____ a Jesus”. {id:4fe66f} :: fiéis | perto | iguais | unidos :: Lei e fé andam juntas. :: Apocalipse 14:12 {NVI}
 ? 2 Que duas marcas têm os santos de Apocalipse 14:12? :: Guardam os mandamentos e têm fé em Jesus | Moram longe das cidades e não falam com ninguém | Sabem o dia da volta e fazem contas | Têm poder político e grandes exércitos :: Obediência que nasce da fé. :: Apocalipse 14:12
 V 2 Babilônia, no Apocalipse, dá licença para desprezar quem é de outra igreja. :: F :: É um símbolo. Deus tem filhos sinceros em toda parte. :: João 10:16
-? 2 O que João vê logo depois das três mensagens? :: Jesus vindo na nuvem | A arca de Noé | O mar aberto | A torre de Babel :: As mensagens preparam o povo para esse dia. :: Apocalipse 14:14
-? 3 Um vídeo usa esses textos para assustar e atacar pessoas. O que faz o Guia? :: Lê a Bíblia e fala com respeito | Compartilha para dar medo em todos | Ataca de volta nos comentários | Para de estudar o Apocalipse :: O evangelho eterno é boa notícia.
+? 2 O que João vê logo depois das mensagens dos três anjos? {id:b8cb77} :: Jesus vindo na nuvem | A arca de Noé | O mar aberto | A torre de Babel :: As mensagens preparam o povo para esse dia. :: Apocalipse 14:14
+? 3 Um vídeo usa as mensagens dos três anjos para assustar e atacar pessoas. O que faz o Guia? {id:a1519d} :: Lê a Bíblia e fala com respeito | Compartilha para dar medo em todos | Ataca de volta nos comentários | Para de estudar o Apocalipse :: O evangelho eterno é boa notícia.
 
 L igrejas1 | Sete cartas: de Éfeso a Tiatira | II.1 | Caderno Guia, p. 8–9; Apocalipse 2
 A Sete igrejas :: Jesus mandou João escrever a sete cidades da Ásia Menor, onde hoje é a Turquia. Cada carta elogia, corrige e promete.
 A Vencedores :: Toda carta termina com um presente para quem vencer.
 N Apocalipse 2:4 :: “No entanto, contra você tenho isto: você abandonou o seu primeiro amor.
 ? 1 A quantas igrejas Jesus mandou cartas no Apocalipse? :: Sete | Três | Doze | Quatro :: Elas ficavam numa mesma região. :: Apocalipse 1:11
-? 1 O que Éfeso tinha abandonado? :: O primeiro amor | O livro da lei | A cidade | Os apóstolos :: Trabalhava muito e amava pouco. :: Apocalipse 2:4 {NVI}
-? 2 Que igreja era pobre em dinheiro, mas rica para Deus? :: Esmirna | Éfeso | Pérgamo | Tiatira :: Ela sofria e continuava fiel. :: Apocalipse 2:9
+? 1 Na carta do Apocalipse, o que a igreja de Éfeso tinha abandonado? {id:5c0d10} :: O primeiro amor | O livro da lei | A cidade | Os apóstolos :: Trabalhava muito e amava pouco. :: Apocalipse 2:4 {NVI}
+? 2 Das igrejas do Apocalipse, qual era pobre em dinheiro, mas rica para Deus? {id:093707} :: Esmirna | Éfeso | Pérgamo | Tiatira :: Ela sofria e continuava fiel. :: Apocalipse 2:9
 ? 2 O que Jesus promete a quem for fiel em Esmirna? :: A coroa da vida | Uma casa nova | O trono de César | Um barco cheio :: Vale mais do que a coroa de um rei. :: Apocalipse 2:10
-P 2 Ligue a igreja à promessa. :: Éfeso = Árvore da vida | Esmirna = Coroa da vida | Pérgamo = Pedra branca | Tiatira = Estrela da manhã :: Cada carta traz um presente. :: Apocalipse 2:7–28
-? 2 Que problema havia em Tiatira? :: Aceitava uma falsa profetisa | Não tinha onde se reunir | Brigava por comida | Perseguia os pobres :: Mesmo com amor e serviço, faltava cuidado com o ensino. :: Apocalipse 2:19–20
-V 2 Em todas as sete cartas Jesus só dá bronca. :: F :: Ele conhece o esforço de cada uma e promete coisas lindas.
-? 3 Seu clube faz mil atividades e ninguém mais ora junto. Qual carta serve? :: Éfeso | Esmirna | Filadélfia | Pérgamo :: É hora de voltar ao primeiro amor. :: Apocalipse 2:4–5
+P 2 Ligue cada igreja do Apocalipse à promessa de Jesus. {id:d4045c} :: Éfeso = Árvore da vida | Esmirna = Coroa da vida | Pérgamo = Pedra branca | Tiatira = Estrela da manhã :: Cada carta traz um presente. :: Apocalipse 2:7–28
+? 2 Na carta do Apocalipse, que problema havia na igreja de Tiatira? {id:fb79fa} :: Aceitava uma falsa profetisa | Não tinha onde se reunir | Brigava por comida | Perseguia os pobres :: Mesmo com amor e serviço, faltava cuidado com o ensino. :: Apocalipse 2:19–20
+V 2 Nas cartas às igrejas do Apocalipse, Jesus só dá bronca. {id:19d649} :: F :: Ele conhece o esforço de cada uma e promete coisas lindas.
+? 3 Seu clube faz mil atividades e ninguém mais ora junto. A carta a qual igreja serve? {id:a0c8ab} :: Éfeso | Esmirna | Filadélfia | Pérgamo :: É hora de voltar ao primeiro amor. :: Apocalipse 2:4–5
 
 L igrejas2 | Sete cartas: de Sardes a Laodiceia | II.1 | Caderno Guia, p. 9; Apocalipse 3
 A Portas :: Em Filadélfia, Jesus abre uma porta. Em Laodiceia, é Ele quem bate à porta.
 A Nem quente nem fria :: Laodiceia achava que não precisava de nada. Esse era o maior problema dela.
 N Apocalipse 3:20 :: Eis que estou à porta e bato. Se alguém ouvir a minha voz e abrir a porta, entrarei e cearei com ele, e ele, comigo.
-? 1 Qual igreja era morna? :: Laodiceia | Filadélfia | Sardes | Éfeso :: Nem fria, nem quente. :: Apocalipse 3:15–16
-? 1 Complete: “Eis que estou à porta e ____”. :: bato | espero | canto | chamo :: Ele não arromba. Ele pede licença. :: Apocalipse 3:20 {NVI}
-? 2 Que igreja tinha fama de viva, mas estava morta? :: Sardes | Esmirna | Tiatira | Filadélfia :: Aparência não é vida. :: Apocalipse 3:1
-? 2 O que Jesus elogia em Filadélfia? :: Guardou a palavra com pouca força | Construiu um templo enorme | Tinha soldados corajosos | Era a cidade mais rica da Ásia :: Pouca força e muita fidelidade. :: Apocalipse 3:8
-P 2 Ligue o remédio de Laodiceia ao que ele resolve. :: Ouro refinado = Pobreza | Vestes brancas = Nudez | Colírio = Cegueira :: Jesus oferece tudo o que faltava. :: Apocalipse 3:17–18
-O 2 Coloque estas seis igrejas em ordem. :: Éfeso > Esmirna > Pérgamo > Tiatira > Sardes > Laodiceia :: Filadélfia fica entre as duas últimas. :: Apocalipse 1:11
-V 2 A carta mais dura termina com Jesus prometendo um lugar no trono. :: V :: Até Laodiceia pode vencer! :: Apocalipse 3:21
+? 1 Das igrejas do Apocalipse, qual era morna, nem fria nem quente? {id:85c3a0} :: Laodiceia | Filadélfia | Sardes | Éfeso :: Nem fria, nem quente. :: Apocalipse 3:15–16
+? 1 Complete o que Jesus disse a Laodiceia: “Eis que estou à porta e ____”. {id:91c517} :: bato | espero | canto | chamo :: Ele não arromba. Ele pede licença. :: Apocalipse 3:20 {NVI}
+? 2 Das igrejas do Apocalipse, qual tinha fama de viva, mas estava morta? {id:a9dd6e} :: Sardes | Esmirna | Tiatira | Filadélfia :: Aparência não é vida. :: Apocalipse 3:1
+? 2 Na carta do Apocalipse, o que Jesus elogia na igreja de Filadélfia? {id:cd9e19} :: Guardou a palavra com pouca força | Construiu um templo enorme | Tinha soldados corajosos | Era a cidade mais rica da Ásia :: Pouca força e muita fidelidade. :: Apocalipse 3:8
+P 2 Jesus ofereceu remédios a Laodiceia. Ligue cada um ao que ele resolve. {id:876887} :: Ouro refinado = Pobreza | Vestes brancas = Nudez | Colírio = Cegueira :: Jesus oferece tudo o que faltava. :: Apocalipse 3:17–18
+O 2 Coloque estas seis igrejas na ordem das cartas do Apocalipse. {id:51f417} :: Éfeso > Esmirna > Pérgamo > Tiatira > Sardes > Laodiceia :: Filadélfia fica entre as duas últimas. :: Apocalipse 1:11
+V 2 A carta a Laodiceia, a mais dura, termina com Jesus prometendo um lugar no trono. {id:088617} :: V :: Até Laodiceia pode vencer! :: Apocalipse 3:21
 ? 3 Você vai à igreja por costume, sem vontade, e acha que está ótimo. Que passo a carta a Laodiceia pede? :: Reconhecer e abrir a porta a Jesus | Fingir animação durante os hinos | Deixar de ir até a vontade voltar | Comparar-se com quem está pior :: Ele já está à porta. :: Apocalipse 3:19–20
 
 L pedras12 | Doze pedras da cidade | II.1 | Caderno Guia, p. 9; Apocalipse 21:14–21
 A Os fundamentos :: O muro da Nova Jerusalém tem doze fundamentos, enfeitados com pedras preciosas. Neles estão os nomes dos doze apóstolos.
 A A lista :: Jaspe, safira, calcedônia, esmeralda, sardônio, sárdio, crisólito, berilo, topázio, crisópraso, jacinto e ametista.
 ? 1 Quantos fundamentos tem o muro da Nova Jerusalém? :: Doze | Sete | Dez | Quatro :: Um para cada apóstolo. :: Apocalipse 21:14
-? 1 Que nomes estão escritos nos fundamentos? :: Os dos doze apóstolos | Os dos doze reis | Os das sete igrejas | Os dos quatro anjos :: Os nomes das tribos ficam nas portas. :: Apocalipse 21:12–14
-? 2 Qual é a primeira pedra da lista? :: Jaspe | Ametista | Topázio | Jacinto :: O próprio muro também é de jaspe. :: Apocalipse 21:18–19
-? 2 Qual é a última pedra da lista? :: Ametista | Safira | Jaspe | Berilo :: Ela fecha a dúzia. :: Apocalipse 21:20
-O 2 Coloque as quatro primeiras pedras em ordem. :: Jaspe > Safira > Calcedônia > Esmeralda :: Decore de quatro em quatro. :: Apocalipse 21:19
-O 2 Coloque as quatro últimas pedras em ordem. :: Topázio > Crisópraso > Jacinto > Ametista :: Falta pouco para completar as doze! :: Apocalipse 21:20
-? 2 De que são feitas as doze portas da cidade? :: Pérolas | Ouro | Prata | Bronze :: Cada porta é uma pérola só. :: Apocalipse 21:21
-V 2 As pedras dos fundamentos são o mesmo que as pedras do peitoral do sumo sacerdote. :: F :: As do peitoral lembram as doze tribos. As da cidade, os doze apóstolos. :: Êxodo 28:21
-? 3 Por que decorar as pedras não é o mais importante nessa visão? :: Porque o melhor da cidade é Deus morar com a gente | Porque a lista muda em cada Bíblia e não vale nada | Porque a cidade é só um conto antigo de João | Porque ninguém vai conseguir entrar nela :: Pedras lindas, presença melhor ainda. :: Apocalipse 21:3
+? 1 Que nomes estão escritos nos fundamentos da Nova Jerusalém? {id:78076f} :: Os dos doze apóstolos | Os dos doze reis | Os das sete igrejas | Os dos quatro anjos :: Os nomes das tribos ficam nas portas. :: Apocalipse 21:12–14
+? 2 Na lista de pedras da Nova Jerusalém, qual é a primeira? {id:5c3b2a} :: Jaspe | Ametista | Topázio | Jacinto :: O próprio muro também é de jaspe. :: Apocalipse 21:18–19
+? 2 Na lista de pedras da Nova Jerusalém, qual é a última? {id:b12b3b} :: Ametista | Safira | Jaspe | Berilo :: Ela fecha a dúzia. :: Apocalipse 21:20
+O 2 Coloque em ordem as quatro primeiras pedras da Nova Jerusalém. {id:c96ea9} :: Jaspe > Safira > Calcedônia > Esmeralda :: Decore de quatro em quatro. :: Apocalipse 21:19
+O 2 Coloque em ordem as quatro últimas pedras da Nova Jerusalém. {id:245c9b} :: Topázio > Crisópraso > Jacinto > Ametista :: Falta pouco para completar as doze! :: Apocalipse 21:20
+? 2 De que são feitas as portas da Nova Jerusalém? {id:5bd597} :: Pérolas | Ouro | Prata | Bronze :: Cada porta é uma pérola só. :: Apocalipse 21:21
+V 2 As pedras da Nova Jerusalém formam uma lista idêntica à do peitoral do sumo sacerdote. {id:4b6df0} :: F :: As do peitoral lembram as doze tribos. As da cidade, os doze apóstolos. :: Êxodo 28:21
+? 3 Por que decorar as pedras não é o mais importante na visão da Nova Jerusalém? {id:6911e5} :: Porque o melhor da cidade é Deus morar com a gente | Porque a lista muda em cada Bíblia e não vale nada | Porque a cidade é só um conto antigo de João | Porque ninguém vai conseguir entrar nela :: Pedras lindas, presença melhor ainda. :: Apocalipse 21:3
 
 T textosguia | Textos para levar | praia | Palavra na Mão | coracao
 L amor13 | O capítulo do amor | II.2 | Caderno Guia, p. 10; 1 Coríntios 13
@@ -122,13 +122,13 @@ A Sem amor, só barulho :: Paulo escreveu para uma igreja que brigava por dons. 
 A Amor é jeito de agir :: Paciente, bondoso, sem inveja. Não é só um sentimento.
 N 1 Coríntios 13:4 :: O amor é paciente, o amor é bondoso. Não inveja, não se vangloria, não se orgulha.
 N 1 Coríntios 13:13 :: Assim, permanecem agora estes três: a fé, a esperança e o amor. O maior destes, porém, é o amor.
-? 1 Complete: “O amor é paciente, o amor é ____”. :: bondoso | forte | esperto | alegre :: Paciência e bondade abrem a lista. :: 1 Coríntios 13:4 {NVI}
+? 1 Complete 1 Coríntios 13:4: “O amor é paciente, o amor é ____”. {id:b60ed1} :: bondoso | forte | esperto | alegre :: Paciência e bondade abrem a lista. :: 1 Coríntios 13:4 {NVI}
 ? 1 Entre fé, esperança e amor, qual é o maior? :: O amor | A fé | A esperança | São iguais :: Os três permanecem, e um se destaca. :: 1 Coríntios 13:13
-? 2 A que Paulo compara quem fala bonito sem amor? :: A um sino que só faz barulho | A uma árvore sem folhas | A um poço seco | A um barco sem remo :: Som alto, coração vazio. :: 1 Coríntios 13:1
-? 2 Complete: “não se ira, não guarda ____”. :: rancor | dinheiro | segredo | domingo :: Amor não faz lista de ofensas. :: 1 Coríntios 13:5 {NVI}
+? 2 Em 1 Coríntios 13, a que Paulo compara quem fala bonito sem amor? {id:ea12b1} :: A um sino que só faz barulho | A uma árvore sem folhas | A um poço seco | A um barco sem remo :: Som alto, coração vazio. :: 1 Coríntios 13:1
+? 2 Complete o que 1 Coríntios 13 diz do amor: “não se ira, não guarda ____”. {id:191424} :: rancor | dinheiro | segredo | domingo :: Amor não faz lista de ofensas. :: 1 Coríntios 13:5 {NVI}
 ? 2 Segundo 1 Coríntios 13, com o que o amor se alegra? :: Com a verdade | Com a injustiça | Com a vingança | Com o elogio :: Mentira nunca foi carinho. :: 1 Coríntios 13:6
 V 2 Dar tudo aos pobres sem amor tem muito valor, segundo Paulo. :: F :: Ele diz que, sem amor, nada disso vale. :: 1 Coríntios 13:3
-P 2 Ligue a atitude à frase do capítulo. :: Esperar o irmão mais lento = É paciente | Elogiar quem ganhou de mim = Não inveja | Esquecer a ofensa = Não guarda rancor :: O capítulo cabe na sua casa.
+P 2 Ligue cada atitude à frase de 1 Coríntios 13. {id:1ddf43} :: Esperar o irmão mais lento = É paciente | Elogiar quem ganhou de mim = Não inveja | Esquecer a ofensa = Não guarda rancor :: O capítulo cabe na sua casa.
 ? 3 Um amigo errou feio e pediu perdão. O que faz quem lê 1 Coríntios 13? :: Perdoa e não usa o erro contra ele | Perdoa, mas lembra do erro toda semana | Conta a todos para ele aprender | Finge que perdoou e se afasta calado :: Perdoar é não guardar a conta. Se foi algo que machuca ou ameaça, procure também um adulto.
 
 L promessa7 | Volte, e eu ouvirei | II.2 | Caderno Guia, p. 10; 2 Crônicas 7:14
@@ -139,24 +139,24 @@ N Apocalipse 22:20 :: Aquele que dá testemunho destas coisas diz: ― Sim, venh
 ? 1 Que rei ouviu a promessa de 2 Crônicas 7:14? :: Salomão | Saul | Josias | Davi :: Foi depois da festa do templo. :: 2 Crônicas 7:12
 O 2 Coloque os passos de 2 Crônicas 7:14 em ordem. :: Humilhar-se > Orar > Buscar a Deus > Deixar o mau caminho :: Depois vêm as respostas de Deus.
 ? 2 Que três coisas Deus promete em 2 Crônicas 7:14? :: Ouvir, perdoar e curar | Ouvir, julgar e punir | Chover, vencer e reinar | Falar, escrever e guiar :: Ele responde a quem volta.
-? 1 Complete: “Sim, venho em ____!”. :: breve | paz | glória | segredo :: É a última promessa de Jesus na Bíblia. :: Apocalipse 22:20 {NVI}
+? 1 Complete a promessa de Jesus em Apocalipse 22:20: “Sim, venho em ____!”. {id:ecd316} :: breve | paz | glória | segredo :: É a última promessa de Jesus na Bíblia. :: Apocalipse 22:20 {NVI}
 ? 2 O que Apocalipse 22:18–19 proíbe? :: Acrescentar ou tirar palavras da profecia | Ler a profecia em voz alta na igreja | Traduzir a profecia para outras línguas | Fazer perguntas sobre a profecia :: Com a Palavra não se mexe.
 ? 2 Em Apocalipse 22:20, como João responde à promessa de Jesus? :: “Vem, Senhor Jesus!” | “Ainda não!” | “Quem és tu?” | “Fala, Senhor!” :: Ele estava com saudade.
-V 2 “Buscar a face de Deus” quer dizer querer estar perto dEle. :: V :: Não é ver um rosto. É procurar a presença.
-? 3 Sua turma quer pedir a bênção de Deus para um projeto, mas dois membros estão brigados. O que o texto ensina? :: Acertar a briga e orar juntos | Orar e deixar a briga para depois | Tirar os dois membros do projeto | Fazer o projeto sem falar com Deus :: Humildade e mudança andam com a oração.
+V 2 Em 2 Crônicas 7:14, “buscar a face de Deus” quer dizer querer estar perto dEle. {id:ee7ac1} :: V :: Não é ver um rosto. É procurar a presença.
+? 3 Sua turma quer pedir a bênção de Deus, mas dois membros estão brigados. O que 2 Crônicas 7:14 ensina? {id:44f979} :: Acertar a briga e orar juntos | Orar e deixar a briga para depois | Tirar os dois membros do projeto | Fazer o projeto sem falar com Deus :: Humildade e mudança andam com a oração.
 
 L combate | Nada nos separa | II.2 | Caderno Guia, p. 10; 2 Timóteo 4:6–7; Romanos 8:38–39
 A Fim da corrida :: Preso em Roma, Paulo olhou para trás sem arrependimento. Tinha guardado a fé.
 A De onde vinha a coragem :: Ele tinha certeza de que nada podia separá-lo do amor de Deus.
 N 2 Timóteo 4:7 :: Combati o bom combate, terminei a corrida, guardei a fé.
 N Romanos 8:38–39 :: Pois estou convencido de que nem a morte, nem a vida, nem os anjos, nem os demônios, nem o presente, nem o futuro, nem poderes, nem altura, nem profundidade, nem ninguém em toda a criação será capaz de nos separar do amor de Deus que está em Cristo Jesus, o nosso Senhor.
-? 1 Complete: “Combati o bom combate, terminei a corrida, guardei a ____”. :: fé | lei | paz | espada :: É o resumo da vida de Paulo. :: 2 Timóteo 4:7 {NVI}
+? 1 Complete o que Paulo escreveu no fim da vida: “Combati o bom combate, terminei a corrida, guardei a ____”. {id:1c48e5} :: fé | lei | paz | espada :: É o resumo da vida de Paulo. :: 2 Timóteo 4:7 {NVI}
 ? 1 Segundo Romanos 8:38–39, o que pode nos separar do amor de Deus em Cristo? :: Nada | A morte | O futuro | Os anjos :: Paulo faz uma lista enorme para dizer isso.
 ? 2 Para quem Paulo escreveu “Combati o bom combate”? :: Timóteo | Tito | Filemom | Barnabé :: Era seu filho na fé. :: 2 Timóteo 1:2
-? 2 Que duas imagens Paulo usa em 2 Timóteo 4:7? :: Luta e corrida | Barco e âncora | Porta e chave | Semente e chuva :: Os leitores conheciam bem os jogos.
-? 2 O que Paulo esperava receber do Senhor? :: A coroa da justiça | Um cargo em Roma | A liberdade no dia seguinte | Uma casa em Tarso :: E não só ele: todos os que amam a vinda de Jesus. :: 2 Timóteo 4:8
-V 2 Paulo estava num palácio confortável quando escreveu 2 Timóteo. :: F :: Estava preso e com frio: pediu até a capa. :: 2 Timóteo 4:13
-Q 2 Quem é? :: Escreveu preso em Roma / Terminou a corrida / Antes, perseguia a igreja :: Paulo | Pedro | João | Tiago :: Começou contra Cristo e terminou por Cristo.
+? 2 Paulo escreveu: “Combati o bom combate, terminei a corrida”. Que duas imagens ele usa? {id:49f87c} :: Luta e corrida | Barco e âncora | Porta e chave | Semente e chuva :: Os leitores conheciam bem os jogos.
+? 2 No fim da vida, o que Paulo esperava receber do Senhor? {id:a44e9d} :: A coroa da justiça | Um cargo em Roma | A liberdade no dia seguinte | Uma casa em Tarso :: E não só ele: todos os que amam a vinda de Jesus. :: 2 Timóteo 4:8
+V 2 Paulo estava num palácio confortável quando escreveu “Combati o bom combate”. {id:109d6a} :: F :: Estava preso e com frio: pediu até a capa. :: 2 Timóteo 4:13
+Q 2 Que pessoa do Novo Testamento sou eu? {id:d9dd5c} :: Escreveu preso em Roma / Terminou a corrida / Antes, perseguia a igreja :: Paulo | Pedro | João | Tiago :: Começou contra Cristo e terminou por Cristo.
 ? 3 Você errou e pensa: “Deus não me ama mais”. Que resposta Romanos 8 dá? :: Nada pode separar você do amor dEle | Ele volta a amar depois de um mês | O amor dEle depende das suas notas | Só quem nunca erra é amado por Ele :: Volte correndo para Ele.
 
 L reino6 | Primeiro o reino | II.2 | Caderno Guia, p. 10; Mateus 6:25–34
@@ -164,13 +164,13 @@ A Um dia de cada vez :: Jesus não disse para não planejar. Disse para não viv
 A A ordem importa :: Quando Deus vem primeiro, o resto encontra seu lugar.
 N Mateus 6:33 :: Busquem, pois, em primeiro lugar o reino de Deus e a sua justiça, e todas essas coisas serão acrescentadas a vocês.
 N Mateus 6:34 :: Portanto, não se preocupem com o amanhã, pois o amanhã trará as suas próprias preocupações. Bastam a cada dia os seus próprios problemas.
-? 1 Complete: “Busquem, pois, em primeiro lugar o ____ de Deus”. :: reino | nome | amor | templo :: Primeiro lugar é primeiro mesmo. :: Mateus 6:33 {NVI}
-? 1 Que animais Jesus usou para falar de confiança em Mateus 6? :: Aves | Ovelhas | Peixes | Camelos :: O Pai cuida delas. :: Mateus 6:26
+? 1 Complete Mateus 6:33: “Busquem, pois, em primeiro lugar o ____ de Deus”. {id:779096} :: reino | nome | amor | templo :: Primeiro lugar é primeiro mesmo. :: Mateus 6:33 {NVI}
+? 2 Em Mateus 6, Jesus pergunta o que a preocupação consegue aumentar na vida. Qual é a resposta? :: Nem uma hora sequer | Um ano de cada vez | Só o tempo de sono | A sabedoria da pessoa :: Preocupar-se demais cansa e não acrescenta nada. Orar e agir ajudam. :: Mateus 6:27
 ? 2 “Todas essas coisas”, em Mateus 6:33, são: :: comida, bebida e roupa | fama, poder e viagens | templos, sinos e altares | provas, notas e diplomas :: O necessário para viver. :: Mateus 6:31–33
-? 2 Que flor Jesus disse que se veste melhor do que Salomão? :: O lírio do campo | A rosa do deserto | A flor de amendoeira | O girassol :: Nem o rei mais rico ganhou dela. :: Mateus 6:28–29
+? 2 Jesus disse que uma flor se veste melhor do que o rei Salomão. Qual? {id:41ab7e} :: O lírio do campo | A rosa do deserto | A flor de amendoeira | O girassol :: Nem o rei mais rico ganhou dela. :: Mateus 6:28–29
 V 2 Não se preocupar com o amanhã é o mesmo que não estudar para a prova. :: F :: Estudar é cuidar do hoje. A ansiedade é que não ajuda.
-P 2 Ligue a preocupação ao que Mateus 6 responde. :: O que vou comer? = Olhe as aves | O que vou vestir? = Olhe os lírios | O que vai ser amanhã? = Viva o dia de hoje :: Jesus respondeu a cada medo.
-? 2 O que muda quando o reino vem em primeiro lugar? :: As outras escolhas se organizam | Os problemas somem para sempre | O dinheiro cai do céu toda semana | A pessoa não precisa trabalhar mais :: Prioridade clara, vida mais leve.
+P 2 Ligue cada preocupação ao que Mateus 6 responde. {id:7f0228} :: O que vou comer? = Olhe as aves | O que vou vestir? = Olhe os lírios | O que vai ser amanhã? = Viva o dia de hoje :: Jesus respondeu a cada medo.
+? 2 Jesus ensina o que buscar em primeiro lugar. O que muda quando fazemos isso? {id:6be3d0} :: As outras escolhas se organizam | Os problemas somem para sempre | O dinheiro cai do céu toda semana | A pessoa não precisa trabalhar mais :: Prioridade clara, vida mais leve.
 ? 3 Prova amanhã, ensaio hoje e a cabeça a mil. O que segue Mateus 6? :: Orar, fazer uma lista e cuidar do hoje | Virar a noite sem dormir e sem orar | Largar tudo, já que Deus vai resolver | Reclamar no grupo até a hora da prova :: Fé e organização combinam. Se o aperto não passar, fale com alguém de confiança.
 
 T donsesp | Presentes para servir | floresta | Mãos do Corpo | folha
@@ -180,12 +180,12 @@ A Quem escolhe :: O Espírito distribui como quer. Ninguém tem todos, e ningué
 N 1 Coríntios 12:7 :: A cada um, porém, é dada a manifestação do Espírito, visando ao bem comum.
 N 1 Coríntios 12:11 :: Todas essas coisas, porém, são realizadas pelo mesmo e único Espírito, e ele as distribui a cada um como quer.
 ? 1 Quem distribui os dons espirituais? :: O Espírito Santo | O pastor | O diretor do clube | Cada pessoa escolhe :: Ele sabe onde cada um serve melhor. :: 1 Coríntios 12:11
-? 1 Complete: “visando ao bem ____”. :: comum | próprio | maior | futuro :: O dom é seu, o benefício é de todos. :: 1 Coríntios 12:7 {NVI}
-? 2 Qual é a diferença entre fruto e dom do Espírito? :: Fruto é caráter; dom é capacidade | Fruto é para adulto; dom é para criança | Fruto se compra; dom se ganha | Fruto passa; dom também passa :: O fruto é um só para todos. Os dons variam. :: Gálatas 5:22–23; 1 Coríntios 12:4
+? 1 Complete 1 Coríntios 12:7: os dons são dados “visando ao bem ____”. {id:8f1252} :: comum | próprio | maior | futuro :: O dom é seu, o benefício é de todos. :: 1 Coríntios 12:7 {NVI}
+? 3 Uma pessoa prega muito bem e trata mal a família. O que falta a ela? :: O fruto do Espírito | Um dom mais importante | Um microfone melhor | Mais gente ouvindo :: O dom mostra o que ela faz. O fruto mostra quem ela é. Precisamos dos dois.
 V 2 Quem não tem o dom de ensinar vale menos na igreja. :: F :: Dons são diferentes. O valor é igual.
 ? 2 Para que Deus deu dons à igreja, segundo Efésios 4:12? :: Preparar o povo para servir | Decidir quem é o melhor | Encher o templo de música | Escolher quem manda :: E assim o corpo de Cristo cresce. :: Efésios 4:11–12
 ? 2 Segundo Filipenses 2:13, quem age em nós para querer e fazer o bem? :: Deus | O costume | A torcida | A sorte :: Até a vontade boa vem dEle. :: Filipenses 2:13
-? 2 Como descobrir o seu dom? :: Orando, servindo e ouvindo quem conhece você | Fazendo um sorteio com a unidade | Copiando o dom do amigo mais popular | Esperando sentado até completar 18 anos :: O dom aparece quando a gente ajuda.
+? 2 Como descobrir o seu dom espiritual? {id:086404} :: Orando, servindo e ouvindo quem conhece você | Fazendo um sorteio com a unidade | Copiando o dom do amigo mais popular | Esperando sentado até completar 18 anos :: O dom aparece quando a gente ajuda.
 ? 3 Você queria cantar, mas todos dizem que você é ótimo em ouvir as pessoas. O que fazer? :: Usar esse dom e agradecer por ele | Insistir em ser a voz principal | Dizer que ouvir não serve para nada | Ficar com inveja de quem canta :: Um bom ouvido já salvou muita gente.
 
 L dons2 | Listas de dons | II.3 | Caderno Guia, p. 11–12
@@ -193,64 +193,64 @@ A Três listas :: Romanos 12, 1 Coríntios 12 e Efésios 4. Elas não são iguai
 A Dom na prática :: Ensinar, contribuir, liderar, mostrar misericórdia, animar, servir. Tudo isso é dom.
 N 1 Coríntios 12:4 :: Há diferentes tipos de dons, mas um mesmo Espírito.
 ? 1 Qual destes é um dom listado em Romanos 12? :: Ensino | Velocidade | Beleza | Riqueza :: Também estão lá o serviço e a misericórdia. :: Romanos 12:6–8
-? 1 Complete: “Há diferentes tipos de dons, mas um mesmo ____”. :: Espírito | caminho | povo | desejo :: Muitos presentes, um só Doador. :: 1 Coríntios 12:4 {NVI}
-P 2 Ligue o dom à cena. :: Misericórdia = Cuidar de um doente com carinho | Ensino = Explicar a lição de um jeito claro | Liderança = Organizar a equipe com zelo | Contribuição = Repartir com alegria :: Dons cabem no dia a dia. :: Romanos 12:6–8
-? 2 Quais funções Efésios 4:11 cita? :: Apóstolos, profetas, evangelistas, pastores e mestres | Reis, juízes, soldados, levitas e porteiros | Cantores, músicos, poetas, atores e pintores | Pescadores, tecelões, ferreiros e carpinteiros :: Todas servem para preparar os outros. :: Efésios 4:11
-? 2 Que dom ajuda a perceber se um ensino vem de Deus? :: Discernimento | Cura | Línguas | Milagres :: É citado em 1 Coríntios 12. :: 1 Coríntios 12:10
-? 2 Como deve contribuir quem tem esse dom, segundo Romanos 12:8? :: Com generosidade | Com tristeza | Com propaganda | Com pressa :: Dar bem é dar de coração. :: Romanos 12:8
+? 1 Complete 1 Coríntios 12:4: “Há diferentes tipos de dons, mas um mesmo ____”. {id:f529a0} :: Espírito | caminho | povo | desejo :: Muitos presentes, um só Doador. :: 1 Coríntios 12:4 {NVI}
+P 2 Ligue cada dom espiritual à cena. {id:2979c4} :: Misericórdia = Cuidar de um doente com carinho | Ensino = Explicar a lição de um jeito claro | Liderança = Organizar a equipe com zelo | Contribuição = Repartir com alegria :: Dons cabem no dia a dia. :: Romanos 12:6–8
+? 2 Que funções na igreja Efésios 4:11 cita? {id:c45d29} :: Apóstolos, profetas, evangelistas, pastores e mestres | Reis, juízes, soldados, levitas e porteiros | Cantores, músicos, poetas, atores e pintores | Pescadores, tecelões, ferreiros e carpinteiros :: Todas servem para preparar os outros. :: Efésios 4:11
+? 2 Que dom espiritual ajuda a perceber se um ensino vem de Deus? {id:e18918} :: Discernimento | Cura | Línguas | Milagres :: É citado em 1 Coríntios 12. :: 1 Coríntios 12:10
+? 2 Segundo Romanos 12:8, como deve contribuir quem tem esse dom? {id:e8214b} :: Com generosidade | Com tristeza | Com propaganda | Com pressa :: Dar bem é dar de coração. :: Romanos 12:8
 V 2 Encorajar pessoas também é dom do Espírito. :: V :: Uma palavra na hora certa levanta alguém. :: Romanos 12:8
-? 3 Na unidade, um organiza, outro anima e outro conserta tudo. Como usar isso? :: Dar a cada um a tarefa que combina com o dom | Mandar todos fazerem as três coisas por igual | Escolher só o que organiza e dispensar os outros | Trocar as tarefas todo dia por sorteio :: Juntos, eles vão longe.
+? 3 Na unidade, um organiza, outro anima e outro conserta tudo. Como usar esses dons? {id:bd61ad} :: Dar a cada um a tarefa que combina com o dom | Mandar todos fazerem as três coisas por igual | Escolher só o que organiza e dispensar os outros | Trocar as tarefas todo dia por sorteio :: Juntos, eles vão longe.
 
 L dons3 | Dons em ação | II.3 | Caderno Guia, p. 12
 A Gente de verdade :: Em Atos, os dons aparecem no meio da vida: numa discussão, numa fome, numa cidade nova.
 A Dom não se compra :: Simão, o mago, ofereceu dinheiro pelo poder do Espírito. Pedro disse não.
 ? 1 Em que festa os seguidores de Jesus falaram outras línguas? :: Pentecostes | Páscoa | Tabernáculos | Purim :: Cada visitante ouviu na sua própria língua. :: Atos 2:1–11
-? 2 Que profeta avisou sobre uma grande fome? :: Ágabo | Natã | Joel | Elias :: E a igreja mandou ajuda. :: Atos 11:27–30
-P 2 Ligue a pessoa ao dom que aparece na história. :: Estêvão = Sabedoria ao falar | Ágabo = Profecia | Filipe = Evangelismo | Pedro = Discernimento :: Dons diferentes, a mesma missão. :: Atos 6:10; 11:28; 8:5–6; 8:20–23
-? 2 O que Simão, o mago, tentou comprar? :: O poder do Espírito | Um barco de pesca | A liberdade de Pedro | Um lugar no templo :: Dom é presente. Não tem preço. :: Atos 8:18–20
+? 2 Em Atos 11, que profeta avisou sobre uma grande fome? {id:b7cb94} :: Ágabo | Natã | Joel | Elias :: E a igreja mandou ajuda. :: Atos 11:27–30
+P 2 Ligue cada pessoa de Atos ao dom que aparece na história. {id:56ef87} :: Estêvão = Sabedoria ao falar | Ágabo = Profecia | Filipe = Evangelismo | Pedro = Discernimento :: Dons diferentes, a mesma missão. :: Atos 6:10; 11:28; 8:5–6; 8:20–23
+? 2 Simão, o mago, quis pagar pelo poder do Espírito. O que Pedro respondeu? :: O dom de Deus não se compra | O preço seria bem maior | Só os magos podiam receber | Ele devia pagar a Filipe :: Pedro o chamou ao arrependimento. Dom é presente, não mercadoria. :: Atos 8:20–22
 ? 2 Em que cidade Filipe pregou e muita gente ouviu com atenção? :: Samaria | Roma | Corinto | Atenas :: Houve grande alegria ali. :: Atos 8:5–8
 ? 2 Ao escrever sobre quem morreu, em 1 Tessalonicenses 4, que dom Paulo usou? :: Encorajar | Curar | Falar línguas | Contribuir :: Ele termina pedindo que se consolem. :: 1 Tessalonicenses 4:18
-V 2 No Pentecostes, as línguas serviram para que todos entendessem a mensagem. :: V :: Cada um ouviu as maravilhas de Deus na própria língua. :: Atos 2:8–11
-? 3 Alguém cobra dinheiro prometendo um milagre. Que história mostra o erro? :: Pedro e Simão, o mago | Paulo e Silas na prisão | Filipe e o etíope | Ágabo e a fome :: O que Deus dá de graça não se vende. :: Atos 8:20
+V 2 Em Atos 2, as línguas serviram para que todos entendessem a mensagem. {id:adcfc4} :: V :: Cada um ouviu as maravilhas de Deus na própria língua. :: Atos 2:8–11
+? 3 Alguém cobra dinheiro prometendo um milagre. Que história de Atos mostra o erro? {id:26acc1} :: Pedro e Simão, o mago | Paulo e Silas na prisão | Filipe e o etíope | Ágabo e a fome :: O que Deus dá de graça não se vende. :: Atos 8:20
 
 L dons4 | Um corpo só | II.3 | Caderno Guia, p. 12–13
 A O corpo :: Paulo compara a igreja a um corpo. O olho não pode dizer à mão: “Não preciso de você”.
 A Dor e alegria :: No corpo, ninguém sofre sozinho e ninguém comemora sozinho.
 N 1 Coríntios 12:26 :: Se um membro sofre, todos os outros sofrem com ele; se um membro é honrado, todos os outros se alegram com ele.
 N Romanos 12:5 :: assim, em Cristo, nós, que somos muitos, formamos um só corpo, e cada membro está ligado a todos os outros.
-? 1 A que Paulo compara a igreja em 1 Coríntios 12? :: A um corpo | A um navio | A um exército | A uma torre :: Muitas partes, uma vida só. :: 1 Coríntios 12:12
-? 1 Complete: “Se um membro sofre, todos os outros ____ com ele”. :: sofrem | falam | andam | lutam :: Ninguém fica sozinho na dor. :: 1 Coríntios 12:26 {NVI}
+? 2 Em 1 Coríntios 12, quem decide o lugar de cada parte no corpo? :: Deus, como Ele quis | O membro mais forte | Cada parte escolhe o seu | A cabeça de cada um :: Deus colocou cada membro no corpo como quis. O seu lugar não é por acaso. :: 1 Coríntios 12:18
+? 1 Complete 1 Coríntios 12:26: “Se um membro sofre, todos os outros ____ com ele”. {id:6ad620} :: sofrem | falam | andam | lutam :: Ninguém fica sozinho na dor. :: 1 Coríntios 12:26 {NVI}
 ? 2 Quem é a cabeça do corpo que é a igreja? :: Cristo | Pedro | Paulo | O pastor local :: A direção vem dEle. :: Colossenses 1:18
-? 2 O que o olho não pode dizer à mão? :: “Não preciso de você” | “Vamos trabalhar” | “Obrigado” | “Estou vendo” :: Todas as partes fazem falta. :: 1 Coríntios 12:21
-V 2 As partes do corpo que parecem mais fracas são indispensáveis. :: V :: Paulo diz exatamente isso. :: 1 Coríntios 12:22
-? 2 O que acontece se todos quiserem ser “boca” no clube? :: Faltam ouvidos, mãos e pés | O clube fica mais unido | O trabalho anda mais rápido | Ninguém percebe diferença :: Corpo de uma parte só não funciona. :: 1 Coríntios 12:17–19
-P 2 Ligue a parte do corpo ao serviço no clube. :: Mãos = Montar as barracas | Ouvidos = Escutar quem está triste | Pés = Visitar quem faltou | Boca = Contar uma história :: E você, que parte é?
-? 3 Uma pessoa da unidade perdeu a avó. O que faz um corpo de verdade? :: Fica perto, ora e ajuda no que precisar | Deixa quieto para não incomodar nunca | Manda uma figurinha e segue o assunto | Espera ela voltar sorrindo sozinha :: “Todos os outros sofrem com ele.”
+? 2 Na comparação do corpo, em 1 Coríntios 12, o que o olho não pode dizer à mão? {id:f2d8c0} :: “Não preciso de você” | “Vamos trabalhar” | “Obrigado” | “Estou vendo” :: Todas as partes fazem falta. :: 1 Coríntios 12:21
+V 2 Segundo 1 Coríntios 12, as partes do corpo que parecem mais fracas são indispensáveis. {id:498d39} :: V :: Paulo diz exatamente isso. :: 1 Coríntios 12:22
+? 2 A igreja é como um corpo. O que acontece se todos quiserem ser “boca” no clube? {id:645eeb} :: Faltam ouvidos, mãos e pés | O clube fica mais unido | O trabalho anda mais rápido | Ninguém percebe diferença :: Corpo de uma parte só não funciona. :: 1 Coríntios 12:17–19
+P 2 Ligue cada parte do corpo ao serviço no clube. {id:6d4403} :: Mãos = Montar as barracas | Ouvidos = Escutar quem está triste | Pés = Visitar quem faltou | Boca = Contar uma história :: E você, que parte é?
+? 3 Alguém da unidade perdeu a avó. O que faz um grupo que age como um só corpo? {id:746c71} :: Fica perto, ora e ajuda no que precisar | Deixa quieto para não incomodar nunca | Manda uma figurinha e segue o assunto | Espera ela voltar sorrindo sozinha :: “Todos os outros sofrem com ele.”
 
 T santuariog | O santuário | deserto | Perto do Trono | fogo
 L sant1 | A planta do santuário | II.4 | Caderno Guia, p. 14–15; Êxodo 40
 A Deus no meio do povo :: No deserto, Deus pediu uma tenda especial. Ela tinha pátio, Lugar Santo e Lugar Santíssimo.
 A Do lado de fora para dentro :: Altar, bacia, tenda, véu, arca. Cada passo leva para mais perto de Deus.
 N Êxodo 25:8 :: ― Depois, farão um santuário para mim, e habitarei no meio deles.
-? 1 Complete: “farão um santuário para mim, e ____ no meio deles”. :: habitarei | cantarei | lutarei | passarei :: Deus quer morar perto. :: Êxodo 25:8 {NVI}
-? 1 Em quantas partes se dividia o santuário, contando o pátio? :: Três | Duas | Sete | Doze :: Pátio, Lugar Santo e Lugar Santíssimo.
-O 2 Você entra no santuário. Coloque o caminho em ordem, de fora para dentro. {id:107c31} :: Altar do sacrifício > Bacia com água > Lugar Santo > Véu > Lugar Santíssimo :: É o caminho para perto de Deus. :: Êxodo 40:3–8
-P 2 Ligue o móvel ao lugar. :: Altar do sacrifício = Pátio | Candelabro = Lugar Santo | Arca da aliança = Lugar Santíssimo :: Cada peça tinha seu endereço. :: Êxodo 40:3–7
-? 2 Quais móveis ficavam no Lugar Santo? :: Mesa, candelabro e altar do incenso | Arca, bacia e altar do sacrifício | Trono, espada e coroa | Cama, mesa e cadeira :: Eram três. :: Êxodo 40:22–27
+? 1 Complete o que Deus disse a Moisés: “farão um santuário para mim, e ____ no meio deles”. {id:a261b8} :: habitarei | cantarei | lutarei | passarei :: Deus quer morar perto. :: Êxodo 25:8 {NVI}
+? 1 Contando o pátio, em quantas partes se dividia o santuário do deserto? {id:0ed298} :: Três | Duas | Sete | Doze :: Pátio, Lugar Santo e Lugar Santíssimo.
+O 2 Você entra no santuário do deserto. Coloque o caminho em ordem, de fora para dentro. {id:107c31} :: Altar do sacrifício > Bacia com água > Lugar Santo > Véu > Lugar Santíssimo :: É o caminho para perto de Deus. :: Êxodo 40:3–8
+P 2 Ligue cada móvel do santuário ao seu lugar. {id:c94934} :: Altar do sacrifício = Pátio | Candelabro = Lugar Santo | Arca da aliança = Lugar Santíssimo :: Cada peça tinha seu endereço. :: Êxodo 40:3–7
+? 2 Que móveis ficavam no Lugar Santo do santuário? {id:a7187f} :: Mesa, candelabro e altar do incenso | Arca, bacia e altar do sacrifício | Trono, espada e coroa | Cama, mesa e cadeira :: Eram três. :: Êxodo 40:22–27
 ? 2 O que ficava dentro da arca da aliança? :: As tábuas da Lei | As vestes do rei | As pedras de Davi | O óleo do candelabro :: A Lei ficava no centro. :: Êxodo 25:16
-V 2 Qualquer israelita podia entrar no Lugar Santíssimo. :: F :: Só o sumo sacerdote, uma vez por ano. :: Hebreus 9:7
+V 2 Qualquer israelita podia entrar no Lugar Santíssimo do santuário. {id:216150} :: F :: Só o sumo sacerdote, uma vez por ano. :: Hebreus 9:7
 ? 3 O que a planta do santuário mostra sobre Deus? :: Ele quer estar perto e abre o caminho | Ele mora longe e prefere distância | Ele só recebe quem já é perfeito | Ele gosta de prédios muito luxuosos :: “Habitarei no meio deles.”
 
 L sant2 | Tudo aponta para Jesus | II.4 | Caderno Guia, p. 15–16
 A Aula com objetos :: Pão, luz, água, cordeiro. O povo via coisas do dia a dia e aprendia sobre o Salvador que viria.
 A O propiciatório :: Era a tampa de ouro da arca, com dois querubins. Lembra a misericórdia de Deus sobre a Lei.
-? 1 O que o cordeiro do sacrifício representava? :: Jesus, morto por nós | A riqueza do povo | A força de um rei | A comida da festa :: João Batista disse isso com todas as letras. :: João 1:29
-P 2 Ligue o móvel ao que Jesus disse de Si. :: Candelabro = Luz do mundo | Mesa dos pães = Pão da vida | Bacia com água = Água viva :: Ele é o sentido de tudo. :: João 8:12; 6:35; 4:14
-? 2 O que a fumaça do incenso lembrava? :: A oração | A guerra | A colheita | O sono :: Subia como as preces do povo. :: Salmos 141:2; Apocalipse 8:3–4
-? 2 O que era o propiciatório? :: A tampa da arca | A porta do pátio | A túnica do sacerdote | A mesa dos pães :: Ali ficavam os dois querubins. :: Êxodo 25:17–22
-? 2 Quando a pessoa trazia o cordeiro e confessava o pecado, o que aprendia? :: Que outro tomaria seu lugar | Que o pecado não era sério | Que podia pagar com moedas | Que o sacerdote era perfeito :: O inocente no lugar do culpado. :: Levítico 4:32–35
+? 1 No santuário, o que o cordeiro do sacrifício representava? {id:1b9e47} :: Jesus, morto por nós | A riqueza do povo | A força de um rei | A comida da festa :: João Batista disse isso com todas as letras. :: João 1:29
+P 2 Ligue cada móvel do santuário ao que Jesus disse de Si. {id:6b63b3} :: Candelabro = Luz do mundo | Mesa dos pães = Pão da vida | Bacia com água = Água viva :: Ele é o sentido de tudo. :: João 8:12; 6:35; 4:14
+? 2 No santuário, o que a fumaça do incenso lembrava? {id:a539ca} :: A oração | A guerra | A colheita | O sono :: Subia como as preces do povo. :: Salmos 141:2; Apocalipse 8:3–4
+? 2 No santuário, o que era o propiciatório? {id:247ba9} :: A tampa da arca | A porta do pátio | A túnica do sacerdote | A mesa dos pães :: Ali ficavam os dois querubins. :: Êxodo 25:17–22
+? 2 No santuário, a pessoa trazia o cordeiro e confessava o pecado. O que aprendia? {id:a6476b} :: Que outro tomaria seu lugar | Que o pecado não era sério | Que podia pagar com moedas | Que o sacerdote era perfeito :: O inocente no lugar do culpado. :: Levítico 4:32–35
 V 2 Justificação é Deus nos tratar como justos por causa de Jesus. :: V :: O mérito é dEle, o presente é nosso. :: Romanos 5:1
-Q 2 Que móvel é? :: Ficava no Lugar Santo / Tinha sete lâmpadas / Nunca devia ficar apagado :: Candelabro | Arca | Bacia | Mesa :: Jesus é a luz do mundo. :: Êxodo 25:37; 27:20
+Q 2 Que móvel do santuário sou eu? {id:32398b} :: Ficava no Lugar Santo / Tinha sete lâmpadas / Nunca devia ficar apagado :: Candelabro | Arca | Bacia | Mesa :: Jesus é a luz do mundo. :: Êxodo 25:37; 27:20
 ? 3 Um amigo diz que o santuário é assunto velho. Que resposta ajuda? :: Mostrar que cada peça conta sobre Jesus | Dizer que ele precisa decorar as medidas | Concordar, porque só o Novo Testamento vale | Contar que era só uma tenda de viagem :: Quem entende o santuário entende melhor a cruz.
 
 L sant3 | O Dia da Expiação | II.4 | Caderno Guia, p. 16; Levítico 16
@@ -258,35 +258,35 @@ A Uma vez por ano :: Nesse dia, o santuário era purificado e o povo pensava na 
 A Dois bodes :: Um era oferecido ao Senhor. O outro era levado para longe, no deserto.
 N Salmos 103:12 :: como o oriente está longe do ocidente, assim ele afasta para longe de nós as nossas transgressões.
 ? 1 Quantas vezes por ano o sumo sacerdote entrava no Lugar Santíssimo? :: Uma | Sete | Doze | Todo sábado :: Era o Dia da Expiação. :: Hebreus 9:7
-? 1 Quantos bodes eram usados no ritual do povo naquele dia? :: Dois | Um | Sete | Dez :: Cada um tinha um papel. :: Levítico 16:7–10
-? 2 O que acontecia com o bode que não era sacrificado? :: Era levado ao deserto | Era vendido na feira | Ficava no pátio | Voltava ao dono :: Mostrava o pecado indo embora de vez. :: Levítico 16:21–22
-? 2 Complete: “como o oriente está longe do ____, assim ele afasta para longe de nós as nossas transgressões”. :: ocidente | templo | deserto | mar :: Essa distância não acaba nunca. :: Salmos 103:12 {NVI}
-? 2 Que roupa o sumo sacerdote usava para entrar no Santíssimo nesse dia? :: Linho branco simples | Armadura de bronze | Manto de rei | Pele de ovelha :: Branco fala de pureza. :: Levítico 16:4
+? 1 No Dia da Expiação, quantos bodes eram usados no ritual do povo? {id:5544f8} :: Dois | Um | Sete | Dez :: Cada um tinha um papel. :: Levítico 16:7–10
+? 2 No Dia da Expiação, o que acontecia com o bode que não era sacrificado? {id:bed9ca} :: Era levado ao deserto | Era vendido na feira | Ficava no pátio | Voltava ao dono :: Mostrava o pecado indo embora de vez. :: Levítico 16:21–22
+? 2 Complete o Salmo 103:12: “como o oriente está longe do ____, assim ele afasta para longe de nós as nossas transgressões”. {id:8e6557} :: ocidente | templo | deserto | mar :: Essa distância não acaba nunca. :: Salmos 103:12 {NVI}
+? 2 No Dia da Expiação, que roupa o sumo sacerdote usava para entrar no Santíssimo? {id:a241ba} :: Linho branco simples | Armadura de bronze | Manto de rei | Pele de ovelha :: Branco fala de pureza. :: Levítico 16:4
 V 2 O Dia da Expiação era um dia comum de trabalho. :: F :: O povo parava tudo e se voltava para Deus. :: Levítico 16:29–31
 O 2 Coloque em ordem o que acontecia no Dia da Expiação. {id:6d2064} :: O sacerdote veste o linho > Um bode é oferecido > O sangue é levado ao Santíssimo > O outro bode vai ao deserto :: Perdão e limpeza completa. :: Levítico 16:4–22
-? 3 Você já confessou um erro a Deus e continua se castigando. O que o segundo bode ensina? :: O pecado perdoado foi levado embora | O pecado volta todo ano para cobrar | É preciso pagar o erro com sofrimento | Deus perdoa, mas anota para depois :: Ele não guarda para jogar na sua cara. :: Salmos 103:12
+? 3 Você já confessou um erro a Deus e continua se castigando. O que ensina o segundo bode do Dia da Expiação? {id:e15450} :: O pecado perdoado foi levado embora | O pecado volta todo ano para cobrar | É preciso pagar o erro com sofrimento | Deus perdoa, mas anota para depois :: Ele não guarda para jogar na sua cara. :: Salmos 103:12
 
 L sant4 | As roupas do sacerdote | II.4 | Caderno Guia, p. 17; Êxodo 28
 A Para dignidade e beleza :: As roupas mostravam que servir a Deus é coisa séria e bonita.
 A O povo no coração :: No peitoral havia doze pedras com os nomes das tribos. O sumo sacerdote levava todos junto ao peito.
 ? 1 Quantas pedras havia no peitoral do sumo sacerdote? :: Doze | Sete | Quatro | Dez :: Uma para cada tribo de Israel. :: Êxodo 28:21
-? 2 O que enfeitava a barra do manto azul? :: Romãs e sininhos | Folhas e penas | Estrelas e luas | Conchas e pérolas :: O som avisava que ele estava servindo. :: Êxodo 28:33–35
+? 2 O que enfeitava a barra do manto do sumo sacerdote? {id:352cbb} :: Romãs e sininhos | Folhas e penas | Estrelas e luas | Conchas e pérolas :: O som avisava que ele estava servindo. :: Êxodo 28:33–35
 ? 2 De que cor era o manto do sumo sacerdote usado com o colete? :: Azul | Preto | Verde | Amarelo :: Era feito numa peça só. :: Êxodo 28:31–32
-? 2 O que estava escrito na placa de ouro da testa? :: “Consagrado ao Senhor” | “Rei de Israel” | “Filho de Arão” | “Louvado seja o rei” :: Algumas Bíblias dizem “Santidade ao Senhor”. :: Êxodo 28:36
-P 2 Ligue a peça ao detalhe. :: Peitoral = Doze pedras | Manto = Sininhos na barra | Turbante = Placa de ouro :: Tudo tinha um recado. :: Êxodo 28:15–39
+? 2 O que estava escrito na placa de ouro da testa do sumo sacerdote? {id:98dec9} :: “Consagrado ao Senhor” | “Rei de Israel” | “Filho de Arão” | “Louvado seja o rei” :: Algumas Bíblias dizem “Santidade ao Senhor”. :: Êxodo 28:36
+P 2 Ligue cada peça da roupa do sumo sacerdote ao seu detalhe. {id:6b69cf} :: Peitoral = Doze pedras | Manto = Sininhos na barra | Turbante = Placa de ouro :: Tudo tinha um recado. :: Êxodo 28:15–39
 ? 2 Quem foi o primeiro sumo sacerdote de Israel? :: Arão | Moisés | Josué | Samuel :: Irmão de Moisés. :: Êxodo 28:1
-V 2 O sacerdote carregava os nomes das tribos sobre o coração. :: V :: Assim Jesus nos leva: perto do coração. :: Êxodo 28:29
-? 3 Como imitar o peitoral quando você ora? :: Levar a Deus o nome dos amigos | Usar uma roupa cara na igreja | Orar só pelos próprios pedidos | Falar bem alto para todos ouvirem :: Escreva alguns nomes e ore por eles.
+V 2 O sumo sacerdote carregava os nomes das tribos sobre o coração. {id:f905ee} :: V :: Assim Jesus nos leva: perto do coração. :: Êxodo 28:29
+? 3 O peitoral levava os nomes das tribos. Como imitar isso quando você ora? {id:b9d547} :: Levar a Deus o nome dos amigos | Usar uma roupa cara na igreja | Orar só pelos próprios pedidos | Falar bem alto para todos ouvirem :: Escreva alguns nomes e ore por eles.
 
 L sant5 | Nosso Sumo Sacerdote | II.4 | Caderno Guia, p. 16–17; Hebreus 4 e 7–8
 A O véu rasgou :: Quando Jesus morreu, o véu do templo rasgou de cima para baixo. O caminho estava aberto.
 A Jesus hoje :: Ele serve por nós no santuário do Céu. Os adventistas creem que em 1844 começou ali a última parte desse trabalho, ligada ao juízo. Não foi a segunda vinda.
 N Hebreus 4:16 :: Assim, aproximemo‑nos do trono da graça com toda a confiança, a fim de recebermos misericórdia e encontrarmos graça que nos ajude no momento da necessidade.
 N 1 Timóteo 2:5 :: Pois há um só Deus e um só mediador entre Deus e os homens, o homem Cristo Jesus
-? 1 O que rasgou no templo quando Jesus morreu? :: O véu | O altar | O teto | A arca :: De alto a baixo: Deus abriu o caminho. :: Mateus 27:51
+? 2 Para Hebreus 10, o que o véu rasgado diz a nós? :: O caminho até Deus está aberto | O Templo precisa de reforma | Só o sacerdote pode orar | O santuário nunca existiu :: Por Jesus, entramos com confiança na presença de Deus. :: Hebreus 10:19–22
 ? 1 Quem é o único mediador entre Deus e as pessoas? :: Jesus | Moisés | Pedro | Um anjo :: Por Ele falamos direto com o Pai. :: 1 Timóteo 2:5 {NVI}
-? 2 Complete: “aproximemo-nos do trono da graça com toda a ____”. :: confiança | pressa | família | tristeza :: Pode chegar sem medo. :: Hebreus 4:16 {NVI}
-? 2 Por que Jesus entende as nossas lutas? :: Porque foi tentado como nós | Porque leu sobre elas | Porque nunca saiu do Céu | Porque os anjos contaram :: E Ele nunca pecou. :: Hebreus 4:15
+? 2 Complete Hebreus 4:16: “aproximemo-nos do trono da graça com toda a ____”. {id:d07b30} :: confiança | pressa | família | tristeza :: Pode chegar sem medo. :: Hebreus 4:16 {NVI}
+? 2 Segundo Hebreus 4, por que Jesus entende as nossas lutas? {id:083048} :: Porque foi tentado como nós | Porque leu sobre elas | Porque nunca saiu do Céu | Porque os anjos contaram :: E Ele nunca pecou. :: Hebreus 4:15
 ? 2 Onde Jesus serve hoje como Sumo Sacerdote? :: No santuário do Céu | No monte Sinai | No templo de Salomão | No rio Jordão :: É o santuário que a tenda copiava. :: Hebreus 8:1–2
 ? 2 Segundo a compreensão adventista, o que começou em 1844? :: A fase final do trabalho de Jesus no Céu | A volta de Jesus às nuvens do céu | A construção do templo em Jerusalém | A contagem dos mil anos do Apocalipse :: O grupo de Miller errou o acontecimento, não a esperança. :: Caderno Guia, p. 17; Daniel 8:14
 V 2 Jesus vive sempre para interceder por nós. :: V :: Neste momento Ele cuida do seu caso. :: Hebreus 7:25
@@ -299,33 +299,33 @@ A A promessa :: Ele disse a Deus que pregaria se alguém o convidasse. O convite
 ? 1 Qual era a profissão de Guilherme Miller? :: Fazendeiro | Marinheiro | Médico | Ferreiro :: Deus chama gente comum.
 ? 2 Em que ano Miller começou a pregar sobre a volta de Jesus? :: 1831 | 1500 | 1915 | 1863 :: Ele tinha quase 50 anos.
 ? 2 Quem levou a Miller o convite para pregar? :: O sobrinho | O governador | A rainha | Um soldado :: O nome dele era Irving.
-? 2 Que ferramenta Miller usava junto com a Bíblia? :: Uma concordância | Um telescópio | Um dicionário de grego | Um jornal diário :: Ela mostra onde cada palavra aparece.
+? 2 Que ferramenta Guilherme Miller usava para estudar a Bíblia? {id:77a3de} :: Uma concordância | Um telescópio | Um dicionário de grego | Um jornal diário :: Ela mostra onde cada palavra aparece.
 ? 2 O que Joshua Himes fez pela mensagem de Miller? :: Publicou jornais e abriu cidades | Construiu navios para as viagens | Pintou quadros sobre a cruz | Escreveu hinos para crianças :: A mensagem saiu dos vilarejos.
-P 2 Ligue o pregador ao seu lugar na história. :: Miller = Estados Unidos | Lacunza = Chile | Gaussen = Suíça | Wolff = Muitos países :: O despertar foi pelo mundo todo.
-V 2 Miller era ateu a vida inteira e nunca mudou de ideia. :: F :: Ele duvidou por um tempo e voltou à Bíblia.
+P 2 Quatro pregadores anunciaram a volta de Jesus. Ligue cada um ao seu lugar. {id:344478} :: Miller = Estados Unidos | Lacunza = Chile | Gaussen = Suíça | Wolff = Muitos países :: O despertar foi pelo mundo todo.
+V 2 Guilherme Miller foi ateu a vida inteira e nunca mudou de ideia. {id:6f3471} :: F :: Ele duvidou por um tempo e voltou à Bíblia.
 ? 3 Você estuda algo na Bíblia, entende e fica com vergonha de contar. O que a história de Miller ensina? :: Diga sim quando o convite chegar | Espere ter certeza de saber tudo | Deixe a tarefa para os pastores | Guarde só para você :: Deus prepara e depois abre a porta.
 
 L desapont | Depois da noite escura | II.5 | Nossa Herança, cap. 2–3
 A 22 de outubro de 1844 :: Milhares esperaram Jesus nesse dia. Ele não veio, e muitos choraram a noite inteira.
 A De volta à Bíblia :: Na manhã seguinte, um grupo orou e voltou a estudar. Entenderam que o santuário da profecia estava no Céu.
 ? 1 Que nome recebeu a tristeza de 22 de outubro de 1844? :: Grande Desapontamento | Grande Despertar | Grande Silêncio | Grande Partida :: Foi uma dor profunda.
-? 2 Quem passou por um milharal e entendeu melhor o santuário? :: Hiram Edson | Tiago White | José Bates | John Byington :: Ele ia animar outros irmãos.
-? 2 O que o grupo de Edson descobriu na Bíblia? :: O santuário da profecia é o do Céu | A volta de Jesus já tinha acontecido | A Terra era o santuário a queimar | O dia certo era no ano seguinte :: A conta tinha base. O acontecimento era outro. :: Nossa Herança, cap. 3; Hebreus 8:1–2
+? 2 Depois do Grande Desapontamento, quem passou por um milharal e entendeu melhor o santuário? {id:c459c4} :: Hiram Edson | Tiago White | José Bates | John Byington :: Ele ia animar outros irmãos.
+? 2 O que Hiram Edson e seus amigos descobriram na Bíblia? {id:873e1f} :: O santuário da profecia é o do Céu | A volta de Jesus já tinha acontecido | A Terra era o santuário a queimar | O dia certo era no ano seguinte :: A conta tinha base. O acontecimento era outro. :: Nossa Herança, cap. 3; Hebreus 8:1–2
 O 2 Coloque em ordem a história de Miller e do Grande Desapontamento. {id:a80778} :: Miller estuda a Bíblia > Miller começa a pregar > Chega o dia 22 de outubro de 1844 > O grupo entende o santuário do Céu :: Da decepção nasceu um movimento.
 ? 2 O que Jesus já tinha dito sobre a data da Sua volta? :: Que ninguém sabe o dia nem a hora | Que seria num mês de outubro | Que os anjos contariam a data | Que bastava fazer a conta certa :: Por isso não marcamos datas. :: Mateus 24:36
 V 2 Depois de 1844, todos os que esperavam Jesus desistiram da fé. :: F :: Um grupo pequeno orou, estudou e continuou.
 ? 2 Que livro do Apocalipse, doce na boca e amargo no estômago, lembra essa experiência? :: O livrinho aberto | O livro da vida | O livro selado | O livro da lei :: Doce esperança, amarga decepção. :: Apocalipse 10:9–10
-? 3 Seu plano deu errado, mesmo com oração. O que os pioneiros fizeram que você pode fazer? :: Orar e voltar à Bíblia com calma | Culpar os amigos e ir embora | Fingir que nada aconteceu | Nunca mais fazer planos :: Decepção pode virar recomeço.
+? 3 Seu plano deu errado, mesmo com oração. O que os pioneiros fizeram em 1844 que você pode fazer? {id:01d7f7} :: Orar e voltar à Bíblia com calma | Culpar os amigos e ir embora | Fingir que nada aconteceu | Nunca mais fazer planos :: Decepção pode virar recomeço.
 
 L pionsab | Sábado, capitão e visão | II.5 | Nossa Herança, cap. 3; Pioneiros Adventistas
 A Raquel Oakes :: Ela era batista do sétimo dia. Em Washington, New Hampshire, mostrou o sábado aos adventistas.
 A O capitão Bates :: José Bates largou o álcool e o fumo, navegou o mundo e depois espalhou a verdade do sábado.
 ? 1 Que profissão José Bates tinha antes de pregar? :: Capitão de navio | Professor de música | Lavrador | Padeiro :: Ele conhecia o mar e a disciplina.
 ? 1 Quem apresentou o sábado aos adventistas de Washington, New Hampshire? :: Raquel Oakes | Ellen White | Annie Smith | Maggie Hare :: Uma pessoa corajosa com a Bíblia na mão.
-? 2 Que resposta Bates deu quando perguntaram, na ponte, as novidades? :: “O sétimo dia é o sábado” | “Meu navio chegou ao porto” | “A guerra terminou ontem” | “O rio subiu esta noite” :: A novidade era bem antiga!
-? 2 Com que idade Ellen teve a primeira visão? :: 17 anos | 10 anos | 30 anos | 45 anos :: Foi em dezembro de 1844.
-? 2 Com quem Ellen se casou em 1846? :: Tiago White | José Bates | Urias Smith | Hiram Edson :: Trabalharam lado a lado por décadas.
-P 2 Ligue a pessoa ao que ela fez. :: José Bates = Escreveu sobre o sábado | Tiago White = Começou as publicações | Raquel Oakes = Mostrou o sábado ao grupo :: Cada um acendeu uma luz.
+? 2 Numa ponte, perguntaram a José Bates as novidades. O que ele respondeu? {id:7f768a} :: “O sétimo dia é o sábado” | “Meu navio chegou ao porto” | “A guerra terminou ontem” | “O rio subiu esta noite” :: A novidade era bem antiga!
+? 2 Na primeira visão de Ellen White, o que ela viu o povo do advento fazendo? :: Andando num caminho para o Céu | Construindo um templo em Roma | Cruzando o mar num navio | Dormindo numa caverna escura :: Era um caminho estreito e alto, com uma luz atrás. Eles iam seguros olhando para Jesus.
+? 2 Que trabalho Tiago White, marido de Ellen, fez pelos primeiros adventistas? :: Começou a imprimir jornais | Comandou um navio | Pintou quadros da Bíblia | Fundou uma escola na Suíça :: Em 1849 ele lançou A Verdade Presente. As páginas espalharam a mensagem.
+P 2 Ligue cada pioneiro adventista ao que fez. {id:4d19f9} :: José Bates = Escreveu sobre o sábado | Tiago White = Começou as publicações | Raquel Oakes = Mostrou o sábado ao grupo :: Cada um acendeu uma luz.
 ? 2 Que teste da Bíblia serve para quem diz ter o dom de profecia? :: O ensino combina com a Bíblia | A pessoa é muito famosa | As visões dão medo | O livro vende bastante :: “À lei e ao testemunho!” :: Isaías 8:20
 ? 3 Você descobre um hábito que faz mal e quer parar, como Bates parou com o álcool. O que ajuda? :: Decidir, orar e contar a um adulto | Esperar passar sozinho com o tempo | Esconder para ninguém se preocupar | Trocar por outro hábito parecido :: Ninguém precisa vencer sozinho.
 
@@ -335,20 +335,20 @@ A Mais que prédios :: Logo vieram o cuidado com a saúde, as escolas e os missi
 ? 1 Em que ano foi organizada a Associação Geral? :: 1863 | 1844 | 1901 | 1950 :: Eram cerca de 3.500 membros.
 ? 2 O que o nome “Adventista do Sétimo Dia” anuncia? :: A volta de Jesus e o sábado | A cidade e o fundador | O batismo e a música | O país e a língua :: Duas verdades num nome só.
 ? 2 Quem foi o primeiro presidente da Associação Geral? :: John Byington | Guilherme Miller | José Bates | Hiram Edson :: Tiago White foi escolhido antes e não aceitou.
-? 2 Quem foi enviado oficialmente à Suíça em 1874? :: J. N. Andrews | Tiago White | Raquel Oakes | Joshua Himes :: Foi com os filhos, Charles e Mary.
+? 2 Quem a Igreja Adventista enviou oficialmente à Suíça em 1874? {id:0aa48f} :: J. N. Andrews | Tiago White | Raquel Oakes | Joshua Himes :: Foi com os filhos, Charles e Mary.
 O 2 Como a Igreja Adventista se organizou? Coloque os fatos em ordem. {id:b3127f} :: Grande Desapontamento, 1844 > Escolha do nome, 1860 > Associação Geral, 1863 > Andrews na Suíça, 1874 :: Em trinta anos, o mundo ficou mais perto.
 ? 2 Quantos anos tinha Luther Warren ao ajudar a criar uma sociedade de jovens? :: 14 | 30 | 45 | 8 :: Harry Fenner, o amigo, tinha 17. Foi em 1879.
-V 2 O barco Pitcairn levou missionários para ilhas do Pacífico. :: V :: As Escolas Sabatinas juntaram ofertas para o barco. :: Nossa Herança, cap. 6
-? 3 Você tem uma ideia boa para a igreja, mas acha que é novo demais. Que história responde? :: A de Harry e Luther, em 1879 | A do navio Titanic, em 1912 | A do rei Saul e a lança | A de Jonas fugindo no navio :: Dois adolescentes começaram o que virou um grande movimento.
+V 2 O barco Pitcairn levou missionários adventistas para ilhas do Pacífico. {id:99bf72} :: V :: As Escolas Sabatinas juntaram ofertas para o barco. :: Nossa Herança, cap. 6
+? 3 Você tem uma ideia boa para a igreja, mas acha que é novo demais. Que história adventista responde? {id:bf204f} :: A de Harry e Luther, em 1879 | A do navio Titanic, em 1912 | A do rei Saul e a lança | A de Jonas fugindo no navio :: Dois adolescentes começaram o que virou um grande movimento.
 
 L clubehist | De onde veio o clube | II.5 | Pioneiros Adventistas
 A Uma ideia que cresceu :: Vários líderes sonharam com um clube para juvenis. Em 1950, os Desbravadores viraram programa oficial.
 A Do lado de cá :: O primeiro clube da América do Sul nasceu no Peru, em 1955. Depois o Brasil abriu os seus.
 ? 1 Em que ano o Clube de Desbravadores virou oficial na Igreja? :: 1950 | 1844 | 1900 | 1999 :: Antes, já havia clubes de teste.
 ? 2 Quem compôs o Hino dos Desbravadores? :: Henry Bergh | John Hancock | Arthur Spalding | Wilson Sarli :: Ele também desenhou a bandeira.
-? 2 Quem criou o emblema em forma de triângulo? :: John Hancock | Henry Bergh | Tiago White | F. A. Stahl :: Foi em 1946, na Califórnia.
-? 2 Em que país nasceu o primeiro clube da América do Sul? :: Peru | Brasil | Chile | Argentina :: Em Miraflores, com Nercida de Ruiz, em 1955.
-P 2 Ligue a pessoa à contribuição. :: Arthur Spalding = Voto e Lei | John Hancock = Emblema | Henry Bergh = Hino e bandeira | Nercida de Ruiz = Primeiro clube sul-americano :: Muita gente costurou essa história.
-? 2 Em que cidade paulista surgiu um dos primeiros clubes do Brasil, em 1959? :: Ribeirão Preto | Santos | Campinas | Sorocaba :: Com Wilson Sarli.
-V 2 O hino cantado no Brasil foi traduzido por Isolina Waldvogel. :: V :: Ela também traduziu muitos livros.
+? 2 Quem criou o emblema dos Desbravadores em forma de triângulo? {id:2d0c15} :: John Hancock | Henry Bergh | Tiago White | F. A. Stahl :: Foi em 1946, na Califórnia.
+? 2 Em que país nasceu o primeiro Clube de Desbravadores da América do Sul? {id:dea09c} :: Peru | Brasil | Chile | Argentina :: Em Miraflores, com Nercida de Ruiz, em 1955.
+P 2 Ligue cada pessoa à contribuição que deu aos Desbravadores. {id:29c703} :: Arthur Spalding = Voto e Lei | John Hancock = Emblema | Henry Bergh = Hino e bandeira | Nercida de Ruiz = Primeiro clube sul-americano :: Muita gente costurou essa história.
+? 2 Em que cidade paulista surgiu um dos primeiros clubes de Desbravadores do Brasil, em 1959? {id:3e21a9} :: Ribeirão Preto | Santos | Campinas | Sorocaba :: Com Wilson Sarli.
+V 2 O hino dos Desbravadores cantado no Brasil foi traduzido por Isolina Waldvogel. {id:1567ed} :: V :: Ela também traduziu muitos livros.
 ? 3 Que registro você pode deixar hoje para o clube de amanhã? :: Um caderno com datas, nomes e fotos | Um segredo que só você conhece | Uma lista de quem fez coisas erradas | Um armário trancado e sem etiqueta :: Os pioneiros são lembrados porque alguém anotou.

@@ -4,12 +4,12 @@ A Seja forte e corajoso :: Josué assumiu a liderança. Deus mandou que ele foss
 A Raabe :: Em Jericó, Raabe escondeu dois espias. Um cordão vermelho na janela foi o sinal para salvar a família dela.
 A O rio parou :: Quando os sacerdotes com a arca pisaram no Jordão, as águas pararam. Doze pedras viraram memorial.
 N Josué 1:9 :: Não fui eu que ordenei a você? Seja forte e corajoso! Não se apavore nem desanime, pois o SENHOR, o seu Deus, estará com você por onde você andar.
-? 1 Complete: “Seja forte e ____!” :: corajoso | rápido | famoso | calado :: Coragem vem de saber que Deus está junto. :: Josué 1:9 {NVI}
+? 1 Complete o que Deus disse a Josué: “Seja forte e ____!” {id:2e5fe7} :: corajoso | rápido | famoso | calado :: Coragem vem de saber que Deus está junto. :: Josué 1:9 {NVI}
 ? 1 Quem escondeu os espias em Jericó? :: Raabe | Rute | Miriã | Dalila :: Ela creu no Deus de Israel. :: Josué 2
 ? 1 Que sinal Raabe pôs na janela? :: Um cordão vermelho | Uma lâmpada | Uma bandeira branca | Um lenço azul :: Quem estivesse na casa dela seria salvo. :: Josué 2:18
 ? 2 Quando as águas do Jordão pararam? :: Quando os sacerdotes com a arca pisaram nelas | Quando Josué bateu nelas com a vara | Quando o povo deu sete voltas e gritou | Quando os doze espias voltaram da missão :: Primeiro o passo de fé, depois o milagre. :: Josué 3
-? 2 Quantas pedras formaram o memorial? :: 12 | 7 | 10 | 40 :: Uma para cada tribo. :: Josué 4
-? 2 Para que serviam as pedras do Jordão? :: Para contar aos filhos o que Deus fez | Para construir uma ponte | Para marcar uma guerra | Para fazer um altar a Baal :: As crianças perguntariam: “o que são estas pedras?” :: Josué 4:6–7
+? 2 Depois de atravessar o Jordão, o povo fez um memorial. Com quantas pedras? {id:9d14be} :: 12 | 7 | 10 | 40 :: Uma para cada tribo. :: Josué 4
+? 2 Para que servia o memorial de pedras feito junto ao rio Jordão? {id:0f5795} :: Para contar aos filhos o que Deus fez | Para construir uma ponte | Para marcar uma guerra | Para fazer um altar a Baal :: As crianças perguntariam: “o que são estas pedras?” :: Josué 4:6–7
 O 2 Israel vai entrar na terra prometida. Coloque a história em ordem. {id:5a8ca1} :: Josué recebe a missão > Raabe esconde os espias > O Jordão para > O povo levanta doze pedras :: Josué 1, 2, 3 e 4, na ordem! :: Josué 1–4
 
 L jerico | Jericó, Ai e Gibeão | II.3 | Josué 5–7; 9; 24
@@ -17,25 +17,25 @@ A As muralhas :: Durante seis dias o povo deu uma volta por dia em Jericó. No s
 A Acã e os gibeonitas :: Acã escondeu objetos proibidos, e Israel perdeu em Ai. Os gibeonitas fingiram vir de longe com pão velho, e Israel não perguntou a Deus.
 A A escolha de Josué :: Já velho, Josué reuniu o povo em Siquém: escolham a quem servir. Ele e a casa dele serviriam ao SENHOR.
 ? 1 Quantas voltas o povo deu em Jericó no sétimo dia? :: 7 | 1 | 3 | 12 :: Nos seis primeiros dias foi uma volta por dia. :: Josué 6
-? 1 Que instrumento os sacerdotes tocaram? :: Trombetas | Harpas | Flautas | Tambores :: Depois o povo gritou e as muralhas caíram. :: Josué 6
+? 1 Que instrumento os sacerdotes tocaram em volta de Jericó? {id:f350bc} :: Trombetas | Harpas | Flautas | Tambores :: Depois o povo gritou e as muralhas caíram. :: Josué 6
 ? 2 Por que Israel perdeu a batalha de Ai? :: Acã escondeu coisas proibidas | Faltaram trombetas no exército | Choveu demais durante a luta | Josué ficou doente no caminho :: O pecado escondido de um prejudicou todos. :: Josué 7
 ? 2 Como os gibeonitas enganaram Israel? :: Usaram roupas gastas e pão velho | Vestiram-se de sacerdotes | Esconderam-se num cavalo | Mandaram cartas falsas :: Pareciam vir de muito longe. :: Josué 9
-? 2 Que erro Israel cometeu com os gibeonitas? :: Não consultou a Deus | Não ofereceu comida | Chegou atrasado | Falou alto demais :: Aparência engana. Pergunte a Deus antes de decidir. :: Josué 9:14
+? 2 Josué fez um acordo com os gibeonitas e foi enganado. Que erro ele cometeu? {id:7a5165} :: Não consultou a Deus | Não ofereceu comida | Chegou atrasado | Falou alto demais :: Aparência engana. Pergunte a Deus antes de decidir. :: Josué 9:14
 ? 2 Quem foi salva quando Jericó caiu? :: Raabe e a família | Acã e a família | O rei | Ninguém :: Promessa feita, promessa cumprida. :: Josué 6:25
 O 3 Josué lidera a conquista da terra. Coloque a história em ordem. {id:245776} :: Jericó cai > Acã esconde objetos > Israel perde em Ai > Gibeonitas enganam > Josué reúne o povo em Siquém :: Vitórias e erros até a grande escolha. :: Josué 6–24
-? 3 O que Josué quis dizer em Siquém? :: Cada um precisa escolher servir a Deus | Os pais escolhem por todos | Tanto faz a escolha | Era hora de voltar ao Egito :: Fé não se herda como um nome: cada um escolhe. :: Josué 24:15
+? 3 Em Siquém, Josué disse: “Eu e a minha família serviremos ao SENHOR”. O que ele queria ensinar? {id:9280bc} :: Cada um precisa escolher servir a Deus | Os pais escolhem por todos | Tanto faz a escolha | Era hora de voltar ao Egito :: Fé não se herda como um nome: cada um escolhe. :: Josué 24:15
 
 L gideao | Gideão e os 300 | II.3 | Juízes 6–7
 A Um herói com medo :: Gideão malhava trigo escondido dos midianitas quando o anjo o chamou. Ele se achava o menor da família.
 A O velo :: Gideão pediu sinais com a lã: numa noite, molhada com o chão seco; na outra, o contrário. Deus teve paciência com ele.
 A Trezentos bastam :: Deus reduziu o exército a 300. Com trombetas, jarros e tochas, eles venceram.
 ? 1 Com quantos homens Gideão venceu? :: 300 | 32 mil | 12 | 1.000 :: Assim todos saberiam que a vitória era de Deus. :: Juízes 7
-? 1 O que Gideão fazia quando o anjo apareceu? :: Malhava trigo escondido | Pescava no rio Jordão | Dormia dentro da tenda | Tocava harpa no campo :: Os midianitas roubavam as colheitas. :: Juízes 6:11
+? 1 O que Gideão fazia quando o anjo apareceu a ele? {id:4b7deb} :: Malhava trigo escondido | Pescava no rio Jordão | Dormia dentro da tenda | Tocava harpa no campo :: Os midianitas roubavam as colheitas. :: Juízes 6:11
 ? 2 Contra que povo Gideão lutou? :: Midianitas | Filisteus | Egípcios | Moabitas :: Os filisteus aparecem na história de Sansão. :: Juízes 6
 ? 2 O que é o velo que Gideão usou? :: A lã de uma ovelha | Um navio | Um escudo | Um tipo de pão :: Ele pediu sinais com o orvalho na lã. :: Juízes 6:36–40
-? 2 O que os 300 levavam além das trombetas? :: Jarros e tochas | Arcos e flechas | Escudos e lanças | Redes e cordas :: Quebraram os jarros e a luz apareceu. :: Juízes 7:16–20
+? 2 Na batalha, o que os homens de Gideão levavam além das trombetas? {id:3b1028} :: Jarros e tochas | Arcos e flechas | Escudos e lanças | Redes e cordas :: Quebraram os jarros e a luz apareceu. :: Juízes 7:16–20
 ? 2 Que altar Gideão derrubou? :: O altar de Baal | O altar de Arão | O altar de Noé | O altar do templo :: Antes da batalha, ele acertou as coisas em casa. :: Juízes 6:25–27
-? 3 Por que Deus diminuiu o exército? :: Para ninguém se gabar da vitória | Porque faltava comida | Para enganar Gideão | Porque os soldados fugiram todos :: A força era de Deus. :: Juízes 7:2
+? 3 Por que Deus diminuiu o exército de Gideão? {id:af184f} :: Para ninguém se gabar da vitória | Porque faltava comida | Para enganar Gideão | Porque os soldados fugiram todos :: A força era de Deus. :: Juízes 7:2
 
 L sansao | Sansão | II.3 | Juízes 13–16
 A Nascido para uma missão :: Um anjo avisou os pais: o menino seria nazireu, separado para Deus. O cabelo comprido era o sinal.
@@ -45,7 +45,7 @@ A A última oração :: Cego e arrependido, Sansão orou, e Deus lhe deu força 
 ? 1 De onde vinha a força de Sansão? :: De Deus | Dos músculos | De uma poção | Da espada :: O cabelo era o sinal da consagração, não um poder mágico. :: Juízes 13–16
 ? 2 Qual era o nome do pai de Sansão? :: Manoá | Jessé | Eli | Boaz :: O anjo falou com ele e com a esposa. :: Juízes 13
 ? 2 O que Sansão achou dentro do leão morto? :: Mel e abelhas | Ouro | Água | Pão :: Ele fez um enigma com isso. :: Juízes 14
-? 2 O que é um nazireu? :: Alguém separado para Deus por um voto | Alguém que nasceu na cidade de Nazaré | Um soldado do exército filisteu | Um juiz escolhido pelo povo :: O nazireu não cortava o cabelo nem bebia vinho. :: Juízes 13:4–5; Números 6
+? 2 Sansão era nazireu. O que é um nazireu? {id:b1612f} :: Alguém separado para Deus por um voto | Alguém que nasceu na cidade de Nazaré | Um soldado do exército filisteu | Um juiz escolhido pelo povo :: O nazireu não cortava o cabelo nem bebia vinho. :: Juízes 13:4–5; Números 6
 O 2 Coloque em ordem a vida de Sansão, o homem de grande força. {id:0b41d1} :: O anjo avisa os pais > Sansão vence o leão > Dalila descobre o segredo > Sansão é preso e fica cego > Sansão ora e o templo cai :: Uma vida de força e escolhas perigosas. :: Juízes 13–16
 ? 3 Que lição a vida de Sansão deixa? :: Força sem domínio próprio não basta | Cabelo comprido dá força | Enigmas são perigosos | Só os fortes servem a Deus :: O maior adversário dele estava dentro dele. :: Juízes 13–16
 
@@ -53,12 +53,12 @@ L espigas | Rute colhe espigas | II.3 | Rute 1–4
 A De Moabe a Belém :: Elimeleque, Noemi e os filhos foram para Moabe por causa da fome. Os homens morreram. Noemi voltou a Belém com a nora Rute.
 A O resgatador :: Pela lei, um parente podia resgatar as terras e cuidar da viúva. Boaz fez isso diante de testemunhas e casou com Rute.
 A A bisavó do rei :: Rute e Boaz tiveram Obede, avô de Davi. Uma estrangeira entrou na família de Jesus!
-? 1 Que nora voltou para Moabe? :: Orfa | Rute | Ana | Noemi :: Rute foi com Noemi. :: Rute 1
+? 1 Noemi tinha duas noras, Rute e outra que voltou para Moabe. Como se chamava a outra? {id:dd6175} :: Orfa | Rute | Ana | Noemi :: Rute foi com Noemi. :: Rute 1
 ? 1 Quem deixou Rute colher espigas em seu campo? :: Boaz | Elimeleque | Obede | Jessé :: Ele ainda mandou deixar espigas de propósito. :: Rute 2
-? 2 O que fazia um resgatador? :: Recuperava a terra e cuidava da família do parente | Cobrava os impostos dos parentes para o rei | Tirava as pessoas do rio durante as cheias | Vendia o trigo da família no mercado :: Ele aponta para Jesus, nosso Resgatador. :: Rute 3–4
+? 2 Boaz foi o resgatador da família de Noemi. O que fazia um resgatador? {id:b37974} :: Recuperava a terra e cuidava da família do parente | Cobrava os impostos dos parentes para o rei | Tirava as pessoas do rio durante as cheias | Vendia o trigo da família no mercado :: Ele aponta para Jesus, nosso Resgatador. :: Rute 3–4
 ? 2 Por que a família de Noemi saiu de Belém? :: Por causa da fome | Por causa da guerra | Para um casamento | Para comprar ovelhas :: O curioso: Belém quer dizer “casa do pão”. :: Rute 1:1
-O 2 Coloque a família em ordem, do mais velho ao mais novo. :: Boaz > Obede > Jessé > Davi :: Rute e Boaz foram bisavós do rei Davi. :: Rute 4:21–22
-? 2 Onde Boaz fez o acordo para casar com Rute? :: Na porta da cidade, com testemunhas | No campo, à noite, em segredo | No templo, diante do rei | Na casa de Noemi, sem contar a ninguém :: Ele fez tudo às claras. :: Rute 4
+O 2 Rute entrou na família do futuro rei. Coloque em ordem, do mais velho ao mais novo. {id:f100a9} :: Boaz > Obede > Jessé > Davi :: Rute e Boaz foram bisavós do rei Davi. :: Rute 4:21–22
+? 2 Onde foi feito o acordo para Rute se casar? {id:60dc3c} :: Na porta da cidade, com testemunhas | No campo, à noite, em segredo | No templo, diante do rei | Na casa de Noemi, sem contar a ninguém :: Ele fez tudo às claras. :: Rute 4
 ? 3 O que Rute ensina sobre pessoas de outros povos? :: Deus acolhe quem confia nEle | Cada povo tem seu deus | Estrangeiros devem ficar longe | Só israelitas são bondosos :: Uma moabita está na lista de antepassados de Jesus. :: Rute 4; Mateus 1:5
 
 T profeta | Samuel e Saul | montanha | Ouvido Atento | sol
@@ -67,22 +67,22 @@ A A oração de Ana :: Ana não tinha filhos e chorou orando em Siló. O sacerdo
 A Uma voz à noite :: Ana levou o menino para servir a Deus. Numa noite, Samuel ouviu seu nome. Correu três vezes até Eli, que entendeu: era Deus chamando.
 N 1 Samuel 3:10 :: Veio o SENHOR, colocou-se de pé e o chamou como nas outras vezes: ― Samuel, Samuel! Samuel respondeu: ― Fala, pois o teu servo ouve.
 ? 1 Quem era a mãe de Samuel? :: Ana | Rute | Raabe | Mical :: Ela prometeu entregar o filho a Deus. :: 1 Samuel 1
-? 1 Quem Samuel pensou que o chamava? :: Eli | Ana | Davi | Saul :: Ele correu até Eli três vezes. :: 1 Samuel 3
-? 1 Complete: “Fala, pois o teu servo ____”. :: ouve | dorme | espera | canta :: Uma ótima oração para antes de abrir a Bíblia. :: 1 Samuel 3:10 {NVI}
-? 2 O que Eli pensou ao ver Ana orando? :: Que ela estava bêbada | Que ela estava dormindo | Que ela cantava | Que ela era rainha :: Os lábios dela se moviam sem som. :: 1 Samuel 1:13
-? 2 Como Ana cumpriu a promessa? :: Levou Samuel para servir em Siló | Deu ovelhas ao rei | Mudou-se para Moabe | Construiu um altar de ouro :: E todo ano levava uma túnica nova para ele. :: 1 Samuel 1–2
+? 1 À noite, o menino Samuel ouviu uma voz. Quem ele pensou que o chamava? {id:e3d8e8} :: Eli | Ana | Davi | Saul :: Ele correu até Eli três vezes. :: 1 Samuel 3
+? 1 Complete a resposta do menino Samuel a Deus: “Fala, pois o teu servo ____”. {id:633eaa} :: ouve | dorme | espera | canta :: Uma ótima oração para antes de abrir a Bíblia. :: 1 Samuel 3:10 {NVI}
+? 2 Ana orava em silêncio, movendo os lábios. O que o sacerdote Eli pensou? {id:bd5bcc} :: Que ela estava bêbada | Que ela estava dormindo | Que ela cantava | Que ela era rainha :: Os lábios dela se moviam sem som. :: 1 Samuel 1:13
+? 2 Ana prometeu a Deus o filho que pedia. Como ela cumpriu a promessa? {id:678c96} :: Levou Samuel para servir em Siló | Deu ovelhas ao rei | Mudou-se para Moabe | Construiu um altar de ouro :: E todo ano levava uma túnica nova para ele. :: 1 Samuel 1–2
 O 2 Coloque em ordem a história de Ana e de seu filho Samuel. {id:5b115a} :: Ana ora chorando > Samuel nasce > Ana leva o menino a Siló > Samuel ouve a voz de Deus :: Uma oração mudou a história de Israel. :: 1 Samuel 1–3
-? 3 Como você pode ouvir Deus hoje? :: Lendo a Bíblia e orando com atenção | Esperando só vozes à noite | Seguindo todo conselho | Lendo a sorte :: Deus fala pela Sua Palavra. Samuel estava pronto para obedecer. :: 1 Samuel 3; 2 Timóteo 3:16
+? 3 Samuel ouviu Deus na infância. Como você pode ouvir Deus hoje? {id:a6e847} :: Lendo a Bíblia e orando com atenção | Esperando só vozes à noite | Seguindo todo conselho | Lendo a sorte :: Deus fala pela Sua Palavra. Samuel estava pronto para obedecer. :: 1 Samuel 3; 2 Timóteo 3:16
 
 L arcadaalianca | A arca capturada | II.3 | 1 Samuel 4–6
 A A arca não é amuleto :: Israel levou a arca para a batalha como se desse sorte. Perdeu. A arca foi capturada e os filhos de Eli morreram.
 A Dagom no chão :: No templo dos filisteus, a estátua de Dagom caiu diante da arca, duas vezes. Vieram pragas, e eles a devolveram num carro puxado por vacas.
-? 1 Que povo capturou a arca? :: Filisteus | Egípcios | Midianitas | Moabitas :: Foram os mesmos inimigos do tempo de Sansão. :: 1 Samuel 4
-? 1 O que aconteceu com a estátua de Dagom? :: Caiu diante da arca | Pegou fogo sozinha | Falou com o povo | Foi levada pelo rio :: Na segunda vez, quebrou a cabeça e as mãos. :: 1 Samuel 5
-? 2 Que animais puxaram o carro que devolveu a arca? :: Duas vacas | Dois cavalos | Quatro camelos | Dois jumentos :: Elas foram direto para Bete-Semes. :: 1 Samuel 6
-? 2 Como se chamavam os filhos de Eli? :: Hofni e Fineias | Nadabe e Abiú | Datã e Abirão | Joel e Abias :: Eles não respeitavam o culto a Deus. :: 1 Samuel 2 e 4
-? 2 Por que levar a arca à batalha foi um erro? :: Usaram a arca como amuleto, sem obedecer a Deus | Levaram a arca num carro puxado por bois | Esqueceram a arca no meio do caminho | Deixaram a arca com soldados muito jovens :: Deus quer o coração, não superstição. :: 1 Samuel 4
-? 3 Qual atitude hoje parece com a de Israel? :: Usar uma cruz no pescoço para dar sorte | Orar e estudar para a prova | Ler a Bíblia todo dia | Pedir perdão a um amigo :: Objetos não substituem a confiança em Deus. :: 1 Samuel 4
+? 1 Que povo capturou a arca da aliança numa batalha? {id:16dd0a} :: Filisteus | Egípcios | Midianitas | Moabitas :: Foram os mesmos inimigos do tempo de Sansão. :: 1 Samuel 4
+? 1 Colocaram a arca da aliança no templo do ídolo Dagom. O que aconteceu com a estátua dele? {id:1b8a85} :: Caiu diante da arca | Pegou fogo sozinha | Falou com o povo | Foi levada pelo rio :: Na segunda vez, quebrou a cabeça e as mãos. :: 1 Samuel 5
+? 2 Que animais puxaram o carro que devolveu a arca da aliança a Israel? {id:b9a164} :: Duas vacas | Dois cavalos | Quatro camelos | Dois jumentos :: Elas foram direto para Bete-Semes. :: 1 Samuel 6
+? 2 Como se chamavam os filhos do sacerdote Eli? {id:270709} :: Hofni e Fineias | Nadabe e Abiú | Datã e Abirão | Joel e Abias :: Eles não respeitavam o culto a Deus. :: 1 Samuel 2 e 4
+? 2 Por que foi um erro levar a arca da aliança à batalha? {id:fd28fd} :: Usaram a arca como amuleto, sem obedecer a Deus | Levaram a arca num carro puxado por bois | Esqueceram a arca no meio do caminho | Deixaram a arca com soldados muito jovens :: Deus quer o coração, não superstição. :: 1 Samuel 4
+? 3 Israel levou a arca à batalha para dar sorte. Que atitude hoje parece com essa? {id:538fa0} :: Usar uma cruz no pescoço para dar sorte | Orar e estudar para a prova | Ler a Bíblia todo dia | Pedir perdão a um amigo :: Objetos não substituem a confiança em Deus. :: 1 Samuel 4
 
 L saul | O primeiro rei | II.3 | 1 Samuel 8–15
 A Queremos um rei! :: O povo quis ser como as outras nações. Samuel avisou que um rei custaria caro, mas eles insistiram.
@@ -90,25 +90,25 @@ A Saul começa bem :: Saul procurava as jumentas do pai quando encontrou Samuel 
 A Obedecer é melhor :: Saul não esperou Samuel para o sacrifício e, depois, guardou o que Deus mandou destruir. Por isso perdeu o reino.
 ? 1 Quem foi o primeiro rei de Israel? :: Saul | Davi | Salomão | Samuel :: Samuel era profeta e juiz. :: 1 Samuel 10
 ? 1 O que Saul procurava quando encontrou Samuel? :: Jumentas perdidas | Um tesouro | Água | A arca :: Procurou jumentas e achou um reino. :: 1 Samuel 9
-? 2 Por que o povo queria um rei? :: Para ser como as outras nações | Porque Deus tinha mandado | Porque Samuel fez esse pedido | Para voltar a morar no Egito :: Eles já tinham Deus como Rei. :: 1 Samuel 8
+? 2 Por que o povo de Israel queria ter um rei? {id:de8b1a} :: Para ser como as outras nações | Porque Deus tinha mandado | Porque Samuel fez esse pedido | Para voltar a morar no Egito :: Eles já tinham Deus como Rei. :: 1 Samuel 8
 ? 2 Complete a frase de Samuel: “A obediência é melhor do que o ____”. :: sacrifício | silêncio | ouro | jejum :: Não adianta agradar por fora e desobedecer por dentro. :: 1 Samuel 15:22 {NVI}
 ? 2 Que rei inimigo Saul poupou contra a ordem de Deus? :: Agague | Balaque | Golias | Faraó :: E ainda ficou com os melhores animais. :: 1 Samuel 15
 O 2 Como Israel ganhou seu primeiro rei? Coloque a história em ordem. {id:97fd7e} :: Povo pede um rei > Saul procura as jumentas > Samuel unge Saul > Saul não espera Samuel > Saul poupa Agague :: De bom começo a um fim triste. :: 1 Samuel 8–15
-? 3 Você promete arrumar o quarto, não arruma e dá um presente para compensar. O que Samuel diria? :: Era melhor obedecer | O presente resolve tudo | Quarto não importa | Dê um presente maior :: Obedecer vale mais que compensar depois. :: 1 Samuel 15:22
+? 3 Você não arruma o quarto como prometeu e dá um presente para compensar. O que o profeta Samuel diria? {id:3eea48} :: Era melhor obedecer | O presente resolve tudo | Quarto não importa | Dê um presente maior :: Obedecer vale mais que compensar depois. :: 1 Samuel 15:22
 
 T davi | Davi, o rei pastor | campo | Coração de Davi | coroa
 L golias | Davi e Golias | II.3 | 1 Samuel 16–17
 A O menor dos irmãos :: Samuel foi à casa de Jessé, em Belém, ungir um rei. Deus escolheu Davi, o mais novo, que cuidava das ovelhas.
 A O gigante :: Golias desafiou Israel por 40 dias. Davi foi sem armadura: com um cajado, cinco pedras e uma funda. Uma pedra bastou.
 N 1 Samuel 16:7 :: O SENHOR, contudo, disse a Samuel: ― Não considere a sua aparência nem a sua altura, pois eu o rejeitei. O SENHOR não vê como o homem: o homem vê a aparência, mas o SENHOR vê o coração.
-? 1 Complete: “o homem vê a aparência, mas o SENHOR vê o ____”. :: coração | rosto | futuro | passado :: Por isso Davi foi escolhido. :: 1 Samuel 16:7 {NVI}
+? 1 Complete o que Deus disse a Samuel ao escolher Davi: “o homem vê a aparência, mas o SENHOR vê o ____”. {id:c496eb} :: coração | rosto | futuro | passado :: Por isso Davi foi escolhido. :: 1 Samuel 16:7 {NVI}
 ? 1 Quem era o pai de Davi? :: Jessé | Saul | Obede | Eli :: A família morava em Belém. :: 1 Samuel 16
 ? 1 Que arma Davi usou contra Golias? :: Uma funda | Uma espada | Um arco | Uma lança :: Uma funda e uma pedra. :: 1 Samuel 17
-? 2 Quantas pedras Davi pegou no riacho? :: 5 | 1 | 3 | 12 :: Usou só uma! :: 1 Samuel 17:40
+? 2 Para lutar com Golias, quantas pedras Davi pegou no riacho? {id:a98205} :: 5 | 1 | 3 | 12 :: Usou só uma! :: 1 Samuel 17:40
 ? 2 Por que Davi não usou a armadura de Saul? :: Não estava acostumado com ela | Estava quebrada e enferrujada | Queria assustar mais o gigante | Saul se recusou a emprestar :: Ele foi com o que sabia usar e com Deus. :: 1 Samuel 17:38–39
 ? 2 Em nome de quem Davi enfrentou Golias? :: Do SENHOR dos Exércitos | Do rei Saul, seu senhor | De Jessé, seu pai | Do povo de Belém :: Ele disse que a batalha era do SENHOR. :: 1 Samuel 17:45–47
 ? 2 Que animais Davi já tinha enfrentado para salvar as ovelhas? :: Leão e urso | Lobo e raposa | Tigre e cobra | Touro e águia :: Deus o treinou no campo. :: 1 Samuel 17:34–37
-? 3 Um menino baixinho quer ser o capitão da unidade e riem dele. Que lição serve? :: Deus olha o coração, não a aparência | Só os mais altos podem liderar | É melhor desistir para não rirem | O mais forte sempre deve decidir :: Samuel também quase se enganou pela altura. :: 1 Samuel 16:7
+? 3 Um menino baixinho quer ser o capitão da unidade e riem dele. Que lição da escolha de Davi serve aqui? {id:90b746} :: Deus olha o coração, não a aparência | Só os mais altos podem liderar | É melhor desistir para não rirem | O mais forte sempre deve decidir :: Samuel também quase se enganou pela altura. :: 1 Samuel 16:7
 
 L jonatas | Amigos e inimigos | II.3 | 1 Samuel 18–26; 31
 A Jônatas :: O filho do rei Saul fez uma aliança de amizade com Davi. Com flechas, avisou Davi do perigo.
@@ -116,12 +116,12 @@ A Saul com ciúme :: Saul perseguiu Davi. Na caverna, Davi podia matá-lo, mas s
 A Abigail :: Nabal negou comida a Davi, que ficou furioso. Abigail, esposa de Nabal, levou alimento e evitou uma tragédia.
 ? 1 Quem era o melhor amigo de Davi? :: Jônatas | Joabe | Nabal | Doegue :: Ele era filho do rei Saul. :: 1 Samuel 18
 ? 1 Por que Saul perseguia Davi? :: Por ciúme | Por dinheiro | Por engano | Por causa das ovelhas :: O povo cantava mais as vitórias de Davi. :: 1 Samuel 18
-? 2 Como Jônatas avisou Davi do perigo? :: Com flechas | Com fumaça | Com uma carta | Com trombetas :: Era um código combinado entre os dois. :: 1 Samuel 20
-? 2 O que Davi cortou na caverna? :: A ponta do manto de Saul | O cabelo comprido de Saul | A corda do arco de Saul | O cinto da espada de Saul :: Ele não quis ferir o rei. :: 1 Samuel 24
+? 2 Davi estava escondido. Como o amigo dele avisou que havia perigo? {id:d395c6} :: Com flechas | Com fumaça | Com uma carta | Com trombetas :: Era um código combinado entre os dois. :: 1 Samuel 20
+? 2 Davi podia matar Saul na caverna, mas não quis. O que ele cortou? {id:ad3b75} :: A ponta do manto de Saul | O cabelo comprido de Saul | A corda do arco de Saul | O cinto da espada de Saul :: Ele não quis ferir o rei. :: 1 Samuel 24
 ? 2 Quem evitou que Davi se vingasse de Nabal? :: Abigail | Mical | Ana | Noemi :: Ela foi rápida, generosa e sábia. :: 1 Samuel 25
 ? 2 Onde Saul e Jônatas morreram? :: No monte Gilboa | Em Belém | Em Jericó | No monte Nebo :: Foi numa batalha contra os filisteus. :: 1 Samuel 31
-P 3 Ligue a pessoa à atitude. :: Jônatas = Lealdade | Saul = Ciúme | Abigail = Sabedoria | Nabal = Egoísmo :: Com quem você quer parecer? :: 1 Samuel 18–25
-? 3 Você descobre como se vingar de quem riu de você. O que Davi ensina? :: Não se vingar e deixar a justiça com Deus | Vingar-se só um pouco, para ele aprender | Pedir que um amigo se vingue por você | Esperar bastante e se vingar sem ninguém ver :: Davi poupou Saul duas vezes. :: 1 Samuel 24 e 26
+P 3 Ligue cada pessoa da vida de Davi à sua atitude. {id:e1bdad} :: Jônatas = Lealdade | Saul = Ciúme | Abigail = Sabedoria | Nabal = Egoísmo :: Com quem você quer parecer? :: 1 Samuel 18–25
+? 3 Você descobre como se vingar de quem riu de você. O que Davi, perseguido por Saul, ensina? {id:463ee7} :: Não se vingar e deixar a justiça com Deus | Vingar-se só um pouco, para ele aprender | Pedir que um amigo se vingue por você | Esperar bastante e se vingar sem ninguém ver :: Davi poupou Saul duas vezes. :: 1 Samuel 24 e 26
 
 L reidavi | O reinado de Davi | II.3 | 2 Samuel 1; 5–7; 9
 A Rei em Jerusalém :: Davi chorou a morte de Saul e Jônatas. Depois tornou-se rei de todo o Israel e conquistou Jerusalém.
@@ -129,8 +129,8 @@ A A arca volta :: Davi dançou de alegria diante de Deus quando a arca chegou. D
 A Mefibosete :: Davi procurou o filho de Jônatas, que não podia andar, e o convidou a comer à mesa do rei.
 ? 1 Que cidade Davi conquistou e fez capital? :: Jerusalém | Belém | Siló | Jericó :: Ela ficou conhecida como Cidade de Davi. :: 2 Samuel 5
 ? 1 Quem era Mefibosete? :: Filho de Jônatas | Irmão de Davi | Um profeta | Um filisteu :: Davi cuidou dele por amor a Jônatas. :: 2 Samuel 9
-? 2 O que Davi fez diante da arca? :: Dançou de alegria | Chorou de medo | Fugiu | Dormiu :: Mical, sua esposa, criticou. :: 2 Samuel 6
-? 2 Quem construiria o templo? :: Um filho de Davi | O próprio Davi | Natã | Mefibosete :: Natã deu o recado de Deus. :: 2 Samuel 7
+? 2 O que Davi fez quando a arca da aliança chegou à sua cidade? {id:32f143} :: Dançou de alegria | Chorou de medo | Fugiu | Dormiu :: Mical, sua esposa, criticou. :: 2 Samuel 6
+? 2 Davi queria construir um templo para Deus. Quem Deus escolheu para isso? {id:3f9bab} :: Um filho de Davi | O próprio Davi | Natã | Mefibosete :: Natã deu o recado de Deus. :: 2 Samuel 7
 ? 2 Qual profeta falava com Davi? :: Natã | Elias | Jonas | Isaías :: Ele aparece também na história da ovelhinha. :: 2 Samuel 7
 ? 3 O que a história de Mefibosete ensina? :: Cumprir promessas e honrar quem é esquecido | Convidar para a mesa só gente importante | Ajudar os outros quando alguém está olhando | Esquecer os amigos que ficaram no passado :: Davi tinha feito uma aliança com Jônatas e não esqueceu. :: 2 Samuel 9
 ? 3 Quem é o Rei da família de Davi que reina para sempre? :: Jesus | Salomão | Saul | Absalão :: É por isso que chamam Jesus de “Filho de Davi”. :: 2 Samuel 7; Mateus 1:1
@@ -139,13 +139,13 @@ L absalao | Pecado e perdão | II.3 | 2 Samuel 11–12; 15; 18
 A O grande erro :: Davi tomou Bate-Seba, esposa de Urias, e mandou Urias para a morte. Tentou esconder tudo.
 A A ovelhinha :: Natã contou a história de um rico que roubou a única ovelha de um pobre. Davi ficou bravo, e Natã disse que o homem era ele. Davi se arrependeu.
 A Absalão :: O filho Absalão se rebelou para tomar o trono. Na fuga, ficou preso numa árvore. Davi chorou por ele.
-? 1 Que animal aparece na história que Natã contou? :: Uma ovelha | Um leão | Uma jumenta | Uma pomba :: Era o bichinho querido de um homem pobre. :: 2 Samuel 12
+? 1 O profeta Natã contou a Davi a história de um rico que roubou um pobre. Que animal ele roubou? {id:7696f6} :: Uma ovelha | Um leão | Uma jumenta | Uma pomba :: Era o bichinho querido de um homem pobre. :: 2 Samuel 12
 ? 1 O que Davi fez quando Natã mostrou o erro? :: Reconheceu o pecado | Mandou prendê-lo | Riu | Culpou Urias :: Admitir o erro é o primeiro passo. :: 2 Samuel 12:13
 ? 2 Na história do erro de Davi, quem era Urias? {id:dc1fbc} :: Soldado, marido de Bate-Seba | Profeta, irmão de Natã | Filho de Saul e de Mical | Rei de Moabe, amigo de Davi :: Ele foi fiel, e Davi foi injusto com ele. :: 2 Samuel 11
-? 2 Que filho de Davi se rebelou contra ele? :: Absalão | Salomão | Jônatas | Samuel :: Ele conquistou o povo com conversa. :: 2 Samuel 15
+? 2 Que filho de Davi se rebelou para tomar o trono? {id:17fe95} :: Absalão | Salomão | Jônatas | Samuel :: Ele conquistou o povo com conversa. :: 2 Samuel 15
 ? 2 Como Absalão foi pego? :: Ficou preso numa árvore | Caiu num poço | Afundou no rio | Dormiu na estrada :: A mula passou e ele ficou pendurado. :: 2 Samuel 18
-V 2 Davi ficou feliz com a morte de Absalão. :: F :: Ele chorou muito: “meu filho Absalão!” Pai ama até o filho rebelde. :: 2 Samuel 18:33
-? 3 Deus perdoou Davi. As consequências sumiram? :: Não, ele ainda sofreu por elas | Sim, na mesma hora | Sim, Urias voltou | Não, porque Deus não o perdoou :: O perdão é completo, mas nossas escolhas deixam marcas. :: 2 Samuel 12
+V 2 Davi ficou feliz com a morte do filho que se rebelou contra ele. {id:fe5185} :: F :: Ele chorou muito: “meu filho Absalão!” Pai ama até o filho rebelde. :: 2 Samuel 18:33
+? 3 Davi se arrependeu de seu grande erro, e Deus o perdoou. As consequências sumiram? {id:ba9ddb} :: Não, ele ainda sofreu por elas | Sim, na mesma hora | Sim, Urias voltou | Não, porque Deus não o perdoou :: O perdão é completo, mas nossas escolhas deixam marcas. :: 2 Samuel 12
 O 3 Coloque em ordem o erro do rei Davi e o que veio depois. {id:ea9f22} :: Davi manda Urias para a morte > Natã conta a parábola > Davi se arrepende > Absalão se rebela > Davi chora pelo filho :: Do erro escondido ao choro do pai. :: 2 Samuel 11–18
 
 T caminho | Caminho a Cristo | campo | Passo a Passo | coracao
@@ -153,13 +153,13 @@ L cristo1 | Deus é amor | I.5 | Caminho a Cristo, cap. 1–2
 A O livro :: Caminho a Cristo foi escrito por Ellen G. White. Em 13 capítulos, mostra como chegar a Jesus e viver com Ele.
 A Rosas nos espinhos :: O sol, a chuva e as flores falam do amor de Deus. Mesmo num mundo machucado pelo pecado, há rosas entre os espinhos.
 A A ponte :: O pecado abriu um abismo entre nós e Deus. Jesus é a ponte, como a escada do sonho de Jacó, que ligava a terra ao Céu.
-? 1 Quem escreveu Caminho a Cristo? :: Ellen G. White | John Andrews | Guilherme Miller | Tiago White :: É um dos livros mais conhecidos dela.
-? 1 Segundo o cap. 1, o que fala do amor de Deus além da Bíblia? :: A natureza | As riquezas | A fama | Os sonhos :: Sol, chuva, montes e mares contam a mesma história.
+? 1 Quem escreveu o livro Caminho a Cristo? {id:f3c124} :: Ellen G. White | John Andrews | Guilherme Miller | Tiago White :: É um dos livros mais conhecidos dela.
+? 1 Segundo Caminho a Cristo, o que fala do amor de Deus além da Bíblia? {id:fce8e9} :: A natureza | As riquezas | A fama | Os sonhos :: Sol, chuva, montes e mares contam a mesma história.
 ? 2 Jacó sonhou com uma escada entre a terra e o Céu. O que ela representa em Caminho a Cristo? {id:c6e3da} :: Jesus | A igreja | A Lei | Os anjos :: Ele liga a terra ao Céu. :: Caminho a Cristo, cap. 2
-? 2 As pessoas conseguem fechar o abismo do pecado sozinhas? :: Não, só por meio de Jesus | Sim, estudando muito | Sim, com boas ações | Não, e ninguém pode ajudar :: Esforço e educação são bons, mas não mudam o coração. :: Caminho a Cristo, cap. 2
+? 2 O pecado abriu um abismo entre nós e Deus. As pessoas conseguem fechá-lo sozinhas? {id:c5eae9} :: Não, só por meio de Jesus | Sim, estudando muito | Sim, com boas ações | Não, e ninguém pode ajudar :: Esforço e educação são bons, mas não mudam o coração. :: Caminho a Cristo, cap. 2
 ? 2 Como as crianças se sentiam com Jesus? :: Atraídas por Ele | Com medo dEle | Com sono | Proibidas de chegar :: Elas gostavam de subir no colo dEle. :: Caminho a Cristo, cap. 1
 ? 2 Como Jesus dizia a verdade? :: Sempre com amor | Aos gritos | Só por escrito | Com piadas :: Ele não escondia a verdade nem era rude. :: Caminho a Cristo, cap. 1
-? 3 Alguém diz: “se há espinhos, Deus não me ama”. O que o livro responde? :: Olhe as rosas que cobrem os espinhos | Os espinhos não existem de verdade | Deus esqueceu o mundo que Ele fez | Só as pessoas más veem os espinhos :: Mesmo na dor há sinais de esperança. :: Caminho a Cristo, cap. 1
+? 3 Alguém diz: “se há espinhos, Deus não me ama”. O que Caminho a Cristo responde? {id:7c1879} :: Olhe as rosas que cobrem os espinhos | Os espinhos não existem de verdade | Deus esqueceu o mundo que Ele fez | Só as pessoas más veem os espinhos :: Mesmo na dor há sinais de esperança. :: Caminho a Cristo, cap. 1
 
 L cristo2 | Arrepender e confessar | I.5 | Caminho a Cristo, cap. 3–4
 A Arrependimento de verdade :: É ficar triste pelo pecado e se afastar dele. Não é só medo do castigo.
@@ -167,48 +167,48 @@ A Exemplos do livro :: Esaú, Balaão, Judas e Faraó ficaram tristes com as con
 A Confessar :: Pecados se confessam a Deus. Se ferimos alguém, pedimos perdão a essa pessoa também. Sem desculpas, sem culpar os outros.
 ? 1 O que é arrependimento? :: Tristeza pelo pecado e abandono dele | Medo de que alguém descubra o pecado | Vergonha por causa do castigo | Vontade de esquecer o que passou :: São duas coisas juntas. :: Caminho a Cristo, cap. 3
 ? 1 A quem confessamos os pecados? :: A Deus | A um anjo | A Moisés | A ninguém :: Só Ele pode perdoar pecados. :: Caminho a Cristo, cap. 4
-? 2 Qual destes se arrependeu de verdade? :: Davi | Faraó | Balaão | Judas Iscariotes :: Os outros só queriam fugir das consequências. :: Caminho a Cristo, cap. 3
-? 2 No Éden, o que Eva fez quando Deus perguntou? :: Culpou a serpente | Pediu perdão | Ficou em silêncio | Culpou os animais :: O livro mostra que dar desculpas não é confessar. :: Caminho a Cristo, cap. 4; Gênesis 3
+? 2 Qual destes personagens da Bíblia se arrependeu de verdade? {id:b5ae61} :: Davi | Faraó | Balaão | Judas Iscariotes :: Os outros só queriam fugir das consequências. :: Caminho a Cristo, cap. 3
+? 2 No Éden, Deus perguntou a Eva o que ela tinha feito. O que ela respondeu? {id:811686} :: Culpou a serpente | Pediu perdão | Ficou em silêncio | Culpou os animais :: O livro mostra que dar desculpas não é confessar. :: Caminho a Cristo, cap. 4; Gênesis 3
 ? 2 Preciso ficar bom primeiro para depois ir a Jesus? :: Não, vou como estou | Sim, sempre | Sim, por um ano | Só se eu for adulto :: O leopardo não muda as próprias manchas. Quem muda é Deus. :: Caminho a Cristo, cap. 3; Jeremias 13:23
-? 3 Qual destas é uma boa confissão? :: “Senhor, eu menti para minha mãe. Perdoa-me.” | “Senhor, se eu errei, foi sem querer.” | “Eu menti, mas foi ele quem começou.” | “Eu menti, mas todo mundo mente também.” :: Ela diz o que aconteceu, sem desculpas. :: Caminho a Cristo, cap. 4
+? 3 Qual destas orações é uma boa confissão? {id:4e1a0b} :: “Senhor, eu menti para minha mãe. Perdoa-me.” | “Senhor, se eu errei, foi sem querer.” | “Eu menti, mas foi ele quem começou.” | “Eu menti, mas todo mundo mente também.” :: Ela diz o que aconteceu, sem desculpas. :: Caminho a Cristo, cap. 4
 ? 3 Você quebrou o brinquedo do vizinho e pediu perdão só a Deus. O que falta? :: Pedir perdão ao vizinho e consertar | Orar outra vez, bem mais alto | Esperar o vizinho esquecer | Não falta nada, já está resolvido :: Quem erra com alguém procura essa pessoa. :: Caminho a Cristo, cap. 4
 
 L cristo3 | Entregar e obedecer | I.5 | Caminho a Cristo, cap. 5–7
 A O poder da escolha :: Deus deu a cada um a força de vontade: o poder de escolher. Você não muda o coração, mas pode escolher entregá-lo a Deus.
 A Crer na promessa :: O paralítico de Betesda não andava havia 38 anos. Jesus mandou levantar, ele creu e se levantou. Assim é a fé.
 A Obedecer por amor :: Obediência não compra a salvação. É fruto do amor, como a fruta mostra que a árvore está viva.
-? 1 O que é a vontade, segundo o livro? :: O poder de escolher | A fome | Um sentimento de alegria | A força dos braços :: Deus nunca obriga. Ele convida. :: Caminho a Cristo, cap. 5
+? 1 O que é a vontade, segundo Caminho a Cristo? {id:2ead92} :: O poder de escolher | A fome | Um sentimento de alegria | A força dos braços :: Deus nunca obriga. Ele convida. :: Caminho a Cristo, cap. 5
 ? 2 Há quantos anos o paralítico de Betesda estava doente? :: 38 | 12 | 40 | 7 :: O livro usa o exemplo dele para explicar a fé. :: Caminho a Cristo, cap. 6; João 5
-? 2 O que o paralítico fez quando Jesus mandou levantar? :: Creu e se levantou | Pediu uma prova | Esperou sentir força | Discutiu :: Ele agiu confiando na palavra de Jesus. :: Caminho a Cristo, cap. 6
+? 2 O que o paralítico de Betesda fez quando Jesus mandou levantar? {id:12d781} :: Creu e se levantou | Pediu uma prova | Esperou sentir força | Discutiu :: Ele agiu confiando na palavra de Jesus. :: Caminho a Cristo, cap. 6
 ? 2 Por que o cristão obedece a Deus? :: Porque O ama | Para comprar o Céu | Por medo | Para ser elogiado :: Primeiro o amor, depois o fruto. :: Caminho a Cristo, cap. 7
 V 2 Quem tem fé não precisa obedecer a Deus. :: F :: O livro diz que fé que despreza a obediência não é fé, é presunção. :: Caminho a Cristo, cap. 7
 O 3 Como a pessoa chega a Jesus, segundo o livro Caminho a Cristo? Coloque em ordem. {id:ec1402} :: Sentir o amor de Deus > Arrepender-se > Confessar > Entregar-se > Crescer e servir :: É a ordem dos capítulos do livro. :: Caminho a Cristo, cap. 1–9
-? 3 Você não “sente” que foi perdoado. O que o livro aconselha? :: Crer na promessa, não no sentimento | Esperar até sentir algo diferente | Repetir a oração cem vezes | Parar de orar por um tempo :: Sentimentos mudam. A promessa de Deus fica. :: Caminho a Cristo, cap. 6
+? 3 Você não “sente” que foi perdoado. O que Caminho a Cristo aconselha? {id:6556e4} :: Crer na promessa, não no sentimento | Esperar até sentir algo diferente | Repetir a oração cem vezes | Parar de orar por um tempo :: Sentimentos mudam. A promessa de Deus fica. :: Caminho a Cristo, cap. 6
 
 L cristo4 | Crescer e servir | I.5 | Caminho a Cristo, cap. 8–10
 A Como uma planta :: A planta não cresce por fazer força: recebe sol, água e ar. Nós crescemos ficando perto de Jesus.
 A Primeira tarefa do dia :: O livro convida: entregue-se a Deus pela manhã, antes de qualquer coisa.
 A Servir :: Quem tem Jesus quer contar aos outros. Dá para servir em casa, na escola e no trabalho, como Jesus na carpintaria.
-? 1 Quando o livro aconselha entregar-se a Deus? :: Pela manhã, como primeira tarefa | No sábado, depois do culto | Quando aparece um problema | À noite, depois de jogar :: Combina com o primeiro item da Lei do Desbravador! :: Caminho a Cristo, cap. 8
-? 1 Com o que o livro compara o crescimento do cristão? :: Uma planta | Um prédio | Um trem | Uma nuvem :: Primeiro a erva, depois a espiga, depois o grão. :: Caminho a Cristo, cap. 8
-? 2 O livro compara o cristão a uma flor. Para onde a flor se vira? {id:6e501e} :: Para o sol | Para a lua | Para a água | Para o vento :: Nós nos viramos para Cristo, o Sol da justiça. :: Caminho a Cristo, cap. 8
-? 2 Onde Jesus passou a maior parte da vida? :: Trabalhando em Nazaré | Viajando de barco | No templo | No Egito :: Ele servia a Deus também na carpintaria. :: Caminho a Cristo, cap. 9
-? 2 O que acontece com quem nunca se exercita em servir? :: Enfraquece na fé | Fica mais forte | Cresce mais rápido | Nada muda :: Fé parada enfraquece, como um braço sem uso. :: Caminho a Cristo, cap. 9
-? 2 Segundo o cap. 10, por onde conhecemos a Deus? :: Pela natureza, pela Bíblia e pelo Seu cuidado | Só pelos sonhos que temos durante a noite | Pela posição das estrelas quando nascemos | Só pelo que as pessoas famosas falam :: Deus fala de muitos jeitos. :: Caminho a Cristo, cap. 10
+? 1 Quando Caminho a Cristo aconselha entregar-se a Deus? {id:27db5e} :: Pela manhã, como primeira tarefa | No sábado, depois do culto | Quando aparece um problema | À noite, depois de jogar :: Combina com o primeiro item da Lei do Desbravador! :: Caminho a Cristo, cap. 8
+? 1 Com o que Caminho a Cristo compara o crescimento do cristão? {id:96348d} :: Uma planta | Um prédio | Um trem | Uma nuvem :: Primeiro a erva, depois a espiga, depois o grão. :: Caminho a Cristo, cap. 8
+? 2 Caminho a Cristo compara o cristão a uma flor. Para onde a flor se vira? {id:6e501e} :: Para o sol | Para a lua | Para a água | Para o vento :: Nós nos viramos para Cristo, o Sol da justiça. :: Caminho a Cristo, cap. 8
+? 2 Onde Jesus passou a maior parte da vida aqui na Terra? {id:3d971e} :: Trabalhando em Nazaré | Viajando de barco | No templo | No Egito :: Ele servia a Deus também na carpintaria. :: Caminho a Cristo, cap. 9
+? 2 Segundo Caminho a Cristo, o que acontece com quem nunca se exercita em servir? {id:275b33} :: Enfraquece na fé | Fica mais forte | Cresce mais rápido | Nada muda :: Fé parada enfraquece, como um braço sem uso. :: Caminho a Cristo, cap. 9
+? 2 Segundo Caminho a Cristo, por onde conhecemos a Deus? {id:f05da5} :: Pela natureza, pela Bíblia e pelo Seu cuidado | Só pelos sonhos que temos durante a noite | Pela posição das estrelas quando nascemos | Só pelo que as pessoas famosas falam :: Deus fala de muitos jeitos. :: Caminho a Cristo, cap. 10
 ? 3 Você é tímido. Como servir a Jesus hoje? :: Ajudando em casa com amor | Só pregando para multidões | Esperando crescer | Viajando para longe :: O livro diz que dá para trabalhar por Cristo no lar. :: Caminho a Cristo, cap. 9
 
 L cristo5 | Falar com Deus | I.5 | Caminho a Cristo, cap. 11–13
 A Oração :: É abrir o coração a Deus como a um amigo. Ela não traz Deus até nós: ela nos leva até Ele.
 A Dúvidas :: Não vamos entender tudo sobre Deus. Ele dá provas suficientes para confiar, sem obrigar ninguém.
 A Colha as rosas :: Numa história do livro, uma mulher num jardim só reclamava dos espinhos. O guia disse: deixe os espinhos, colha as rosas.
-? 1 Como o livro explica a oração? :: Abrir o coração a Deus como a um amigo | Repetir palavras difíceis muitas vezes | Falar com Deus somente de pé e em voz alta | Fazer para Deus uma lista de compras :: Fale com Deus como fala com seu melhor amigo. :: Caminho a Cristo, cap. 11
-? 2 O livro chama a oração de: :: Chave na mão da fé | Escudo de ferro | Vela apagada | Corda bamba :: Ela abre os tesouros do Céu. :: Caminho a Cristo, cap. 11
-? 2 No sonho do jardim, o que o guia mandou colher? :: As flores, não os espinhos | Os espinhos | Só as folhas secas | As frutas verdes :: Rosas, lírios e cravos são as boas lembranças. :: Caminho a Cristo, cap. 13
+? 1 Como Caminho a Cristo explica a oração? {id:979022} :: Abrir o coração a Deus como a um amigo | Repetir palavras difíceis muitas vezes | Falar com Deus somente de pé e em voz alta | Fazer para Deus uma lista de compras :: Fale com Deus como fala com seu melhor amigo. :: Caminho a Cristo, cap. 11
+? 2 Caminho a Cristo dá à oração este nome: {id:9a46ec} :: Chave na mão da fé | Escudo de ferro | Vela apagada | Corda bamba :: Ela abre os tesouros do Céu. :: Caminho a Cristo, cap. 11
+? 2 Caminho a Cristo conta um sonho em que um guia leva alguém por um jardim. O que o guia mandou colher? {id:dfa703} :: As flores, não os espinhos | Os espinhos | Só as folhas secas | As frutas verdes :: Rosas, lírios e cravos são as boas lembranças. :: Caminho a Cristo, cap. 13
 ? 2 Que personagem “andava com Deus” e é exemplo de oração durante o dia? :: Enoque | Esaú | Balaão | Nabal :: Dá para orar em silêncio em qualquer lugar. :: Caminho a Cristo, cap. 11
 ? 2 O que fazer antes de abrir a Bíblia? :: Pedir a ajuda do Espírito Santo | Escolher a página mais curta | Ligar a música | Nada :: O livro diz que a Bíblia não deve ser estudada sem oração. :: Caminho a Cristo, cap. 10
 V 2 Quem tem alguma dúvida não pode ter fé. :: F :: Deus dá provas suficientes, mesmo sem responder a tudo. :: Caminho a Cristo, cap. 12
-? 3 Seu dia foi ruim, mas um amigo dividiu o lanche com você. Qual atitude é “colher as rosas”? :: Agradecer pelo amigo | Contar só a parte ruim | Esquecer tudo | Reclamar do lanche :: Lembrar das bênçãos dá força. :: Caminho a Cristo, cap. 13
-Q 2 O que sou eu? :: Posso ser em silêncio / Não preciso de sinal nem internet / Levo você até Deus :: Oração | Carta | Dízimo | Sermão :: Sempre ligada, a qualquer hora. :: Caminho a Cristo, cap. 11
+? 3 Caminho a Cristo ensina a “colher as rosas” da vida. Seu dia foi ruim, mas um amigo dividiu o lanche. O que é colher as rosas? {id:49d430} :: Agradecer pelo amigo | Contar só a parte ruim | Esquecer tudo | Reclamar do lanche :: Lembrar das bênçãos dá força. :: Caminho a Cristo, cap. 13
+Q 2 Que hábito do cristão sou eu? {id:41ca72} :: Posso ser em silêncio / Não preciso de sinal nem internet / Levo você até Deus :: Oração | Carta | Dízimo | Sermão :: Sempre ligada, a qualquer hora. :: Caminho a Cristo, cap. 11
 
 T jesus | Jesus ensina | mar | Aprendiz do Mestre | caiaque
 L parabolas | Parábolas | II.4 | Mateus 13; 18; 25; Lucas 10; 15; Caderno Companheiro, p. 11
@@ -216,23 +216,23 @@ A O que é parábola :: Uma história do dia a dia que ensina algo sobre o reino
 A O semeador :: A semente é a Palavra. Caiu no caminho, nas pedras, nos espinhos e na terra boa. Os solos são os corações.
 A Perdidos e achados :: Em Lucas 15, Jesus contou da ovelha, da moeda e do filho perdidos. Deus procura e faz festa.
 ? 1 Na parábola do semeador, o que é a semente? :: A Palavra de Deus | O dinheiro | A chuva | A amizade :: Os solos mostram como cada um ouve. :: Lucas 8:11
-? 1 Quem ajudou o homem ferido na estrada? :: Um samaritano | Um sacerdote | Um levita | Um soldado :: Justo quem ninguém esperava. :: Lucas 10
-? 2 Quantas das dez moças levaram azeite de reserva? :: 5 | 2 | 7 | 10 :: As prudentes estavam prontas para o noivo. :: Mateus 25
+? 1 Na parábola do homem ferido na estrada, quem parou para ajudar? {id:2350cf} :: Um samaritano | Um sacerdote | Um levita | Um soldado :: Justo quem ninguém esperava. :: Lucas 10
+? 2 Na parábola das dez virgens, quantas moças levaram azeite de reserva? {id:c6a0a4} :: 5 | 2 | 7 | 10 :: As prudentes estavam prontas para o noivo. :: Mateus 25
 ? 2 O que a ovelha, a moeda e o filho têm em comum? :: Estavam perdidos e houve festa quando voltaram | Eram muito caros e ninguém podia comprar | Eram do mesmo dono e foram vendidos | Foram esquecidos e ninguém procurou :: O Céu faz festa quando alguém volta para Deus. :: Lucas 15
 P 2 Ligue a parábola à lição. :: Bom samaritano = Ajudar quem precisa | Dez virgens = Estar preparado | Talentos = Usar bem o que recebeu | Filho pródigo = O Pai perdoa :: Histórias simples, lições enormes. :: Lucas 10; 15; Mateus 25
-? 2 Que homem vendeu tudo o que tinha por uma pérola? :: Um comerciante | Um pescador | Um rei | Um pastor :: O reino de Deus vale mais do que tudo. :: Mateus 13:45–46
-? 3 Você ouve o sermão, acha lindo, mas os jogos e as preocupações ocupam tudo. Que solo é esse? :: O dos espinhos | O do caminho | O de pedras | A terra boa :: Os espinhos sufocam a plantinha. :: Mateus 13:22
+? 2 Na parábola da pérola, que homem vendeu tudo o que tinha para comprá-la? {id:aca734} :: Um comerciante | Um pescador | Um rei | Um pastor :: O reino de Deus vale mais do que tudo. :: Mateus 13:45–46
+? 3 Você acha o sermão lindo, mas jogos e preocupações ocupam tudo. Na parábola do semeador, que solo é esse? {id:d707c4} :: O dos espinhos | O do caminho | O de pedras | A terra boa :: Os espinhos sufocam a plantinha. :: Mateus 13:22
 ? 3 Um servo foi perdoado de uma dívida enorme e não perdoou uma pequena. O que Jesus ensina? :: Quem é perdoado deve perdoar | Dívidas não importam | Nunca empreste | Perdoe só uma vez :: Pedro perguntou quantas vezes perdoar. A resposta foi: sempre. :: Mateus 18:21–35
 
 L milagres | Milagres | II.4 | Mateus 14; João 2; 9; 11; Lucas 17; Caderno Companheiro, p. 11
 A Por que milagres? :: Eles mostravam quem Jesus é e o Seu amor pelas pessoas que sofriam.
 A Alguns milagres :: Água em vinho em Caná, cinco pães e dois peixes para uma multidão, a tempestade acalmada, o cego de nascença, Lázaro vivo de novo.
 ? 1 Onde foi o primeiro milagre de Jesus? :: Num casamento em Caná | Numa festa em Jerusalém | Num barco na Galileia | Numa casa em Belém :: Ele transformou água em vinho. :: João 2
-? 1 Quantos pães e peixes alimentaram a multidão? :: 5 pães e 2 peixes | 7 pães e 3 peixes | 2 pães e 5 peixes | 12 pães e 1 peixe :: E sobraram doze cestos! :: Mateus 14:13–21
-? 1 Quem Jesus chamou para fora do túmulo? :: Lázaro | Pedro | Zaqueu | Nicodemos :: Ele estava morto havia quatro dias. :: João 11
+? 1 Quantos pães e peixes Jesus usou para alimentar a multidão? {id:1a5fa7} :: 5 pães e 2 peixes | 7 pães e 3 peixes | 2 pães e 5 peixes | 12 pães e 1 peixe :: E sobraram doze cestos! :: Mateus 14:13–21
+? 1 Que amigo Jesus chamou para fora do túmulo depois de quatro dias? {id:8af268} :: Lázaro | Pedro | Zaqueu | Nicodemos :: Ele estava morto havia quatro dias. :: João 11
 ? 2 Dos dez leprosos curados, quantos voltaram para agradecer? :: 1 | 3 | 5 | 10 :: E era um samaritano. Não esqueça o “obrigado”! :: Lucas 17:11–19
-? 2 Por que Pedro começou a afundar? :: Teve medo do vento | Não sabia nadar | Estava cansado | O barco virou :: Quando clamou, Jesus o segurou. :: Mateus 14:28–31
-P 2 Ligue o milagre à pessoa. :: Saiu do túmulo após quatro dias = Lázaro | Recebeu a visão = Cego de nascença | Andou sobre a água = Pedro | Viu a filha de 12 anos se levantar = Jairo :: Jesus Se importa com cada um. :: Mateus 14; Lucas 8; João 9 e 11
+? 2 Pedro andou sobre as águas até Jesus. Por que começou a afundar? {id:3dbc77} :: Teve medo do vento | Não sabia nadar | Estava cansado | O barco virou :: Quando clamou, Jesus o segurou. :: Mateus 14:28–31
+P 2 Ligue cada milagre de Jesus à pessoa. {id:f4450d} :: Saiu do túmulo após quatro dias = Lázaro | Recebeu a visão = Cego de nascença | Andou sobre a água = Pedro | Viu a filha de 12 anos se levantar = Jairo :: Jesus Se importa com cada um. :: Mateus 14; Lucas 8; João 9 e 11
 ? 3 O menino entregou um lanche pequeno e Jesus alimentou milhares. O que isso ensina? :: Deus usa o pouco que entregamos | Só vale dar muito | Lanche se guarda | Multidões não importam :: Entregue o que você tem. :: João 6:9–11
 
 L sermao | O Sermão da Montanha | II.4 | Mateus 5–7; Caderno Companheiro, p. 11
@@ -240,24 +240,24 @@ A Sal e luz :: Jesus disse que os Seus seguidores são sal da terra e luz do mun
 A As bem-aventuranças :: Felizes os mansos, os misericordiosos, os pacificadores… Jesus mostra uma felicidade diferente.
 A Casa na rocha :: Quem ouve e pratica constrói na rocha. Quem só ouve, na areia.
 N Mateus 5:14 :: ― Vocês são a luz do mundo. Não se pode esconder uma cidade construída sobre um monte.
-? 1 Complete: “Vocês são a ____ do mundo”. :: luz | água | voz | força :: Luz se mostra com boas ações. :: Mateus 5:14 {NVI}
-? 1 Quem construiu a casa na rocha? :: Quem ouve e pratica | Quem só ouve e esquece | Quem é rico e famoso | Quem corre mais depressa :: A chuva veio e a casa ficou firme. :: Mateus 7:24–27
-? 2 Que oração Jesus ensinou nesse sermão? :: O Pai-Nosso | O Salmo 23 | A oração de Ana | O cântico de Moisés :: Está em Mateus 6. :: Mateus 6:9–13
-? 2 Os pacificadores serão chamados: :: Filhos de Deus | Reis da terra | Heróis de guerra | Mestres da Lei :: Pacificador é quem faz as pazes acontecerem. :: Mateus 5:9
-? 2 O que Jesus ensinou sobre os inimigos? :: Amar e orar por eles | Fugir deles | Vingar-se | Ignorar para sempre :: É difícil, e por isso precisamos dEle. :: Mateus 5:44
+? 1 Complete o que Jesus disse aos discípulos no Sermão do Monte: “Vocês são a ____ do mundo”. {id:f2973e} :: luz | água | voz | força :: Luz se mostra com boas ações. :: Mateus 5:14 {NVI}
+? 1 No Sermão do Monte, Jesus contou de um homem que construiu a casa na rocha. Quem é parecido com ele? {id:e075c9} :: Quem ouve e pratica | Quem só ouve e esquece | Quem é rico e famoso | Quem corre mais depressa :: A chuva veio e a casa ficou firme. :: Mateus 7:24–27
+? 2 Que oração Jesus ensinou no Sermão do Monte? {id:0822c0} :: O Pai-Nosso | O Salmo 23 | A oração de Ana | O cântico de Moisés :: Está em Mateus 6. :: Mateus 6:9–13
+? 2 Jesus disse: “Bem-aventurados os pacificadores”. Como eles serão chamados? {id:f7bdd3} :: Filhos de Deus | Reis da terra | Heróis de guerra | Mestres da Lei :: Pacificador é quem faz as pazes acontecerem. :: Mateus 5:9
+? 2 O que Jesus ensinou sobre como tratar os inimigos? {id:b37566} :: Amar e orar por eles | Fugir deles | Vingar-se | Ignorar para sempre :: É difícil, e por isso precisamos dEle. :: Mateus 5:44
 ? 2 Onde Jesus aconselhou juntar tesouros? :: No Céu | No banco | No campo | No templo :: Lá a traça e a ferrugem não estragam. :: Mateus 6:19–20
-P 3 Ligue a imagem à lição. :: Sal = Dar sabor e fazer diferença | Lírios do campo = Não viver ansioso | Trave no olho = Ver primeiro o próprio erro | Porta estreita = Escolher o caminho da vida :: Jesus ensinava com coisas que todos conheciam. :: Mateus 5–7
-? 3 Você ajudou alguém e quer postar para todos verem. O que o sermão diz? :: Fazer o bem sem se exibir | Postar com música | Pedir curtidas | Só ajudar filmando :: Deus vê o que é feito em secreto. :: Mateus 6:1–4
+P 3 Ligue cada imagem do Sermão do Monte à lição. {id:5addf1} :: Sal = Dar sabor e fazer diferença | Lírios do campo = Não viver ansioso | Trave no olho = Ver primeiro o próprio erro | Porta estreita = Escolher o caminho da vida :: Jesus ensinava com coisas que todos conheciam. :: Mateus 5–7
+? 3 Você ajudou alguém e quer postar para todos verem. O que o Sermão do Monte diz? {id:552317} :: Fazer o bem sem se exibir | Postar com música | Pedir curtidas | Só ajudar filmando :: Deus vê o que é feito em secreto. :: Mateus 6:1–4
 
 L volta | Jesus vai voltar | II.4 | Mateus 24; João 14; 1 Tessalonicenses 4; Caderno Companheiro, p. 11
 A A promessa :: Jesus foi preparar um lugar e prometeu voltar. É a grande esperança dos adventistas.
 A Como será :: Ele virá nas nuvens, e todos verão. Os mortos em Cristo ressuscitarão, e os vivos fiéis irão ao encontro dEle.
 A Quando? :: Ninguém sabe o dia nem a hora. Os sinais avisam para estarmos prontos, não para marcar data.
 N João 14:3 :: Quando eu for e preparar lugar, voltarei e os levarei comigo, para que vocês estejam onde eu estiver.
-? 1 Complete: “voltarei e os levarei ____”. :: comigo | embora | ao templo | de barco :: Jesus quer a nossa companhia. :: João 14:3 {NVI}
+? 1 Complete a promessa de Jesus: “voltarei e os levarei ____”. {id:c2ae63} :: comigo | embora | ao templo | de barco :: Jesus quer a nossa companhia. :: João 14:3 {NVI}
 ? 1 Quem sabe o dia da volta de Jesus? :: Só o Pai | Os profetas | Os pastores | Os cientistas :: Desconfie de quem marca data. :: Mateus 24:36
 ? 2 Quem verá Jesus voltar? :: Todos | Só os líderes | Só uma cidade | Ninguém :: A vinda dEle não será secreta. :: Apocalipse 1:7
 ? 2 O que acontecerá com os que morreram crendo em Jesus? :: Vão ressuscitar | Vão continuar dormindo | Virarão anjos | Nada :: A Bíblia compara a morte a um sono, e Jesus vai acordá-los. :: 1 Tessalonicenses 4:16
-? 2 O que quer dizer “advento”? :: Vinda | Viagem | Vitória | Aventura :: Adventista é quem espera a vinda de Jesus.
+? 2 Os adventistas têm esse nome por causa do “advento”. O que quer dizer advento? {id:2521cd} :: Vinda | Viagem | Vitória | Aventura :: Adventista é quem espera a vinda de Jesus.
 O 2 Jesus prometeu voltar. Coloque os acontecimentos em ordem. {id:3e6126} :: Jesus sobe ao Céu > Prepara um lugar > Volta nas nuvens > Os mortos em Cristo ressuscitam > Todos vão ao encontro dEle :: Uma história com final feliz. :: João 14; Atos 1; 1 Tessalonicenses 4
 ? 3 Qual a melhor forma de se preparar para a volta de Jesus? :: Viver com Ele todos os dias e servir | Tentar calcular o dia e a hora | Parar de estudar e só esperar | Esconder-se no alto de um monte :: Quem anda com Jesus hoje estará pronto. :: Mateus 24:42–46
