@@ -55,8 +55,8 @@ function tela(html, { classe = '', aba = null } = {}) {
   V.calar();
   clearInterval(sessao?.relogio);
   app.className = classe;
-  const n = aba === null ? 0 : M.vencidas(todas(), estado);
-  app.innerHTML = html + (classe.includes('t-capa') || (aba && aba !== 'trilha') || classe === 't-classes' ? botaoCheia('canto') : '') + (aba === null ? '' : `<nav aria-label="Principal">${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}</nav>`);
+  const n = aba === null ? 0 : M.vencidas(todas(), estado), c = atual(), i = c && M.noAtual(c, estado), feitos = c?.nos.filter((x) => estado.nos[x.id]).length;
+  app.innerHTML = html + (classe.includes('t-capa') || (aba && aba !== 'trilha') || classe === 't-classes' ? botaoCheia('canto') : '') + (aba === null ? '' : `<nav aria-label="Principal"><img class="so-largo" src="img/logo.png" width="258" height="156" alt="Quiz de Classe"><button class="chapa so-largo ${daClasse(c.id).avancada ? 'av' : ''}" data-ir="classes" aria-label="${esc(c.nome)}: trocar de classe">${simboloDe(c.id)}<b>${esc(c.nome)}</b><small>${feitos} de ${c.nos.length} fases</small></button>${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}<div class="prox so-largo">${i < c.nos.length ? `<p>Próxima fase<b>${esc(c.nos[i].nome)}</b></p><button class="forte" data-acao="proxima">Jogar</button>` : `<p>Trilha completa!</p><button class="forte" data-acao="certificado" data-c="${c.id}">Certificado</button>`}</div></nav>`);
   scrollTo(0, 0);
 }
 const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses, instrutor: telaInstrutor };
@@ -113,6 +113,7 @@ function abrirNo(idx) {
 }
 
 function dialogo(html, botoes) {
+  caixa.classList.remove('ampliado');
   caixa.innerHTML = `<div>${html}<div class="op">${botoes.map(([r], i) => `<button data-b="${i}" class="${i ? 'leve' : 'forte'}">${esc(r)}</button>`).join('')}</div></div>`;
   caixa.onclick = (e) => {
     const b = e.target.closest('[data-b]');
@@ -441,6 +442,8 @@ const ACOES = {
     if (!alvo) return telaInstrutor();
     comecar({ no: null, questoes: alvo.questoes.slice(0, 10), titulo: 'Treino' });
   }),
+  proxima: () => abrirNo(M.noAtual(atual(), estado)),
+  ampliar: () => { dialogo(`<div class="moldura"><img src="${imagem.url}" alt="${esc($('.diploma img').alt)}"></div>`, [['Fechar']]); caixa.classList.add('ampliado'); },
   diaria: () => semPendencia(() => comecar({ no: null, questoes: M.montarDiaria(todas(), estado), titulo: 'Revisão do dia' })),
 };
 
@@ -461,7 +464,7 @@ function telaFogueira() {
 function telaDistintivos() {
   const blocos = todas().map((c) => {
     const ids = [...c.q.keys()], dom = ids.filter((id) => M.dominado(estado.itens[id])).length;
-    return `<section class="painel"><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
+    return `<section class="painel ${c.id === estado.classe ? 'minha' : ''}"><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
       const id = `${c.id}/${t.id}/desafio`, tem = estado.dist[id];
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
@@ -485,7 +488,7 @@ async function telaCertificado(id) {
   const { nome, clube } = C.emitir(estado, c), data = estado.cert.datas[id];
   guardar(); salvarNuvem();
   const cod = await C.codigo(nome, clube, id), link = await C.endereco({ nome, clube, data, cod, classe: daClasse(id) });
-  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="diploma" role="status">Desenhando...</div><section class="painel"><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p><div class="op"></div><h2>Conferência</h2><p>O QR code e este link abrem a conferência com os dados preenchidos.</p><a class="leve" href="${link.slice(link.indexOf('#'))}">Testar o link</a><button class="leve" data-acao="copiarlink" data-link="${link}">Copiar link</button><p class="fonte">A imagem, o QR code e o link mostram seu nome e seu clube: peça a um adulto antes de postar.</p></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="moldura"><div class="diploma" role="status">Desenhando...</div></div><div class="op"></div><section class="painel"><div><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p></div><div><h2>Conferência</h2><p>O QR code e este link abrem a conferência com os dados preenchidos.</p><a class="leve" href="${link.slice(link.indexOf('#'))}">Testar o link</a><button class="leve" data-acao="copiarlink" data-link="${link}">Copiar link</button><p class="fonte">A imagem, o QR code e o link mostram seu nome e seu clube: peça a um adulto antes de postar.</p></div></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
   const quadro = $('.diploma');
   try {
     const b = await C.desenhar({ nome, clube, data, cod, classe: daClasse(id), paisagem: c.trechos.at(-1).paisagem });
@@ -493,7 +496,7 @@ async function telaCertificado(id) {
     if (imagem) URL.revokeObjectURL(imagem.url);
     const arquivo = new File([b], `certificado-${id}.png`, { type: 'image/png' });
     imagem = { arquivo, url: URL.createObjectURL(b) };
-    quadro.innerHTML = `<img src="${imagem.url}" width="1600" height="1130" alt="Certificado de ${esc(nome)}, trilha de ${esc(c.nome)}, código ${cod}">`;
+    quadro.innerHTML = `<button data-acao="ampliar"><img src="${imagem.url}" width="1600" height="1130" alt="Certificado de ${esc(nome)}, trilha de ${esc(c.nome)}, código ${cod}. Toque para ver maior"></button>`;
     $('.cert .op').innerHTML = `<a class="forte" href="${imagem.url}" download="${arquivo.name}">Salvar imagem</a>${navigator.canShare?.({ files: [arquivo] }) ? '<button class="leve" data-acao="compartilhar">Compartilhar</button>' : ''}`;
   } catch { quadro.textContent = 'Não consegui desenhar o certificado. Feche o jogo, abra de novo e tente outra vez.'; }
 }
@@ -592,7 +595,7 @@ function sugerirAtalho() {
 function telaAjustes(aviso = '') {
   const a = estado.ajustes;
   const chave = (id, t, x) => `<label class="chave"><span><b>${t}</b><small>${x}</small></span><input type="checkbox" role="switch" data-aj="${id}" ${a[id] ? 'checked' : ''}></label>`;
-  tela(`<main class="ajustes"><h1>Ajustes</h1>
+  tela(`<main class="ajustes dupla"><h1>Ajustes</h1>
     <section class="painel"><h2>Som</h2>${chave('musica', 'Música de fundo', 'Desligue para ouvir só os efeitos')}
     <fieldset class="trilhas" ${a.musica ? '' : 'disabled'}><legend>Qual música?</legend>${['Variar', ...TRILHAS.map((t) => t.nome)].map((n, i) => `<label><input type="radio" name="trilha" value="${i}" ${(a.trilha || 0) === i ? 'checked' : ''}><span>${n}</span></label>`).join('')}</fieldset>
     ${chave('som', 'Efeitos', 'Toques de acerto, de erro e de festa')}</section>

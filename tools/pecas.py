@@ -118,9 +118,24 @@ def peca(tipo,cor,w,h,esp=3,veio=True):
     if tipo=='seta':
         for y in(y0+4,int(y1)-7): t.p((yy>=y)&(yy<y+2)&(xx>=6)&(xx<8),TINTA)
     return t.a
+def moldura(M=48, C=13):
+    """moldura de quadro em 9 fatias: madeira entalhada, friso dourado de 8 pontos e cantoneiras de 13; o meio fica vazio"""
+    N = M + 2 * C; t = np.zeros((N, N, 4), np.uint8); yy, xx = np.mgrid[:N, :N]; k = np.minimum.reduce([yy, xx, N - 1 - yy, N - 1 - xx])
+    luz = np.minimum(yy, xx) <= np.minimum(N - 1 - yy, N - 1 - xx)  # em cima e à esquerda bate a luz
+    claro = ['#35180c', '#c98a4b', '#a9632c', '#8a4b1c', '#5f3010', '#fff3b8', '#fbba00', '#7a4410']; escuro = ['#35180c', '#8a4b1c', '#8a4b1c', '#733c14', '#4a240c', '#e08f0a', '#c9860c', '#5f3010']
+    for i in range(8):
+        for m, c in ((luz, claro), (~luz, escuro)): t[(k == i) & m] = (*hexa(c[i]), 255)
+    ao = np.where((yy < 8) | (yy >= N - 8), xx, yy)  # posição ao longo do lado, para o veio da madeira
+    t[(k == 3) & (ao % 12 < 5)] = (*hexa('#6b3812'), 255); t[(k == 2) & (ao % 16 > 11)] = (*hexa('#c98a4b'), 255)
+    for y0 in (0, N - C):
+        for x0 in (0, N - C):
+            y, x = np.mgrid[:C, :C]; b = np.minimum.reduce([y, x, C - 1 - y, C - 1 - x]); d = abs(y - 6) + abs(x - 6); q = np.zeros((C, C, 4), np.uint8)
+            for m, c in ((b >= 0, '#35180c'), (b >= 1, '#fbba00'), ((b == 1) & ((y == 1) | (x == 1)), '#fff3b8'), ((b == 1) & ((y == C - 2) | (x == C - 2)), '#b8650f'), (d <= 4, '#7a4410'), (d <= 3, '#e0432a'), ((d <= 3) & (y + x < 11), '#ff8a5c')): q[m] = (*hexa(c), 255)
+            t[y0:y0 + C, x0:x0 + C] = q
+    return t
 def pecas():
     """nome da variável de CSS -> imagem; seta: ação principal; tab: placa larga; mini: placa pequena"""
-    v = {'folha': peca('tab', 'folha', 28, 26, 1, False), 'tab-madeira': peca('tab', 'madeira', 36, 28)}
+    v = {'folha': peca('tab', 'folha', 28, 26, 1, False), 'tab-madeira': peca('tab', 'madeira', 36, 28), 'moldura': moldura()}
     for c in ('ouro', 'cinza'): v['seta-' + c] = peca('seta', c, 60, 33)
     for c in ('creme', 'certo', 'errado'): v['tab-' + c] = peca('tab', c, 36, 28)
     for c in ('creme', 'certo', 'errado', 'sel', 'ouro'): v['mini-' + c] = peca('tab', c, 20, 24, 3, False)

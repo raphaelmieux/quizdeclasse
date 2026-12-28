@@ -1,0 +1,75 @@
+/* telas largas: menu fixo à esquerda e conteúdo na área toda. Só vale com a condição que está no index.html */
+:root{--lado:284px;--ini:340px;--dir:40px;--vh:100dvh}
+.so-largo{display:grid!important}img.so-largo{display:block!important}
+nav{inset:20px auto 20px 24px;width:var(--lado);max-width:none;margin:0;padding:0 20px 20px;display:flex;flex-direction:column;gap:12px;pointer-events:auto;background:#f0d9a8 var(--mapa) 50% 0/384px auto;image-rendering:pixelated;border:0 solid transparent;border-image:var(--rasgo-cheio) 6/12px/12px round;filter:drop-shadow(0 8px 0 #35180c33)}
+nav::before{display:none}
+nav>img{width:258px;height:auto;margin:-10px 0 0 -7px;flex:none}
+nav .chapa,nav .chapa.av{grid-template:"s n" auto "s t" auto/64px 1fr;gap:2px 10px;align-items:center;justify-items:start;align-content:center;text-align:left;width:100%;height:auto;min-height:72px;padding:8px 10px;font-size:22px;line-height:1.1;margin-bottom:6px;-webkit-backdrop-filter:none;backdrop-filter:none}
+nav .chapa .simbolo{grid-area:s;justify-self:center}nav .chapa b{grid-area:n;font-weight:400;text-decoration:none}nav .chapa.av b{font-size:19px}nav .chapa small{grid-area:t;font-size:16px}
+nav button[data-ir]:not(.chapa){height:52px;width:100%;grid-template-columns:40px 1fr auto;justify-items:start;align-items:center;gap:10px;padding:0 12px;font-size:21px}
+nav .pingo{position:static}
+nav .prox{margin-top:auto;gap:8px;text-align:center;font-size:18px;line-height:1.25;color:var(--tinta)}.prox b{display:block;font-weight:400;font-size:21px;text-decoration:none}
+nav .prox .forte{height:auto;display:block;font-size:22px}
+main{margin:0 var(--dir) 0 var(--ini);max-width:none;padding:28px 0 44px}
+.ajustes,.classes,.album{padding-inline:0}
+.classes h1,.ajustes>h1,.album h1{font-size:38px}.cheia.canto{right:28px}
+
+.topo{left:auto;right:28px;max-width:none;margin:0;padding:20px 0 0}.topo .chapa{display:none}
+.trilha{margin:0 0 0 calc(-180px + var(--ini)/2 - 8px);left:50%;padding:0}
+.trilha .faixa{width:calc(100vw + 400px);margin-left:calc(-50vw - 200px)}
+
+.classes ul{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row dense;grid-auto-rows:1fr;gap:26px 34px;margin-top:26px}
+.classes li:nth-child(6n+1),.classes li:nth-child(6n+2){grid-column:1}.classes li:nth-child(6n+3),.classes li:nth-child(6n+4){grid-column:2}.classes li:nth-child(6n+5),.classes li:nth-child(6n){grid-column:3}
+.classes .av{margin:0;width:100%}.classes button{min-height:104px;height:100%;align-content:center}
+
+.album{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px;align-items:start}.album h1,.album .nota,.album .minha{grid-column:1/-1}.album .painel{padding:20px}
+.album h1{order:-2}.album .minha{order:-1}.minha .grade{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:22px 14px}
+
+.dupla{display:block;columns:2;column-gap:36px}.dupla>*{break-inside:avoid;margin-bottom:34px}.dupla>h1{column-span:all;margin-bottom:26px}
+.instrutor,.conferir{gap:26px}.ajustes>.leve:first-child{width:260px}
+.conferir{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:26px 36px;align-items:start}.conferir>.leve,.conferir>h1{grid-column:1/-1}
+.ajustes:not(.dupla,.cert,.conferir,.instrutor){max-width:640px}
+.reforco{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;align-items:start}
+
+.cert{grid-template-columns:auto 1fr auto;gap:20px 26px;align-items:center}
+.cert>.leve:first-child{width:170px}.cert>h1{margin:0}.cert>.op{grid-row:1;grid-column:3;display:flex;gap:16px;margin-right:64px}.cert>.op>*{padding-inline:26px;font-size:20px}
+.cert>.moldura{grid-column:1/-1;margin:0;padding:24px;width:min(100%,(var(--vh) - 176px)*1.416 + 48px);justify-self:center}.moldura::after{border-width:39px;border-image-width:39px}
+.cert>.painel{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:12px 40px;margin-top:14px}
+.ampliado .moldura{padding:24px}.ampliado{--lg:min(100vw - 96px,(100dvh - 170px)*1.416)}
+
+.fogueira{grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:22px 40px;min-height:var(--vh);align-content:center;padding:20px 0}
+.fogueira .cena-fogueira{grid-column:1;grid-row:1/6;width:100%;height:100%;margin:0}.fogueira .palco{zoom:1.5}.fogueira .cena-fogueira>.s{left:12%!important;top:20px!important}
+.fogueira h1,.fogueira>p,.semana,.fogueira .painel{grid-column:2}.fogueira h1{margin-top:40px}.fogueira h1+p{margin:0}
+
+.mesa,.vitoria{min-height:var(--vh)}.s-topo{max-width:1180px}
+.mesa .q{width:min(1100px,100% - 96px);max-width:none;margin:0 auto;padding:22px 0 34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr 1fr;gap:22px 56px}
+.q>*{grid-column:2;margin:0}
+.q>.placa-a{grid-column:1/-1;grid-row:1;justify-self:center;font-size:21px;padding:10px 24px 15px}
+.q>.fala{grid-column:1;grid-row:2/4;align-self:center}
+.q>.op,.q>.pares{grid-row:2/4;align-self:center;margin:0}.q>.disse{align-self:end}.q>.disse+.op{grid-row:3;align-self:start}
+.q>.fala:not(.alto){grid-template-columns:1fr;gap:6px}.q>.fala:not(.alto) .balao{order:-1;padding:24px 26px 28px}.fala:not(.alto,.menor) h1{font-size:31px}.fala:not(.alto) .tigre{zoom:2;justify-self:start;margin-left:44px}
+.q .op button{font-size:24px;min-height:74px}
+.q:has(.casas,.pistas){grid-template-rows:auto 1fr auto auto 1fr;gap:18px 56px}.q:has(.casas,.pistas)>*{grid-column:1}
+.q:has(.casas,.pistas)>.placa-a{grid-column:1/-1}.q:has(.casas,.pistas)>.fala{grid-row:2;align-self:end;grid-template-columns:72px minmax(0,1fr)}.q:has(.casas,.pistas) .tigre{zoom:1;margin:0}.q:has(.casas,.pistas)>.fala .balao{order:0;padding:18px 22px 22px}
+.q>.banco,.q>.pistas{grid-row:3}.q>[data-conferir],.q>.mais{grid-row:4}
+.q:has(.casas,.pistas)>:is(.casas,.op){grid-column:2;grid-row:2/6;align-self:center}
+.mesa .q:has(.alto){width:min(860px,100% - 96px);grid-template-columns:1fr;grid-template-rows:auto 1fr auto 1fr}.q:has(.alto)>*{grid-column:1}.q>.fala.alto{grid-row:3;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:30px}.fala.alto .balao{padding:28px 30px 32px}
+.q:has(.alto)>.fim{grid-row:4;align-self:start;justify-self:center;width:340px;margin-top:14px}
+.retorno>div{display:grid;grid-template-columns:minmax(0,1fr) auto 320px;column-gap:28px;align-items:start;padding:18px max(48px,50% - 550px) 22px}
+.retorno>div>*{max-width:none;margin:0 0 6px;grid-column:1}.retorno .forte{grid-column:3;grid-row:1/9;align-self:center;margin:0}.retorno .ouvir{grid-column:2;grid-row:1/9;float:none;margin:0}.retorno .combao{justify-self:start;padding-left:10px}
+.retorno h2{font-size:29px}
+
+.vitoria{margin:0 auto}.vitoria.simples{display:grid;grid-template-columns:auto minmax(0,460px);gap:60px;justify-content:center;align-content:center;align-items:center}
+.simples>.tigre{zoom:1.5}.simples .quadro{padding:34px;background-color:#f3dfb4}
+dialog{max-width:640px}
+
+@media(max-width:1199px){:root{--lado:232px;--ini:272px;--dir:28px}
+nav{left:16px;padding:0 14px 18px;gap:10px}nav>img{width:216px;margin-left:-6px}nav .chapa,nav .chapa.av{grid-template-columns:52px 1fr;font-size:20px}nav .chapa.av b{font-size:17px}nav .chapa .simbolo{zoom:.8}nav button[data-ir]:not(.chapa){grid-template-columns:32px 1fr auto;font-size:19px}
+.classes ul{gap:24px 20px}.classes button{grid-template-columns:50px 1fr;gap:4px 8px;padding-inline:8px}.classes button b{font-size:19px}.classes .simbolo{zoom:.8}.classes small{white-space:normal}
+.dupla{column-gap:24px}.album{gap:28px 24px}.fogueira{gap:20px 18px;grid-template-columns:minmax(0,1fr) 320px}.fogueira .palco{zoom:1}
+.mesa .q{width:calc(100% - 56px);column-gap:28px}.q:has(.casas,.pistas){column-gap:28px}
+.cert>.leve:first-child{width:130px}.cert{column-gap:16px}.cert>.op{gap:10px;margin-right:56px}.cert>.op>*{padding-inline:16px;font-size:18px}}
+@media(max-height:730px){nav{inset-block:12px;gap:8px}nav>img{width:200px;margin:-6px auto 0}nav button[data-ir]:not(.chapa){height:42px}nav .chapa,nav .chapa.av{min-height:58px;padding-block:4px;margin:0}nav .prox p{display:none}
+.fogueira{gap:14px 30px}.fogueira h1{margin-top:0;font-size:32px}.fogueira .palco{zoom:1}.classes button{min-height:84px}.classes ul{gap:20px 26px;margin-top:16px}
+.q .op{gap:14px}.q .op button{min-height:60px}.mesa .q{padding:10px 0 16px;row-gap:12px}.fala:not(.alto) .tigre{zoom:1.5}}
+@media(min-width:1800px) and (min-height:900px){:root{--vh:calc(100dvh/1.35)}#app:not(.t-capa),dialog:not(.ampliado){zoom:1.35}#app:not(.t-capa){min-height:var(--vh)}}
