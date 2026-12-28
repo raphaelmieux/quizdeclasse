@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Desenha as artes de divulgação (1920 x 1080): python3 tools/divulgar.py (precisa de numpy, Pillow, segno, fonttools e brotli)."""
-import io
+"""Desenha as artes de divulgação: python3 tools/divulgar.py (só o banner do link: python3 tools/divulgar.py banner. Precisa de numpy, Pillow, segno, fonttools e brotli)."""
+import io, json, re, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import numpy as np
-import segno
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageDraw, ImageFont
 import modelos as m
-from arte import bordas, ceu, chao, desenhar
+from arte import bordas, ceu, chao, desenhar, ondas, papel, rasgo
 from iso import Cena
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -63,17 +62,37 @@ class Quadro:
         im = s.im.convert('RGB').quantize(256, dither=0).resize((L * E, A * E), 0); im.save(RAIZ / 'img' / nome, optimize=True); print(nome, im.size, (RAIZ / 'img' / nome).stat().st_size // 1024, 'KB')
 
 
-def capa(figs):
-    q = Quadro(figs, 128)
-    for n, x, y in (('nuvem0', 62, 40), ('nuvem1', 420, 32), ('nuvem1', 26, 92), ('nuvem0', 455, 88), ('ave', 95, 78)): q.por(n, x, y)
-    trilha = [(240 + d * (56 + k * 62), 240 - k * 22) for d, k in ((-1, 2), (-1, 1), (-1, 0), (1, 0), (1, 1), (1, 2))]
-    q.todas([(c, x, y) for c, (x, y) in zip(CORES, trilha)])
-    q.todas([('pinheiro', 22, 178), ('claro', 58, 158), ('barraca', 108, 174), ('claro', 168, 170), ('pinheiro', 392, 160), ('macieira', 440, 176), ('bandeira', 350, 172), ('fogueira', 308, 196),
-             ('flores', 40, 248), ('brancas', 112, 260), ('pedras', 14, 222), ('cogumelos', 440, 252), ('toco', 338, 196), ('capim', 160, 262), ('capim', 312, 264), ('capim', 40, 200), ('flores', 372, 260), ('tigre-2.0', 240, 250)])
-    q.titulo(240, 8, 5); q.salvar('capa-whatsapp.png')
+def banner():
+    """a imagem que acompanha o link nas redes: 1200 x 630, com o essencial no quadrado do meio, porque alguns apps cortam os lados"""
+    l, a, e = 400, 210, 3; js = (RAIZ / 'js/sprites.js').read_text(); tab = lambda n: json.loads(re.search(rf'const {n} = (.*?);', js)[1])
+    SP, IL, CE = tab('SPRITES'), tab('ILHAS'), tab('CENAS'); abrir = lambda n: Image.open(RAIZ / f'img/{n}.png').convert('RGBA'); folha, ilhas = abrir('arte'), abrir('ilhas')
+    im = Image.new('RGBA', (l, a)); im.paste(Image.fromarray(ceu(['#7cc8f5', '#a9e1ff', '#d6f2ff', '#fff0d2', '#ffe0b8'], 60, l)).convert('RGBA'))
+    mar, onda = Image.fromarray(chao('mar')), Image.fromarray(ondas('mar'))
+    for x in range(-8, l, 112):
+        for y in range(52, a, 56): im.paste(mar, (x, y))
+        for y in range(52, a, 112): im.alpha_composite(onda, (max(x, 0), y), (max(-x, 0), 0))
+    def colar(g, x, y): c = Image.new('RGBA', (l, a)); c.paste(g, (int(x), int(y))); im.alpha_composite(c)
+    def por(n, x, y): X, Y, w, h, px, py = SP[n][:6]; colar(folha.crop((X, Y, X + w, Y + h)), x - px, y - py)
+    def ilha(n, x, y): X, w, h = IL[n]; colar(ilhas.crop((X, 0, X + w, h)), x - w // 2, y - h // 2)
+    for n, x, y in (('nuvem0', 34, 26), ('nuvem1', 372, 22), ('nuvem1', 88, 14)): por(n, x, y)
+    ilha('floresta-g', 44, 88); ilha('montanha-g', 356, 86)
+    # o mapa rasgado atrás do letreiro
+    x0, y0, w, h = 98, 14, 204, 130; r = Image.fromarray(rasgo((240, 217, 168, 255), (122, 82, 38, 255))); g = Image.new('RGBA', (w + 12, h + 12)); k = Image.fromarray(papel())
+    for x in range(0, w, 192):
+        for y in range(0, h, 192): g.paste(k.crop((0, 0, min(192, w - x), min(192, h - y))), (6 + x, 6 + y))
+    for t in range(0, w, 48): n = min(48, w - t); g.paste(r.crop((6, 0, 6 + n, 6)), (6 + t, 0)); g.paste(r.crop((6, 54, 6 + n, 60)), (6 + t, h + 6))
+    for t in range(0, h, 48): n = min(48, h - t); g.paste(r.crop((0, 6, 6, 6 + n)), (0, 6 + t)); g.paste(r.crop((54, 6, 60, 6 + n)), (w + 6, 6 + t))
+    for x, y in ((0, 0), (54, 0), (0, 54), (54, 54)): g.paste(r.crop((x, y, x + 6, y + 6)), (x and w + 6, y and h + 6))
+    s = Image.new('RGBA', g.size, (53, 24, 12, 70)); s.putalpha(g.getchannel('A').point(lambda v: 70 if v > 200 else 0)); colar(s, x0 - 6, y0 - 2); colar(g, x0 - 6, y0 - 6)
+    ilha('deserto-g', 32, 172); ilha('rio-g', 368, 172)
+    for n, x, y in (('peixe', 118, 202), ('boia', 284, 203)): por(n, x, y)
+    w, h, fx, fy = CE['inicio']; x, y = 200 - w // 2, a - h + 8; colar(abrir('inicio').crop((0, 0, w, h)), x, y); por('chama-p', x + fx, y + fy)
+    colar(abrir('logo'), 200 - 86, 2)
+    im = im.convert('RGB').quantize(256, dither=0).resize((l * e, a * e), 0); f = RAIZ / 'img/banner.png'; im.save(f, optimize=True); print(f.name, im.size, f.stat().st_size // 1024, 'KB')
 
 
 def telao(figs):
+    import segno
     q = Quadro(figs, 170)
     for n, x, y in (('nuvem0', 272, 62), ('nuvem1', 452, 30), ('nuvem1', 12, 40)): q.por(n, x, y)
     q.todas([('pinheiro', 14, 196), ('claro', 268, 196), ('macieira', 446, 206), ('arbusto', 290, 214)])
@@ -89,5 +108,7 @@ def telao(figs):
 
 
 if __name__ == '__main__':
-    with ProcessPoolExecutor() as ex: figs = {n: (i, p) for n, i, p in ex.map(figura, [*FIG, 'nuvem0', 'nuvem1', 'ave', 'capim', 'tigre-2.0', 'tigre-1.9'])}
-    capa(figs); telao(figs)
+    banner()
+    if 'banner' not in sys.argv:
+        with ProcessPoolExecutor() as ex: figs = {n: (i, p) for n, i, p in ex.map(figura, [*FIG, 'nuvem0', 'nuvem1', 'ave', 'capim', 'tigre-1.9'])}
+        telao(figs)
