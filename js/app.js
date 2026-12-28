@@ -14,13 +14,18 @@ const caixa = $('#caixa');
 
 // ---------- progresso guardado no aparelho ----------
 let estado = M.estadoNovo();
-let podeGuardar = true;
+let podeGuardar = true, sujo = false; // sujo: mudou algo que ainda não foi para o Google
 try {
   const lido = JSON.parse(localStorage.getItem(CHAVE));
   if (lido?.v === 1) estado = { ...estado, ...lido, ajustes: { ...estado.ajustes, ...lido.ajustes } };
 } catch { /* começa do zero */ }
 function guardar() {
   estado.mod = Date.now();
+  gravar();
+  sujo = true;
+  agendarNuvem();
+}
+function gravar() {
   try { localStorage.setItem(CHAVE, JSON.stringify(estado)); } catch { podeGuardar = false; }
 }
 const som = (n) => tocar(n, estado.ajustes.som);
@@ -385,7 +390,7 @@ function concluir() {
   M.marcarDia(estado);
   if (sessao.no) estado.nos[sessao.no.id] ||= Date.now();
   guardar();
-  salvarNuvem();
+  sincronizar();
 }
 function fimSessao() {
   const s = sessao, primeiroDoDia = !M.fogueira(estado).hoje;
@@ -445,6 +450,7 @@ const ACOES = {
     if (!alvo) return telaInstrutor();
     comecar({ no: null, questoes: alvo.questoes.slice(0, 10), titulo: 'Treino' });
   }),
+  desligarnuvem: () => dialogo('<h2>Desligar o backup?</h2><p>O jogo para de salvar no Google neste aparelho. O progresso daqui e a cópia que já está no Google continuam guardados.</p>', [['Manter ligado'], ['Desligar', () => { desligarNuvem(); gravar(); telaAjustes(); }]]),
   proxima: () => abrirNo(M.noAtual(atual(), estado)),
   ampliar: () => { dialogo(`<div class="moldura"><img src="${imagem.url}" alt="${esc($('.diploma img').alt)}"></div>`, [['Fechar']]); caixa.classList.add('ampliado'); },
   diaria: () => semPendencia(() => comecar({ no: null, questoes: M.montarDiaria(todas(), estado), titulo: 'Revisão do dia' })),
@@ -489,7 +495,7 @@ async function telaCertificado(id) {
     return tela(`<main class="ajustes"><button class="leve" data-ir="distintivos">Voltar</button><h1>Seu certificado</h1><form class="painel" data-form="emitir" data-c="${id}"><h2>${esc(c.nome)}</h2><p>Escreva como deve aparecer no certificado. Peça para um adulto conferir: <b>depois de confirmar, o nome e o clube não mudam mais</b>, em nenhuma classe.</p>${campo('nome', 'Nome completo', 60)}${campo('clube', 'Clube', 50)}<p class="aviso" role="status"></p><button class="forte">Continuar</button><p class="fonte">Fica guardado neste aparelho${B.configurado() ? ' e no backup do Google, se estiver ligado' : ''}. Quem fez o jogo não recebe nada.</p></form></main>`, { classe: 't-ajustes', aba: 'distintivos' });
   }
   const { nome, clube } = C.emitir(estado, c), data = estado.cert.datas[id];
-  guardar(); salvarNuvem();
+  guardar(); sincronizar();
   const cod = await C.codigo(nome, clube, id), link = await C.endereco({ nome, clube, data, cod, classe: daClasse(id) });
   tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="moldura"><div class="diploma" role="status">Desenhando...</div></div><div class="op"></div><section class="painel"><div><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p></div><div><h2>Conferência</h2><p>O QR code e este link abrem a conferência com os dados preenchidos.</p><a class="leve" href="${link.slice(link.indexOf('#'))}">Testar o link</a><button class="leve" data-acao="copiarlink" data-link="${link}">Copiar link</button><p class="fonte">A imagem, o QR code e o link mostram seu nome e seu clube: peça a um adulto antes de postar.</p></div></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
   const quadro = $('.diploma');
@@ -609,10 +615,10 @@ function telaAjustes(aviso = '') {
   tela(`<main class="ajustes dupla"><h1>Ajustes</h1>
     <section class="painel"><h2>Som</h2>${escolhasDeSom()}</section>
     <section class="painel"><h2>Jogo</h2>${temCheia ? chave('cheia', 'Tela cheia', 'Abre sozinha quando você entra no jogo') : ''}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
-    ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda o progresso do jogo e o nome do certificado, se houver, numa pasta escondida da conta. O app não vê seu nome no Google, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><p><a href="privacidade.html">Política de privacidade</a></p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
+    ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda o progresso do jogo e o nome do certificado, se houver, numa pasta escondida da conta. Com ele ligado, o jogo salva sozinho e dá para continuar em outro aparelho com a mesma conta. O app não vê seu nome no Google, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><p><a href="privacidade.html">Política de privacidade</a></p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso)}</p>${estado.nuvem ? `<p class="salvo" data-salvo>${situacao()}</p><button class="leve" data-acao="desligarnuvem">Desligar neste aparelho</button>` : ''}</section>` : ''}
     ${podeAtalho() ? `<section class="painel"><h2>Ícone do jogo</h2><p>Abra direto no jogo, como um app.</p>${botaoAtalho()}</section>` : ''}
     <section class="painel"><h2>Para o instrutor</h2><p>Veja os temas que mais precisam de reforço.</p><button class="leve" data-ir="instrutor">Ver o que reforçar</button><button class="leve" data-acao="conferir">Conferir um certificado</button></section>
-    <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
+    <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? (estado.nuvem ? 'Fica guardado neste aparelho e na sua conta Google.' : 'Fica guardado só neste aparelho, neste navegador.') : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
     <section class="painel creditos"><h2>Sobre</h2><p><a href="privacidade.html">Política de privacidade</a><br><a href="termos.html">Termos de serviço</a></p><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira, <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi, <i>Além da Magia</i>, de Denis Cruz, <i>A História da Vida</i>, <i>Expedição Galápagos</i> e <i>Nos Bastidores da Mídia</i>, de Michelson Borges, todos da CPB, em <i>No Poder do Espírito</i>, <i>Nossa Herança</i> e <i>Pioneiros Adventistas</i>, no artigo “John Nevins Andrews: um legado de missão”, de Edmilson Marçal (Centro de Pesquisas Ellen G. White, 2023), e nos livros de Ellen G. White: <i>Caminho a Cristo</i>, <i>Primeiros Escritos</i>, <i>Temperança</i>, <i>O Desejado de Todas as Nações</i>, <i>O Maior Discurso de Cristo</i>, <i>Serviço Cristão</i> e <i>A Ciência do Bom Viver</i>. Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
 }
 
@@ -630,43 +636,91 @@ function telaInstrutor() {
   tela(`<main class="ajustes instrutor"><button class="leve" data-ir="ajustes">Voltar aos ajustes</button><h1>O que reforçar</h1><p>Use para escolher o assunto da próxima reunião, não para dar nota. O tema sai da lista quando a criança acerta em dois dias diferentes. Nada sai deste aparelho por aqui.</p>${blocos || '<section class="painel"><p>Ainda não há respostas neste aparelho. Volte depois da primeira lição.</p></section>'}</main>`, { classe: 't-ajustes', aba: 'ajustes' });
 }
 
-// o Google encerra a permissão depois de uma hora: aí a criança salva com um toque no fim da fase
-const botaoNuvem = () => (B.configurado() && estado.nuvem && !B.conectado() ? '<button class="leve" data-nuvem="fim">Salvar no Google</button>' : '');
+// ---------- backup automático ----------
+// Com o backup ligado, o jogo salva sozinho: durante a fase, no fim dela e ao sair da tela.
+// Antes de gravar, junta o que outro aparelho tenha salvado, para um não apagar o avanço do outro.
+let nuvem = '', espera = null, indo = null, tentou = false, abrindo = false, devoCheia = false;
+const ESPERA = 10000;
+const horaDo = (t) => new Date(t).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' });
+const situacao = () => (nuvem === 'indo' ? 'Salvando no Google...'
+  : nuvem === 'rede' ? 'Sem resposta do Google. Está salvo neste aparelho e o jogo tenta de novo sozinho.'
+    : !B.conectado() ? `Salvamento automático parado.${typeof estado.nuvem === 'number' ? ` Último: ${horaDo(estado.nuvem)}.` : ''}` : `Salvo no Google: ${horaDo(estado.nuvem)}`);
+const pintarNuvem = (s) => { nuvem = s; document.querySelectorAll('[data-salvo]').forEach((e) => { e.textContent = situacao(); }); };
+const botaoNuvem = () => (!B.configurado() || !estado.nuvem ? '' : B.conectado() ? `<p class="salvo" data-salvo>${situacao()}</p>` : '<button class="leve" data-nuvem="fim">Salvar no Google</button>');
+const naFase = () => app.classList.contains('t-sessao') || app.classList.contains('t-vitoria');
+
+function agendarNuvem(ms = ESPERA) { if (estado.nuvem && B.conectado()) espera ||= setTimeout(sincronizar, ms); }
+function sincronizar() {
+  clearTimeout(espera); espera = null;
+  if (!estado.nuvem || !B.conectado()) return Promise.resolve();
+  return indo ||= trocar().finally(() => { indo = null; if (sujo) agendarNuvem(nuvem === 'rede' ? 30000 : ESPERA); });
+}
+async function trocar() {
+  pintarNuvem('indo');
+  try {
+    const la = await B.baixar();
+    if (la ? receber(la) : B.vazio()) sujo = true;
+    if (sujo) { sujo = false; await B.salvar(estado); }
+    estado.nuvem = Date.now(); gravar();
+    pintarNuvem('');
+  } catch { sujo = true; pintarNuvem(B.conectado() ? 'rede' : ''); }
+}
+// junta o que veio do Google; devolve se este aparelho tem algo que falta lá
+function receber(la) {
+  const trouxe = M.falta(la, estado), falta = M.falta(estado, la), recente = (la.mod || 0) > (estado.mod || 0);
+  const classe = recente && !sujo && !naFase() && carregadas.has(la.classe) ? la.classe : estado.classe, mudou = trouxe || classe !== estado.classe;
+  estado = { ...M.mesclar(estado, la), classe, mod: Math.max(estado.mod || 0, la.mod || 0) };
+  gravar();
+  if (mudou && app.classList.contains('t-trilha') && !caixa.open) { pintar(); telaTrilha(); }
+  return falta;
+}
+// a permissão vence em cerca de uma hora: renova em um toque da criança, porque o navegador só abre a janela do Google assim
+const podeRenovar = () => B.configurado() && estado.nuvem && !estado.semAuto && !tentou && !B.conectado() && navigator.onLine;
+const desligarNuvem = () => { clearTimeout(espera); espera = null; B.desligar(); delete estado.nuvem; delete estado.semAuto; };
+async function renovar() {
+  tentou = abrindo = true;
+  try { await B.conectar(true); tentou = false; await sincronizar(); } catch (e) { if (e.recusou) { estado.semAuto = true; gravar(); } } finally { abrindo = false; }
+}
+document.addEventListener('visibilitychange', () => {
+  if (!estado.nuvem || !B.conectado()) return;
+  if (document.hidden) { if (sujo && !indo) { sujo = false; B.salvar(estado, true).catch(() => { sujo = true; }); } } else sincronizar();
+});
+addEventListener('online', () => sincronizar());
+
 async function ligarNuvem(b) {
   const onde = b.dataset.nuvem;
   try {
     await B.conectar();
     const la = await B.baixar();
-    if (la) { const novo = !Object.keys(estado.itens).length; estado = M.mesclar(estado, la); if (novo && la.classe) estado.classe = la.classe; }
-    estado.nuvem = Date.now();
+    if (la) { const novo = !Object.keys(estado.itens).length; if (novo) { estado.mod = 0; sujo = false; } receber(la); }
+    estado.nuvem = Date.now(); delete estado.semAuto; tentou = false;
     guardar();
-    await B.salvar(estado);
-    if (onde === 'fim') { b.textContent = 'Salvo!'; return; }
+    await sincronizar();
+    if (nuvem === 'rede') throw new Error('Sem resposta do Google. O jogo tenta de novo sozinho.');
+    if (onde === 'fim') { b.outerHTML = botaoNuvem(); return; }
     if (onde === 'inicio') { if (!carregadas.has(estado.classe)) estado.classe = 'amigo'; pintar(); return la ? telaTrilha() : telaAjustes('Ainda não havia progresso nessa conta. O backup está ligado a partir de agora.'); }
-    telaAjustes('Pronto! Seu progresso está salvo.');
+    telaAjustes('Pronto! Agora o jogo salva sozinho.');
   } catch (e) {
     if (onde) { b.disabled = false; b.textContent = e.message; return; }
     telaAjustes(e.message);
   }
 }
-async function salvarNuvem() {
-  if (!B.conectado()) return;
-  try { estado.nuvem = Date.now(); guardar(); await B.salvar(estado); } catch { /* tenta na próxima fase */ }
-}
-
 // ---------- eventos ----------
 document.addEventListener('click', async (e) => {
   const b = e.target.closest('button');
   if (!b || b.disabled || caixa.contains(b) || Date.now() - soltou < 60) return;
   const d = b.dataset;
-  if (d.ir) { if (app.classList.contains('t-capa')) telaCheia(estado.ajustes.cheia); IR[d.ir](); }
+  if ((d.acao === 'trilha' || (d.ir && !naFase())) && podeRenovar()) { devoCheia = estaCheia() || (estado.ajustes.cheia && app.classList.contains('t-capa')); renovar(); } // a janela do Google e a tela cheia não abrem no mesmo toque
+  else if (devoCheia && !abrindo) { devoCheia = false; telaCheia(true); }
+  else if (d.ir && app.classList.contains('t-capa')) telaCheia(estado.ajustes.cheia);
+  if (d.ir) IR[d.ir]();
   else if (d.no) abrirNo(+d.no);
   else if (d.classe) { estado.classe = d.classe; guardar(); pintar(); telaTrilha(); }
   else if ('musica' in d) { const m = estado.ajustes.musica = !estado.ajustes.musica; guardar(); ligarMusica(); b.innerHTML = iconeMusica(); b.setAttribute('aria-pressed', m); }
   else if ('cheia' in d) alternarCheia();
   else if (d.acao) ACOES[d.acao](b);
   else if ('nuvem' in d) { b.disabled = true; b.textContent = 'Conectando...'; ligarNuvem(b); }
-  else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>' + (estado.cert ? '<p>O certificado que você já fez continua guardado, com o mesmo nome.</p>' : ''), [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj, cert: estado.cert, viuAtalho: estado.viuAtalho }; guardar(); pintar(); telaTrilha(); }]]);
+  else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>' + (estado.nuvem ? '<p>O backup será desligado neste aparelho. A cópia do Google continua lá e volta se você ligar de novo.</p>' : '') + (estado.cert ? '<p>O certificado que você já fez continua guardado, com o mesmo nome.</p>' : ''), [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; desligarNuvem(); estado = { ...M.estadoNovo(), ajustes: aj, cert: estado.cert, viuAtalho: estado.viuAtalho }; guardar(); pintar(); telaTrilha(); }]]);
   else if (app.classList.contains('t-sessao')) cliqueSessao(b);
 });
 document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); $('.trilhas', e.target.closest('section,dialog')).disabled = !estado.ajustes.musica; } if (k === 'cheia') telaCheia(e.target.checked); som('tique'); }
@@ -696,6 +750,9 @@ try {
 } catch {
   app.innerHTML = '<main class="capa"><h1>Sem sinal na trilha</h1><p>Não consegui carregar as perguntas. Confira a internet e abra de novo.</p></main>';
 }
+// deixa a janela do Google pronta para quem já ligou o backup
+if (podeRenovar()) B.carregar().catch(() => {});
+if (B.conectado()) sincronizar();
 if ('serviceWorker' in navigator && isSecureContext) {
   // versão nova: entra na hora se a pessoa ainda está na tela de início
   const antiga = !!navigator.serviceWorker.controller;

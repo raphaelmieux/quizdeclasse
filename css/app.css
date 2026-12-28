@@ -503,3 +503,4 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
 .regular>div{text-align:left}.regular h2{text-align:center}.regular .op{margin-top:6px}
 body:has(.regular[open]) .desafio .q{visibility:hidden}/* o relógio para, então a pergunta some */
 @media(max-width:560px){.s-topo [data-cheia]{display:none}}
+.salvo{font-size:18px}

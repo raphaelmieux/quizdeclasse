@@ -1,6 +1,8 @@
 # Ligar o backup no Google
 
-O jogo funciona sem isto. O backup só serve para recuperar o progresso ao trocar de aparelho.
+O jogo funciona sem isto. O backup serve para não perder o progresso e para continuar em outro aparelho com a mesma conta.
+
+Com ele ligado, o jogo salva sozinho: a cada 10 segundos de mudanças, no fim da fase e ao sair da tela. Antes de gravar, junta o que outro aparelho salvou. A permissão do Google dura cerca de uma hora; depois, o jogo renova no próximo toque de navegação, e a janela do Google pode aparecer por um instante. Se a pessoa fechar essa janela, o jogo não insiste: basta tocar em **Conectar de novo**, em Ajustes.
 
 O pedido feito ao Google é apenas o `drive.appdata`: uma pasta escondida que só este app enxerga. Ele não recebe nome, e-mail, foto nem acesso aos outros arquivos.
 

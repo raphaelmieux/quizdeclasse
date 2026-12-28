@@ -59,27 +59,27 @@ test('variantes mantêm o gabarito de todas as questões', () => {
 
 test('desafio tem 10 questões, sem temas de segurança, em todos os trechos', () => {
   for (const c of todas) c.trechos.forEach((_, i) => {
-    const d = M.montarDesafio([c], c, i);
+    const d = M.montarDesafio(c, i, M.estadoNovo());
     assert.equal(d.length, 10);
     assert.equal(new Set(d.map((q) => q.id)).size, 10);
-    assert.ok(d.every((q) => !q.seg));
+    assert.ok(d.every((q) => !q.seg && q.trecho === i));
     const t = M.tempoDesafio(d);
     assert.ok(t >= 60 && t <= 240, `tempo ${t}`);
   });
 });
 
-test('a partir da segunda lição, começa com revisão; revisões misturam conteúdo antigo', () => {
+test('a partir da segunda lição, começa com revisão; as perguntas são só do próprio grupo', () => {
   const e = M.estadoNovo();
   const [l1, l2] = classe.trechos[0].licoes;
-  assert.equal(M.montarLicao(todas, l1, e, 1).aquecer.length, 0);
+  assert.equal(M.montarLicao(classe, l1, e, 1).aquecer.length, 0);
   classe.trechos[0].licoes.forEach((l) => l.questoes.forEach((q) => M.registrar(e, q.id, true, 1)));
   classe.trechos[1].licoes.forEach((l) => l.questoes.forEach((q) => M.registrar(e, q.id, true, 2)));
-  const m = M.montarLicao(todas, l2, e, 4);
+  const m = M.montarLicao(classe, l2, e, 4);
   assert.equal(m.aquecer.length, 2);
-  assert.ok(m.aquecer.every((q) => q.licao !== l2));
-  const r = M.montarRevisao(todas, classe, 1, 3, e, 5);
+  assert.ok(m.aquecer.every((q) => q.licao !== l2 && q.trecho === 0));
+  const r = M.montarRevisao(classe, 1, 3, e);
   assert.equal(r.length, 10);
-  assert.ok(r.filter((q) => q.trecho === 0).length >= 4);
+  assert.ok(r.every((q) => q.trecho === 1));
 });
 
 test('mesclar nunca perde progresso', () => {
@@ -161,4 +161,13 @@ test('certificado: só com a trilha inteira, e o primeiro nome fica', () => {
   const outro = { ...M.estadoNovo(), cert: { nome: 'Bia Souza', clube: 'Tigres', em: 300, datas: { amigo: 250, guia: 260 } } };
   assert.deepEqual(M.mesclar(outro, e).cert, { nome: 'Ana Lima', clube: 'Leões', em: 100, datas: { amigo: 9, guia: 260 } });
   assert.equal(M.mesclar(M.estadoNovo(), M.estadoNovo()).cert, null);
+});
+
+test('falta aponta só o que o outro aparelho não tem', () => {
+  const a = { itens: { x: { t: 5 } }, nos: { n: 1 }, rec: { d: 40 }, dist: { d: 1 }, dias: [1], seq: 3 }, b = structuredClone(a);
+  assert.equal(M.falta(a, b), false);
+  for (const muda of [(e) => { e.itens.x.t = 6; }, (e) => { e.nos.m = 1; }, (e) => { e.rec.d = 30; }, (e) => { e.dias.push(2); }, (e) => { e.seq = 4; }, (e) => { e.cert = { em: 1, datas: {} }; }]) {
+    const c = structuredClone(a); muda(c);
+    assert.equal(M.falta(c, b), true); assert.equal(M.falta(b, c), false); assert.equal(M.falta(M.mesclar(b, c), c), false);
+  }
 });

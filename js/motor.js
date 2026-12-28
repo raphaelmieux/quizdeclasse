@@ -233,6 +233,12 @@ export function encaixar(ordem, item, lugar) {
 }
 
 // ---------- juntar o progresso deste aparelho com o do backup ----------
+// o aparelho a tem algum avanço que ainda não está em b?
+export function falta(a, b) {
+  const nova = (x = {}, y = {}, pior) => Object.keys(x).some((k) => !(k in y) || pior(x[k], y[k]));
+  return nova(a.itens, b.itens, (x, y) => x.t > y.t) || nova(a.nos, b.nos, () => false) || nova(a.rec, b.rec, (x, y) => x < y) || nova(a.dist, b.dist, () => false)
+    || (a.dias || []).some((d) => !(b.dias || []).includes(d)) || (a.seq || 0) > (b.seq || 0) || (!!a.cert && (!b.cert || nova(a.cert.datas, b.cert.datas, () => false)));
+}
 export function mesclar(a, b) {
   const r = { ...estadoNovo(), ...a, itens: { ...a.itens }, nos: { ...a.nos }, rec: { ...a.rec }, dist: { ...a.dist } };
   for (const [k, v] of Object.entries(b.itens || {})) if (!r.itens[k] || v.t > r.itens[k].t) r.itens[k] = v;
