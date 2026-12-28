@@ -44,7 +44,7 @@ const atual = () => carregadas.get(estado.classe);
 function pintar() {
   const c = CLASSES.find((x) => x.id === estado.classe);
   const s = document.documentElement.style;
-  s.setProperty('--c', c.cor); s.setProperty('--cs', c.sombra); s.setProperty('--ct', c.escura ? '#35180C' : '#fff'); s.setProperty('--cl', c.escura ? '#6E5C00' : c.cor); s.setProperty('--cls', c.escura ? '#6E5C00' : c.sombra);
+  s.setProperty('--c', c.cor); s.setProperty('--cs', c.sombra); s.setProperty('--ct', c.escura ? '#35180C' : '#fff'); s.setProperty('--cl', c.escura ? '#6E5C00' : c.cor); s.setProperty('--cls', c.escura ? '#5a4b00' : c.sombra);
 }
 
 // ---------- moldura e navegação ----------
@@ -104,12 +104,12 @@ function abrirNo(idx) {
     return dialogo(`<h2>${esc(n.licao.nome)}</h2><p class="assunto">${esc(assunto(n.licao))}</p><p>${n.licao.questoes.length} perguntas, sem relógio.${feito ? ' Você já passou por aqui: agora algumas voltam de um jeito diferente.' : ''}</p><p class="fonte">Requisito ${esc(n.licao.req)} do cartão</p>`, [[feito ? 'Treinar de novo' : 'Começar', () => semPendencia(() => comecarLicao(n))], ['Agora não']]);
   }
   if (n.tipo === 'revisao') {
-    const qs = M.montarRevisao(todas(), c, n.trecho, n.ate, estado);
+    const qs = M.montarRevisao(c, n.trecho, n.ate, estado);
     if (!qs.length) return dialogo('<h2>Nada para revisar ainda</h2><p>Faça uma lição primeiro.</p>', [['Fechar']]);
-    return dialogo(`<h2>${n.nome}</h2><p>Coisas deste trecho misturadas com as antigas, para nada escapar da memória. Sem relógio.</p>`, [['Revisar', () => semPendencia(() => comecar({ no: n, questoes: qs, titulo: n.nome }))], ['Agora não']]);
+    return dialogo(`<h2>${n.nome}</h2><p>${qs.length} ${qs.length === 1 ? 'pergunta' : 'perguntas'} só das lições deste grupo, para chegar forte ao desafio. Sem relógio.</p>`, [['Revisar', () => semPendencia(() => comecar({ no: n, questoes: qs, titulo: n.nome }))], ['Agora não']]);
   }
   const rec = estado.rec[n.id];
-  dialogo(`<div class="dist-g">${A.distintivo(t.icone, n.trecho, true)}</div><h2>Desafio do relógio</h2><p>${M.TOTAL_DESAFIO} perguntas contra o tempo. Acerte ${M.MINIMO_DESAFIO} para ganhar o distintivo <b>${esc(t.distintivo)}</b>.</p><p>${rec ? `Seu recorde: <b>${mmss(rec)}</b>. Consegue ser mais rápido?` : 'Se não der, você não perde nada: treina e tenta de novo.'}</p>`, [['Valendo!', () => semPendencia(() => comecarDesafio(n))], ['Vou treinar mais']]);
+  dialogo(`<div class="dist-g">${A.distintivo(t.icone, n.trecho, true)}</div><h2>Desafio do relógio</h2><p>${M.TOTAL_DESAFIO} perguntas deste grupo contra o tempo. Acerte ${M.MINIMO_DESAFIO} para ganhar o distintivo <b>${esc(t.distintivo)}</b>.</p><p>${rec ? `Seu recorde: <b>${mmss(rec)}</b>. Consegue ser mais rápido?` : 'Se não der, você não perde nada: treina e tenta de novo.'}</p>`, [['Valendo!', () => semPendencia(() => comecarDesafio(n))], ['Vou treinar mais']]);
 }
 
 function dialogo(html, botoes) {
@@ -125,13 +125,13 @@ function dialogo(html, botoes) {
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
 function comecarLicao(n) {
-  const { aquecer, questoes } = M.montarLicao(todas(), n.licao, estado);
+  const { aquecer, questoes } = M.montarLicao(atual(), n.licao, estado);
   const aula = n.licao.aula.map((c) => ({ tipo: 'aula', ...c }));
   if (n.licao.abre) aula.unshift({ tipo: 'aula', etq: 'Antes de começar', t: n.licao.nome, x: n.licao.abre });
   comecar({ no: n, titulo: n.licao.nome, questoes: [...aquecer, ...aula, ...questoes] });
 }
 function comecarDesafio(n) {
-  const questoes = M.montarDesafio(todas(), atual(), n.trecho);
+  const questoes = M.montarDesafio(atual(), n.trecho, estado);
   comecar({ no: n, titulo: 'Desafio', questoes, tempo: M.tempoDesafio(questoes, estado.ajustes.calmo) });
 }
 

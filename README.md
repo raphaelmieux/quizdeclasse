@@ -21,7 +21,8 @@ Todas as doze classes estão prontas.
 
 ## Como funciona
 
-- Cada lição começa retomando duas perguntas antigas, ensina em cartões curtos e depois pergunta.
+- Cada lição começa retomando duas perguntas do mesmo grupo (menos a primeira do grupo), ensina em cartões curtos e depois pergunta.
+- As revisões e o desafio só usam perguntas do próprio grupo. O que é de grupos anteriores volta na revisão do dia, na Fogueira.
 - Pergunta errada volta na mesma lição, em outro formato, e de novo no dia seguinte.
 - Pergunta certa volta em 3, 7, 14, 30 e 60 dias.
 - O relógio só aparece no desafio do fim de cada trecho. Assuntos de segurança ficam fora dele.
