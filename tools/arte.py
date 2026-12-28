@@ -152,6 +152,24 @@ def papel():
         for q in range(N):
             for d, v in ((0, 2), (1, 6)): ponto(p + d, q, v if (q + d) % 7 else 4); ponto(q, p + d, v if (q + d) % 5 else 4)
     return np.dstack([np.array(cor, np.uint8)[k], np.full((N, N), 255, np.uint8)])
+def rasgo(papel_, borda, semente=3, S=6, M=48):
+    """moldura de papel rasgado para border-image: só o que passa do retângulo, com dentes irregulares e uma sombra leve"""
+    N = M + 2 * S; rs = np.random.RandomState(semente); cheio = np.zeros((N, N), bool); cheio[S:N - S, S:N - S] = True
+    for lado in range(4):  # cada lado sobe e desce um ponto por vez e começa e termina igual, para emendar
+        d = [2]
+        while len(d) < M:
+            falta = M - len(d); passo = rs.choice([-1, 0, 0, 1]); n = min(4, max(1, d[-1] + passo))
+            if abs(n - 2) >= falta: n = d[-1] - int(np.sign(d[-1] - 2))
+            d += [n] * min(falta, int(rs.choice([1, 2, 2, 3])))
+        for i, n in enumerate(d[:M]):
+            for k in range(1, n + 1):
+                a, b = S - k, S + i; y, x = ((a, b), (b, N - 1 - a), (N - 1 - a, b), (b, a))[lado]; cheio[y, x] = True
+    for y, x in ((S - 1, S - 1), (S - 1, N - S), (N - S, S - 1), (N - S, N - S)): cheio[y, x] = True
+    img = np.zeros((N, N, 4), np.uint8); viz = lambda dy, dx: np.pad(cheio, 1)[1 + dy:1 + dy + N, 1 + dx:1 + dx + N]
+    img[~cheio & viz(-1, 0)] = (40, 20, 8, 80); img[cheio] = papel_
+    img[cheio & ~(viz(1, 0) & viz(-1, 0) & viz(0, 1) & viz(0, -1))] = borda
+    img[S:N - S, S:N - S] = 0
+    return img
 def ondas(nome):
     """brilhos da água, numa camada solta que corre por cima"""
     r = rampa(CHAO[nome][0]); rs = np.random.RandomState(11); img = np.zeros((H * 2, W, 4), np.uint8)
@@ -232,7 +250,8 @@ def main():
         if agua: b = np.vstack([bordas(n, t, q)[0] for q in range(4)]); css += f'.onda-{n}{{background-image:{uri(ondas(n))}}}\n'
         css += f'.chao-{n}{{background-image:{uri(t)}}}\n'
         if n != 'ouro': css += f'.borda-{n}{{background-image:{uri(b)}}}\n.topo-{n}{{background-image:{uri(tp)}}}\n'
-    css += f':root{{--mapa:{uri(papel())}}}\n'
+    mapa = papel(); veu = mapa.copy(); veu[..., 3] = 158  # 62%: por cima das paisagens
+    css += f":root{{--mapa:{uri(mapa)};--mapa-veu:{uri(veu)};--rasgo:{uri(rasgo((250, 238, 208, 158), (122, 82, 38, 255)))};--rasgo-cheio:{uri(rasgo((240, 217, 168, 255), (122, 82, 38, 255)))};--rasgo-bom:{uri(rasgo((214, 243, 208, 255), (28, 138, 60, 255)))};--rasgo-ruim:{uri(rasgo((255, 229, 220, 255), (194, 47, 19, 255)))}}}\n"
     css += f".ceu-dia{{background-image:{uri(ceu(['#7cc8f5', '#a9e1ff', '#d6f2ff', '#fff0d2', '#ffe0b8'], 420, 8))}}}\n.ceu-noite{{background-image:{uri(ceu(['#120d3d', '#241a63', '#463089', '#7a469c', '#b85f94'], 300, 128, 60))}}}\n"
     (RAIZ / 'css/arte.css').write_text(css)
     icones()

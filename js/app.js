@@ -461,12 +461,12 @@ function telaFogueira() {
 function telaDistintivos() {
   const blocos = todas().map((c) => {
     const ids = [...c.q.keys()], dom = ids.filter((id) => M.dominado(estado.itens[id])).length;
-    return `<section><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
+    return `<section class="painel"><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
       const id = `${c.id}/${t.id}/desafio`, tem = estado.dist[id];
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
   }).join('');
-  tela(`<main class="album"><h1>Distintivos</h1>${painelCertificados()}${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album chao-ouro', aba: 'distintivos' });
+  tela(`<main class="album"><h1>Distintivos</h1>${painelCertificados()}${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album', aba: 'distintivos' });
 }
 
 // ---------- certificados ----------
@@ -539,7 +539,7 @@ document.addEventListener('submit', async (e) => {
 function telaClasses() {
   tela(`<main class="classes"><h1>Escolha a classe</h1><p>Cada classe avançada vem logo depois da regular.</p><ul>${CLASSES.map((c) => {
     const dados = carregadas.get(c.id), feitos = dados ? dados.nos.filter((n) => estado.nos[n.id]).length : 0;
-    return `<li><button style="--b:${c.cor};--bs:${c.sombra};--bt:${c.escura ? '#35180C' : '#fff'}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}>${A.simbolo(c)}<b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small></button></li>`;
+    return `<li><button style="--b:${c.cor}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}>${A.simbolo(c)}<span><b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small>${c.id === estado.classe ? '<em>Você está aqui</em>' : feitos ? `<span class="barra"><i style="width:${feitos / dados.nos.length * 100}%"></i></span>` : ''}</span></button></li>`;
   }).join('')}</ul></main>`, { classe: 't-classes', aba: 'trilha' });
 }
 
