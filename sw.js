@@ -1,7 +1,7 @@
 // Guarda o app no aparelho para funcionar sem internet.
 // Entrega a cópia guardada na hora e busca a versão nova para a próxima visita.
-const CACHE = 'quizdeclasse-v24';
-const ARQUIVOS = ['./', 'privacidade.html', 'termos.html', 'css/app.css', 'css/arte.css', 'js/sprites.js', 'img/arte.png', 'img/inicio.png', 'img/fogueira-acesa.png', 'img/fogueira-brasa.png', 'js/app.js', 'js/config.js', 'js/motor.js', 'js/arte.js', 'js/simbolos.js', 'js/som.js', 'js/voz.js', 'js/certificado.js', 'js/qr.js', 'js/backup.js',
+const CACHE = 'quizdeclasse-v25';
+const ARQUIVOS = ['./', 'privacidade.html', 'termos.html', 'css/app.css', 'css/arte.css', 'js/sprites.js', 'img/arte.png', 'img/inicio.png', 'img/capa.png', 'img/ilhas.png', 'img/logo.png', 'img/drive.png', 'img/fogueira-acesa.png', 'img/fogueira-brasa.png', 'js/app.js', 'js/config.js', 'js/motor.js', 'js/arte.js', 'js/simbolos.js', 'js/som.js', 'js/voz.js', 'js/certificado.js', 'js/qr.js', 'js/backup.js',
   'data/amigo.json', 'data/amigo-da-natureza.json',
   'data/companheiro.json', 'data/companheiro-de-excursionismo.json', 'data/pesquisador.json', 'data/pesquisador-de-campo-e-bosque.json', 'data/pioneiro.json', 'data/pioneiro-de-novas-fronteiras.json', 'data/excursionista.json', 'data/excursionista-na-mata.json', 'data/guia.json', 'data/guia-de-exploracao.json', 'audio/certo.mp3', 'audio/errado.mp3', 'audio/fim.mp3', 'audio/festa.mp3', 'audio/tique.mp3', 'fonts/jersey.woff2', 'fonts/pressstart.woff2',
   'manifest.webmanifest', 'icons/icone-192.png', 'icons/favicon.png'];

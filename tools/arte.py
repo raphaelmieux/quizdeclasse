@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 import modelos as m
+import pecas
 from iso import BAYER, Cena, bola, capsula, rampa, rgb
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -84,7 +85,33 @@ def projetar(p, pe): x, y, z = p; return [round(float(pe[0] + (x - y) / 2 ** .5)
 def cena(nome):
     with ThreadPoolExecutor(4) as ex: qs = list(ex.map(lambda q: quadro(nome, q / 4), range(4)))
     img, x, y = tira([q[0] for q in qs]); f = qs[0][1]; return nome, img, [f[0] - int(x), f[1] - int(y)]
+def entrada(q):
+    """o acampamento do mapa na entrada do celular"""
+    pe = (78, 92); fogo = (20, 24, 3); c = Cena().grupo(m.terreno(5, '#7ccf57'))
+    P = lambda f, x, y, e=1, g=0: c.grupo(f, (x, y, 0), e, g)
+    V = lambda f, x, y, e, k, h: P(f.dobrado(q - (x - y) / 300, k, h), x, y, e)
+    P(m.barraca(), -22, 8, 1.15, 90); V(m.pinheiro(), -38, -18, 1.2, 1.2, 32); V(m.pinheiro('#4fae54'), -36, 36, 1, 1.3, 32); V(m.arvore('#6cc04a', '#ff4f4a'), 4, -38, 1.1, 1.4, 30)
+    V(m.arbusto(flor='#ff8fb0'), 32, -38, .9, 1, 9); V(m.flores(), -6, 42, .9, 1.4, 8); P(m.bandeira(q=q), -8, -20, 1.1); P(m.lenha(), 20, 24, .9)
+    P(m.toco(), 40, 14, .8); P(m.cogumelos(), 41, -10, .8); P(m.tigre(True, np.sin(2 * np.pi * q)), 15, -6, 1.3, -29)
+    return c.render(156, 150, pe, sombra=False), projetar(fogo, pe)
+# ilhas da entrada: as pequenas ficam no mapa do celular, as grandes no mar das telas largas. figura, x, y, tamanho, giro
+ILHAS = {
+    'floresta-p': (('#4fae54',), [(m.pinheiro, -20, -12, 1.15), (lambda: m.pinheiro('#4fae54'), 2, -22), (m.arvore, -18, 18, .95), (lambda: m.pinheiro('#4fae54'), 22, -16, .8), (m.cogumelos, 18, 14, .9), (m.toco, 2, 20, .8)]),
+    'montanha-p': (('#a9bccb', '#7f8aa3'), [(m.pico, -6, -8, 1.2), (SPRITES['pinheiro-neve'], -18, 22, .9), (SPRITES['pinheiro-neve'], 22, -20, .8), (SPRITES['pedras-neve'], 20, 14, .9)]),
+    'rio-p': (('#5cc8c0', '#3fa3a3'), [(m.caiaque, 2, 4), (m.juncos, -22, -18, 1.1), (m.ninfeias, 22, -16, .9), (m.juncos, -24, 20, .8)]),
+    'deserto-p': (('#efcb84', '#c98f52'), [(m.cacto, -16, -12, 1.1), (m.cacto, 18, -18, .8), (lambda: m.pedras('#c98f52'), 14, 14, .9)]),
+    'floresta-g': (('#4fae54',), [(m.pinheiro, -38, -30, 1.3), (SPRITES['pinheiro-claro'], -12, -38, 1.15), (SPRITES['pinheiro-claro'], -40, 2, 1.15), (m.pinheiro, -16, -10, 1.35), (m.pinheiro, 14, -36), (m.pinheiro, -38, 32), (SPRITES['pinheiro-claro'], -10, 20, 1.1), (SPRITES['pinheiro-claro'], 38, -34, .9), (m.cogumelos, 24, 6), (m.toco, 12, 34), (m.tronco, 32, 28, .9), (SPRITES['arbusto'], 36, -8, .9)]),
+    'montanha-g': (('#a9bccb', '#7f8aa3'), [(m.pico, -16, -18, 1.7), (m.pico, 24, -28, 1.05), (SPRITES['pinheiro-neve'], -38, 20, 1.1), (SPRITES['pinheiro-neve'], -24, 36, .95), (SPRITES['pinheiro-neve'], 34, 4, .9), (SPRITES['pinheiro-neve'], 0, 34, .8), (SPRITES['pedras-neve'], 24, 26, 1.1)]),
+    'rio-g': (('#5cc8c0', '#3fa3a3'), [(m.caiaque, 6, 8, 1.25), (m.juncos, -36, -30, 1.3), (m.juncos, -38, 30), (m.juncos, 34, -36), (m.ninfeias, 30, 30, 1.1), (m.ninfeias, -14, -18, .9)]),
+    'deserto-g': (('#efcb84', '#c98f52'), [(m.cacto, -28, -24, 1.4), (m.cacto, 24, -32), (m.cacto, -34, 26, .8), (lambda: m.pedras('#c98f52'), 24, 22, 1.3), (lambda: m.pedras('#c98f52'), -2, 4, .8), (lambda: m.barraca('#f7e3b4'), 6, -8, 1, 90)]),
+    'campo-g': (('#8fd66a',), [(lambda: m.arvore('#6cc04a', '#ff4f4a'), -28, -28, 1.3), (m.arvore, 18, -36, 1.1), (lambda: m.arvore('#6cc04a', '#ff4f4a'), -36, 20, 1.05), (lambda: m.barraca('#4b8fd0'), 10, 4, 1.1, 90), (m.flores, 34, 24, 1.1), (lambda: m.flores('#fff6e6'), -4, 36, 1.1), (SPRITES['arbusto'], 36, -6)]),
+}
+def ilha(nome):
+    chao_, coisas = ILHAS[nome]; g = nome[-1] == 'g'; c = Cena().grupo(m.terreno(5 if g else 3.4, *chao_))
+    for f, x, y, *r in coisas: c.grupo(f(), (x, y, 0), *r)
+    return nome, c.render(*((160, 150, (80, 92)) if g else (112, 112, (56, 72))), sombra=False)
 def quadro(nome, q):
+    if nome == 'capa': return entrada(q)
     L, l, a, pe = m.L, 216, 190, (108, 112); fogo = (30, 34, 3)
     dia = nome == 'inicio'; c = Cena() if dia else Cena(sol=.62, luz=.42, tinta=(NOITE[0], .42))
     c.grupo(m.terreno(7, '#7ccf57' if dia else '#4f9a5c'))
@@ -229,7 +256,7 @@ def main():
     nomes = [*SPRITES, *NOTURNOS, 'nuvem0', 'nuvem1', 'lua', *(f'tigre-{h}-{t}' for h, ts in (('serio', 'pm'), ('feliz', 'pmg')) for t in ts), *(f'chao-{t}' for t in ('terra', 'areia', 'tabua', 'pedra')), *(f'chama-{t}' for t in 'pmg'), 'ave', 'brisa', 'borboleta-a', 'borboleta-b', 'borboleta-c']
     for cor in CLASSES: nomes += [f'bloco-{cor[1:]}-{f}-{t}' for f in 'rq' for t in 'pg']
     nomes += [f'bloco-{c}-{f}-p' for c in ('fbba00', 'cfc6bb') for f in 'rq']
-    with ProcessPoolExecutor() as ex: res = list(ex.map(um, nomes)); cenas = list(ex.map(cena, ['inicio', 'fogueira-acesa', 'fogueira-brasa']))
+    with ProcessPoolExecutor() as ex: res = list(ex.map(um, nomes)); cenas = list(ex.map(cena, ['inicio', 'capa', 'fogueira-acesa', 'fogueira-brasa'])); ilhas = list(ex.map(ilha, ILHAS))
     # folha única, em prateleiras
     LARG = 1024; x = y = h = 0; pos = {}
     for n, im, ax, ay in sorted(res, key=lambda r: -r[1].shape[0]):
@@ -241,8 +268,12 @@ def main():
     (RAIZ / 'img').mkdir(exist_ok=True); Image.fromarray(folha).save(RAIZ / 'img/arte.png', optimize=True)
     info = {}
     for n, im, fogo in cenas: Image.fromarray(im).save(RAIZ / f'img/{n}.png', optimize=True); info[n] = [im.shape[1] // 4, im.shape[0], *fogo]
+    # as ilhas da entrada, lado a lado
+    xs = np.cumsum([0] + [im.shape[1] for _, im in ilhas]); mar = np.zeros((max(im.shape[0] for _, im in ilhas), xs[-1], 4), np.uint8)
+    for (_, im), x in zip(ilhas, xs): mar[:im.shape[0], x:x + im.shape[1]] = im
+    Image.fromarray(mar).save(RAIZ / 'img/ilhas.png', optimize=True)
     js = '// Gerado por tools/arte.py: não editar.\n// nome: [x, y, largura, altura, pé x, pé y, quadros] em pixels da folha img/arte.png\n'
-    js += f'export const FOLHA = [{LARG}, {folha.shape[0]}];\nexport const SPRITES = ' + json.dumps({k: [v[0], v[1], v[2] // fases(k), *v[3:6], *([fases(k)] if fases(k) > 1 else [])] for k, v in sorted(pos.items())}, separators=(',', ':')) + ';\nexport const CENAS = ' + json.dumps(info, separators=(',', ':')) + ';\n'
+    js += f'export const FOLHA = [{LARG}, {folha.shape[0]}];\nexport const SPRITES = ' + json.dumps({k: [v[0], v[1], v[2] // fases(k), *v[3:6], *([fases(k)] if fases(k) > 1 else [])] for k, v in sorted(pos.items())}, separators=(',', ':')) + ';\nexport const CENAS = ' + json.dumps(info, separators=(',', ':')) + ';\nexport const ILHAS = ' + json.dumps({n: [int(x), im.shape[1], im.shape[0]] for (n, im), x in zip(ilhas, xs)}, separators=(',', ':')) + ';\n'
     (RAIZ / 'js/sprites.js').write_text(js)
     css = '/* Gerado por tools/arte.py: não editar. */\n'
     for n in CHAO:
@@ -252,6 +283,7 @@ def main():
         if n != 'ouro': css += f'.borda-{n}{{background-image:{uri(b)}}}\n.topo-{n}{{background-image:{uri(tp)}}}\n'
     mapa = papel(); veu = mapa.copy(); veu[..., 3] = 158  # 62%: por cima das paisagens
     css += f":root{{--mapa:{uri(mapa)};--mapa-veu:{uri(veu)};--rasgo:{uri(rasgo((250, 238, 208, 158), (122, 82, 38, 255)))};--rasgo-cheio:{uri(rasgo((240, 217, 168, 255), (122, 82, 38, 255)))};--rasgo-bom:{uri(rasgo((214, 243, 208, 255), (28, 138, 60, 255)))};--rasgo-ruim:{uri(rasgo((255, 229, 220, 255), (194, 47, 19, 255)))}}}\n"
+    css += ':root{' + ';'.join(f'--{n}:{uri(im)}' for n, im in pecas.pecas().items()) + '}\n'
     css += f".ceu-dia{{background-image:{uri(ceu(['#7cc8f5', '#a9e1ff', '#d6f2ff', '#fff0d2', '#ffe0b8'], 420, 8))}}}\n.ceu-noite{{background-image:{uri(ceu(['#120d3d', '#241a63', '#463089', '#7a469c', '#b85f94'], 300, 128, 60))}}}\n"
     (RAIZ / 'css/arte.css').write_text(css)
     icones()
