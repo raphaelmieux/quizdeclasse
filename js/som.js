@@ -15,10 +15,11 @@ const EFEITOS = {
   errado: [[262, 0, .13], [208, .13, .22]],
   fim: [[523, 0, .11], [659, .11, .11], [784, .22, .11], [1047, .33, .3]],
   festa: [[523, 0, .11], [659, .11, .11], [784, .22, .11], [1047, .33, .22], [784, .55, .11], [1047, .66, .5], [1319, .66, .5]],
+  combo: [[523, 0, .06], [659, .1, .06], [784, .16, .06], [1047, .22, .2]],
   tique: [[1200, 0, .04]],
 };
 // efeitos gravados; enquanto o arquivo não chega, vale a versão gerada na hora
-const GRAVADOS = { certo: .5, errado: .34, fim: .4, festa: .42, tique: .22 };
+const GRAVADOS = { certo: .5, errado: .34, fim: .4, festa: .42, combo: .42, tique: .22 };
 const prontos = {};
 function buscar(nome) {
   prontos[nome] = null;
@@ -49,13 +50,24 @@ export const TRILHAS = [
   { nome: 'Manhã na mata', arq: 'trilha-2', laco: 48, vezes: 3 },
   { nome: 'Noite estrelada', arq: 'trilha-3', laco: 58.1801, vezes: 2 },
 ];
-const ALTURA = .2, BAIXA = .05, TROCA = 4; // volume normal, volume durante a leitura e segundos de passagem
+const ALTURA = .2, LEITURA = .25, TROCA = 4; // volume normal (5 de 10), parte dele durante a leitura e segundos de passagem
+let forca = 1;
 // sorteia uma trilha diferente da última, também de uma visita para a outra
 const ULTIMA = 'quizdeclasse-trilha';
 const sortear = (menos) => { const o = TRILHAS.map((_, i) => i).filter((i) => i !== menos); return o[Math.floor(Math.random() * o.length)]; };
 let vez = 0;
 try { vez = sortear(Number(localStorage.getItem(ULTIMA) ?? -1)); } catch { vez = sortear(-1); }
-const nivel = () => (baixo ? BAIXA : ALTURA);
+const nivel = () => ALTURA * forca * (baixo ? LEITURA : 1);
+function nivelar(em) {
+  if (!tocando) return;
+  tocando.volume.gain.cancelScheduledValues(ctx.currentTime);
+  tocando.volume.gain.setTargetAtTime(nivel(), ctx.currentTime, em);
+}
+// v: de 0 (sem som) a 10; 5 é o normal. A curva acompanha o ouvido: cada passo parece igual ao anterior
+export function volumeMusica(v) {
+  const f = (v / 5) ** 1.32;
+  if (f !== forca) { forca = f; nivelar(.05); }
+}
 function sair(t, dur) {
   t.volume.gain.cancelScheduledValues(ctx.currentTime);
   t.volume.gain.setTargetAtTime(0, ctx.currentTime, dur / 4);
@@ -104,8 +116,6 @@ export const trilhaAtual = () => (tocando ? tocando.n + 1 : 0);
 // a trilha fica baixinha enquanto a voz lê
 export function abafar(sim) {
   baixo = sim;
-  if (!tocando) return;
-  tocando.volume.gain.cancelScheduledValues(ctx.currentTime);
-  tocando.volume.gain.setTargetAtTime(nivel(), ctx.currentTime, .15);
+  nivelar(.15);
 }
 document.addEventListener('visibilitychange', () => { if (ctx) document.hidden ? ctx.suspend() : ctx.resume(); });

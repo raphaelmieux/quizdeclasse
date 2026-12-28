@@ -1,7 +1,7 @@
 import { CLASSES } from './config.js';
 import * as M from './motor.js';
 import * as A from './arte.js';
-import { tocar, musica, prepararSons, TRILHAS } from './som.js';
+import { tocar, musica, volumeMusica, prepararSons, TRILHAS } from './som.js';
 import * as B from './backup.js';
 import * as V from './voz.js';
 import * as C from './certificado.js';
@@ -242,7 +242,7 @@ function responder(certo, detalhe = '') {
   const cb = M.combo(s.seguidas), festa = certo && cb.festa;
   // o acerto sobe um degrau da escala a cada resposta seguida
   tocar(certo ? 'certo' : 'errado', estado.ajustes.som, certo ? [0, 0, 2, 4, 5, 7, 9, 11, 12][Math.min(s.seguidas, 8)] : 0);
-  if (festa && cb.grau > 2) setTimeout(() => som(cb.grau > 4 ? 'festa' : 'fim'), 260);
+  if (festa) setTimeout(() => tocar('combo', estado.ajustes.som, [-4, -2, 0, 2, 4, 7][cb.grau - 1]), 260); // cada degrau, um pouco mais agudo
   const pl = $('.combo'); pl.hidden = s.seguidas < 2; pl.innerHTML = s.seguidas > 1 ? placar(s.seguidas) : ''; pl.dataset.g = cb.grau;
   const tg = $('.q .tigre'); if (tg) { tg.outerHTML = A.tigre(certo); $('.q .tigre').classList.add(certo ? 'pula' : 'pensa'); }
   app.querySelectorAll('.q button').forEach((b) => { b.disabled = true; });
@@ -602,7 +602,9 @@ function sugerirAtalho() {
 
 // ---------- ajustes ----------
 const chave = (id, t, x, sim = estado.ajustes[id]) => `<label class="chave"><span><b>${t}</b><small>${x}</small></span><input type="checkbox" role="switch" data-aj="${id}" ${sim ? 'checked' : ''}></label>`;
+const volume = () => estado.ajustes.volume ?? 5;
 const escolhasDeSom = () => `${chave('musica', 'Música de fundo', 'Desligue para ouvir só os efeitos')}
+    <fieldset class="volume" ${estado.ajustes.musica ? '' : 'disabled'}><label>Volume da música <output>${volume()}</output><input type="range" name="volume" min="0" max="10" value="${volume()}" style="--v:${volume()}"></label></fieldset>
     <fieldset class="trilhas" ${estado.ajustes.musica ? '' : 'disabled'}><legend>Qual música?</legend>${['Variar', ...TRILHAS.map((t) => t.nome)].map((n, i) => `<label><input type="radio" name="trilha" value="${i}" ${(estado.ajustes.trilha || 0) === i ? 'checked' : ''}><span>${n}</span></label>`).join('')}</fieldset>
     ${chave('som', 'Efeitos', 'Toques de acerto, de erro e de festa')}`;
 // no meio da fase: as mesmas escolhas, sem sair da pergunta
@@ -723,13 +725,15 @@ document.addEventListener('click', async (e) => {
   else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>' + (estado.nuvem ? '<p>O backup será desligado neste aparelho. A cópia do Google continua lá e volta se você ligar de novo.</p>' : '') + (estado.cert ? '<p>O certificado que você já fez continua guardado, com o mesmo nome.</p>' : ''), [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; desligarNuvem(); estado = { ...M.estadoNovo(), ajustes: aj, cert: estado.cert, viuAtalho: estado.viuAtalho }; guardar(); pintar(); telaTrilha(); }]]);
   else if (app.classList.contains('t-sessao')) cliqueSessao(b);
 });
-document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); $('.trilhas', e.target.closest('section,dialog')).disabled = !estado.ajustes.musica; } if (k === 'cheia') telaCheia(e.target.checked); som('tique'); }
+// muda enquanto arrasta e guarda ao soltar
+document.addEventListener('input', (e) => { const c = e.target; if (c.name !== 'volume') return; estado.ajustes.volume = +c.value; c.style.setProperty('--v', c.value); $('output', c.parentNode).textContent = c.value; volumeMusica(+c.value); });
+document.addEventListener('change', (e) => { if (e.target.name === 'volume') guardar(); const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); e.target.closest('section,dialog').querySelectorAll('.volume,.trilhas').forEach((f) => { f.disabled = !estado.ajustes.musica; }); } if (k === 'cheia') telaCheia(e.target.checked); som('tique'); }
   if (e.target.name === 'trilha') { estado.ajustes.trilha = +e.target.value; guardar(); ligarMusica(); som('tique'); } });
 // o navegador só libera áudio depois do primeiro toque
 for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => { if (estado.ajustes.som) prepararSons(); if (estado.ajustes.musica) ligarMusica(); });
 
 // ---------- tela de início: aparece sempre que a página abre ----------
-const ligarMusica = () => musica(estado.ajustes.musica, estado.ajustes.trilha || 0);
+const ligarMusica = () => { volumeMusica(volume()); musica(estado.ajustes.musica, estado.ajustes.trilha || 0); };
 const iconeMusica = () => A.icone(estado.ajustes.musica ? 'som' : 'mudo', 28);
 function telaInicio() {
   const volta = Object.keys(estado.itens).length > 0, c = CLASSES.find((x) => x.id === estado.classe), f = M.fogueira(estado);
