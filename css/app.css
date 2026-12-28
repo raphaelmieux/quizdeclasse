@@ -513,3 +513,14 @@ body:has(.regular[open]) .desafio .q{visibility:hidden}/* o relógio para, entã
   ::-webkit-scrollbar-button{display:none}::-webkit-scrollbar-corner{background:#e3c78e}
   @supports not selector(::-webkit-scrollbar){html,dialog{scrollbar-color:#8a4b1c #e3c78e}}
 }
+/* volume da música */
+.volume{border:0;padding:0;margin:6px 0 16px;min-width:0}.volume:disabled{opacity:.5}
+.volume label{display:grid;grid-template-columns:1fr auto;gap:0 12px;font-size:19px}
+.volume input{grid-column:1/-1;appearance:none;-webkit-appearance:none;width:100%;height:48px;margin:0;background:none;cursor:pointer}
+.volume:disabled input{cursor:default}
+.volume input::-webkit-slider-runnable-track{height:20px;border:4px solid var(--tinta);background:linear-gradient(90deg,var(--bom) calc(var(--v)*10%),#a8977f 0)}
+.volume input::-moz-range-track{height:12px;border:4px solid var(--tinta);background:#a8977f}
+.volume input::-moz-range-progress{height:12px;background:var(--bom);margin-left:4px}
+.volume input::-webkit-slider-thumb{-webkit-appearance:none;box-sizing:border-box;width:28px;height:40px;margin-top:-14px;border:4px solid var(--tinta);border-radius:0;background:#ffc21a;box-shadow:inset 0 4px #ffe38a,inset 0 -4px #c98500}
+.volume input::-moz-range-thumb{box-sizing:border-box;width:28px;height:40px;border:4px solid var(--tinta);border-radius:0;background:#ffc21a;box-shadow:inset 0 4px #ffe38a,inset 0 -4px #c98500}
+.volume input:focus-visible{outline:4px solid #0a4da3;outline-offset:2px}
