@@ -504,3 +504,12 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
 body:has(.regular[open]) .desafio .q{visibility:hidden}/* o relógio para, então a pergunta some */
 @media(max-width:560px){.s-topo [data-cheia]{display:none}}
 .salvo{font-size:18px}
+/* barra de rolagem de quem usa mouse: trilho de papel e puxador de madeira; no toque fica a do aparelho */
+@media(hover:hover) and (pointer:fine){
+  ::-webkit-scrollbar{width:22px;height:22px}
+  ::-webkit-scrollbar-track{background:#e3c78e;box-shadow:inset 4px 0 0 #7a5226,inset 8px 0 0 #cfae6e}
+  ::-webkit-scrollbar-thumb{min-height:72px;border:0 solid transparent;border-image:var(--tab-madeira) 13 15 14 15 fill/8px 8px 10px 8px stretch;image-rendering:pixelated}
+  ::-webkit-scrollbar-thumb:hover,::-webkit-scrollbar-thumb:active{border-image-source:var(--mini-ouro);border-image-slice:9 8 12 8 fill}
+  ::-webkit-scrollbar-button{display:none}::-webkit-scrollbar-corner{background:#e3c78e}
+  @supports not selector(::-webkit-scrollbar){html,dialog{scrollbar-color:#8a4b1c #e3c78e}}
+}
