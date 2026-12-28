@@ -439,3 +439,14 @@ form .aviso:empty{display:none}.aviso.sim,.aviso.nao{padding:12px;border:4px sol
 a.forte{display:grid;place-items:center;text-align:center;text-decoration:none!important;color:var(--tinta)!important}
 .passos{text-align:left;padding-left:26px;display:grid;gap:8px}[data-atalho][hidden]{display:none}
 .ajustes>.leve:first-child{width:calc(100% - 64px)}
+
+/* símbolos das trilhas */
+.simbolo{display:block;flex:none;height:auto}
+.topo .chapa{display:grid;grid-template:"s n" auto "s t" auto/auto 1fr;align-items:center;column-gap:10px;padding-left:10px;min-width:0}
+.topo .chapa.av{grid-template:"n n" auto "s t" auto/auto 1fr;gap:6px 10px;padding-left:12px;font-size:23px}
+.chapa .simbolo{grid-area:s}.chapa b{grid-area:n;font-weight:400;text-decoration:none;min-width:0}.chapa small{grid-area:t}
+.certs .forte.com-simbolo{justify-content:flex-start;text-align:left}.certs .simbolo[width="48"]{margin-inline:11px}
+.cume .simbolo{margin:0 auto 6px}.cume span{display:block}
+.com-simbolo{display:flex;align-items:center;gap:12px}.forte.com-simbolo{justify-content:center;padding-inline:12px}.com-simbolo span{min-width:0}
+.classes button{display:grid;grid-template-columns:48px 1fr;gap:2px 12px;padding-left:12px}.classes .av{grid-template-columns:70px 1fr}
+.classes .simbolo{grid-row:1/3;justify-self:center}.classes button b{align-self:end}.classes button small{align-self:start}

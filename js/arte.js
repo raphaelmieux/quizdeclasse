@@ -1,5 +1,6 @@
 // A arte do jogo: figuras isométricas da folha img/arte.png e ícones feitos de pontos.
 import { SPRITES, CENAS } from './sprites.js';
+import { SIMBOLOS } from './simbolos.js';
 const COR = { K: '#35180c', b: '#c18010' };
 
 // junta pontos vizinhos numa linha só e devolve um traçado por cor
@@ -36,7 +37,7 @@ export const tigre = (feliz = false, tam = 'p') => `<span class="tigre" aria-hid
 const chama = (tam, x, y) => `<span class="fogo">${em(`chama-${tam}`, x, y)}${[0, 1, 2, 3, 4].map((q) => `<i class="grao fagulha" style="left:${x - 10 + (q * 7) % 20}px;top:${y - 30}px;animation-delay:${-q * .55}s"></i>`).join('')}</span>`;
 
 // g: figuras grandes na lateral do caminho; m: miúdas espalhadas
-const PAISAGENS = {
+export const PAISAGENS = {
   campo: { piso: 'terra', g: ['arvore', 'macieira', 'arbusto', 'barraca'], m: ['flores', 'flores-brancas', 'arbusto-branco', 'pedras'] },
   floresta: { piso: 'terra', g: ['pinheiro', 'pinheiro-claro', 'arvore', 'pinheiro'], m: ['cogumelos', 'toco', 'tronco', 'arbusto'] },
   deserto: { piso: 'areia', g: ['cacto', 'barraca-clara', 'cacto', 'pedras-areia'], m: ['pedras-areia', 'cacto'] },
@@ -181,6 +182,15 @@ export function distintivo(nomeIcone, i, ganho = true) {
   return `<svg class="distintivo${ganho ? '' : ' vazio'}" viewBox="0 0 28 28" shape-rendering="crispEdges" aria-hidden="true">${ganho
     ? `${faixa(0, COR.K)}${faixa(1, '#fff')}${faixa(2, c)}<path d="M4 3h20v1h-19v9h-1z" fill="${claro}"/>` : `<path d="${tracejado}" fill="${COR.K}" opacity=".6"/>`}
 <g transform="translate(6 4)" color="${ganho ? '#fff' : COR.K}" ${ganho ? '' : 'opacity=".4"'}>${mapa(I[nomeIcone])}</g></svg>`;
+}
+
+// ---------- símbolos das trilhas ----------
+const clarear = (cor) => `#${[1, 3, 5].map((i) => { const v = parseInt(cor.slice(i, i + 2), 16); return Math.round(v + (255 - v) * .32).toString(16).padStart(2, '0'); }).join('')}`;
+export const linhasDo = (classe, tam) => SIMBOLOS[tam + (classe.avancada ? 'a' : '')];
+export const coresDo = (classe) => ({ K: COR.K, c: classe.cor, l: clarear(classe.cor), s: classe.sombra, o: '#fbba00', e: COR.b, h: '#ffe07a' });
+export function simbolo(classe, tam = 'p') {
+  const m = linhasDo(classe, tam), l = m[0].length;
+  return `<svg class="simbolo" viewBox="0 0 ${l} ${m.length}" width="${l * E}" height="${m.length * E}" shape-rendering="crispEdges" aria-hidden="true">${mapa(m, coresDo(classe))}</svg>`;
 }
 
 // garras do tigre nas bordas da tela

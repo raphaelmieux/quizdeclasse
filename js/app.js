@@ -35,6 +35,9 @@ async function carregarClasse(id) {
   }
   return carregadas.get(id);
 }
+const daClasse = (id) => CLASSES.find((x) => x.id === id);
+const nomeDa = (id) => daClasse(id).nome;
+const simboloDe = (id, tam) => A.simbolo(daClasse(id), tam);
 const todas = () => CLASSES.map((c) => carregadas.get(c.id)).filter(Boolean);
 const atual = () => carregadas.get(estado.classe);
 
@@ -69,7 +72,7 @@ function telaTrilha() {
     k += passos;
     return { paisagem: t.paisagem, inicio, passos };
   });
-  const total = k, altura = PE + total * A.PASSO + 400, yDe = (n) => altura - PE - n * A.PASSO;
+  const total = k, altura = PE + total * A.PASSO + 450, yDe = (n) => altura - PE - n * A.PASSO;
   let i = 0;
   const secoes = c.trechos.map((t, ti) => {
     const { inicio } = trechos[ti];
@@ -84,8 +87,8 @@ function telaTrilha() {
     }).join('');
     return `<section aria-label="Trecho ${ti + 1}: ${esc(t.nome)}"><h2 class="placa" style="top:${yDe(inicio)}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${botoes}</section>`;
   }).join('');
-  tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button>${botaoCheia()}</header>
-    <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 190}px">Você chegou ao topo!<button class="forte" data-acao="certificado" data-c="${c.id}">Ver meu certificado</button></p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
+  tela(`<header class="topo"><button class="chapa ${daClasse(c.id).avancada ? 'av' : ''}" data-ir="classes">${simboloDe(c.id)}<b>${esc(c.nome)}</b><small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button>${botaoCheia()}</header>
+    <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 270}px">${simboloDe(c.id, 'm')}<span>Você chegou ao topo!</span><button class="forte" data-acao="certificado" data-c="${c.id}">Ver meu certificado</button></p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
   A.animar($('.trilha'));
   const alvo = $('.no.vez') || $('.cume');
   scrollTo(0, alvo.getBoundingClientRect().top + scrollY - innerHeight * .55);
@@ -455,7 +458,7 @@ function telaFogueira() {
 function telaDistintivos() {
   const blocos = todas().map((c) => {
     const ids = [...c.q.keys()], dom = ids.filter((id) => M.dominado(estado.itens[id])).length;
-    return `<section><h2>${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
+    return `<section><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
       const id = `${c.id}/${t.id}/desafio`, tem = estado.dist[id];
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
@@ -464,10 +467,9 @@ function telaDistintivos() {
 }
 
 // ---------- certificados ----------
-const nomeDa = (id) => CLASSES.find((x) => x.id === id).nome;
 function painelCertificados() {
   const prontos = todas().filter((c) => C.temDireito(c, estado));
-  return `<section class="painel certs"><h2>Certificados</h2>${prontos.length ? prontos.map((c) => `<button class="forte" data-acao="certificado" data-c="${c.id}">${esc(c.nome)}</button>`).join('') : '<p>Termine todas as fases de uma classe para ganhar o certificado dela.</p>'}<button class="leve" data-acao="conferir">Conferir um certificado</button></section>`;
+  return `<section class="painel certs"><h2>Certificados</h2>${prontos.length ? prontos.map((c) => `<button class="forte com-simbolo" data-acao="certificado" data-c="${c.id}">${simboloDe(c.id)}<span>${esc(c.nome)}</span></button>`).join('') : '<p>Termine todas as fases de uma classe para ganhar o certificado dela.</p>'}<button class="leve" data-acao="conferir">Conferir um certificado</button></section>`;
 }
 const campo = (id, rotulo, max, extra = '') => `<label class="campo"><b>${rotulo}</b><input name="${id}" maxlength="${max}" autocomplete="off" required ${extra}></label>`;
 let imagem = null;
@@ -483,7 +485,7 @@ async function telaCertificado(id) {
   tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="diploma" role="status">Desenhando...</div><section class="painel"><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p><div class="op"></div><p class="fonte">Tem o seu nome: peça a um adulto antes de postar.</p></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
   const quadro = $('.diploma');
   try {
-    const b = await C.desenhar({ nome, clube, data, cod, classe: CLASSES.find((x) => x.id === id) });
+    const b = await C.desenhar({ nome, clube, data, cod, classe: daClasse(id), paisagem: c.trechos.at(-1).paisagem });
     if (!quadro.isConnected) return;
     if (imagem) URL.revokeObjectURL(imagem.url);
     const arquivo = new File([b], `certificado-${id}.png`, { type: 'image/png' });
@@ -516,7 +518,7 @@ document.addEventListener('submit', async (e) => {
 function telaClasses() {
   tela(`<main class="classes"><h1>Escolha a classe</h1><p>Cada classe avançada vem logo depois da regular.</p><ul>${CLASSES.map((c) => {
     const dados = carregadas.get(c.id), feitos = dados ? dados.nos.filter((n) => estado.nos[n.id]).length : 0;
-    return `<li><button style="--b:${c.cor};--bs:${c.sombra};--bt:${c.escura ? '#35180C' : '#fff'}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}><b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small></button></li>`;
+    return `<li><button style="--b:${c.cor};--bs:${c.sombra};--bt:${c.escura ? '#35180C' : '#fff'}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}>${A.simbolo(c)}<b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small></button></li>`;
   }).join('')}</ul></main>`, { classe: 't-classes', aba: 'trilha' });
 }
 
