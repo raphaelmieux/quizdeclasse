@@ -419,6 +419,7 @@ const confete = () => `<div class="confete" aria-hidden="true">${Array.from({ le
 const ACOES = {
   certificado: (b) => telaCertificado(b.dataset.c),
   conferir: () => telaConferir(),
+  inicio: () => telaInicio(),
   compartilhar: () => navigator.share({ files: [imagem.arquivo] }).catch(() => {}),
   atalho: () => sugerirAtalho(),
   trilha: () => corrigir(telaTrilha),
@@ -482,7 +483,7 @@ async function telaCertificado(id) {
   const { nome, clube } = C.emitir(estado, c), data = estado.cert.datas[id];
   guardar(); salvarNuvem();
   const cod = await C.codigo(nome, clube, id);
-  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="diploma" role="status">Desenhando...</div><section class="painel"><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p><div class="op"></div><p class="fonte">Tem o seu nome: peça a um adulto antes de postar.</p></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="diploma" role="status">Desenhando...</div><section class="painel"><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p><div class="op"></div><p class="fonte">A imagem e o QR code mostram seu nome e seu clube: peça a um adulto antes de postar.</p></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
   const quadro = $('.diploma');
   try {
     const b = await C.desenhar({ nome, clube, data, cod, classe: daClasse(id), paisagem: c.trechos.at(-1).paisagem });
@@ -495,8 +496,17 @@ async function telaCertificado(id) {
   } catch { quadro.textContent = 'Não consegui desenhar o certificado. Feche o jogo, abra de novo e tente outra vez.'; }
 }
 function telaConferir() {
-  tela(`<main class="ajustes"><button class="leve" data-ir="distintivos">Voltar</button><h1>Conferir</h1><form class="painel" data-form="conferir"><h2>Conferir um certificado</h2><p>Copie os dados do certificado. Acentos e letras maiúsculas não fazem diferença.</p>${campo('nome', 'Nome completo', 60)}${campo('clube', 'Clube', 50)}<label class="campo"><b>Classe</b><select name="classe">${CLASSES.map((c) => `<option value="${c.id}">${esc(c.nome)}</option>`).join('')}</select></label>${campo('codigo', 'Código', 20, 'placeholder="QC-00000-00000" autocapitalize="characters" spellcheck="false"')}<button class="forte">Conferir</button><p class="aviso" role="status"></p><p class="fonte">A conferência mostra se o código combina com o nome, o clube e a classe. A data não faz parte do código.</p></form></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+  tela(`<main class="ajustes"><button class="leve" data-ir="distintivos">Voltar</button><h1>Conferir</h1><form class="painel" data-form="conferir"><h2>Conferir um certificado</h2><p>Se o certificado tem QR code, aponte a câmera do celular para ele. Se não, copie os dados. Acentos e letras maiúsculas não fazem diferença.</p>${campo('nome', 'Nome completo', 60)}${campo('clube', 'Clube', 50)}<label class="campo"><b>Classe</b><select name="classe">${CLASSES.map((c) => `<option value="${c.id}">${esc(c.nome)}</option>`).join('')}</select></label>${campo('codigo', 'Código', 20, 'placeholder="QC-00000-00000" autocapitalize="characters" spellcheck="false"')}<button class="forte">Conferir</button><p class="aviso" role="status"></p><p class="fonte">A conferência mostra se o código combina com o nome, o clube e a classe. A data não faz parte do código.</p></form></main>`, { classe: 't-ajustes', aba: 'distintivos' });
 }
+// quem aponta a câmera para o QR code cai aqui; os dados saem do endereço para não ficarem no histórico
+const lido = () => location.hash.match(/^#c=([\w-]+)$/)?.[1];
+async function telaLida(parte) {
+  history.replaceState(null, '', location.pathname);
+  const r = await C.lerEndereco(parte), pe = '<div class="op"><button class="leve" data-acao="conferir">Conferir digitando</button><button class="leve" data-acao="inicio">Ir para o jogo</button></div>';
+  tela(`<main class="ajustes lida"><h1>Conferir</h1>${r ? `<section class="painel">${A.simbolo(r.classe, 'm')}<h2>${esc(r.nome)}</h2><p>${esc(r.clube)}</p><p>concluiu toda a trilha de <b>${esc(r.classe.nome)}</b> em ${r.data.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</p><p class="cod">${r.cod}</p><p class="aviso sim" role="status">O QR code confere. Veja se o certificado mostra estes mesmos dados.</p>${pe}<p class="fonte">Certificado de estudo. Não substitui a investidura nem a avaliação do instrutor.</p></section>`
+    : `<section class="painel"><h2>Não confere</h2><p class="aviso nao" role="status">Os dados deste QR code estão incompletos ou foram alterados. Tente ler de novo.</p>${pe}</section>`}</main>`, { classe: 't-ajustes', aba: 'distintivos' });
+}
+addEventListener('hashchange', () => { const p = lido(); if (p) telaLida(p); });
 document.addEventListener('submit', async (e) => {
   const f = e.target, tipo = f.dataset.form;
   if (!tipo) return;
@@ -654,7 +664,7 @@ try {
   await Promise.all(CLASSES.filter((c) => c.pronta).map((c) => carregarClasse(c.id)));
   if (!carregadas.has(estado.classe)) estado.classe = 'amigo';
   pintar();
-  telaInicio();
+  if (lido()) telaLida(lido()); else telaInicio();
 } catch {
   app.innerHTML = '<main class="capa"><h1>Sem sinal na trilha</h1><p>Não consegui carregar as perguntas. Confira a internet e abra de novo.</p></main>';
 }

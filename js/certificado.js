@@ -1,6 +1,8 @@
 // Certificado de conclusão: código que nasce do nome, do clube e da classe, e a imagem para guardar.
 // O código é conta feita no próprio aparelho: serve para conferir, não é assinatura de segurança.
 import { SPRITES } from './sprites.js';
+import { CLASSES } from './config.js';
+import { qr } from './qr.js';
 import { PAISAGENS, linhasDo, coresDo } from './arte.js';
 
 const LETRAS = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'; // sem I, L, O e U, que confundem
@@ -11,14 +13,33 @@ export const arrumar = (t) => String(t).normalize('NFC').replace(/\s+/g, ' ').tr
 export const simples = (t) => arrumar(t).normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const simplesClube = (t) => simples(t).replace(/^clube (de desbravadores )?(?=.)/, '');
 
-export async function codigo(nome, clube, classe) {
-  const texto = ['quizdeclasse', 1, simples(nome), simplesClube(clube), classe].join('|');
+async function resumo(texto, n) {
   const b = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(texto)));
-  const l = Array.from({ length: 10 }, (_, i) => LETRAS[b[i] % 32]).join('');
+  return Array.from({ length: n }, (_, i) => LETRAS[b[i] % 32]).join('');
+}
+export async function codigo(nome, clube, classe) {
+  const l = await resumo(['quizdeclasse', 1, simples(nome), simplesClube(clube), classe].join('|'), 10);
   return `QC-${l.slice(0, 5)}-${l.slice(5)}`;
 }
 const limpo = (c) => String(c).toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^QC/, '').replace(/O/g, '0').replace(/[IL]/g, '1');
 export const conferir = async (nome, clube, classe, cod) => limpo(cod) === limpo(await codigo(nome, clube, classe));
+
+// ---------- QR code: leva os dados no próprio endereço, depois do #, que o navegador não envia a ninguém ----------
+// 1 letra da classe (posição em CLASSES: não mudar a ordem) + data AAMMDD + 4 de conferência + nome e clube
+const selo = (cod, dia) => resumo(`quizdeclasse|qr|${cod}|${dia}`, 4);
+export async function endereco({ nome, clube, data, cod, classe }) {
+  const d = new Date(data), dia = [d.getFullYear() % 100, d.getMonth() + 1, d.getDate()].map((n) => String(n).padStart(2, '0')).join('');
+  const b = new TextEncoder().encode(`${CLASSES.findIndex((c) => c.id === classe.id).toString(36)}${dia}${await selo(cod, dia)}${nome}\n${clube}`);
+  return `https://${SITE}/#c=${btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')}`;
+}
+export async function lerEndereco(parte) { // devolve os dados, ou null se foram mexidos
+  try {
+    const t = new TextDecoder('utf-8', { fatal: true }).decode(Uint8Array.from(atob(parte.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0)));
+    const [, i, dia, s, nome, clube] = t.match(/^([0-9a-b])(\d{6})(\w{4})([^\n]{1,60})\n([^\n]{1,50})$/), classe = CLASSES[parseInt(i, 36)];
+    const cod = await codigo(nome, clube, classe.id), data = new Date(2000 + +dia.slice(0, 2), dia.slice(2, 4) - 1, +dia.slice(4));
+    return s === await selo(cod, dia) ? { nome, clube, classe, data, cod } : null;
+  } catch { return null; }
+}
 
 export function problema(nome, clube) {
   if (simples(nome).split(' ').filter((p) => p.length > 1).length < 2) return 'Escreva o nome e o sobrenome.';
@@ -70,7 +91,7 @@ export async function desenhar({ nome, clube, data, cod, classe, paisagem }) {
   figura(`bloco-${cor}-r-g`, 1476, 330); figura('bandeira', 1476, 326);
   const coisas = [[g(0), 90, 180], [m(0), 70, 330], [g(1), 80, 520], [m(1), 80, 680], [m(2), 1440, 90], [g(2), 1440, 560], [m(0), 1510, 690], [g(3), 1450, 860],
     [m(1), 470, 1090], [g(1), 680, 1070], [m(2), 930, 1080], [g(0), 1130, 1080], [m(0), 1370, 1070], [m(2), 330, 70], [m(1), 1210, 66],
-    [g(2), 380, 660], [g(3), 1200, 830]];
+    [g(2), 380, 660]];
   for (const [n, x, y] of coisas.sort((a, b) => a[2] - b[2])) figura(n, x, y);
 
   // quadro translúcido: a trilha aparece por trás, clara o bastante para ler o texto
@@ -96,6 +117,10 @@ export async function desenhar({ nome, clube, data, cod, classe, paisagem }) {
   texto(cod, 772, 32, 'Arcade');
   texto(`Confira em ${SITE}`, 838, 34);
   texto('Certificado de estudo. Não substitui a investidura.', 874, 32);
+  // QR code: cada quadradinho com um número inteiro de pixels e a margem branca que os leitores pedem
+  const pts = qr(await endereco({ nome, clube, data, cod, classe })), lado = pts.length + 8, t = lado <= 53 ? 4 : 3, qx = Math.round(1228 - lado * t / 2), qy = Math.round(774 - lado * t / 2);
+  bloco(qx, qy, lado * t, lado * t, '#fff'); moldura(qx, qy, lado * t, lado * t, 8, tinta);
+  pts.forEach((lin, j) => lin.forEach((v, i) => { if (v) bloco(qx + (i + 4) * t, qy + (j + 4) * t, t, t, '#000'); }));
   figura('tigre-feliz-g', 216, 1064);
   return new Promise((ok, falha) => tela.toBlob((b) => (b ? ok(b) : falha(new Error('imagem'))), 'image/png'));
 }
