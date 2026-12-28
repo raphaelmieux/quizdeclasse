@@ -242,7 +242,7 @@ function responder(certo, detalhe = '') {
   const cb = M.combo(s.seguidas), festa = certo && cb.festa;
   // o acerto sobe um degrau da escala a cada resposta seguida
   tocar(certo ? 'certo' : 'errado', estado.ajustes.som, certo ? [0, 0, 2, 4, 5, 7, 9, 11, 12][Math.min(s.seguidas, 8)] : 0);
-  if (festa && cb.grau > 2) setTimeout(() => som(cb.grau > 4 ? 'festa' : 'fim'), 260);
+  if (festa) setTimeout(() => tocar('combo', estado.ajustes.som, [-4, -2, 0, 2, 4, 7][cb.grau - 1]), 260); // cada degrau, um pouco mais agudo
   const pl = $('.combo'); pl.hidden = s.seguidas < 2; pl.innerHTML = s.seguidas > 1 ? placar(s.seguidas) : ''; pl.dataset.g = cb.grau;
   const tg = $('.q .tigre'); if (tg) { tg.outerHTML = A.tigre(certo); $('.q .tigre').classList.add(certo ? 'pula' : 'pensa'); }
   app.querySelectorAll('.q button').forEach((b) => { b.disabled = true; });

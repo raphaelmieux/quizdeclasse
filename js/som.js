@@ -15,10 +15,11 @@ const EFEITOS = {
   errado: [[262, 0, .13], [208, .13, .22]],
   fim: [[523, 0, .11], [659, .11, .11], [784, .22, .11], [1047, .33, .3]],
   festa: [[523, 0, .11], [659, .11, .11], [784, .22, .11], [1047, .33, .22], [784, .55, .11], [1047, .66, .5], [1319, .66, .5]],
+  combo: [[523, 0, .06], [659, .1, .06], [784, .16, .06], [1047, .22, .2]],
   tique: [[1200, 0, .04]],
 };
 // efeitos gravados; enquanto o arquivo não chega, vale a versão gerada na hora
-const GRAVADOS = { certo: .5, errado: .34, fim: .4, festa: .42, tique: .22 };
+const GRAVADOS = { certo: .5, errado: .34, fim: .4, festa: .42, combo: .42, tique: .22 };
 const prontos = {};
 function buscar(nome) {
   prontos[nome] = null;
