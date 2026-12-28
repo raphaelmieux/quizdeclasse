@@ -35,6 +35,9 @@ async function carregarClasse(id) {
   }
   return carregadas.get(id);
 }
+const daClasse = (id) => CLASSES.find((x) => x.id === id);
+const nomeDa = (id) => daClasse(id).nome;
+const simboloDe = (id, tam) => A.simbolo(daClasse(id), tam);
 const todas = () => CLASSES.map((c) => carregadas.get(c.id)).filter(Boolean);
 const atual = () => carregadas.get(estado.classe);
 
@@ -69,7 +72,7 @@ function telaTrilha() {
     k += passos;
     return { paisagem: t.paisagem, inicio, passos };
   });
-  const total = k, altura = PE + total * A.PASSO + 400, yDe = (n) => altura - PE - n * A.PASSO;
+  const total = k, altura = PE + total * A.PASSO + 450, yDe = (n) => altura - PE - n * A.PASSO;
   let i = 0;
   const secoes = c.trechos.map((t, ti) => {
     const { inicio } = trechos[ti];
@@ -84,8 +87,8 @@ function telaTrilha() {
     }).join('');
     return `<section aria-label="Trecho ${ti + 1}: ${esc(t.nome)}"><h2 class="placa" style="top:${yDe(inicio)}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${botoes}</section>`;
   }).join('');
-  tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button>${botaoCheia()}</header>
-    <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 190}px">Você chegou ao topo!<button class="forte" data-acao="certificado" data-c="${c.id}">Ver meu certificado</button></p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
+  tela(`<header class="topo"><button class="chapa ${daClasse(c.id).avancada ? 'av' : ''}" data-ir="classes">${simboloDe(c.id)}<b>${esc(c.nome)}</b><small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button>${botaoCheia()}</header>
+    <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 270}px">${simboloDe(c.id, 'm')}<span>Você chegou ao topo!</span><button class="forte" data-acao="certificado" data-c="${c.id}">Ver meu certificado</button></p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
   A.animar($('.trilha'));
   const alvo = $('.no.vez') || $('.cume');
   scrollTo(0, alvo.getBoundingClientRect().top + scrollY - innerHeight * .55);
@@ -416,6 +419,7 @@ const confete = () => `<div class="confete" aria-hidden="true">${Array.from({ le
 const ACOES = {
   certificado: (b) => telaCertificado(b.dataset.c),
   conferir: () => telaConferir(),
+  inicio: () => telaInicio(),
   compartilhar: () => navigator.share({ files: [imagem.arquivo] }).catch(() => {}),
   atalho: () => sugerirAtalho(),
   trilha: () => corrigir(telaTrilha),
@@ -455,7 +459,7 @@ function telaFogueira() {
 function telaDistintivos() {
   const blocos = todas().map((c) => {
     const ids = [...c.q.keys()], dom = ids.filter((id) => M.dominado(estado.itens[id])).length;
-    return `<section><h2>${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
+    return `<section><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
       const id = `${c.id}/${t.id}/desafio`, tem = estado.dist[id];
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
@@ -464,10 +468,9 @@ function telaDistintivos() {
 }
 
 // ---------- certificados ----------
-const nomeDa = (id) => CLASSES.find((x) => x.id === id).nome;
 function painelCertificados() {
   const prontos = todas().filter((c) => C.temDireito(c, estado));
-  return `<section class="painel certs"><h2>Certificados</h2>${prontos.length ? prontos.map((c) => `<button class="forte" data-acao="certificado" data-c="${c.id}">${esc(c.nome)}</button>`).join('') : '<p>Termine todas as fases de uma classe para ganhar o certificado dela.</p>'}<button class="leve" data-acao="conferir">Conferir um certificado</button></section>`;
+  return `<section class="painel certs"><h2>Certificados</h2>${prontos.length ? prontos.map((c) => `<button class="forte com-simbolo" data-acao="certificado" data-c="${c.id}">${simboloDe(c.id)}<span>${esc(c.nome)}</span></button>`).join('') : '<p>Termine todas as fases de uma classe para ganhar o certificado dela.</p>'}<button class="leve" data-acao="conferir">Conferir um certificado</button></section>`;
 }
 const campo = (id, rotulo, max, extra = '') => `<label class="campo"><b>${rotulo}</b><input name="${id}" maxlength="${max}" autocomplete="off" required ${extra}></label>`;
 let imagem = null;
@@ -480,10 +483,10 @@ async function telaCertificado(id) {
   const { nome, clube } = C.emitir(estado, c), data = estado.cert.datas[id];
   guardar(); salvarNuvem();
   const cod = await C.codigo(nome, clube, id);
-  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="diploma" role="status">Desenhando...</div><section class="painel"><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p><div class="op"></div><p class="fonte">Tem o seu nome: peça a um adulto antes de postar.</p></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="diploma" role="status">Desenhando...</div><section class="painel"><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p><div class="op"></div><p class="fonte">A imagem e o QR code mostram seu nome e seu clube: peça a um adulto antes de postar.</p></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
   const quadro = $('.diploma');
   try {
-    const b = await C.desenhar({ nome, clube, data, cod, classe: CLASSES.find((x) => x.id === id) });
+    const b = await C.desenhar({ nome, clube, data, cod, classe: daClasse(id), paisagem: c.trechos.at(-1).paisagem });
     if (!quadro.isConnected) return;
     if (imagem) URL.revokeObjectURL(imagem.url);
     const arquivo = new File([b], `certificado-${id}.png`, { type: 'image/png' });
@@ -493,8 +496,17 @@ async function telaCertificado(id) {
   } catch { quadro.textContent = 'Não consegui desenhar o certificado. Feche o jogo, abra de novo e tente outra vez.'; }
 }
 function telaConferir() {
-  tela(`<main class="ajustes"><button class="leve" data-ir="distintivos">Voltar</button><h1>Conferir</h1><form class="painel" data-form="conferir"><h2>Conferir um certificado</h2><p>Copie os dados do certificado. Acentos e letras maiúsculas não fazem diferença.</p>${campo('nome', 'Nome completo', 60)}${campo('clube', 'Clube', 50)}<label class="campo"><b>Classe</b><select name="classe">${CLASSES.map((c) => `<option value="${c.id}">${esc(c.nome)}</option>`).join('')}</select></label>${campo('codigo', 'Código', 20, 'placeholder="QC-00000-00000" autocapitalize="characters" spellcheck="false"')}<button class="forte">Conferir</button><p class="aviso" role="status"></p><p class="fonte">A conferência mostra se o código combina com o nome, o clube e a classe. A data não faz parte do código.</p></form></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+  tela(`<main class="ajustes"><button class="leve" data-ir="distintivos">Voltar</button><h1>Conferir</h1><form class="painel" data-form="conferir"><h2>Conferir um certificado</h2><p>Se o certificado tem QR code, aponte a câmera do celular para ele. Se não, copie os dados. Acentos e letras maiúsculas não fazem diferença.</p>${campo('nome', 'Nome completo', 60)}${campo('clube', 'Clube', 50)}<label class="campo"><b>Classe</b><select name="classe">${CLASSES.map((c) => `<option value="${c.id}">${esc(c.nome)}</option>`).join('')}</select></label>${campo('codigo', 'Código', 20, 'placeholder="QC-00000-00000" autocapitalize="characters" spellcheck="false"')}<button class="forte">Conferir</button><p class="aviso" role="status"></p><p class="fonte">A conferência mostra se o código combina com o nome, o clube e a classe. A data não faz parte do código.</p></form></main>`, { classe: 't-ajustes', aba: 'distintivos' });
 }
+// quem aponta a câmera para o QR code cai aqui; os dados saem do endereço para não ficarem no histórico
+const lido = () => location.hash.match(/^#c=([\w-]+)$/)?.[1];
+async function telaLida(parte) {
+  history.replaceState(null, '', location.pathname);
+  const r = await C.lerEndereco(parte), pe = '<div class="op"><button class="leve" data-acao="conferir">Conferir digitando</button><button class="leve" data-acao="inicio">Ir para o jogo</button></div>';
+  tela(`<main class="ajustes lida"><h1>Conferir</h1>${r ? `<section class="painel">${A.simbolo(r.classe, 'm')}<h2>${esc(r.nome)}</h2><p>${esc(r.clube)}</p><p>concluiu toda a trilha de <b>${esc(r.classe.nome)}</b> em ${r.data.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</p><p class="cod">${r.cod}</p><p class="aviso sim" role="status">O QR code confere. Veja se o certificado mostra estes mesmos dados.</p>${pe}<p class="fonte">Certificado de estudo. Não substitui a investidura nem a avaliação do instrutor.</p></section>`
+    : `<section class="painel"><h2>Não confere</h2><p class="aviso nao" role="status">Os dados deste QR code estão incompletos ou foram alterados. Tente ler de novo.</p>${pe}</section>`}</main>`, { classe: 't-ajustes', aba: 'distintivos' });
+}
+addEventListener('hashchange', () => { const p = lido(); if (p) telaLida(p); });
 document.addEventListener('submit', async (e) => {
   const f = e.target, tipo = f.dataset.form;
   if (!tipo) return;
@@ -516,7 +528,7 @@ document.addEventListener('submit', async (e) => {
 function telaClasses() {
   tela(`<main class="classes"><h1>Escolha a classe</h1><p>Cada classe avançada vem logo depois da regular.</p><ul>${CLASSES.map((c) => {
     const dados = carregadas.get(c.id), feitos = dados ? dados.nos.filter((n) => estado.nos[n.id]).length : 0;
-    return `<li><button style="--b:${c.cor};--bs:${c.sombra};--bt:${c.escura ? '#35180C' : '#fff'}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}><b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small></button></li>`;
+    return `<li><button style="--b:${c.cor};--bs:${c.sombra};--bt:${c.escura ? '#35180C' : '#fff'}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}>${A.simbolo(c)}<b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small></button></li>`;
   }).join('')}</ul></main>`, { classe: 't-classes', aba: 'trilha' });
 }
 
@@ -652,7 +664,7 @@ try {
   await Promise.all(CLASSES.filter((c) => c.pronta).map((c) => carregarClasse(c.id)));
   if (!carregadas.has(estado.classe)) estado.classe = 'amigo';
   pintar();
-  telaInicio();
+  if (lido()) telaLida(lido()); else telaInicio();
 } catch {
   app.innerHTML = '<main class="capa"><h1>Sem sinal na trilha</h1><p>Não consegui carregar as perguntas. Confira a internet e abra de novo.</p></main>';
 }

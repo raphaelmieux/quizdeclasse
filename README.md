@@ -28,7 +28,7 @@ Todas as doze classes estão prontas.
 - Cada lição acontece na mesma paisagem do mapa.
 - As respostas erradas voltam no fim da fase, e ninguém sai sem corrigir. Se a página fechar antes, a correção espera na próxima vez.
 - Acertos seguidos formam um combo, comemorado em 3, 5, 8, 10, 15 e 20, e depois a cada 10.
-- Quem termina todas as fases de uma classe ganha um certificado em imagem. O código é calculado do nome, do clube e da classe (`js/certificado.js`): a mesma pessoa recebe sempre o mesmo. O primeiro nome confirmado vale para todas as classes. É conferência, não segurança: o site não tem servidor.
+- Quem termina todas as fases de uma classe ganha um certificado em imagem. O código é calculado do nome, do clube e da classe (`js/certificado.js`): a mesma pessoa recebe sempre o mesmo. O primeiro nome confirmado vale para todas as classes. O QR code da imagem (`js/qr.js`) abre a conferência com os dados depois do `#` do endereço, que o navegador não envia ao site; por isso a ordem de `CLASSES` em `js/config.js` não deve mudar. É conferência, não segurança: o site não tem servidor.
 - O botão com o alto-falante lê a pergunta, as respostas e a explicação com a voz do próprio aparelho. No desafio, o relógio espera a leitura.
 - Em Ajustes, a página do instrutor mostra as lições que mais precisam de reforço. Os dados não saem do aparelho.
 - O jogo abre em tela cheia depois da tela de início, onde o navegador permite. Um botão em cada tela entra e sai da tela cheia, e Ajustes desliga a abertura automática.
@@ -71,7 +71,7 @@ Depois abra `http://localhost:8000`.
 
 ## Arte
 
-As figuras isométricas são desenhos próprios, gerados por código. `tools/modelos.py` descreve os objetos, `tools/iso.py` os transforma em pixels e `python3 tools/arte.py` (precisa de `numpy` e `Pillow`) grava `img/`, `js/sprites.js`, `css/arte.css` e os ícones do app.
+As figuras isométricas são desenhos próprios, gerados por código. `tools/modelos.py` descreve os objetos, `tools/iso.py` os transforma em pixels e `python3 tools/arte.py` (precisa de `numpy` e `Pillow`) grava `img/`, `js/sprites.js`, `css/arte.css` e os ícones do app. `python3 tools/simbolos.py` grava os símbolos das trilhas em `js/simbolos.js`.
 
 As animações (vento, água, fogo, aves) são quadros lado a lado na mesma folha, tocados por CSS em `css/app.css`. Só se move o que está na tela, e nada se move quando o aparelho pede menos movimento.
 
