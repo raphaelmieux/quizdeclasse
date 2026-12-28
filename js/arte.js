@@ -1,5 +1,5 @@
 // A arte do jogo: figuras isométricas da folha img/arte.png e ícones feitos de pontos.
-import { SPRITES, CENAS } from './sprites.js';
+import { SPRITES, CENAS, ILHAS } from './sprites.js';
 import { SIMBOLOS } from './simbolos.js';
 const COR = { K: '#35180c', b: '#c18010' };
 
@@ -146,6 +146,7 @@ const I = {
   cheia: ['................', '.######..######.', '.######..######.', '.##..........##.', '.##..........##.', '.##..........##.', '.##..........##.', '................', '................', '.##..........##.', '.##..........##.', '.##..........##.', '.##..........##.', '.######..######.', '.######..######.', '................'],
   janela: ['................', '.....##..##.....', '.....##..##.....', '.....##..##.....', '.....##..##.....', '.######..######.', '.######..######.', '................', '................', '.######..######.', '.######..######.', '.....##..##.....', '.....##..##.....', '.....##..##.....', '.....##..##.....', '................'],
   som: ['................', '.......##.......', '......###...##..', '.....####....##.', '.....####.#...#.', '.########.##..##', '.########..#..##', '.########..#..##', '.########..#..##', '.########..#..##', '.########.##..##', '.....####.#...#.', '.....####....##.', '......###...##..', '.......##.......', '................'],
+  mudo: ['................', '.......##.......', '......###.......', '.....####.......', '.....####.......', '.########.#...#.', '.########.##.##.', '.########..###..', '.########..###..', '.########.##.##.', '.########.#...#.', '.....####.......', '.....####.......', '......###.......', '.......##.......', '................'],
   estrela: espelho(['.......#', '.......#', '......##', '......##', '.....###', '########', '.#######', '..######', '...#####', '...#####', '..######', '..######', '..####..', '.###....', '.##.....', '........']),
   check: ['................', '................', '.............##.', '............####', '...........####.', '..........####..', '.........####...', '.##.....####....', '####...####.....', '.####.####......', '..#######.......', '...#####........', '....###.........', '.....#..........', '................', '................'],
   cadeado: espelho(['........', '.....###', '....####', '...###..', '...##...', '...##...', '..######', '..######', '..######', '..#####.', '..#####.', '..######', '..######', '..######', '........', '........']),
@@ -204,4 +205,10 @@ const palco = (nome, fogo) => {
   return `<div class="palco" aria-hidden="true"><div style="width:${l * E}px;height:${a * E}px;background-image:url(img/${nome}.png);--f:${-l * 4 * E}px">${fogo ? chama(fogo, x * E, y * E) : ''}</div></div>`;
 };
 export const cenaFogueira = (dias, acesa) => `<div class="cena-fogueira">${em('lua', 60, 70)}${palco(dias || acesa ? 'fogueira-acesa' : 'fogueira-brasa', dias || acesa ? (dias > 13 ? 'g' : dias > 4 ? 'm' : 'p') : '')}</div>`;
-export const cenaCapa = `<div class="cena-capa">${em('nuvem0', 40, 60, 'nuvem')}${em('nuvem1', 320, 40, 'nuvem')}${ceuVivo()}${palco('inicio', 'p')}</div>`;
+// a entrada: no celular, um mapa com ilhas; nas telas largas, as mesmas ilhas no mar. x e y são o centro de cada uma
+const LARG_ILHAS = Object.values(ILHAS).reduce((s, [, l]) => s + l, 0);
+const ilha = (nome, x, y, n = 0) => { const [ix, l, a] = ILHAS[nome]; return `<i class="ilha" style="width:${l * E}px;height:${a * E}px;left:${x - l}px;top:${y - a}px;background-position:${-ix * E}px 0;background-size:${LARG_ILHAS * E}px auto;animation-delay:${-n * 1.3}s"></i>`; };
+const noLugar = (html, x, y) => `<span class="lugar" style="left:${x}px;top:${y}px">${html}</span>`;
+const traco = (d) => `<path d="${d}"/>`;
+export const mapaEntrada = `<div class="papel" aria-hidden="true"><div class="ilhas"><svg width="2" height="2">${traco('M-66 298Q-92 306-104 326')}${traco('M66 298Q92 302 100 314')}</svg>${ilha('floresta-p', -112, 98, 0)}${ilha('montanha-p', 112, 84, 1)}${noLugar(palco('capa', 'p'), 0, 234)}${ilha('deserto-p', -112, 372, 2)}${ilha('rio-p', 108, 352, 3)}</div></div>`;
+export const marEntrada = `<div class="cenario mar" aria-hidden="true"><i class="alto ceu-dia"></i>${em('nuvem0', 90, 70, 'nuvem')}${em('nuvem1', 620, 96, 'nuvem')}<i class="faixa chao chao-mar"><b class="onda onda-mar"></b></i><div class="arquipelago"><div>${ilha('montanha-g', 0, -212, 0)}${ilha('floresta-g', -226, -106, 1)}${ilha('campo-g', 226, -106, 2)}${noLugar(palco('inicio', 'p'), 0, 16)}${ilha('deserto-g', -226, 150, 3)}${ilha('rio-g', 226, 150, 4)}${[['boia', -287, -215], ['peixe', 341, -169], ['barco', 14, 292], ['boia', 369, 315], ['peixe-rosa', -383, 77], ['peixe', -330, 331]].map(([n, x, y]) => em(n, x, y)).join('')}</div></div></div>`;

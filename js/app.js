@@ -650,7 +650,7 @@ document.addEventListener('click', async (e) => {
   if (d.ir) { if (app.classList.contains('t-capa')) telaCheia(estado.ajustes.cheia); IR[d.ir](); }
   else if (d.no) abrirNo(+d.no);
   else if (d.classe) { estado.classe = d.classe; guardar(); pintar(); telaTrilha(); }
-  else if ('musica' in d) { const m = estado.ajustes.musica = !estado.ajustes.musica; guardar(); ligarMusica(); b.textContent = botaoMusica(); b.setAttribute('aria-pressed', m); }
+  else if ('musica' in d) { const m = estado.ajustes.musica = !estado.ajustes.musica; guardar(); ligarMusica(); b.innerHTML = iconeMusica(); b.setAttribute('aria-pressed', m); }
   else if ('cheia' in d) alternarCheia();
   else if (d.acao) ACOES[d.acao](b);
   else if ('nuvem' in d) { b.disabled = true; b.textContent = 'Conectando...'; ligarNuvem(b); }
@@ -664,15 +664,20 @@ for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => {
 
 // ---------- tela de início: aparece sempre que a página abre ----------
 const ligarMusica = () => musica(estado.ajustes.musica, estado.ajustes.trilha || 0);
-const botaoMusica = () => `Música: ${estado.ajustes.musica ? 'ligada' : 'desligada'}`;
+const iconeMusica = () => A.icone(estado.ajustes.musica ? 'som' : 'mudo', 28);
 function telaInicio() {
   const volta = Object.keys(estado.itens).length > 0, c = CLASSES.find((x) => x.id === estado.classe), f = M.fogueira(estado);
-  const texto = !volta ? 'Uma trilha para aprender tudo do seu cartão, um passo por dia.'
-    : f.atual ? `${esc(c.nome)}: ${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira.` : `Sua trilha de ${esc(c.nome)} está esperando.`;
-  tela(`<main class="capa"><div class="letreiro"><h1>Quiz<small>de</small>Classe</h1><p>${texto}</p></div>${A.cenaCapa}<div class="op"><button class="forte" data-ir="trilha">${volta ? 'Continuar' : 'Começar'}</button><button class="leve" data-musica aria-pressed="${estado.ajustes.musica}">${botaoMusica()}</button>${!volta && B.configurado() ? '<button class="leve" data-nuvem="inicio">Já jogo: trazer do Google</button>' : ''}${botaoAtalho()}</div></main>`, { classe: 't-capa ceu-dia' });
+  const nome = volta ? esc(c.nome) : 'Boas-vindas à trilha!';
+  const texto = !volta ? 'Seu cartão, um passo por dia.' : f.atual ? `${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira.` : 'Sua trilha está esperando.';
+  tela(`<main class="entrada${volta ? '' : ' nova'}">${A.marEntrada}<div class="folheto">${A.mapaEntrada}<h1><img src="img/logo.png" width="344" height="208" alt="Quiz de Classe"></h1>
+    <div class="op"><div class="boas">${volta ? A.simbolo(c) : ''}<p><b>${nome}</b>${texto}</p></div><button class="forte" data-ir="trilha">${volta ? 'Continuar' : 'Começar'}</button>${!volta && B.configurado() ? '<button class="leve do-drive" data-nuvem="inicio"><img src="img/drive.png" width="24" height="24" alt="">Trazer do Google Drive</button>' : ''}${botaoAtalho()}</div></div>
+    <button class="cheia canto musica" data-musica aria-label="Música" aria-pressed="${estado.ajustes.musica}">${iconeMusica()}</button></main>`, { classe: 't-capa ceu-dia' });
 }
+// espera o desenho da entrada, mas só um pouco: com internet lenta, o jogo abre mesmo assim
+const desenho = Promise.race([Promise.allSettled(['logo', 'ilhas', 'capa', 'inicio'].map((n) => { const i = new Image(); i.src = `img/${n}.png`; return i.decode(); })), new Promise((ok) => setTimeout(ok, 2500))]);
 try {
   await Promise.all(CLASSES.filter((c) => c.pronta).map((c) => carregarClasse(c.id)));
+  if (!lido()) await desenho;
   if (!carregadas.has(estado.classe)) estado.classe = 'amigo';
   pintar();
   if (lido()) telaLida(lido()); else telaInicio();
