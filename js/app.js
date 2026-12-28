@@ -55,8 +55,8 @@ function tela(html, { classe = '', aba = null } = {}) {
   V.calar();
   clearInterval(sessao?.relogio);
   app.className = classe;
-  const n = aba === null ? 0 : M.vencidas(todas(), estado);
-  app.innerHTML = html + (classe.includes('t-capa') || (aba && aba !== 'trilha') || classe === 't-classes' ? botaoCheia('canto') : '') + (aba === null ? '' : `<nav aria-label="Principal">${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}</nav>`);
+  const n = aba === null ? 0 : M.vencidas(todas(), estado), c = atual(), i = c && M.noAtual(c, estado), feitos = c?.nos.filter((x) => estado.nos[x.id]).length;
+  app.innerHTML = html + (classe.includes('t-capa') || (aba && aba !== 'trilha') || classe === 't-classes' ? botaoCheia('canto') : '') + (aba === null ? '' : `<nav aria-label="Principal"><img class="so-largo" src="img/logo.png" width="258" height="156" alt="Quiz de Classe"><button class="chapa so-largo ${daClasse(c.id).avancada ? 'av' : ''}" data-ir="classes" aria-label="${esc(c.nome)}: trocar de classe">${simboloDe(c.id)}<b>${esc(c.nome)}</b><small>${feitos} de ${c.nos.length} fases</small></button>${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}<div class="prox so-largo">${i < c.nos.length ? `<p>Próxima fase<b>${esc(c.nos[i].nome)}</b></p><button class="forte" data-acao="proxima">Jogar</button>` : `<p>Trilha completa!</p><button class="forte" data-acao="certificado" data-c="${c.id}">Certificado</button>`}</div></nav>`);
   scrollTo(0, 0);
 }
 const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses, instrutor: telaInstrutor };
@@ -112,7 +112,10 @@ function abrirNo(idx) {
   dialogo(`<div class="dist-g">${A.distintivo(t.icone, n.trecho, true)}</div><h2>Desafio do relógio</h2><p>${M.TOTAL_DESAFIO} perguntas deste grupo contra o tempo. Acerte ${M.MINIMO_DESAFIO} para ganhar o distintivo <b>${esc(t.distintivo)}</b>.</p><p>${rec ? `Seu recorde: <b>${mmss(rec)}</b>. Consegue ser mais rápido?` : 'Se não der, você não perde nada: treina e tenta de novo.'}</p>`, [['Valendo!', () => semPendencia(() => comecarDesafio(n))], ['Vou treinar mais']]);
 }
 
+// o que ficou na janela fechada não pode disputar as escolhas com a tela de ajustes
+caixa.addEventListener('close', () => { if (!caixa.open) caixa.innerHTML = ''; });
 function dialogo(html, botoes) {
+  caixa.className = '';
   caixa.innerHTML = `<div>${html}<div class="op">${botoes.map(([r], i) => `<button data-b="${i}" class="${i ? 'leve' : 'forte'}">${esc(r)}</button>`).join('')}</div></div>`;
   caixa.onclick = (e) => {
     const b = e.target.closest('[data-b]');
@@ -157,7 +160,7 @@ function comecar(s) {
     let antes = sessao.inicio;
     const passo = () => {
       const agora = performance.now();
-      if (V.falando() || sessao.lendo) sessao.inicio += agora - antes; // ouvir a pergunta não gasta o relógio
+      if (V.falando() || sessao.lendo || caixa.matches('.regular[open]')) sessao.inicio += agora - antes; // ouvir a pergunta ou mexer no som não gasta o relógio
       antes = agora;
       sessao.gasto = (agora - sessao.inicio) / 1000;
       const falta = Math.max(0, sessao.tempo - sessao.gasto), e = $('.relogio');
@@ -186,7 +189,7 @@ function proxima() {
   const p = lugarDe(s);
   app.className = `t-sessao ${s.tempo ? 'desafio' : ''}`;
   if (app.dataset.p !== p || !$('.mesa')) { app.innerHTML = `${A.cenario(p)}<div class="mesa"></div>`; app.dataset.p = p; }
-  $('.mesa').innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}<b class="combo" ${s.seguidas > 1 ? '' : 'hidden'}>${s.seguidas > 1 ? placar(s.seguidas) : ''}</b>${botaoCheia()}</header><main class="q">${q.tipo === 'aula' || q.tipo === 'aviso' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
+  $('.mesa').innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}<b class="combo" ${s.seguidas > 1 ? '' : 'hidden'}>${s.seguidas > 1 ? placar(s.seguidas) : ''}</b><button class="cheia" data-ajustar aria-label="Som e música">${A.icone('engrenagem', 24)}</button>${botaoCheia()}</header><main class="q">${q.tipo === 'aula' || q.tipo === 'aviso' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
   s.travado = s.lendo = false;
   scrollTo(0, 0);
   const h = $('.q h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
@@ -269,6 +272,7 @@ function lerTela(b) {
 
 function cliqueSessao(b) {
   if ('ouvir' in b.dataset) return lerTela(b);
+  if ('ajustar' in b.dataset) return regular();
   const s = sessao, q = s.fila[0], d = b.dataset;
   if ('sair' in d && estado.pend.length) {
     const n = estado.pend.length;
@@ -441,6 +445,8 @@ const ACOES = {
     if (!alvo) return telaInstrutor();
     comecar({ no: null, questoes: alvo.questoes.slice(0, 10), titulo: 'Treino' });
   }),
+  proxima: () => abrirNo(M.noAtual(atual(), estado)),
+  ampliar: () => { dialogo(`<div class="moldura"><img src="${imagem.url}" alt="${esc($('.diploma img').alt)}"></div>`, [['Fechar']]); caixa.classList.add('ampliado'); },
   diaria: () => semPendencia(() => comecar({ no: null, questoes: M.montarDiaria(todas(), estado), titulo: 'Revisão do dia' })),
 };
 
@@ -461,7 +467,7 @@ function telaFogueira() {
 function telaDistintivos() {
   const blocos = todas().map((c) => {
     const ids = [...c.q.keys()], dom = ids.filter((id) => M.dominado(estado.itens[id])).length;
-    return `<section class="painel"><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
+    return `<section class="painel ${c.id === estado.classe ? 'minha' : ''}"><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
       const id = `${c.id}/${t.id}/desafio`, tem = estado.dist[id];
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
@@ -485,7 +491,7 @@ async function telaCertificado(id) {
   const { nome, clube } = C.emitir(estado, c), data = estado.cert.datas[id];
   guardar(); salvarNuvem();
   const cod = await C.codigo(nome, clube, id), link = await C.endereco({ nome, clube, data, cod, classe: daClasse(id) });
-  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="diploma" role="status">Desenhando...</div><section class="painel"><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p><div class="op"></div><h2>Conferência</h2><p>O QR code e este link abrem a conferência com os dados preenchidos.</p><a class="leve" href="${link.slice(link.indexOf('#'))}">Testar o link</a><button class="leve" data-acao="copiarlink" data-link="${link}">Copiar link</button><p class="fonte">A imagem, o QR code e o link mostram seu nome e seu clube: peça a um adulto antes de postar.</p></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="moldura"><div class="diploma" role="status">Desenhando...</div></div><div class="op"></div><section class="painel"><div><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p></div><div><h2>Conferência</h2><p>O QR code e este link abrem a conferência com os dados preenchidos.</p><a class="leve" href="${link.slice(link.indexOf('#'))}">Testar o link</a><button class="leve" data-acao="copiarlink" data-link="${link}">Copiar link</button><p class="fonte">A imagem, o QR code e o link mostram seu nome e seu clube: peça a um adulto antes de postar.</p></div></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
   const quadro = $('.diploma');
   try {
     const b = await C.desenhar({ nome, clube, data, cod, classe: daClasse(id), paisagem: c.trechos.at(-1).paisagem });
@@ -493,7 +499,7 @@ async function telaCertificado(id) {
     if (imagem) URL.revokeObjectURL(imagem.url);
     const arquivo = new File([b], `certificado-${id}.png`, { type: 'image/png' });
     imagem = { arquivo, url: URL.createObjectURL(b) };
-    quadro.innerHTML = `<img src="${imagem.url}" width="1600" height="1130" alt="Certificado de ${esc(nome)}, trilha de ${esc(c.nome)}, código ${cod}">`;
+    quadro.innerHTML = `<button data-acao="ampliar"><img src="${imagem.url}" width="1600" height="1130" alt="Certificado de ${esc(nome)}, trilha de ${esc(c.nome)}, código ${cod}. Toque para ver maior"></button>`;
     $('.cert .op').innerHTML = `<a class="forte" href="${imagem.url}" download="${arquivo.name}">Salvar imagem</a>${navigator.canShare?.({ files: [arquivo] }) ? '<button class="leve" data-acao="compartilhar">Compartilhar</button>' : ''}`;
   } catch { quadro.textContent = 'Não consegui desenhar o certificado. Feche o jogo, abra de novo e tente outra vez.'; }
 }
@@ -589,13 +595,19 @@ function sugerirAtalho() {
 }
 
 // ---------- ajustes ----------
+const chave = (id, t, x, sim = estado.ajustes[id]) => `<label class="chave"><span><b>${t}</b><small>${x}</small></span><input type="checkbox" role="switch" data-aj="${id}" ${sim ? 'checked' : ''}></label>`;
+const escolhasDeSom = () => `${chave('musica', 'Música de fundo', 'Desligue para ouvir só os efeitos')}
+    <fieldset class="trilhas" ${estado.ajustes.musica ? '' : 'disabled'}><legend>Qual música?</legend>${['Variar', ...TRILHAS.map((t) => t.nome)].map((n, i) => `<label><input type="radio" name="trilha" value="${i}" ${(estado.ajustes.trilha || 0) === i ? 'checked' : ''}><span>${n}</span></label>`).join('')}</fieldset>
+    ${chave('som', 'Efeitos', 'Toques de acerto, de erro e de festa')}`;
+// no meio da fase: as mesmas escolhas, sem sair da pergunta
+function regular() {
+  V.calar();
+  dialogo(`<h2>Ajustes</h2>${escolhasDeSom()}${temCheia ? chave('cheia', 'Tela cheia', 'Esconde as barras do navegador', estaCheia()) : ''}`, [['Voltar à fase']]);
+  caixa.classList.add('regular');
+}
 function telaAjustes(aviso = '') {
-  const a = estado.ajustes;
-  const chave = (id, t, x) => `<label class="chave"><span><b>${t}</b><small>${x}</small></span><input type="checkbox" role="switch" data-aj="${id}" ${a[id] ? 'checked' : ''}></label>`;
-  tela(`<main class="ajustes"><h1>Ajustes</h1>
-    <section class="painel"><h2>Som</h2>${chave('musica', 'Música de fundo', 'Desligue para ouvir só os efeitos')}
-    <fieldset class="trilhas" ${a.musica ? '' : 'disabled'}><legend>Qual música?</legend>${['Variar', ...TRILHAS.map((t) => t.nome)].map((n, i) => `<label><input type="radio" name="trilha" value="${i}" ${(a.trilha || 0) === i ? 'checked' : ''}><span>${n}</span></label>`).join('')}</fieldset>
-    ${chave('som', 'Efeitos', 'Toques de acerto, de erro e de festa')}</section>
+  tela(`<main class="ajustes dupla"><h1>Ajustes</h1>
+    <section class="painel"><h2>Som</h2>${escolhasDeSom()}</section>
     <section class="painel"><h2>Jogo</h2>${temCheia ? chave('cheia', 'Tela cheia', 'Abre sozinha quando você entra no jogo') : ''}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
     ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda o progresso do jogo e o nome do certificado, se houver, numa pasta escondida da conta. O app não vê seu nome no Google, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><p><a href="privacidade.html">Política de privacidade</a></p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
     ${podeAtalho() ? `<section class="painel"><h2>Ícone do jogo</h2><p>Abra direto no jogo, como um app.</p>${botaoAtalho()}</section>` : ''}
@@ -657,7 +669,7 @@ document.addEventListener('click', async (e) => {
   else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>' + (estado.cert ? '<p>O certificado que você já fez continua guardado, com o mesmo nome.</p>' : ''), [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj, cert: estado.cert, viuAtalho: estado.viuAtalho }; guardar(); pintar(); telaTrilha(); }]]);
   else if (app.classList.contains('t-sessao')) cliqueSessao(b);
 });
-document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); $('.trilhas').disabled = !estado.ajustes.musica; } if (k === 'cheia') telaCheia(e.target.checked); som('tique'); }
+document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); $('.trilhas', e.target.closest('section,dialog')).disabled = !estado.ajustes.musica; } if (k === 'cheia') telaCheia(e.target.checked); som('tique'); }
   if (e.target.name === 'trilha') { estado.ajustes.trilha = +e.target.value; guardar(); ligarMusica(); som('tique'); } });
 // o navegador só libera áudio depois do primeiro toque
 for (const ev of ['pointerup', 'keydown']) document.addEventListener(ev, () => { if (estado.ajustes.som) prepararSons(); if (estado.ajustes.musica) ligarMusica(); });

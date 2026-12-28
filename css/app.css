@@ -432,7 +432,6 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
 .pagina{padding:24px 20px;display:grid;gap:14px;min-width:0}.texto .pagina{gap:16px}
 #sobre{padding-inline:26px}
 /* celular estreito: com relógio e combo juntos, a barra de progresso precisa do espaço */
-@media(max-width:440px){.s-topo:has(.relogio):has(.combo:not([hidden])) .cheia{display:none}}
 @media(max-width:340px){.chapa small{display:none}.topo{gap:20px;padding-inline:18px}nav{gap:16px;padding-inline:15px}nav button{font-size:14px}.album .painel{padding-inline:8px}}
 
 /* ---------- placas: tudo que se toca ----------
@@ -488,3 +487,19 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
 @media(min-width:1800px) and (min-height:900px) and (min-aspect-ratio:11/10){.entrada,.nova{--z:1.5}.folheto{zoom:1.5}.arquipelago{left:calc((6% + 606px + 100%)/2)}}
 /* celular deitado: letreiro menor para o botão caber sem rolar */
 @media(max-height:560px) and (min-width:560px) and (min-aspect-ratio:11/10){.entrada,.nova{--logo:250px;--z:.5;--vao:12px}.folheto{width:320px;margin-block:8px;padding-bottom:22px}.papel{inset:16px 0 0}.entrada .op{width:280px;gap:8px}.arquipelago{left:calc((6% + 320px + 100%)/2)}.mar .alto{height:52px}.mar .chao{top:44px}.cheia.canto.musica{top:calc(20px + env(safe-area-inset-top));right:76px}}
+
+/* certificado na moldura: a cantoneira passa por cima da beirada da imagem */
+.so-largo{display:none!important}
+.moldura{position:relative;padding:16px;filter:drop-shadow(0 6px 0 #35180c40)}.moldura::after{content:"";position:absolute;inset:0;pointer-events:none;border:26px solid transparent;border-image:var(--moldura) 13/26px round;image-rendering:pixelated}
+.diploma{aspect-ratio:1600/1130;min-height:0}.diploma button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.diploma img{border:0}
+.cert>.moldura{margin:0 -22px}.cert>.op:empty{display:none}.cert .painel>div{display:grid;gap:12px;align-content:start}.cert .painel .leve{display:block;text-align:center;color:var(--tinta);text-decoration:none;padding:15px 18px}
+.ampliado{--lg:min(100vw - 48px,(100dvh - 150px)*1.416);width:max-content;max-width:none;margin:auto}.ampliado>div{padding:8px 8px 14px;justify-items:center;gap:14px}.ampliado .op{width:min(300px,100%)}
+.ampliado .moldura img{display:block;width:var(--lg);height:auto}
+@media(orientation:portrait) and (max-width:700px){/* no celular em pé, o certificado deita para encher a tela */
+  .ampliado{--lg:min(100dvh - 190px,(100vw - 72px)*1.416)}.ampliado .moldura{width:calc(var(--lg)/1.416 + 32px);height:calc(var(--lg) + 32px)}
+  .ampliado .moldura img{position:absolute;left:50%;top:50%;translate:-50% -50%;rotate:90deg}
+}
+/* ajustes no meio da fase */
+.regular>div{text-align:left}.regular h2{text-align:center}.regular .op{margin-top:6px}
+body:has(.regular[open]) .desafio .q{visibility:hidden}/* o relógio para, então a pergunta some */
+@media(max-width:560px){.s-topo [data-cheia]{display:none}}
