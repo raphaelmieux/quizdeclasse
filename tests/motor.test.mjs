@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import * as M from '../js/motor.js';
+import * as C from '../js/certificado.js';
 
 const ler = (id) => M.indexar(JSON.parse(readFileSync(new URL(`../data/${id}.json`, import.meta.url))));
 const classe = ler('amigo'), natureza = ler('amigo-da-natureza');
@@ -137,4 +138,27 @@ test('página do instrutor: só o que errou e ainda não domina, do mais difíci
   M.registrar(e, l1.questoes[0].id, true, 6); M.registrar(e, l1.questoes[0].id, true, 9);
   assert.deepEqual(M.paraReforcar(classe, e).map((x) => x.licao.id), [l2.id]);
   for (const c of todas) for (const q of c.q.values()) assert.ok(M.gabarito(q).length > 0, q.id);
+});
+
+test('certificado: mesmo nome, clube e classe dão sempre o mesmo código', async () => {
+  const a = await C.codigo('José da Silva', 'Clube Águias', 'amigo');
+  assert.match(a, /^QC-[0-9A-HJKMNP-TV-Z]{5}-[0-9A-HJKMNP-TV-Z]{5}$/);
+  assert.equal(await C.codigo('  jose  DA silva ', 'aguias', 'amigo'), a);
+  for (const x of [['João da Silva', 'Águias', 'amigo'], ['José da Silva', 'Leões', 'amigo'], ['José da Silva', 'Águias', 'guia']]) assert.notEqual(await C.codigo(...x), a);
+  assert.ok(await C.conferir('Jose da Silva', 'Águias', 'amigo', a.toLowerCase().replaceAll('-', ' ')));
+  assert.equal(await C.conferir('Jose da Silva', 'Águias', 'companheiro', a), false);
+});
+
+test('certificado: só com a trilha inteira, e o primeiro nome fica', () => {
+  const e = M.estadoNovo();
+  classe.nos.slice(1).forEach((n) => { e.nos[n.id] = 5; });
+  assert.equal(C.emitir(e, classe, 'Ana Lima', 'Leões'), null);
+  e.nos[classe.nos[0].id] = 9;
+  C.emitir(e, classe, 'Ana Lima', 'Leões', 100);
+  C.emitir(e, classe, 'Bia Souza', 'Tigres', 200);
+  assert.deepEqual(e.cert, { nome: 'Ana Lima', clube: 'Leões', em: 100, datas: { amigo: 9 } });
+  // apagou tudo, emitiu com outro nome e depois ligou o backup: volta o primeiro
+  const outro = { ...M.estadoNovo(), cert: { nome: 'Bia Souza', clube: 'Tigres', em: 300, datas: { amigo: 250, guia: 260 } } };
+  assert.deepEqual(M.mesclar(outro, e).cert, { nome: 'Ana Lima', clube: 'Leões', em: 100, datas: { amigo: 9, guia: 260 } });
+  assert.equal(M.mesclar(M.estadoNovo(), M.estadoNovo()).cert, null);
 });

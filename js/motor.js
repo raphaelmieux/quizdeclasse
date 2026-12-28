@@ -6,7 +6,7 @@ export const MINIMO_DESAFIO = 8;
 export const hoje = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000);
 
 export const estadoNovo = () => ({
-  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0, pend: [],
+  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0, pend: [], cert: null,
   ajustes: { som: true, musica: true, trilha: 0, cheia: true, calmo: false, livre: false }, mod: 0,
 });
 
@@ -230,6 +230,9 @@ export function mesclar(a, b) {
   for (const [k, v] of Object.entries(b.dist || {})) r.dist[k] = Math.min(v, r.dist[k] ?? Infinity);
   r.dias = [...new Set([...(a.dias || []), ...(b.dias || [])])].sort((x, y) => x - y);
   r.seq = Math.max(a.seq || 0, b.seq || 0);
+  // o certificado tem um dono só: vale o nome que foi confirmado primeiro
+  const cs = [a.cert, b.cert].filter(Boolean).sort((x, y) => x.em - y.em);
+  r.cert = cs.length ? { ...cs[0], datas: { ...cs[1]?.datas, ...cs[0].datas } } : null;
   r.pend = a.pend || []; // o que falta corrigir é da partida deste aparelho
   return r;
 }

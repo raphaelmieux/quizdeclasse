@@ -4,7 +4,7 @@
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html{background:var(--ceu)}
 body{font:400 21px/1.35 Pixel,Arcade,monospace;color:var(--tinta);min-height:100dvh;overflow-x:hidden;touch-action:manipulation}
-button,input{font:inherit;color:inherit}
+button,input,select{font:inherit;color:inherit}
 button{cursor:pointer;border:0;background:none}
 h1,h2{font-family:Pixel,Arcade,monospace;font-weight:400;line-height:1.18;text-wrap:balance}
 h1{font-size:35px}h2{font-size:26px}
@@ -427,3 +427,15 @@ body:has(.t-capa),body.texto{background:var(--papel)}
 @media(max-width:400px){.t-album .album h1{font-size:21px;padding-right:24px}}
 .s-topo .cheia{height:36px}
 @media(max-width:340px){.t-album .album h1{font-size:17px}}
+
+/* certificado e ícone na tela inicial */
+.cume .forte{display:block;margin:18px auto 0;width:max-content;max-width:86%}
+.album .certs{margin:0 0 36px}
+.campo{display:grid;gap:8px}.campo input,.campo select{width:100%;min-height:52px;padding:8px 12px;font-size:22px;background:#fff;color:var(--tinta);border:4px solid var(--tinta);border-radius:0}
+.campo :focus-visible{outline:4px solid #0a4da3;outline-offset:2px}
+form .aviso:empty{display:none}.aviso.sim,.aviso.nao{padding:12px;border:4px solid}.aviso.sim{background:#d6f3d0;color:#0f5c25}.aviso.nao{background:#ffe5dc;color:#96220b}
+.diploma{background:var(--papel);min-height:120px;display:grid;place-items:center}.diploma img{display:block;width:100%;height:auto;border:4px solid var(--tinta)}
+.cod{font:400 18px/1.4 Arcade,monospace;overflow-wrap:anywhere}.painel,.confere{overflow-wrap:anywhere}
+a.forte{display:grid;place-items:center;text-align:center;text-decoration:none!important;color:var(--tinta)!important}
+.passos{text-align:left;padding-left:26px;display:grid;gap:8px}[data-atalho][hidden]{display:none}
+.ajustes>.leve:first-child{width:calc(100% - 64px)}

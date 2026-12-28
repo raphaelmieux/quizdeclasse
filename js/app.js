@@ -4,6 +4,7 @@ import * as A from './arte.js';
 import { tocar, musica, prepararSons, TRILHAS } from './som.js';
 import * as B from './backup.js';
 import * as V from './voz.js';
+import * as C from './certificado.js';
 
 const CHAVE = 'quizdeclasse';
 const $ = (s, r = document) => r.querySelector(s);
@@ -84,10 +85,11 @@ function telaTrilha() {
     return `<section aria-label="Trecho ${ti + 1}: ${esc(t.nome)}"><h2 class="placa" style="top:${yDe(inicio)}px"><small>${ti + 1}</small>${esc(t.nome)}</h2>${botoes}</section>`;
   }).join('');
   tela(`<header class="topo"><button class="chapa" data-ir="classes">${esc(c.nome)}<small>trocar de classe</small></button><button class="ficha" data-ir="fogueira" aria-label="Fogueira: ${fogo.atual} dias seguidos">${A.icone('fogo', 24)}${fogo.atual}</button>${botaoCheia()}</header>
-    <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 190}px">Você chegou ao topo!</p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
+    <main class="trilha" style="height:${altura}px">${A.mundo(trechos, total, altura, yDe)}${secoes}${i0 >= c.nos.length ? `<p class="cume" style="top:${yDe(total) - 190}px">Você chegou ao topo!<button class="forte" data-acao="certificado" data-c="${c.id}">Ver meu certificado</button></p>` : ''}</main>`, { classe: 't-trilha', aba: 'trilha' });
   A.animar($('.trilha'));
   const alvo = $('.no.vez') || $('.cume');
   scrollTo(0, alvo.getBoundingClientRect().top + scrollY - innerHeight * .55);
+  if (podeAtalho() && !estado.viuAtalho && i0 > 0) { estado.viuAtalho = true; guardar(); sugerirAtalho(); }
 }
 
 function abrirNo(idx) {
@@ -152,7 +154,7 @@ function comecar(s) {
     let antes = sessao.inicio;
     const passo = () => {
       const agora = performance.now();
-      if (V.falando()) sessao.inicio += agora - antes; // ouvir a pergunta não gasta o relógio
+      if (V.falando() || sessao.lendo) sessao.inicio += agora - antes; // ouvir a pergunta não gasta o relógio
       antes = agora;
       sessao.gasto = (agora - sessao.inicio) / 1000;
       const falta = Math.max(0, sessao.tempo - sessao.gasto), e = $('.relogio');
@@ -182,7 +184,7 @@ function proxima() {
   app.className = `t-sessao ${s.tempo ? 'desafio' : ''}`;
   if (app.dataset.p !== p || !$('.mesa')) { app.innerHTML = `${A.cenario(p)}<div class="mesa"></div>`; app.dataset.p = p; }
   $('.mesa').innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}<b class="combo" ${s.seguidas > 1 ? '' : 'hidden'}>${s.seguidas > 1 ? placar(s.seguidas) : ''}</b>${botaoCheia()}</header><main class="q">${q.tipo === 'aula' || q.tipo === 'aviso' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
-  s.travado = false;
+  s.travado = s.lendo = false;
   scrollTo(0, 0);
   const h = $('.q h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
 }
@@ -236,9 +238,11 @@ function responder(certo, detalhe = '') {
   $('.q .ouvir')?.remove();
   const i = $('.pg i'); i.style.width = `${(s.feitas / s.total) * 100}%`;
   const frase = certo ? (festa ? cb.nome : ['Isso aí!', 'Muito bem!', 'Boa!', 'Certinho!'][s.feitas % 4]) : s.tempo ? 'Quase!' : 'Quase! Você corrige no fim.';
-  $('.retorno').innerHTML = `<div class="${certo ? 'bom' : 'ruim'}">${festa ? `<p class="combao g${cb.grau}">${A.estouro(6 + cb.grau * 4)}<b>Combo x${s.seguidas}</b></p>` : ''}${s.tempo ? '' : ouvir('r')}<h2>${frase}</h2>${detalhe ? `<p>${detalhe}</p>` : ''}${s.tempo ? '' : `<p>${esc(q.exp)}</p><p class="fonte">${esc(q.fonte)}${q.nvi ? ', NVI' : ''}</p>`}<button class="forte" data-segue>Continuar</button></div>`;
-  $('.retorno [data-segue]').focus({ preventScroll: true });
-  if (s.tempo && certo) setTimeout(() => { if (sessao === s && !s.fim && s.travado && s.vez === vez) proxima(); }, festa ? 1000 : 650);
+  $('.retorno').innerHTML = `<div class="${certo ? 'bom' : 'ruim'}">${festa ? `<p class="combao g${cb.grau}">${A.estouro(6 + cb.grau * 4)}<b>Combo x${s.seguidas}</b></p>` : ''}${s.tempo ? '' : ouvir('r')}<h2>${frase}</h2>${detalhe ? `<p>${detalhe}</p>` : ''}${s.tempo ? '' : `<p>${esc(q.exp)}</p><p class="fonte">${esc(q.fonte)}${q.nvi ? ', NVI' : ''}</p>`}${s.tempo ? '' : '<button class="forte" data-segue>Continuar</button>'}</div>`;
+  $('.retorno [data-segue]')?.focus({ preventScroll: true });
+  // no desafio a próxima pergunta vem sozinha; no erro o relógio espera a leitura da resposta certa
+  s.lendo = s.tempo && !certo;
+  if (s.tempo) setTimeout(() => { if (sessao === s && !s.fim && s.travado && s.vez === vez) proxima(); }, !certo ? (estado.ajustes.calmo ? 4500 : 2800) : festa ? 1000 : 650);
 }
 
 const marcar = (sel, certa) => app.querySelectorAll(sel).forEach((b) => { if (Object.values(b.dataset)[0] === certa) b.classList.add('ok'); });
@@ -382,8 +386,9 @@ function fimSessao() {
   som('fim');
   const f = M.fogueira(estado), tudo = s.errou.size === 0;
   const depois = s.depois;
-  tela(`${A.cenario(lugarDe(s))}<main class="vitoria simples">${A.tigre(true, 'g')}<div class="quadro"><h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira${s.errou.size ? ' e corrigiu todas as outras' : ''}.</p>${s.melhor > 2 ? `<div class="mini-fogo">${A.icone('estrela', 32)}<b>Melhor combo: x${s.melhor}</b></div>` : ''}${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${botaoNuvem()}${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : ''}</div></div></main>`, { classe: 't-vitoria t-fim' });
+  tela(`${A.cenario(lugarDe(s))}<main class="vitoria simples">${A.tigre(true, 'g')}<div class="quadro"><h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira${s.errou.size ? ' e corrigiu todas as outras' : ''}.</p>${s.melhor > 2 ? `<div class="mini-fogo">${A.icone('estrela', 32)}<b>Melhor combo: x${s.melhor}</b></div>` : ''}${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${botaoNuvem()}${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : botaoCert(s)}</div></div></main>`, { classe: 't-vitoria t-fim' });
 }
+const botaoCert = (s) => (s.no && C.completa(atual(), estado) ? `<button class="leve" data-acao="certificado" data-c="${atual().id}">Ver meu certificado</button>` : '');
 
 function fimDesafio(acabouTempo) {
   const s = sessao, n = s.no, t = atual().trechos[n.trecho];
@@ -403,12 +408,16 @@ function fimDesafio(acabouTempo) {
   concluir();
   som('festa');
   const topo = M.noAtual(atual(), estado) >= atual().nos.length;
-  tela(`<main class="vitoria grande">${A.listras}${confete()}<div class="festa">${A.tigre(true, 'g')}</div><h1>${novo ? 'Que garra!' : recorde ? 'Novo recorde!' : 'Venceu de novo!'}</h1><p>Você venceu o desafio de <b>${esc(t.nome)}</b> com ${s.primeiras} acertos.</p><div class="tempo">${mmss(tempo)}</div><p>${antes ? (recorde ? `Seu recorde anterior era ${mmss(antes)}` : `Seu recorde continua ${mmss(antes)}`) : 'Este é o seu primeiro recorde'}</p>${novo ? `<div class="premio" hidden>${A.distintivo(t.icone, n.trecho)}<b>${esc(t.distintivo)}</b></div>` : ''}<div class="op"><button class="forte" data-acao="${novo ? 'colar' : 'trilha'}">${novo ? 'Colar meu distintivo' : seguir()}</button>${botaoNuvem()}</div>${topo ? '<p class="aviso">Você terminou toda a trilha desta classe! Agora mostre ao seu instrutor as atividades práticas do cartão.</p>' : ''}</main>`, { classe: 't-vitoria chao-ouro' });
+  tela(`<main class="vitoria grande">${A.listras}${confete()}<div class="festa">${A.tigre(true, 'g')}</div><h1>${novo ? 'Que garra!' : recorde ? 'Novo recorde!' : 'Venceu de novo!'}</h1><p>Você venceu o desafio de <b>${esc(t.nome)}</b> com ${s.primeiras} acertos.</p><div class="tempo">${mmss(tempo)}</div><p>${antes ? (recorde ? `Seu recorde anterior era ${mmss(antes)}` : `Seu recorde continua ${mmss(antes)}`) : 'Este é o seu primeiro recorde'}</p>${novo ? `<div class="premio" hidden>${A.distintivo(t.icone, n.trecho)}<b>${esc(t.distintivo)}</b></div>` : ''}<div class="op"><button class="forte" data-acao="${novo ? 'colar' : 'trilha'}">${novo ? 'Colar meu distintivo' : seguir()}</button>${botaoCert(s)}${botaoNuvem()}</div>${topo ? '<p class="aviso">Você terminou toda a trilha desta classe! Agora mostre ao seu instrutor as atividades práticas do cartão.</p>' : ''}</main>`, { classe: 't-vitoria chao-ouro' });
 }
 const seguir = () => (estado.pend.length ? 'Corrigir e continuar' : 'Continuar');
 const confete = () => `<div class="confete" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${['#fff', '#35180C', '#c9102f', '#0a4da3', '#1c8a3c'][i % 5]};animation-delay:${(i % 9) * .16}s;animation-duration:${2.4 + (i % 5) * .35}s"></i>`).join('')}</div>`;
 
 const ACOES = {
+  certificado: (b) => telaCertificado(b.dataset.c),
+  conferir: () => telaConferir(),
+  compartilhar: () => navigator.share({ files: [imagem.arquivo] }).catch(() => {}),
+  atalho: () => sugerirAtalho(),
   trilha: () => corrigir(telaTrilha),
   repetir: () => comecarDesafio(sessao.no),
   depois: () => comecarDesafio(sessao.depois),
@@ -451,8 +460,57 @@ function telaDistintivos() {
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
   }).join('');
-  tela(`<main class="album"><h1>Distintivos</h1>${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album chao-ouro', aba: 'distintivos' });
+  tela(`<main class="album"><h1>Distintivos</h1>${painelCertificados()}${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album chao-ouro', aba: 'distintivos' });
 }
+
+// ---------- certificados ----------
+const nomeDa = (id) => CLASSES.find((x) => x.id === id).nome;
+function painelCertificados() {
+  const prontos = todas().filter((c) => C.temDireito(c, estado));
+  return `<section class="painel certs"><h2>Certificados</h2>${prontos.length ? prontos.map((c) => `<button class="forte" data-acao="certificado" data-c="${c.id}">${esc(c.nome)}</button>`).join('') : '<p>Termine todas as fases de uma classe para ganhar o certificado dela.</p>'}<button class="leve" data-acao="conferir">Conferir um certificado</button></section>`;
+}
+const campo = (id, rotulo, max, extra = '') => `<label class="campo"><b>${rotulo}</b><input name="${id}" maxlength="${max}" autocomplete="off" required ${extra}></label>`;
+let imagem = null;
+async function telaCertificado(id) {
+  const c = carregadas.get(id);
+  if (!c || !C.temDireito(c, estado)) return telaDistintivos();
+  if (!estado.cert) {
+    return tela(`<main class="ajustes"><button class="leve" data-ir="distintivos">Voltar</button><h1>Seu certificado</h1><form class="painel" data-form="emitir" data-c="${id}"><h2>${esc(c.nome)}</h2><p>Escreva como deve aparecer no certificado. Peça para um adulto conferir: <b>depois de confirmar, o nome e o clube não mudam mais</b>, em nenhuma classe.</p>${campo('nome', 'Nome completo', 60)}${campo('clube', 'Clube', 50)}<p class="aviso" role="status"></p><button class="forte">Continuar</button><p class="fonte">Fica guardado neste aparelho${B.configurado() ? ' e no backup do Google, se estiver ligado' : ''}. Quem fez o jogo não recebe nada.</p></form></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+  }
+  const { nome, clube } = C.emitir(estado, c), data = estado.cert.datas[id];
+  guardar(); salvarNuvem();
+  const cod = await C.codigo(nome, clube, id);
+  tela(`<main class="ajustes cert"><button class="leve" data-ir="distintivos">Voltar</button><h1>Certificado</h1><div class="diploma" role="status">Desenhando...</div><section class="painel"><h2>${esc(c.nome)}</h2><p>${esc(nome)}<br>${esc(clube)}</p><p class="cod">${cod}</p><p>O código é sempre o mesmo para este nome, clube e classe.</p><div class="op"></div><p class="fonte">Tem o seu nome: peça a um adulto antes de postar.</p></section></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+  const quadro = $('.diploma');
+  try {
+    const b = await C.desenhar({ nome, clube, data, cod, classe: CLASSES.find((x) => x.id === id) });
+    if (!quadro.isConnected) return;
+    if (imagem) URL.revokeObjectURL(imagem.url);
+    const arquivo = new File([b], `certificado-${id}.png`, { type: 'image/png' });
+    imagem = { arquivo, url: URL.createObjectURL(b) };
+    quadro.innerHTML = `<img src="${imagem.url}" width="1600" height="1130" alt="Certificado de ${esc(nome)}, trilha de ${esc(c.nome)}, código ${cod}">`;
+    $('.cert .op').innerHTML = `<a class="forte" href="${imagem.url}" download="${arquivo.name}">Salvar imagem</a>${navigator.canShare?.({ files: [arquivo] }) ? '<button class="leve" data-acao="compartilhar">Compartilhar</button>' : ''}`;
+  } catch { quadro.textContent = 'Não consegui desenhar o certificado. Feche o jogo, abra de novo e tente outra vez.'; }
+}
+function telaConferir() {
+  tela(`<main class="ajustes"><button class="leve" data-ir="distintivos">Voltar</button><h1>Conferir</h1><form class="painel" data-form="conferir"><h2>Conferir um certificado</h2><p>Copie os dados do certificado. Acentos e letras maiúsculas não fazem diferença.</p>${campo('nome', 'Nome completo', 60)}${campo('clube', 'Clube', 50)}<label class="campo"><b>Classe</b><select name="classe">${CLASSES.map((c) => `<option value="${c.id}">${esc(c.nome)}</option>`).join('')}</select></label>${campo('codigo', 'Código', 20, 'placeholder="QC-00000-00000" autocapitalize="characters" spellcheck="false"')}<button class="forte">Conferir</button><p class="aviso" role="status"></p><p class="fonte">A conferência mostra se o código combina com o nome, o clube e a classe. A data não faz parte do código.</p></form></main>`, { classe: 't-ajustes', aba: 'distintivos' });
+}
+document.addEventListener('submit', async (e) => {
+  const f = e.target, tipo = f.dataset.form;
+  if (!tipo) return;
+  e.preventDefault();
+  const v = Object.fromEntries(new FormData(f)), aviso = $('.aviso', f), nome = C.arrumar(v.nome), clube = C.arrumar(v.clube);
+  if (tipo === 'conferir') {
+    const ok = await C.conferir(nome, clube, v.classe, v.codigo);
+    som(ok ? 'certo' : 'errado');
+    aviso.className = `aviso ${ok ? 'sim' : 'nao'}`;
+    aviso.textContent = ok ? `Confere! O código é de ${nome}, ${clube}, na trilha de ${nomeDa(v.classe)}.` : 'Não confere. Veja se o nome, o clube, a classe e o código estão iguais aos do certificado.';
+    return;
+  }
+  aviso.textContent = C.problema(nome, clube);
+  if (aviso.textContent) return;
+  dialogo(`<h2>Está tudo certo?</h2><p class="confere"><b>${esc(nome)}</b><br>${esc(clube)}</p><p>Depois de confirmar, não dá para mudar.</p>`, [['Sim, está certo', () => { C.emitir(estado, carregadas.get(f.dataset.c), nome, clube); guardar(); som('festa'); telaCertificado(f.dataset.c); }], ['Quero corrigir']]);
+});
 
 // ---------- classes ----------
 function telaClasses() {
@@ -484,9 +542,27 @@ const pintarCheia = () => { for (const b of document.querySelectorAll('[data-che
 for (const ev of ['fullscreenchange', 'webkitfullscreenchange']) document.addEventListener(ev, pintarCheia);
 async function alternarCheia() {
   if (temCheia && await telaCheia(!estaCheia())) return;
-  const maca = /iPhone|iPad|iPod/.test(navigator.userAgent);
-  dialogo(`<h2>Tela cheia</h2>${maca ? '<p>No iPhone, o navegador não abre jogos em tela cheia. Mas dá para jogar sem as barras:</p><p>1. No Safari, toque em <b>Compartilhar</b>.</p><p>2. Escolha <b>Adicionar à Tela de Início</b>.</p><p>3. Abra o jogo pelo novo ícone.</p>'
-    : '<p>Este navegador não deixou abrir em tela cheia. Se você abriu o jogo por um link dentro de outro app, abra no Chrome e tente de novo.</p>'}`, [['Entendi']]);
+  if (ehMaca && !instalado) return sugerirAtalho();
+  dialogo('<h2>Tela cheia</h2><p>Este navegador não deixou abrir em tela cheia. Se você abriu o jogo por um link dentro de outro app, abra no Chrome e tente de novo.</p>', [['Entendi']]);
+}
+
+// ---------- ícone do jogo na tela inicial ----------
+const ehMaca = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+let convite = null, posIcone = false; // o Chrome entrega um convite pronto; os outros precisam do passo a passo
+addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); convite = e; const b = $('[data-atalho]'); if (b) b.hidden = false; });
+addEventListener('appinstalled', () => { convite = null; posIcone = true; document.querySelectorAll('[data-atalho]').forEach((b) => { b.hidden = true; }); });
+const podeAtalho = () => !instalado && !posIcone && (!!convite || ehMaca || /Android/.test(navigator.userAgent));
+const botaoAtalho = () => `<button class="leve" data-atalho data-acao="atalho" ${podeAtalho() ? '' : 'hidden'}>Pôr ícone na tela inicial</button>`;
+async function instalar() {
+  const c = convite; convite = null; // cada convite só vale uma vez
+  c.prompt();
+  await c.userChoice;
+}
+function sugerirAtalho() {
+  const abre = '<h2>Jogo na tela inicial</h2><p>Crie um ícone do Quiz de Classe para abrir direto no jogo, como um app.</p>';
+  if (convite) return dialogo(abre, [['Criar o ícone', instalar], ['Agora não']]);
+  dialogo(abre + (ehMaca ? `<ol class="passos"><li>No Safari, toque em <b>Compartilhar</b>, o quadrado com a seta para cima.</li><li>Escolha <b>Adicionar à Tela de Início</b>.</li><li>Toque em <b>Adicionar</b>.</li></ol><p><b>Atenção:</b> no iPhone e no iPad, o jogo do ícone guarda um progresso separado do navegador. ${Object.keys(estado.itens).length && B.configurado() ? 'Para levar o seu, ligue antes o backup no Google, em Ajustes.' : 'Crie o ícone antes de começar a trilha.'}</p>`
+    : '<ol class="passos"><li>Abra o jogo no <b>Chrome</b> e toque no menu, os três pontinhos.</li><li>Escolha <b>Adicionar à tela inicial</b> ou <b>Instalar app</b>.</li><li>Confirme.</li></ol>'), [['Entendi']]);
 }
 
 // ---------- ajustes ----------
@@ -498,8 +574,9 @@ function telaAjustes(aviso = '') {
     <fieldset class="trilhas" ${a.musica ? '' : 'disabled'}><legend>Qual música?</legend>${['Variar', ...TRILHAS.map((t) => t.nome)].map((n, i) => `<label><input type="radio" name="trilha" value="${i}" ${(a.trilha || 0) === i ? 'checked' : ''}><span>${n}</span></label>`).join('')}</fieldset>
     ${chave('som', 'Efeitos', 'Toques de acerto, de erro e de festa')}</section>
     <section class="painel"><h2>Jogo</h2>${temCheia ? chave('cheia', 'Tela cheia', 'Abre sozinha quando você entra no jogo') : ''}${chave('calmo', 'Relógio mais calmo', 'Dá mais tempo nos desafios')}${chave('livre', 'Abrir toda a trilha', 'Para instrutores conferirem o conteúdo')}</section>
-    ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda só o progresso do jogo, numa pasta escondida da conta. O app não vê seu nome, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><p><a href="privacidade.html">Política de privacidade</a></p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
-    <section class="painel"><h2>Para o instrutor</h2><p>Veja os temas que mais precisam de reforço.</p><button class="leve" data-ir="instrutor">Ver o que reforçar</button></section>
+    ${B.configurado() ? `<section class="painel"><h2>Backup no Google</h2><p>Opcional. Guarda o progresso do jogo e o nome do certificado, se houver, numa pasta escondida da conta. O app não vê seu nome no Google, e-mail, foto nem seus arquivos. Peça ajuda a um adulto.</p><p><a href="privacidade.html">Política de privacidade</a></p><button class="forte" data-nuvem="">${B.conectado() ? 'Salvar agora' : estado.nuvem ? 'Conectar de novo' : 'Ligar o backup'}</button><p class="aviso" role="status">${esc(aviso || (estado.nuvem ? `Último backup: ${new Date(estado.nuvem).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}` : ''))}</p></section>` : ''}
+    ${podeAtalho() ? `<section class="painel"><h2>Ícone do jogo</h2><p>Abra direto no jogo, como um app.</p>${botaoAtalho()}</section>` : ''}
+    <section class="painel"><h2>Para o instrutor</h2><p>Veja os temas que mais precisam de reforço.</p><button class="leve" data-ir="instrutor">Ver o que reforçar</button><button class="leve" data-acao="conferir">Conferir um certificado</button></section>
     <section class="painel"><h2>Seu progresso</h2><p>${podeGuardar ? 'Fica guardado só neste aparelho, neste navegador.' : 'Este navegador não deixou guardar o progresso. Saia do modo anônimo para não perder nada.'}</p><button class="leve" data-apagar>Recomeçar do zero</button></section>
     <section class="painel creditos"><h2>Sobre</h2><p><a href="privacidade.html">Política de privacidade</a><br><a href="termos.html">Termos de serviço</a></p><p>Feito para estudar com o seu clube. As atividades práticas do cartão são avaliadas pelo instrutor, não pelo jogo. Projeto independente, sem vínculo oficial.</p><p>Emergência não espera: SAMU 192, Bombeiros 193.</p><p>Os textos bíblicos são da Bíblia Sagrada, Nova Versão Internacional, NVI, © Biblica, Inc. Todos os direitos reservados. Os demais trechos da Bíblia são resumidos com nossas palavras.</p><p>Perguntas escritas com base nos cadernos das classes, em <i>Vaso de Barro</i>, de Neila D. Oliveira, <i>Servo de Deus e Amigo de Todos</i>, de Maksym Krupskyi, <i>Além da Magia</i>, de Denis Cruz, <i>A História da Vida</i>, <i>Expedição Galápagos</i> e <i>Nos Bastidores da Mídia</i>, de Michelson Borges, todos da CPB, em <i>No Poder do Espírito</i>, <i>Nossa Herança</i> e <i>Pioneiros Adventistas</i>, no artigo “John Nevins Andrews: um legado de missão”, de Edmilson Marçal (Centro de Pesquisas Ellen G. White, 2023), e nos livros de Ellen G. White: <i>Caminho a Cristo</i>, <i>Primeiros Escritos</i>, <i>Temperança</i>, <i>O Desejado de Todas as Nações</i>, <i>O Maior Discurso de Cristo</i>, <i>Serviço Cristão</i> e <i>A Ciência do Bom Viver</i>. Os livros não estão no app: leia os originais!</p></section></main>`, { classe: 't-ajustes', aba: 'ajustes' });
 }
@@ -554,7 +631,7 @@ document.addEventListener('click', async (e) => {
   else if ('cheia' in d) alternarCheia();
   else if (d.acao) ACOES[d.acao](b);
   else if ('nuvem' in d) { b.disabled = true; b.textContent = 'Conectando...'; ligarNuvem(b); }
-  else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>', [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj }; guardar(); pintar(); telaTrilha(); }]]);
+  else if ('apagar' in d) dialogo('<h2>Apagar tudo?</h2><p>Fases, recordes e distintivos deste aparelho serão apagados. Não dá para desfazer.</p>' + (estado.cert ? '<p>O certificado que você já fez continua guardado, com o mesmo nome.</p>' : ''), [['Não, quero manter'], ['Sim, apagar', () => { const aj = estado.ajustes; estado = { ...M.estadoNovo(), ajustes: aj, cert: estado.cert, viuAtalho: estado.viuAtalho }; guardar(); pintar(); telaTrilha(); }]]);
   else if (app.classList.contains('t-sessao')) cliqueSessao(b);
 });
 document.addEventListener('change', (e) => { const k = e.target.dataset.aj; if (k) { estado.ajustes[k] = e.target.checked; guardar(); if (k === 'musica') { ligarMusica(); $('.trilhas').disabled = !estado.ajustes.musica; } if (k === 'cheia') telaCheia(e.target.checked); som('tique'); }
@@ -569,7 +646,7 @@ function telaInicio() {
   const volta = Object.keys(estado.itens).length > 0, c = CLASSES.find((x) => x.id === estado.classe), f = M.fogueira(estado);
   const texto = !volta ? 'Uma trilha para aprender tudo do seu cartão, um passo por dia.'
     : f.atual ? `${esc(c.nome)}: ${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira.` : `Sua trilha de ${esc(c.nome)} está esperando.`;
-  tela(`<main class="capa"><div class="letreiro"><h1>Quiz<small>de</small>Classe</h1><p>${texto}</p></div>${A.cenaCapa}<div class="op"><button class="forte" data-ir="trilha">${volta ? 'Continuar' : 'Começar'}</button><button class="leve" data-musica aria-pressed="${estado.ajustes.musica}">${botaoMusica()}</button>${!volta && B.configurado() ? '<button class="leve" data-nuvem="inicio">Já jogo: trazer do Google</button>' : ''}</div></main>`, { classe: 't-capa ceu-dia' });
+  tela(`<main class="capa"><div class="letreiro"><h1>Quiz<small>de</small>Classe</h1><p>${texto}</p></div>${A.cenaCapa}<div class="op"><button class="forte" data-ir="trilha">${volta ? 'Continuar' : 'Começar'}</button><button class="leve" data-musica aria-pressed="${estado.ajustes.musica}">${botaoMusica()}</button>${!volta && B.configurado() ? '<button class="leve" data-nuvem="inicio">Já jogo: trazer do Google</button>' : ''}${botaoAtalho()}</div></main>`, { classe: 't-capa ceu-dia' });
 }
 try {
   await Promise.all(CLASSES.filter((c) => c.pronta).map((c) => carregarClasse(c.id)));
