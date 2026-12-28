@@ -432,7 +432,6 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
 .pagina{padding:24px 20px;display:grid;gap:14px;min-width:0}.texto .pagina{gap:16px}
 #sobre{padding-inline:26px}
 /* celular estreito: com relógio e combo juntos, a barra de progresso precisa do espaço */
-@media(max-width:440px){.s-topo:has(.relogio):has(.combo:not([hidden])) .cheia{display:none}}
 @media(max-width:340px){.chapa small{display:none}.topo{gap:20px;padding-inline:18px}nav{gap:16px;padding-inline:15px}nav button{font-size:14px}.album .painel{padding-inline:8px}}
 
 /* ---------- placas: tudo que se toca ----------
@@ -500,3 +499,7 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
   .ampliado{--lg:min(100dvh - 190px,(100vw - 72px)*1.416)}.ampliado .moldura{width:calc(var(--lg)/1.416 + 32px);height:calc(var(--lg) + 32px)}
   .ampliado .moldura img{position:absolute;left:50%;top:50%;translate:-50% -50%;rotate:90deg}
 }
+/* ajustes no meio da fase */
+.regular>div{text-align:left}.regular h2{text-align:center}.regular .op{margin-top:6px}
+body:has(.regular[open]) .desafio .q{visibility:hidden}/* o relógio para, então a pergunta some */
+@media(max-width:560px){.s-topo [data-cheia]{display:none}}

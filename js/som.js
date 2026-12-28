@@ -49,7 +49,7 @@ export const TRILHAS = [
   { nome: 'Manhã na mata', arq: 'trilha-2', laco: 48, vezes: 3 },
   { nome: 'Noite estrelada', arq: 'trilha-3', laco: 58.1801, vezes: 2 },
 ];
-const ALTURA = .3, BAIXA = .06, TROCA = 4; // volume normal, volume durante a leitura e segundos de passagem
+const ALTURA = .2, BAIXA = .05, TROCA = 4; // volume normal, volume durante a leitura e segundos de passagem
 // sorteia uma trilha diferente da última, também de uma visita para a outra
 const ULTIMA = 'quizdeclasse-trilha';
 const sortear = (menos) => { const o = TRILHAS.map((_, i) => i).filter((i) => i !== menos); return o[Math.floor(Math.random() * o.length)]; };
