@@ -446,9 +446,10 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
 .casas .ok button,.pares button.ok{border-image-source:var(--mini-certo)}.casas .mal button,.pares button.mal{border-image-source:var(--mini-errado)}
 .pares [aria-pressed=true]{border-image-source:var(--mini-sel)}
 .trilhas span{padding:8px 8px 14px}.trilhas input:checked+span{border-image-source:var(--mini-ouro)}
+.casas button,.banco button{padding:6px 13px 12px}/* a lista e o banco precisam caber juntos na tela */
 .ouvir{padding:0 0 6px}.mini-fogo{padding:10px 18px 16px}
 .balao,.disse{border-image:var(--folha) 10 fill/20px round stretch;padding:16px 18px 18px}
-.placa,.placa-a{border-image:var(--tab-madeira) 13 15 14 15 fill/26px 30px 28px 30px round stretch;padding:10px 20px 16px;min-height:54px}
+.placa,.placa-a{border-image:var(--tab-madeira) 13 15 14 15 fill/26px 30px 28px 30px round stretch;padding:10px 20px 16px;min-height:54px}.placa-a{padding:7px 16px 12px;min-height:0}
 
 /* ---------- entrada ----------
    celular: um mapa com ilhas que passam por baixo dos botões. telas largas: o mapa ao lado e as ilhas no mar. */
