@@ -44,7 +44,7 @@ const atual = () => carregadas.get(estado.classe);
 function pintar() {
   const c = CLASSES.find((x) => x.id === estado.classe);
   const s = document.documentElement.style;
-  s.setProperty('--c', c.cor); s.setProperty('--cs', c.sombra); s.setProperty('--ct', c.escura ? '#35180C' : '#fff'); s.setProperty('--cl', c.escura ? '#6E5C00' : c.cor); s.setProperty('--cls', c.escura ? '#6E5C00' : c.sombra);
+  s.setProperty('--c', c.cor); s.setProperty('--cs', c.sombra); s.setProperty('--ct', c.escura ? '#35180C' : '#fff'); s.setProperty('--cl', c.escura ? '#6E5C00' : c.cor); s.setProperty('--cls', c.escura ? '#5a4b00' : c.sombra);
 }
 
 // ---------- moldura e navegação ----------
@@ -104,12 +104,12 @@ function abrirNo(idx) {
     return dialogo(`<h2>${esc(n.licao.nome)}</h2><p class="assunto">${esc(assunto(n.licao))}</p><p>${n.licao.questoes.length} perguntas, sem relógio.${feito ? ' Você já passou por aqui: agora algumas voltam de um jeito diferente.' : ''}</p><p class="fonte">Requisito ${esc(n.licao.req)} do cartão</p>`, [[feito ? 'Treinar de novo' : 'Começar', () => semPendencia(() => comecarLicao(n))], ['Agora não']]);
   }
   if (n.tipo === 'revisao') {
-    const qs = M.montarRevisao(todas(), c, n.trecho, n.ate, estado);
+    const qs = M.montarRevisao(c, n.trecho, n.ate, estado);
     if (!qs.length) return dialogo('<h2>Nada para revisar ainda</h2><p>Faça uma lição primeiro.</p>', [['Fechar']]);
-    return dialogo(`<h2>${n.nome}</h2><p>Coisas deste trecho misturadas com as antigas, para nada escapar da memória. Sem relógio.</p>`, [['Revisar', () => semPendencia(() => comecar({ no: n, questoes: qs, titulo: n.nome }))], ['Agora não']]);
+    return dialogo(`<h2>${n.nome}</h2><p>${qs.length} ${qs.length === 1 ? 'pergunta' : 'perguntas'} só das lições deste grupo, para chegar forte ao desafio. Sem relógio.</p>`, [['Revisar', () => semPendencia(() => comecar({ no: n, questoes: qs, titulo: n.nome }))], ['Agora não']]);
   }
   const rec = estado.rec[n.id];
-  dialogo(`<div class="dist-g">${A.distintivo(t.icone, n.trecho, true)}</div><h2>Desafio do relógio</h2><p>${M.TOTAL_DESAFIO} perguntas contra o tempo. Acerte ${M.MINIMO_DESAFIO} para ganhar o distintivo <b>${esc(t.distintivo)}</b>.</p><p>${rec ? `Seu recorde: <b>${mmss(rec)}</b>. Consegue ser mais rápido?` : 'Se não der, você não perde nada: treina e tenta de novo.'}</p>`, [['Valendo!', () => semPendencia(() => comecarDesafio(n))], ['Vou treinar mais']]);
+  dialogo(`<div class="dist-g">${A.distintivo(t.icone, n.trecho, true)}</div><h2>Desafio do relógio</h2><p>${M.TOTAL_DESAFIO} perguntas deste grupo contra o tempo. Acerte ${M.MINIMO_DESAFIO} para ganhar o distintivo <b>${esc(t.distintivo)}</b>.</p><p>${rec ? `Seu recorde: <b>${mmss(rec)}</b>. Consegue ser mais rápido?` : 'Se não der, você não perde nada: treina e tenta de novo.'}</p>`, [['Valendo!', () => semPendencia(() => comecarDesafio(n))], ['Vou treinar mais']]);
 }
 
 function dialogo(html, botoes) {
@@ -125,13 +125,13 @@ function dialogo(html, botoes) {
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
 function comecarLicao(n) {
-  const { aquecer, questoes } = M.montarLicao(todas(), n.licao, estado);
+  const { aquecer, questoes } = M.montarLicao(atual(), n.licao, estado);
   const aula = n.licao.aula.map((c) => ({ tipo: 'aula', ...c }));
   if (n.licao.abre) aula.unshift({ tipo: 'aula', etq: 'Antes de começar', t: n.licao.nome, x: n.licao.abre });
   comecar({ no: n, titulo: n.licao.nome, questoes: [...aquecer, ...aula, ...questoes] });
 }
 function comecarDesafio(n) {
-  const questoes = M.montarDesafio(todas(), atual(), n.trecho);
+  const questoes = M.montarDesafio(atual(), n.trecho, estado);
   comecar({ no: n, titulo: 'Desafio', questoes, tempo: M.tempoDesafio(questoes, estado.ajustes.calmo) });
 }
 
@@ -461,12 +461,12 @@ function telaFogueira() {
 function telaDistintivos() {
   const blocos = todas().map((c) => {
     const ids = [...c.q.keys()], dom = ids.filter((id) => M.dominado(estado.itens[id])).length;
-    return `<section><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
+    return `<section class="painel"><h2 class="com-simbolo">${simboloDe(c.id)}${esc(c.nome)}</h2><p>${dom} de ${ids.length} perguntas dominadas</p><div class="barra"><i style="width:${(dom / ids.length) * 100}%"></i></div><ul class="grade">${c.trechos.map((t, i) => {
       const id = `${c.id}/${t.id}/desafio`, tem = estado.dist[id];
       return `<li>${A.distintivo(t.icone, i, !!tem)}<b>${esc(t.distintivo)}</b><small>${tem ? `Recorde ${mmss(estado.rec[id])}` : esc(t.nome)}</small></li>`;
     }).join('')}</ul></section>`;
   }).join('');
-  tela(`<main class="album"><h1>Distintivos</h1>${painelCertificados()}${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album chao-ouro', aba: 'distintivos' });
+  tela(`<main class="album"><h1>Distintivos</h1>${painelCertificados()}${blocos}<p class="nota">Dominar é acertar a mesma pergunta em dois dias diferentes.</p></main>`, { classe: 't-album', aba: 'distintivos' });
 }
 
 // ---------- certificados ----------
@@ -539,7 +539,7 @@ document.addEventListener('submit', async (e) => {
 function telaClasses() {
   tela(`<main class="classes"><h1>Escolha a classe</h1><p>Cada classe avançada vem logo depois da regular.</p><ul>${CLASSES.map((c) => {
     const dados = carregadas.get(c.id), feitos = dados ? dados.nos.filter((n) => estado.nos[n.id]).length : 0;
-    return `<li><button style="--b:${c.cor};--bs:${c.sombra};--bt:${c.escura ? '#35180C' : '#fff'}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}>${A.simbolo(c)}<b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small></button></li>`;
+    return `<li><button style="--b:${c.cor}" class="${c.avancada ? 'av' : ''}" ${c.pronta ? `data-classe="${c.id}"` : 'disabled'} ${c.id === estado.classe ? 'aria-current="true"' : ''}>${A.simbolo(c)}<span><b>${esc(c.nome)}</b><small>${c.pronta ? `${feitos} de ${dados?.nos.length ?? 0} fases` : 'Em breve'}</small>${c.id === estado.classe ? '<em>Você está aqui</em>' : feitos ? `<span class="barra"><i style="width:${feitos / dados.nos.length * 100}%"></i></span>` : ''}</span></button></li>`;
   }).join('')}</ul></main>`, { classe: 't-classes', aba: 'trilha' });
 }
 

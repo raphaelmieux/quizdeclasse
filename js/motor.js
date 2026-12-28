@@ -1,5 +1,6 @@
 // Regras do jogo, sem nada de tela: revisão espaçada, montagem das fases e união de backups.
 export const INTERVALOS = [3, 7, 14, 30, 60];
+export const TOTAL_REVISAO = 10;
 export const TOTAL_DESAFIO = 10;
 export const MINIMO_DESAFIO = 8;
 
@@ -137,20 +138,29 @@ function escolher(classes, estado, dia, n, filtro, rnd) {
 
 const variar = (qs, chance, rnd) => qs.map((q) => (rnd() < chance ? variante(q, rnd) : q));
 
-export function montarLicao(classes, licao, estado, dia = hoje(), rnd = Math.random) {
-  const aquecer = variar(escolher(classes, estado, dia, 2, (q) => q.licao !== licao, rnd), 0.6, rnd)
-    .map((q) => ({ ...q, aquecimento: true }));
+// Na trilha, cada grupo (as lições que terminam em um desafio) só usa as próprias perguntas.
+// O que é de grupos anteriores volta na revisão do dia, na Fogueira.
+const devida = (i, dia) => i.d <= dia;
+const porCorrigir = (i) => i.e > 0 && i.n === 0;
+// primeiro o que tem motivo para voltar, depois o que não aparece há mais tempo: assim nenhuma se repete demais
+const rodizio = (qs, estado, motivo) => qs.filter((q) => estado.itens[q.id])
+  .map((q) => [motivo(estado.itens[q.id]) ? 0 : 1, estado.itens[q.id].t, q]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
+
+export function montarLicao(classe, licao, estado, dia = hoje(), rnd = Math.random) {
+  // a primeira lição de um grupo ainda não tem o que retomar: começa direto no assunto novo
+  const outras = classe.trechos.find((t) => t.licoes.includes(licao)).licoes.filter((l) => l !== licao).flatMap((l) => l.questoes);
+  const aquecer = variar(rodizio(embaralhar(outras, rnd), estado, (i) => devida(i, dia)).slice(0, 2), 0.6, rnd).map((q) => ({ ...q, aquecimento: true }));
   const refazendo = licao.questoes.some((q) => estado.itens[q.id]);
   const novas = [1, 2, 3].flatMap((n) => embaralhar(licao.questoes.filter((q) => q.nivel === n), rnd));
   return { aquecer, questoes: refazendo ? variar(embaralhar(novas, rnd), 0.4, rnd) : novas };
 }
 
-export function montarRevisao(classes, classe, trecho, ate, estado, dia = hoje(), rnd = Math.random) {
-  const destas = new Set(classe.trechos[trecho].licoes.slice(0, ate));
-  let antigas = escolher(classes, estado, dia, 5, (q) => !destas.has(q.licao), rnd);
-  const daqui = escolher(classes, estado, dia, 10 - antigas.length, (q) => destas.has(q.licao), rnd);
-  if (daqui.length < 5) antigas = escolher(classes, estado, dia, 10 - daqui.length, (q) => !destas.has(q.licao), rnd);
-  return variar(embaralhar([...daqui, ...antigas], rnd), 0.55, rnd);
+export function montarRevisao(classe, trecho, ate, estado, rnd = Math.random) {
+  // uma de cada lição por vez, para o grupo inteiro aparecer
+  const filas = embaralhar(classe.trechos[trecho].licoes.slice(0, ate), rnd).map((l) => rodizio(embaralhar(l.questoes, rnd), estado, porCorrigir));
+  const qs = [];
+  for (let k = 0; qs.length < TOTAL_REVISAO && filas.some((f) => f[k]); k++) qs.push(...filas.map((f) => f[k]).filter(Boolean));
+  return variar(embaralhar(qs.slice(0, TOTAL_REVISAO), rnd), 0.55, rnd);
 }
 
 export const vencidas = (classes, estado, dia = hoje()) => vistas(classes, estado, (q) => estado.itens[q.id].d <= dia).length;
@@ -161,14 +171,15 @@ export function montarDiaria(classes, estado, dia = hoje(), rnd = Math.random) {
   return variar(embaralhar(qs, rnd), 0.55, rnd);
 }
 
-export function montarDesafio(classes, classe, trecho, rnd = Math.random) {
-  const pode = (q) => !q.seg;
+export function montarDesafio(classe, trecho, estado, rnd = Math.random) {
   let lentas = 0;
   const caber = (q) => (q.tipo === 'ord' || q.tipo === 'par' ? ++lentas <= 2 : true);
-  const daqui = [...classe.q.values()].filter((q) => q.trecho === trecho && pode(q));
-  const fila = [...embaralhar(daqui.filter((q) => q.nivel > 1), rnd), ...embaralhar(daqui.filter((q) => q.nivel === 1), rnd)].filter(caber);
-  const antigas = embaralhar([...classe.q.values()].filter((q) => q.trecho < trecho && pode(q) && q.tipo === 'mc'), rnd).slice(0, 2);
-  return embaralhar([...fila.slice(0, TOTAL_DESAFIO - antigas.length), ...antigas], rnd);
+  const daqui = embaralhar(classe.trechos[trecho].licoes.flatMap((l) => l.questoes).filter((q) => !q.seg), rnd);
+  // as que acabaram de cair ficam por último, e as mais difíceis vêm antes
+  const quando = (q) => estado.itens[q.id]?.t || 0;
+  const recentes = new Set([...daqui].sort((a, b) => quando(b) - quando(a)).slice(0, TOTAL_DESAFIO).filter(quando));
+  const ordem = (q) => (recentes.has(q) ? 2 : 0) + (q.nivel > 1 ? 0 : 1);
+  return embaralhar(daqui.sort((a, b) => ordem(a) - ordem(b)).filter(caber).slice(0, TOTAL_DESAFIO), rnd);
 }
 
 // Tempo proporcional ao tanto de leitura, pensado para quem tem 10 anos.
