@@ -22,6 +22,14 @@ CLASSES = [("amigo", ["amigo-1.txt", "amigo-2.txt", "amigo-3.txt"]),
     ("guia-de-exploracao", ["guia-de-exploracao.txt"])]
 PAISAGENS = {"campo", "floresta", "deserto", "mar", "montanha", "praia", "noite", "cidade", "rio"}
 LIMITE_NVI = 500
+# os 66 livros, na ordem da Bíblia: sequência de livros não pode pular nenhum volume
+BIBLIA = [b.replace("_", " ") for b in ("Gênesis Êxodo Levítico Números Deuteronômio Josué Juízes Rute 1_Samuel 2_Samuel 1_Reis 2_Reis 1_Crônicas 2_Crônicas Esdras "
+          "Neemias Ester Jó Salmos Provérbios Eclesiastes Cânticos Isaías Jeremias Lamentações Ezequiel Daniel Oseias Joel Amós Obadias "
+          "Jonas Miqueias Naum Habacuque Sofonias Ageu Zacarias Malaquias Mateus Marcos Lucas João Atos Romanos 1_Coríntios 2_Coríntios "
+          "Gálatas Efésios Filipenses Colossenses 1_Tessalonicenses 2_Tessalonicenses 1_Timóteo 2_Timóteo Tito Filemom Hebreus Tiago "
+          "1_Pedro 2_Pedro 1_João 2_João 3_João Judas Apocalipse").split()]
+SEM_NUMERO = {b.lstrip("123 ") for b in BIBLIA}
+assert len(BIBLIA) == 66
 erros, versos_nvi = [], set()
 palavras_nvi = palavras_total = 0
 
@@ -68,6 +76,8 @@ def questao(linha, onde, lic):
     elif tipo == "ord":
         q["itens"] = campos(c[1], ">")
         if not 3 <= len(q["itens"]) <= 6 or len(set(q["itens"])) != len(q["itens"]): falha("sequência inválida")
+        n = len(q["itens"])
+        if all(i.lstrip("123 ") in SEM_NUMERO for i in q["itens"]) and q["itens"] not in [BIBLIA[k:k + n] for k in range(67 - n)]: falha("a sequência pula ou troca livros da Bíblia")
     elif tipo == "par":
         q["pares"] = [campos(x, "=") for x in campos(c[1], "|")]
         if not 3 <= len(q["pares"]) <= 5 or any(len(x) != 2 for x in q["pares"]): falha("pares inválidos")
