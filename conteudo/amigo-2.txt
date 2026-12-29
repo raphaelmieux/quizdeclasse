@@ -22,6 +22,8 @@ O 2 Coloque os livros poéticos em ordem. :: Jó > Salmos > Provérbios > Eclesi
 O 2 Coloque os profetas maiores em ordem. :: Isaías > Jeremias > Lamentações > Ezequiel > Daniel :: São cinco livros.
 P 2 Ligue cada livro do Antigo Testamento ao seu grupo. {id:257f5a} :: Êxodo = Pentateuco | Rute = Históricos | Provérbios = Poéticos | Ezequiel = Profetas maiores | Jonas = Profetas menores :: Um livro de cada estante da biblioteca.
 ? 2 Quantos são os profetas menores? :: 12 | 5 | 7 | 10 :: De Oseias a Malaquias são doze.
+O 2 Coloque em ordem os seis primeiros profetas menores. :: Oseias > Joel > Amós > Obadias > Jonas > Miqueias :: Vêm logo depois de Daniel.
+O 2 Coloque em ordem os seis últimos profetas menores. :: Naum > Habacuque > Sofonias > Ageu > Zacarias > Malaquias :: Com eles, o Antigo Testamento chega a 39 livros.
 V 3 Os profetas menores são chamados assim porque são menos importantes. :: F :: O nome fala só do tamanho dos livros.
 ? 3 Qual destes NÃO é um profeta menor? :: Isaías | Amós | Jonas | Ageu :: Isaías é o primeiro dos profetas maiores.
 

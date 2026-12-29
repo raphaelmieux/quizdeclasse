@@ -15,6 +15,8 @@ Cada linha começa com uma letra que diz o que ela é. As partes são separadas 
 | `P` | Ligar pares | `P nível pergunta :: a = b \| c = d :: explicação` |
 | `Q` | Pistas | `Q nível pergunta :: pista / pista :: certa \| errada \| errada \| errada :: explicação` |
 
+Uma sequência tem de 3 a 8 itens e não pula nenhum no meio. Se a lista é maior (doze pedras, dez pragas), divida em partes seguidas e diga no enunciado qual parte é.
+
 Sequências de livros da Bíblia usam livros vizinhos na ordem dos 66, com todos os volumes (1 Samuel > 2 Samuel > 1 Reis). O montador recusa as que pulam algum.
 
 - Nível: 1 fácil, 2 médio, 3 difícil.

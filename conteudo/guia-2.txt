@@ -83,11 +83,11 @@ N Atos 13:47 :: Pois assim o Senhor nos ordenou: “Eu fiz de você uma luz para
 ? 2 Em Listra, o que aconteceu com o homem que nunca tinha andado, quando Paulo falou com ele? {id:7da165} :: Levantou e andou | Fugiu da cidade | Foi preso | Ficou rico :: Ele estava ouvindo Paulo com fé. :: Atos 14:8–10
 ? 2 O que a multidão de Listra pensou de Paulo e Barnabé? :: Que eram deuses | Que eram ladrões | Que eram reis | Que eram loucos :: Eles recusaram na hora. :: Atos 14:11–15
 V 2 Em Listra, a mesma multidão que aplaudiu depois apedrejou Paulo. :: V :: Aplauso muda rápido. :: Atos 14:19
-O 2 Coloque em ordem a primeira viagem de Paulo e Barnabé. {id:713241} :: A igreja ora e envia > Pregam em Chipre > Curam um homem em Listra > Voltam e animam as igrejas :: Missão também é voltar para cuidar. :: Atos 13–14
+O 2 Coloque em ordem a primeira viagem de Paulo e Barnabé. {id:713241} :: A igreja ora e envia os dois > Pregam em Chipre > Pregam em Antioquia da Pisídia e Icônio > Curam um homem em Listra > Pregam em Derbe > Voltam animando as igrejas :: Missão também é voltar para cuidar. :: Atos 13–14
 ? 3 Você foi muito elogiado por um projeto do clube. O que ensinam Paulo e Barnabé, elogiados em Listra? {id:9b6036} :: Agradecer e dar o crédito a Deus | Aceitar tudo como mérito próprio | Pedir um prêmio maior na próxima vez | Fingir que não gostou do elogio :: Elogio é bom. Trono é só de Deus.
 
 L at16 | Cantando à meia-noite | II.6 | Atos 16
-A Um pedido em sonho :: Paulo viu um homem da Macedônia pedindo ajuda. Foi assim que o evangelho entrou na Europa.
+A Um pedido à noite :: Numa visão, Paulo viu um homem da Macedônia pedindo ajuda. Foi assim que o evangelho entrou na Europa.
 A Canção na prisão :: Paulo e Silas apanharam, foram presos e, à meia-noite, cantavam.
 N Atos 16:31 :: Eles responderam: ― Creia no Senhor Jesus e serão salvos, você e os da sua casa.
 ? 1 O que Paulo e Silas faziam à meia-noite na prisão? :: Oravam e cantavam | Dormiam | Cavavam um túnel | Reclamavam :: Os outros presos ouviam. :: Atos 16:25
@@ -131,7 +131,7 @@ A Preso em Jerusalém :: Uma confusão no templo levou Paulo à prisão. Ele uso
 A Um sobrinho atento :: Um rapaz ouviu um plano para matar Paulo e avisou o comandante. Salvou o tio.
 ? 1 Quem avisou Paulo de um plano para matá-lo? :: O sobrinho | O irmão | Um soldado | Silas :: Coragem de jovem. :: Atos 23:16
 ? 1 Preso, Paulo se defendeu diante de várias autoridades. O que ele contava? {id:3a32d7} :: Como encontrou Jesus | Como fugiu de Damasco | Como fazia tendas | Como ficou famoso :: O testemunho dele era a própria vida. :: Atos 22:6–10; 26:12–18
-P 2 Ligue cada autoridade que ouviu Paulo à cena. {id:3c1209} :: Félix = Adiou a decisão | Festo = Disse que Paulo estava louco | Agripa = Quase se convenceu :: Três ouvintes, três desculpas. :: Atos 24:25; 26:24, 28
+P 2 Ligue cada autoridade que ouviu Paulo à cena. {id:3c1209} :: Félix = Adiou a decisão | Festo = Disse que Paulo estava louco | Agripa = Achou pouco tempo para virar cristão :: Três ouvintes, três desculpas. :: Atos 24:25; 26:24, 28
 ? 2 Paulo era cidadão romano. A quem pediu para ser julgado? {id:05b870} :: A César | A Herodes | A Pilatos | Ao Sinédrio :: Era direito de cidadão romano. :: Atos 25:11
 ? 2 Que língua Paulo usou para falar à multidão em Jerusalém? :: A dos judeus | A dos romanos | A dos egípcios | A dos persas :: Fizeram silêncio na hora. :: Atos 21:40
 ? 2 Diante do rei Agripa, o que Paulo desejou para todos que o ouviam? {id:d94639} :: Que fossem cristãos como ele | Que também ficassem presos | Que lhe dessem dinheiro | Que deixassem Roma :: “Menos estas algemas”, ele disse. :: Atos 26:29
@@ -198,7 +198,7 @@ A Seis peças :: Cinto, couraça, calçado, escudo, capacete e espada. E oraçã
 N Efésios 6:11 :: Vistam‑se de toda a armadura de Deus para poderem ficar firmes contra as ciladas do Diabo
 ? 1 Em Efésios 6, qual peça da armadura é a Palavra de Deus? {id:ba3952} :: A espada | O escudo | O capacete | O cinto :: A espada do Espírito. :: Efésios 6:17
 ? 1 Em Efésios 6, qual peça da armadura representa a fé? {id:013f5b} :: O escudo | A espada | O calçado | A couraça :: Apaga as flechas de fogo. :: Efésios 6:16
-? 3 Por que Paulo pede “toda” a armadura de Deus, e não só uma parte? :: O inimigo ataca por vários lados | A armadura é bonita completa | Cada peça serve num dia só | Os soldados cobravam por peça :: Verdade, fé, justiça e Palavra trabalham juntas. Uma falha deixa a gente aberto. :: Efésios 6:11–17
+? 3 Por que Paulo pede “toda” a armadura de Deus, e não só uma parte? :: O inimigo ataca por vários lados | A armadura é bonita completa | Cada peça serve num dia só | Os soldados cobravam por peça :: Verdade, justiça, evangelho, fé, salvação e Palavra trabalham juntas. Uma falha deixa a gente aberto. :: Efésios 6:11–17
 ? 2 Contra quem é a luta de Efésios 6? :: Forças do mal, não pessoas | Povos de outras terras | Vizinhos difíceis | Soldados romanos :: Gente não é o inimigo. :: Efésios 6:12
 ? 2 De quem devemos ser imitadores, segundo Efésios 5:1? :: De Deus | De Paulo | Dos anjos | Dos famosos :: Como filhos que copiam o pai. :: Efésios 5:1
 ? 2 Em Efésios 5, o que Paulo diz para fazer em vez de se embriagar? {id:139599} :: Encher-se do Espírito | Dormir bem cedo | Beber só na festa | Viajar com amigos :: E cantar com o coração. :: Efésios 5:18–19
@@ -229,7 +229,7 @@ N 2 Tessalonicenses 3:13 :: Quanto a vocês, irmãos, nunca se cansem de fazer o
 ? 2 Em 2 Tessalonicenses 3, alguns não queriam trabalhar. O que Paulo disse a eles? {id:84c8a6} :: Que também não comesse | Que mudasse de cidade | Que virasse pastor | Que esperasse sentado :: Ele falava de quem podia e não queria. :: 2 Tessalonicenses 3:10
 ? 2 Como virá o dia do Senhor para quem não espera? :: Como ladrão de noite | Como chuva de verão | Como festa marcada | Como trem atrasado :: Quem vive acordado não se assusta. :: 1 Tessalonicenses 5:2–6
 V 2 Os tessalonicenses deviam acreditar em qualquer boato sobre a volta de Jesus. :: F :: Paulo pediu que não se assustassem com boatos. :: 2 Tessalonicenses 2:1–2
-O 2 Coloque em ordem os fatos da volta de Jesus, como em 1 Tessalonicenses 4. {id:f1f9eb} :: Jesus desce do céu > Os mortos em Cristo ressuscitam > Os vivos se juntam a eles > Ficam para sempre com o Senhor :: “Consolem-se” com isso, diz Paulo. :: 1 Tessalonicenses 4:16–18
+O 2 Coloque em ordem os fatos da volta de Jesus, como em 1 Tessalonicenses 4. {id:f1f9eb} :: Jesus desce do céu > Os mortos em Cristo ressuscitam > Os vivos sobem junto com eles > Todos encontram o Senhor nos ares > Ficam para sempre com o Senhor :: “Consolem-se” com isso, diz Paulo. :: 1 Tessalonicenses 4:16–18
 ? 2 O que fazer com um ensino novo, segundo 1 Tessalonicenses 5:21? :: Examinar e ficar com o que é bom | Aceitar tudo sem perguntar nada | Recusar tudo só porque é novo | Esperar que os outros decidam :: Cabeça e fé juntas. :: 1 Tessalonicenses 5:21
 ? 3 Um amigo quer largar a escola porque “Jesus já vai voltar”. O que Paulo diria? :: Espere por Jesus estudando e servindo | Largue tudo e fique olhando o céu | Descubra a data primeiro e depois decida | Estude só se o mundo continuar igual :: Quem espera bem vive bem hoje. :: 2 Tessalonicenses 3:11–13
 
@@ -261,7 +261,7 @@ O 2 Um escravo fugiu da casa de Filemom. Coloque a história em ordem. {id:6af4c
 
 T cartasg3 | Fé que anda | montanha | Fé de Hebreus 11 | escudo
 L hb11 | Galeria da fé | II.6 | Hebreus 11
-A Gente que confiou :: Abel, Enoque, Noé, Abraão, Sara, Moisés, Raabe. Cada um acreditou em algo que ainda não via.
+A Gente que confiou :: Abel, Enoque, Noé, Abraão, Sara, Isaque, Jacó, José, Moisés, Raabe e outros. Cada um acreditou em algo que ainda não via.
 A Nem sempre foi fácil :: Uns venceram exércitos. Outros sofreram. Todos ficaram com Deus.
 N Hebreus 11:1 :: Ora, a fé é a confiança daquilo que esperamos e a certeza das coisas que não vemos.
 N Hebreus 11:6 :: Sem fé é impossível agradar a Deus, pois quem dele se aproxima precisa crer que ele existe e que recompensa aqueles que o buscam.
@@ -349,7 +349,7 @@ A Sem pânico :: A pergunta não é “que objeto é a marca?”, e sim “a que
 ? 2 Em Apocalipse 14, quantos estão com Jesus no monte Sião? {id:abb653} :: 144 mil | 666 | 12 mil | 7 mil :: Com o nome de Deus na testa. :: Apocalipse 14:1
 ? 2 O que os símbolos de Apocalipse 13 disputam com Deus? :: A adoração | O dinheiro | As cidades | O mar :: É o assunto dos capítulos 13 e 14. :: Apocalipse 13:4, 8
 V 2 Apocalipse 13 foi escrito para a gente apontar o dedo para os vizinhos. :: F :: Foi escrito para nos manter fiéis e com esperança.
-? 2 Que grande cena fecha Apocalipse 14? :: A colheita da Terra | O dilúvio | A torre de Babel | A Páscoa :: O trigo está maduro. :: Apocalipse 14:14–16
+? 2 Que grande cena fecha Apocalipse 14? :: A colheita da Terra | O dilúvio | A torre de Babel | A Páscoa :: A colheita está madura, e Jesus vem buscar o Seu povo. :: Apocalipse 14:14–20
 ? 2 Em Apocalipse 14, que cântico cantam os que estão com Jesus no monte Sião? {id:60c950} :: Um cântico novo | Um hino de guerra | Uma canção triste | Um canto de Roma :: Só eles podem aprender. :: Apocalipse 14:3
 ? 2 Em Apocalipse 14, os fiéis têm o nome de Deus na testa. O que isso significa? {id:5135ab} :: Pertencer a Ele de mente e coração | Ter uma tatuagem especial | Ser famoso em todo lugar | Usar um boné do clube :: É símbolo de fidelidade. :: Apocalipse 14:1
 ? 3 Circula um áudio dizendo que um cartão ou chip é a marca da besta. O que fazer? :: Não repassar e estudar o texto com calma | Mandar para todos, por garantia | Quebrar o celular e fugir para o mato | Brigar com quem usa cartão :: Boato espalha medo. A Bíblia traz esperança.
