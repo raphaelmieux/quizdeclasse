@@ -75,7 +75,7 @@ def questao(linha, onde, lic):
         q["certa"] = c[1] == "V"
     elif tipo == "ord":
         q["itens"] = campos(c[1], ">")
-        if not 3 <= len(q["itens"]) <= 6 or len(set(q["itens"])) != len(q["itens"]): falha("sequência inválida")
+        if not 3 <= len(q["itens"]) <= 8 or len(set(q["itens"])) != len(q["itens"]): falha("sequência inválida")
         n = len(q["itens"])
         if all(i.lstrip("123 ") in SEM_NUMERO for i in q["itens"]) and q["itens"] not in [BIBLIA[k:k + n] for k in range(67 - n)]: falha("a sequência pula ou troca livros da Bíblia")
     elif tipo == "par":

@@ -8,7 +8,7 @@ N 1 Timóteo 4:12 :: Ninguém o despreze pelo fato de você ser jovem, mas seja 
 ? 1 Que flor nasce na lama e continua limpa e bonita? {id:c671fb} :: O lírio do lago | O cravo do jardim | A rosa do deserto | O girassol do campo :: Raiz no lodo, flor pura. :: Caderno Excursionista, p. 21
 ? 1 Complete o que Paulo disse a Timóteo: “Ninguém o despreze pelo fato de você ser ____”. {id:941225} :: jovem | novo | tímido | pobre :: Paulo escreveu isso a Timóteo. :: 1 Timóteo 4:12 {NVI}
 ? 2 O que é autoconceito? :: A ideia que eu tenho de mim | A nota que os outros me dão | O número de amigos que tenho | A minha foto preferida :: Vale conferir se ela combina com o que Deus diz.
-? 2 Em que Paulo pediu que Timóteo fosse exemplo? {id:e34458} :: Palavra, amor, fé e pureza | Força, fama, sorte e dinheiro | Música, esporte, arte e dança | Notas, roupas, fotos e viagens :: Jovem também ensina pelo jeito de viver. :: 1 Timóteo 4:12
+? 2 Em que Paulo pediu que Timóteo fosse exemplo? {id:e34458} :: Palavra, procedimento, amor, fé e pureza | Força, fama, sorte, dinheiro e poder | Música, esporte, arte, dança e humor | Notas, roupas, fotos, viagens e jogos :: Jovem também ensina pelo jeito de viver. :: 1 Timóteo 4:12
 ? 2 Segundo 2 Coríntios 3:5, de onde vem a nossa capacidade? :: De Deus | Da idade | Da sorte | Dos elogios :: Isso tira o orgulho e também o medo. :: 2 Coríntios 3:5
 V 2 Humildade é achar que eu não sirvo para nada. :: F :: Humilde é quem conhece o próprio valor e não se acha melhor que os outros.
 ? 3 Uma amiga diz: “Na minha família ninguém dá certo, eu também não vou dar”. O que ensina o lírio, que nasce na lama? {id:633b5b} :: A origem não decide o futuro de ninguém | É melhor esconder de onde você veio | Só quem nasce em lugar bom floresce | Então nem adianta estudar tanto :: E se ela estiver muito triste, ajude a chamar um adulto de confiança.
@@ -21,7 +21,7 @@ N Provérbios 17:1 :: Melhor é um pedaço de pão seco com paz e tranquilidade 
 ? 2 A Regra Áurea vale também em casa. Qual cena mostra isso? :: Baixar o som porque o irmão estuda | Ajudar só quando ganho algo em troca | Usar o quarto da irmã sem pedir | Contar o segredo da mãe aos amigos :: Você também gostaria de silêncio para estudar. É tratar o outro como quer ser tratado. :: Mateus 7:12
 ? 1 Complete Provérbios 17:1: “Melhor é um pedaço de pão seco com ____ e tranquilidade”. {id:cb9112} :: paz | sal | mel | fome :: Casa boa é casa sem gritaria. :: Provérbios 17:1 {NVI}
 ? 3 Efésios 6 manda honrar pai e mãe. O que é honrar quando você discorda deles? :: Dizer o que pensa com respeito | Concordar com tudo e reclamar depois | Parar de falar com eles por uns dias | Fazer escondido o que eles não querem :: Honrar não é esconder o que sente: é falar com respeito e ouvir. :: Efésios 6:1–3
-? 2 Em Efésios 6, o que Paulo pede aos pais? {id:b8690c} :: Que não irritem os filhos | Que deem tudo o que pedem | Que nunca digam não | Que trabalhem sem parar :: O respeito vai nos dois sentidos. :: Colossenses 3:21
+? 2 Em Efésios 6, o que Paulo pede aos pais? {id:b8690c} :: Que não irritem os filhos | Que deem tudo o que pedem | Que nunca digam não | Que trabalhem sem parar :: O respeito vai nos dois sentidos. :: Efésios 6:4; Colossenses 3:21
 ? 2 Segundo Provérbios 10:19, quem fala demais: {id:13efb3} :: acaba errando | fica mais sábio | ganha amigos | aprende rápido :: Às vezes, o silêncio salva a noite. :: Provérbios 10:19
 P 2 Na conversa em família, troque cada frase ruim pela boa. {id:76be51} :: “Você nunca me ouve!” = “Posso explicar o meu lado?” | “Já vou!”, sem ir = “Termino em cinco minutos” | “Foi ele!” = “Eu errei, desculpe” | “Não enche!” = “Preciso de um tempinho” :: Mesma ideia, outro efeito.
 ? 3 Sua mãe negou o passeio, e você está com raiva. O que ajuda mais? :: Respirar, ouvir o motivo e propor outra data | Bater a porta e ficar sem falar com ela | Ir escondido e contar só no dia seguinte | Pedir ao pai sem dizer que ela negou :: Verdade e respeito abrem portas.
@@ -127,7 +127,7 @@ N Hebreus 10:24 :: Importemo-nos uns com os outros para nos incentivarmos ao amo
 V 1 Para visitar alguém, basta aparecer sem avisar os pais nem a pessoa. :: F :: Combine antes e vá com um adulto ou com o grupo.
 ? 3 Uma enchente atingiu um bairro perto. Como um clube ajuda bem? :: Seguindo a Defesa Civil e arrecadando o que ela pede | Entrando na água para procurar gente presa | Levando qualquer roupa velha, sem separar | Indo tirar fotos para mostrar no culto :: Ajuda organizada chega melhor. Resgate é com os bombeiros.
 
-L borboleta | Lagarta, casulo, asas | VII.1 | Caderno Excursionista, p. 35–36; João 3
+L borboleta | Lagarta, crisálida, asas | VII.1 | Caderno Excursionista, p. 35–36; João 3
 A Quatro fases :: Ovo, lagarta, pupa e adulta. A pupa da borboleta se chama crisálida.
 A E Nicodemos :: Jesus disse que é preciso nascer de novo. A lagarta não vira borboleta colando asas. Ela é transformada.
 N 2 Coríntios 5:17 :: Portanto, se alguém está em Cristo, é uma nova criação. As coisas antigas já passaram; eis que se fizeram novas!
@@ -297,7 +297,7 @@ A Exemplos jovens :: José, Daniel e João venceram pela convivência diária co
 A O figurino certo :: A armadura de Efésios 6: verdade, justiça, paz, fé, salvação e a Palavra.
 A Ler faz pensar :: O livro defende a leitura, e a Bíblia em primeiro lugar.
 ? 1 Nos Bastidores da Mídia fala de um “figurino adequado” para vencer. Que roupa é essa? {id:ca6207} :: A armadura de Deus | O uniforme de gala | A túnica de José | O manto de Elias :: Peças que não saem de moda. :: Nos Bastidores da Mídia, cap. 12
-P 2 Ligue cada peça da armadura de Deus ao que ela representa. {id:14ddf2} :: Cinto = Verdade | Couraça = Justiça | Escudo = Fé | Espada = Palavra de Deus :: E o capacete é a salvação. :: Efésios 6:14–17
+P 2 Ligue cada peça da armadura de Deus ao que ela representa. {id:14ddf2} :: Cinto = Verdade | Couraça = Justiça | Escudo = Fé | Capacete = Salvação | Espada = Palavra de Deus :: E os pés vão calçados com o evangelho da paz. :: Efésios 6:14–17
 ? 3 Daniel vivia ocupado no palácio e, mesmo assim, orava três vezes por dia. O que isso ensina a quem vive no celular? :: Tempo com Deus se marca e se protege | Quem é ocupado não precisa orar | Só dá para orar num palácio | Orar é para quem não tem celular :: Daniel tinha hora certa e lugar certo. O que é importante ganha lugar na agenda. :: Daniel 6:10
 ? 2 Segundo Nos Bastidores da Mídia, como João deixou de ser “filho do trovão”? {id:d5539a} :: Convivendo com Jesus | Morando sozinho numa ilha | Aprendendo a pescar melhor | Estudando em Roma :: A gente fica parecido com quem convive. :: Nos Bastidores da Mídia, cap. 11
 ? 2 Nos Bastidores da Mídia imagina uma reunião dos inimigos de Deus. Qual é a arma mais usada contra os cristãos? {id:a383a7} :: Roubar o tempo deles | Quebrar suas Bíblias | Fechar as igrejas | Mudar o nome deles :: Sem tempo com Jesus, a fé enfraquece. :: Nos Bastidores da Mídia, cap. 11

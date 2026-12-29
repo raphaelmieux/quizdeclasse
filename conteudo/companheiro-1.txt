@@ -49,7 +49,7 @@ P 2 Ligue a situação ao mandamento. :: Inventar uma mentira sobre o colega = N
 V 2 Guardar os mandamentos compra a nossa salvação. :: F :: A salvação é presente de Jesus. Obedecemos por amor. :: Efésios 2:8–10
 ? 3 A Lei de Deus parece um espelho. Por quê? {id:b1a375} :: Mostra o que está errado, mas quem limpa é Jesus | Mostra o que está errado e limpa tudo sozinha | Mostra só os erros das outras pessoas | Mostra como ficar mais bonito que os outros :: Sem o espelho, a gente nem percebe que precisa de Jesus. :: Efésios 2:8–10
 Q 2 Que mandamento sou eu? :: Protejo o que é dos outros. / Vale também para jogo pirata. / Sou o oitavo. :: Não furtar | Não matar | Não cobiçar | Não dar falso testemunho :: Pegar o que não é seu quebra o oitavo mandamento, mesmo pela internet.
-O 3 Desafio: coloque estes mandamentos em ordem, do menor número para o maior. {id:ae8da5} :: Não adorar imagens > Lembrar do sábado > Não matar > Não furtar > Não cobiçar :: São o 2º, o 4º, o 6º, o 8º e o 10º.
+O 3 Desafio: coloque estes seis mandamentos em ordem, do 3º ao 8º. {id:ae8da5} :: Não usar o nome de Deus em vão > Lembrar do sábado > Honrar pai e mãe > Não matar > Não adulterar > Não furtar :: Antes deles vêm dois, e depois deles vêm mais dois.
 
 T novot | O Novo Testamento | cidade | Mestre dos 27 | livro
 L nt1 | Evangelhos e Atos | II.1 | Caderno Companheiro, p. 7 e 9
@@ -69,7 +69,7 @@ L nt2 | Cartas de Paulo | II.1 | Caderno Companheiro, p. 9
 A O que é uma epístola :: Epístola é carta. As igrejas liam as cartas em voz alta para aprender e se animar.
 A Cartas para igrejas :: Romanos, 1 Coríntios, 2 Coríntios, Gálatas, Efésios, Filipenses, Colossenses, 1 Tessalonicenses e 2 Tessalonicenses.
 A Cartas para pessoas :: 1 Timóteo, 2 Timóteo, Tito e Filemom. São nomes de gente!
-? 1 Muitos livros do Novo Testamento são chamados de epístolas. O que quer dizer epístola? {id:26f40d} :: Carta | Canção | Oração | Lista :: Quase todo o Novo Testamento foi escrito em forma de carta.
+? 1 Muitos livros do Novo Testamento são chamados de epístolas. O que quer dizer epístola? {id:26f40d} :: Carta | Canção | Oração | Lista :: Dos 27 livros do Novo Testamento, 21 são cartas.
 ? 1 Qual livro vem logo depois de Atos dos Apóstolos? {id:17aba3} :: Romanos | Gálatas | Tiago | Hebreus :: Romanos abre as cartas.
 O 2 Coloque em ordem as seis primeiras cartas de Paulo na Bíblia. {id:9812ff} :: Romanos > 1 Coríntios > 2 Coríntios > Gálatas > Efésios > Filipenses :: Logo depois vem Colossenses.
 O 3 Estas cartas de Paulo vêm uma depois da outra na Bíblia. Coloque em ordem. :: Colossenses > 1 Tessalonicenses > 2 Tessalonicenses > 1 Timóteo > 2 Timóteo > Tito :: Logo depois vem Filemom.

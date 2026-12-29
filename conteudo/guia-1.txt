@@ -99,7 +99,7 @@ N Apocalipse 3:20 :: Eis que estou à porta e bato. Se alguém ouvir a minha voz
 ? 2 Das igrejas do Apocalipse, qual tinha fama de viva, mas estava morta? {id:a9dd6e} :: Sardes | Esmirna | Tiatira | Filadélfia :: Aparência não é vida. :: Apocalipse 3:1
 ? 2 Na carta do Apocalipse, o que Jesus elogia na igreja de Filadélfia? {id:cd9e19} :: Guardou a palavra com pouca força | Construiu um templo enorme | Tinha soldados corajosos | Era a cidade mais rica da Ásia :: Pouca força e muita fidelidade. :: Apocalipse 3:8
 P 2 Jesus ofereceu remédios a Laodiceia. Ligue cada um ao que ele resolve. {id:876887} :: Ouro refinado = Pobreza | Vestes brancas = Nudez | Colírio = Cegueira :: Jesus oferece tudo o que faltava. :: Apocalipse 3:17–18
-O 2 Coloque estas seis igrejas na ordem das cartas do Apocalipse. {id:51f417} :: Éfeso > Esmirna > Pérgamo > Tiatira > Sardes > Laodiceia :: Filadélfia fica entre as duas últimas. :: Apocalipse 1:11
+O 2 Coloque as sete igrejas na ordem das cartas do Apocalipse. {id:51f417} :: Éfeso > Esmirna > Pérgamo > Tiatira > Sardes > Filadélfia > Laodiceia :: Jesus mandou João escrever às sete, nesta ordem. :: Apocalipse 1:11
 V 2 A carta a Laodiceia, a mais dura, termina com Jesus prometendo um lugar no trono. {id:088617} :: V :: Até Laodiceia pode vencer! :: Apocalipse 3:21
 ? 3 Você vai à igreja por costume, sem vontade, e acha que está ótimo. Que passo a carta a Laodiceia pede? :: Reconhecer e abrir a porta a Jesus | Fingir animação durante os hinos | Deixar de ir até a vontade voltar | Comparar-se com quem está pior :: Ele já está à porta. :: Apocalipse 3:19–20
 
@@ -111,7 +111,8 @@ A A lista :: Jaspe, safira, calcedônia, esmeralda, sardônio, sárdio, crisóli
 ? 2 Na lista de pedras da Nova Jerusalém, qual é a primeira? {id:5c3b2a} :: Jaspe | Ametista | Topázio | Jacinto :: O próprio muro também é de jaspe. :: Apocalipse 21:18–19
 ? 2 Na lista de pedras da Nova Jerusalém, qual é a última? {id:b12b3b} :: Ametista | Safira | Jaspe | Berilo :: Ela fecha a dúzia. :: Apocalipse 21:20
 O 2 Coloque em ordem as quatro primeiras pedras da Nova Jerusalém. {id:c96ea9} :: Jaspe > Safira > Calcedônia > Esmeralda :: Decore de quatro em quatro. :: Apocalipse 21:19
-O 2 Coloque em ordem as quatro últimas pedras da Nova Jerusalém. {id:245c9b} :: Topázio > Crisópraso > Jacinto > Ametista :: Falta pouco para completar as doze! :: Apocalipse 21:20
+O 2 Coloque em ordem as quatro pedras do meio da Nova Jerusalém, da 5ª à 8ª. :: Sardônio > Sárdio > Crisólito > Berilo :: Agora só faltam quatro. :: Apocalipse 21:20
+O 2 Coloque em ordem as quatro últimas pedras da Nova Jerusalém. {id:245c9b} :: Topázio > Crisópraso > Jacinto > Ametista :: Com elas, as doze estão completas! :: Apocalipse 21:20
 ? 2 De que são feitas as portas da Nova Jerusalém? {id:5bd597} :: Pérolas | Ouro | Prata | Bronze :: Cada porta é uma pérola só. :: Apocalipse 21:21
 V 2 As pedras da Nova Jerusalém formam uma lista idêntica à do peitoral do sumo sacerdote. {id:4b6df0} :: F :: As do peitoral lembram as doze tribos. As da cidade, os doze apóstolos. :: Êxodo 28:21
 ? 3 Por que decorar as pedras não é o mais importante na visão da Nova Jerusalém? {id:6911e5} :: Porque o melhor da cidade é Deus morar com a gente | Porque a lista muda em cada Bíblia e não vale nada | Porque a cidade é só um conto antigo de João | Porque ninguém vai conseguir entrar nela :: Pedras lindas, presença melhor ainda. :: Apocalipse 21:3
@@ -255,7 +256,7 @@ Q 2 Que móvel do santuário sou eu? {id:32398b} :: Ficava no Lugar Santo / Tinh
 
 L sant3 | O Dia da Expiação | II.4 | Caderno Guia, p. 16; Levítico 16
 A Uma vez por ano :: Nesse dia, o santuário era purificado e o povo pensava na vida com Deus.
-A Dois bodes :: Um era oferecido ao Senhor. O outro era levado para longe, no deserto.
+A Dois bodes :: Um era oferecido ao Senhor. O outro era levado vivo ao deserto. Os adventistas entendem que ele representa Satanás, que no fim responderá pelo mal que causou.
 N Salmos 103:12 :: como o oriente está longe do ocidente, assim ele afasta para longe de nós as nossas transgressões.
 ? 1 Quantas vezes por ano o sumo sacerdote entrava no Lugar Santíssimo? :: Uma | Sete | Doze | Todo sábado :: Era o Dia da Expiação. :: Hebreus 9:7
 ? 1 No Dia da Expiação, quantos bodes eram usados no ritual do povo? {id:5544f8} :: Dois | Um | Sete | Dez :: Cada um tinha um papel. :: Levítico 16:7–10
@@ -263,7 +264,7 @@ N Salmos 103:12 :: como o oriente está longe do ocidente, assim ele afasta para
 ? 2 Complete o Salmo 103:12: “como o oriente está longe do ____, assim ele afasta para longe de nós as nossas transgressões”. {id:8e6557} :: ocidente | templo | deserto | mar :: Essa distância não acaba nunca. :: Salmos 103:12 {NVI}
 ? 2 No Dia da Expiação, que roupa o sumo sacerdote usava para entrar no Santíssimo? {id:a241ba} :: Linho branco simples | Armadura de bronze | Manto de rei | Pele de ovelha :: Branco fala de pureza. :: Levítico 16:4
 V 2 O Dia da Expiação era um dia comum de trabalho. :: F :: O povo parava tudo e se voltava para Deus. :: Levítico 16:29–31
-O 2 Coloque em ordem o que acontecia no Dia da Expiação. {id:6d2064} :: O sacerdote veste o linho > Um bode é oferecido > O sangue é levado ao Santíssimo > O outro bode vai ao deserto :: Perdão e limpeza completa. :: Levítico 16:4–22
+O 2 Coloque em ordem o que acontecia no Dia da Expiação. {id:6d2064} :: O sumo sacerdote veste o linho > Oferece um novilho por si mesmo > Oferece um bode pelo povo > Leva o sangue do bode ao Santíssimo > O outro bode vai ao deserto :: Perdão e limpeza completa. :: Levítico 16:4–22
 ? 3 Você já confessou um erro a Deus e continua se castigando. O que ensina o segundo bode do Dia da Expiação? {id:e15450} :: O pecado perdoado foi levado embora | O pecado volta todo ano para cobrar | É preciso pagar o erro com sofrimento | Deus perdoa, mas anota para depois :: Ele não guarda para jogar na sua cara. :: Salmos 103:12
 
 L sant4 | As roupas do sacerdote | II.4 | Caderno Guia, p. 17; Êxodo 28

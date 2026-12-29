@@ -153,7 +153,7 @@ N João 11:25 :: Eu sou a ressurreição e a vida. Aquele que crê em mim, ainda
 ? 2 O que corre do trono de Deus, em Apocalipse 22? :: O rio da água da vida | Um rio de fogo e ouro | Um vento muito forte | Uma estrada de prata :: Claro como cristal. :: Apocalipse 22:1
 ? 2 Que árvore do Éden aparece de novo na nova Terra? :: A árvore da vida | A figueira brava | A videira de Noé | O cedro do Líbano :: Dá fruto todos os meses. :: Apocalipse 22:2
 ? 2 Por que a Nova Jerusalém não precisa de Sol? {id:4d79aa} :: A glória de Deus a ilumina | Lá nunca é preciso enxergar | O Sol foi para outro lugar | Ela tem milhares de lâmpadas :: E o Cordeiro é a sua lâmpada. :: Apocalipse 21:23
-O 2 Coloque em ordem o que vem depois da volta de Jesus, como os adventistas entendem. {id:047044} :: Jesus volta > Os salvos vão para o Céu > Passam mil anos > A cidade santa desce > A Terra é feita nova :: E a história boa não acaba mais.
+O 2 Coloque em ordem o que vem depois da volta de Jesus, como os adventistas entendem. {id:047044} :: Jesus volta > Os salvos vão para o Céu > Passam mil anos > A cidade santa desce > O mal é destruído > A Terra é feita nova :: E a história boa não acaba mais. :: Apocalipse 20–21
 V 1 Na nova Terra, a morte continua existindo. :: F :: Não haverá mais morte, nem choro, nem dor. :: Apocalipse 21:4
 ? 3 Se a Terra vai ser renovada, vale a pena cuidar dela hoje? :: Sim, Deus nos deu essa tarefa e não a tirou | Não, porque tudo vai ser trocado mesmo | Só se alguém estiver olhando a gente | Só os cientistas precisam pensar nisso :: Quem ama o Criador cuida do que é dEle. :: Gênesis 2:15
 
@@ -163,7 +163,7 @@ A Desde a criação :: Deus descansou, abençoou e separou o sétimo dia. Isso f
 A Sinal :: Como uma aliança no dedo, o sábado lembra de quem a gente é.
 N Ezequiel 20:20 :: Santifiquem os meus sábados, para que eles sejam um sinal entre nós. Então, vocês saberão que eu sou o SENHOR, o seu Deus
 ? 2 Por que Deus descansou no sétimo dia, se Ele não Se cansa? :: Para celebrar e dar o exemplo | Porque faltava criar as estrelas | Para esperar Adão trabalhar | Porque a noite tinha chegado :: Ele parou para aproveitar a obra pronta com o ser humano, e nos convida a fazer o mesmo. :: Gênesis 2:2–3
-? 1 Complete o que Deus disse dos sábados em Ezequiel 20:12: “para que eles sejam um ____ entre nós”. {id:bf0b08} :: sinal | peso | segredo | muro :: Sinal de que pertencemos a Deus. :: Ezequiel 20:20 {NVI}
+? 1 Complete o que Deus disse dos sábados em Ezequiel 20:20: “para que eles sejam um ____ entre nós”. {id:bf0b08} :: sinal | peso | segredo | muro :: Sinal de que pertencemos a Deus. :: Ezequiel 20:20 {NVI}
 ? 2 Em Gênesis 2, Deus fez três coisas com o sétimo dia. Quais? {id:fc0f61} :: Descansou, abençoou e santificou | Criou o Sol, a Lua e as estrelas | Escondeu, mudou e marcou | Deu a Israel e a mais ninguém :: Três ações para um dia só. :: Gênesis 2:2–3
 ? 2 No deserto, como o maná ensinou Israel sobre o sábado? {id:61698d} :: Vinha dobrado no sexto dia | Só caía durante o sábado | Tinha outra cor no sábado | Vinha pela metade na sexta :: E no sábado não caía. :: Êxodo 16:22–26
 P 2 Ligue o texto à lição sobre o sábado. :: Gênesis 2:2–3 = Origem na criação | Êxodo 16 = Maná em dobro na sexta | Ezequiel 20:20 = Sinal entre Deus e o povo | Isaías 66:23 = Adoração na nova Terra :: Do começo ao fim da Bíblia.
@@ -239,7 +239,7 @@ A A cruz :: Pilatos lavou as mãos. Soldados puseram em Jesus uma coroa de espin
 A O túmulo vazio :: No primeiro dia da semana, um anjo rolou a pedra e deu a melhor notícia.
 N Mateus 28:6 :: Ele não está aqui; ressuscitou, como tinha dito. Venham e vejam o lugar onde ele jazia.
 ? 1 No julgamento de Jesus, quem lavou as mãos diante da multidão? {id:1dc20a} :: Pilatos | Caifás | Herodes | Barrabás :: Lavar as mãos não lavou a culpa. :: Mateus 27:24
-? 1 Complete o que o anjo disse no túmulo: “Ele não está aqui; ____, como tinha dito”. {id:5d51ba} :: ressuscitou | fugiu | dormiu | partiu :: Três dias depois, tudo mudou. :: Mateus 28:6 {NVI}
+? 1 Complete o que o anjo disse no túmulo: “Ele não está aqui; ____, como tinha dito”. {id:5d51ba} :: ressuscitou | fugiu | dormiu | partiu :: No terceiro dia, tudo mudou. :: Mateus 28:6 {NVI}
 ? 2 Quem ajudou a carregar a cruz de Jesus? :: Simão, de Cirene | José, de Arimateia | Pedro, da Galileia | Lázaro, de Betânia :: Ele vinha de longe e entrou na história. :: Mateus 27:32
 ? 2 O que se rasgou no Templo quando Jesus morreu? :: O véu | O teto | O altar | O livro da Lei :: De alto a baixo. O caminho até Deus estava aberto. :: Mateus 27:51
 ? 2 Quem deu o próprio túmulo para Jesus? :: José de Arimateia | Nicodemos | Simão Pedro | O centurião :: Um homem rico e corajoso. :: Mateus 27:57–60

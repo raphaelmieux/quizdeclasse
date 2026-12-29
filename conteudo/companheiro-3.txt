@@ -168,7 +168,7 @@ A Orientar-se pelo sol :: Aponte o braço direito para onde o sol nasce: à fren
 ? 1 Quantos são os pontos cardeais? :: 4 | 8 | 2 | 6 :: Norte, Sul, Leste e Oeste.
 ? 2 Qual ponto fica entre o norte e o leste? :: Nordeste | Noroeste | Sudeste | Sudoeste :: NE é a sigla.
 ? 2 Você aponta o braço direito para o nascer do sol. O que está à sua frente? {id:d6f82d} :: Norte | Sul | Oeste | Leste :: Atrás fica o sul.
-O 2 Coloque os pontos da rosa dos ventos no sentido do relógio, começando do norte. {id:fa3ce6} :: Norte > Nordeste > Leste > Sudeste > Sul > Sudoeste :: Depois viriam oeste e noroeste.
+O 2 Coloque os oito pontos da rosa dos ventos no sentido do relógio, começando do norte. {id:fa3ce6} :: Norte > Nordeste > Leste > Sudeste > Sul > Sudoeste > Oeste > Noroeste :: Depois do noroeste, a volta se completa no norte.
 ? 2 No Brasil, às 3 horas da tarde, o sol está perto de qual ponto? {id:2d71d5} :: Noroeste | Nordeste | Sudeste | Leste :: Às 9 horas, nordeste. Ao meio-dia, norte. À tarde ele vai para o oeste.
 P 2 Ligue cada sigla ao ponto da rosa dos ventos. {id:2ae9c4} :: NE = Nordeste | SE = Sudeste | SO = Sudoeste | NO = Noroeste :: Os colaterais ficam no meio dos cardeais.
 ? 3 Que constelação ajuda a achar o sul à noite? :: Cruzeiro do Sul | Órion | Escorpião | Touro :: Ela aparece até na bandeira do Brasil.

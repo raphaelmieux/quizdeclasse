@@ -49,7 +49,7 @@ N Gênesis 2:3 :: Então, Deus abençoou o sétimo dia e o santificou, porque fo
 ? 1 O que Deus criou no primeiro dia? :: A luz | As plantas | O sol e a lua | As aves :: No primeiro dia Deus disse que houvesse luz. O sol só veio no quarto dia!
 ? 1 Em que dia Deus criou os peixes e as aves? :: Quinto dia | Segundo dia | Quarto dia | Sexto dia :: No quinto dia, água e céu ganharam vida.
 ? 1 O que Deus fez no sétimo dia? :: Descansou e abençoou o dia | Criou o ser humano | Separou as águas | Criou as estrelas :: Deus descansou, abençoou e santificou o sétimo dia, o sábado.
-O 2 Coloque a Criação em ordem. :: Luz > Céu separando as águas > Terra seca e plantas > Sol, lua e estrelas > Peixes e aves > Animais da terra e ser humano :: Do dia 1 ao dia 6, cada coisa no seu lugar.
+O 2 Coloque a semana da Criação em ordem. {id:9b7c80} :: Luz > Céu separando as águas > Terra seca e plantas > Sol, lua e estrelas > Peixes e aves > Animais da terra e ser humano > Descanso do sábado :: Do dia 1 ao dia 7. A semana da Criação termina com o sábado. :: Gênesis 1:1–2:3
 P 2 Ligue o dia ao que foi criado. :: Dia 1 = Luz | Dia 3 = Plantas | Dia 4 = Sol, lua e estrelas | Dia 6 = Ser humano :: Repare: primeiro Deus preparou os lugares e depois os encheu.
 V 2 As plantas foram criadas antes do sol. :: V :: Plantas no terceiro dia; sol, lua e estrelas no quarto.
 ? 2 À imagem de quem o ser humano foi criado? :: De Deus | Dos anjos | Dos animais | Das estrelas :: Gênesis 1:27 conta que Deus criou homem e mulher à Sua imagem.
@@ -61,12 +61,12 @@ A A escolha errada :: A serpente mentiu. O casal comeu o fruto proibido e se esc
 A Caim e Abel :: Abel cuidava de ovelhas; Caim plantava. Com raiva, Caim matou o irmão, mesmo depois de Deus avisar.
 ? 1 Do que Deus formou Adão? :: Do pó da terra | De uma costela | Da água | Da luz :: Deus formou o homem do pó e soprou nele o fôlego de vida. :: Gênesis 2:7
 ? 1 Quem enganou Eva no jardim do Éden? {id:44752a} :: A serpente | Caim | Um leão | Um querubim :: A serpente contradisse o que Deus tinha dito. :: Gênesis 3
-? 2 Depois de comer o fruto proibido, o que Adão e Eva fizeram? {id:e2e8c2} :: Escondeu-se de Deus | Plantou outra árvore | Fugiu para o Egito | Construiu uma casa :: Eles perceberam que estavam nus, fizeram roupas de folhas e se esconderam. :: Gênesis 3
+? 2 Depois de comer o fruto proibido, o que Adão e Eva fizeram? {id:e2e8c2} :: Esconderam-se de Deus | Plantaram outra árvore | Fugiram para o Egito | Construíram uma casa :: Eles perceberam que estavam nus, fizeram roupas de folhas e se esconderam. :: Gênesis 3
 V 2 A Bíblia diz que o fruto proibido era uma maçã. :: F :: A Bíblia fala só em “fruto”. Ela não diz qual era. :: Gênesis 3
 ? 2 Qual era o trabalho de Abel? :: Cuidar de ovelhas | Cultivar a terra | Construir barcos | Vender tecidos :: Abel era pastor; Caim era lavrador. :: Gênesis 4:2
 ? 2 O que Deus fez antes de Caim atacar Abel? :: Avisou Caim do perigo | Mandou Abel embora | Escondeu Abel | Ficou em silêncio :: Deus falou com Caim e o avisou para dominar o pecado. :: Gênesis 4:6–7
 ? 3 Quando Adão e Eva saíram do jardim, quem ficou guardando o caminho da árvore da vida? {id:83c979} :: Querubins | Noé e os filhos | Leões | Caim :: Quando o casal saiu do jardim, querubins guardaram o caminho. :: Gênesis 3:24
-O 2 Coloque em ordem o que aconteceu com Adão e Eva no jardim. {id:ae89b4} :: Deus forma Adão > Deus faz a mulher > O casal come o fruto > Saem do jardim > Caim mata Abel :: A história vai do jardim perfeito até a dor do primeiro crime.
+O 2 Coloque em ordem o começo da história de Adão e Eva. {id:ae89b4} :: Deus forma Adão > Deus faz a mulher > O casal come o fruto > Saem do jardim > Caim mata Abel :: A história vai do jardim perfeito até a dor do primeiro crime.
 
 L diluvio | Noé e Babel | II.6 | Gênesis 6–9 e 11
 A Um barco gigante :: O mundo estava cheio de violência. Deus mandou Noé construir a arca e salvou a família dele e os animais.
@@ -86,7 +86,7 @@ T patriarcas | Os patriarcas | deserto | Amigo das Promessas | estrela
 L abraao | Abraão | II.6 | Gênesis 12–22
 A O chamado :: Deus pediu que Abrão deixasse sua terra. Prometeu fazer dele uma grande nação e abençoar todas as famílias por meio dele.
 A Promessa e nome novo :: Abrão virou Abraão, e Sarai virou Sara. Já idosos, eles tiveram Isaque, o filho da promessa.
-A A prova :: No monte Moriá, Abraão mostrou que confiava em Deus. Um anjo o impediu, e Deus deu um carneiro no lugar de Isaque.
+A A prova :: Num monte da região de Moriá, Abraão mostrou que confiava em Deus. Um anjo o impediu, e Deus deu um carneiro no lugar de Isaque.
 ? 1 Que nome Abraão tinha antes de Deus dar a ele um nome novo? {id:1b2da5} :: Abrão | Adão | Arão | Absalão :: Deus mudou Abrão para Abraão quando fez a aliança. :: Gênesis 17:5
 ? 1 Como se chamava o sobrinho de Abraão? :: Ló | Labão | Ismael | Esaú :: Ló viajou com Abraão e depois escolheu morar perto do Jordão. :: Gênesis 12–13
 ? 2 Deus disse que os descendentes de Abraão seriam como o quê? :: As estrelas do céu | As folhas da oliveira | Os peixes do Nilo | As pedras do altar :: Abraão olhou o céu estrelado e creu na promessa. :: Gênesis 15:5
@@ -118,7 +118,7 @@ N Gênesis 50:20 :: Vocês planejaram o mal contra mim, mas Deus o planejou para
 ? 2 Quem esqueceu José na prisão por dois anos? :: O copeiro | O padeiro | Potifar | Rúben :: O copeiro voltou ao trabalho e só lembrou quando o faraó sonhou. :: Gênesis 40:23; 41:1
 ? 2 O que as vacas magras do sonho significavam? :: Sete anos de fome | Sete guerras | Sete irmãos | Sete anos de festa :: Depois da fartura viriam sete anos de fome. José mandou guardar alimento. :: Gênesis 41
 ? 2 No Egito, quem se ofereceu para ficar preso no lugar do irmão Benjamim? {id:6dd3e8} :: Judá | Rúben | Simeão | Levi :: Judá mostrou que tinha mudado de verdade. :: Gênesis 44:33
-O 2 Coloque a vida de José em ordem. :: Ganha a túnica > É vendido pelos irmãos > Vai para a prisão > Explica o sonho do faraó > Perdoa os irmãos :: Do poço ao palácio, Deus estava com ele. :: Gênesis 37–45
+O 2 Coloque a vida de José em ordem. {id:417231} :: Ganha a túnica > É vendido pelos irmãos > Vai para a prisão > Explica os sonhos do faraó > Governa o Egito > Perdoa os irmãos :: Do poço ao palácio, Deus estava com ele. :: Gênesis 37–45
 ? 3 O que José disse aos irmãos depois da morte do pai? :: Que Deus tinha transformado o mal em bem | Que eles seriam presos | Que voltassem para Canaã | Que esquecessem o passado sem falar :: José perdoou porque enxergou a mão de Deus na história. :: Gênesis 50:20
 P 2 Ligue o personagem à história de José. :: Potifar = Comprou José no Egito | Jacó = Deu a túnica | Benjamim = Irmão mais novo | Copeiro = Teve o sonho explicado na prisão :: Cada um fez parte do caminho de José. :: Gênesis 37–45
 

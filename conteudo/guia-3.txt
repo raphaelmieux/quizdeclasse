@@ -138,7 +138,7 @@ A Prato equilibrado :: Variedade e cor. Nenhum alimento faz tudo sozinho.
 P 2 Ligue cada grupo de alimentos ao exemplo. {id:d6310c} :: Energéticos = Batata e aveia | Construtores = Feijão e ovo | Reguladores = Frutas e verduras :: Chame os três times.
 ? 2 No prato colorido, para que servem os alimentos reguladores, como frutas e verduras? :: Ajudar o corpo a funcionar bem | Dar toda a energia do dia | Trocar o lugar da água | Fazer dormir depois do almoço :: Eles têm vitaminas, minerais e fibras, que protegem e organizam o corpo.
 ? 2 Que dupla brasileira combina bem as proteínas? :: Arroz e feijão | Pão e manteiga | Café e açúcar | Batata e óleo :: Um completa o outro.
-P 2 Ligue cada tipo de alimentação ao que ela inclui. {id:7b7dfc} :: Ovolactovegetariana = Ovos e leite | Ovovegetariana = Ovos, sem leite | Vegetariana estrita = Só alimentos vegetais :: Todas pedem planejamento.
+P 2 Ligue cada tipo de alimentação ao que ela inclui. {id:7b7dfc} :: Ovolactovegetariana = Ovos e leite | Lactovegetariana = Leite, sem ovos | Ovovegetariana = Ovos, sem leite | Vegetariana estrita = Só alimentos vegetais :: Todas pedem planejamento.
 ? 2 Que vitamina pede atenção especial de quem não come nada de origem animal? :: B12 | C | K | A :: É preciso ter uma fonte confiável, com orientação.
 V 2 Cortar refeições por conta própria é um bom jeito de cuidar do corpo na adolescência. :: F :: Você está crescendo. Mudança grande se faz com a família e um profissional.
 ? 3 Você vai planejar o cardápio de dois dias do acampamento. O que não pode faltar? :: Os três grupos, água e atenção às alergias | Só o que é mais rápido de abrir | Muito doce para dar energia | Só o prato preferido do líder :: Pergunte antes quem tem alergia.
@@ -297,7 +297,7 @@ A Dono é Deus :: Nós cuidamos do que é dEle.
 ? 1 Que ordem evita mais lixo? :: Reduzir, reutilizar, reciclar | Comprar, usar, jogar | Queimar, enterrar, esquecer | Juntar, esconder, trocar :: O melhor lixo é o que não nasce.
 P 1 Na coleta seletiva, ligue cada cor de lixeira ao material. {id:779e0e} :: Azul = Papel | Vermelho = Plástico | Verde = Vidro | Amarelo = Metal :: Lave antes de separar.
 ? 2 O que é um aterro sanitário? :: Lugar preparado para o lixo, com proteção do solo | Terreno qualquer onde se joga lixo à noite | Rio que leva o lixo para longe da cidade | Fábrica que transforma lixo em ouro :: O lixão a céu aberto não tem proteção.
-O 2 Como a água do rio fica boa para beber? Coloque o tratamento em ordem. {id:0ac394} :: Captação no rio > A sujeira se junta em flocos > Filtração > Cloro > Casa das pessoas :: Dá trabalho! Não desperdice.
+O 2 Como a água do rio fica boa para beber? Coloque o tratamento em ordem. {id:0ac394} :: Captação no rio > A sujeira se junta em flocos > Os flocos descem ao fundo > Filtração > Cloro > Casa das pessoas :: Dá trabalho! Não desperdice.
 ? 2 Qual é uma grande causa da extinção de animais? :: Perda do lugar onde vivem | Excesso de chuva à noite | Falta de nomes científicos | Barulho das ondas :: Sem casa, não há bicho.
 ? 2 O que mais solta fumaça poluente nas cidades grandes? :: Carros e caminhões | Bicicletas | Árvores | Pipas :: Carona, ônibus e bicicleta ajudam.
 V 2 Queimar o lixo no quintal é uma boa solução. :: F :: Solta fumaça tóxica, causa incêndio e é proibido.

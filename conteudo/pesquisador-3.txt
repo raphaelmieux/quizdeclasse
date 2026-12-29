@@ -120,7 +120,7 @@ A Oito em volta do Sol :: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Ur
 A Rapidez da luz :: A luz viaja uns 300 mil quilômetros por segundo.
 ? 1 Qual é a estrela do Sistema Solar? :: O Sol | A Lua | Vênus | Júpiter :: Todos os planetas giram em torno dele.
 ? 1 Qual planeta fica mais perto do Sol? :: Mercúrio | Marte | Netuno | Terra :: É também o menor dos oito.
-O 2 Coloque estes cinco planetas em ordem, começando pelo mais perto do Sol. {id:a9053f} :: Vênus > Terra > Marte > Júpiter > Saturno :: Entre Marte e Júpiter fica um cinturão de asteroides.
+O 2 Coloque os oito planetas em ordem, começando pelo mais perto do Sol. {id:a9053f} :: Mercúrio > Vênus > Terra > Marte > Júpiter > Saturno > Urano > Netuno :: Entre Marte e Júpiter fica um cinturão de asteroides.
 ? 2 O que mede um ano-luz? :: Distância | Tempo | Calor | Peso :: É o quanto a luz anda em um ano.
 ? 2 A “estrela-d’alva” quase sempre é: :: O planeta Vênus | A estrela Sírius | A Lua nova | Um meteoro :: Brilha antes do nascer ou depois do pôr do sol.
 P 2 Ligue cada astro ao grupo dele. {id:fa06c0} :: Terra = Planeta rochoso | Júpiter = Gigante gasoso | Netuno = Gigante de gelo | Plutão = Planeta anão :: Cada um com seu jeito.

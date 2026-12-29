@@ -49,7 +49,7 @@ N Mateus 5:7–10 :: Bem-aventurados os misericordiosos, pois obterão misericó
 P 2 Ligue cada grupo das últimas bem-aventuranças à sua promessa. {id:221a90} :: Misericordiosos = Obterão misericórdia | Puros de coração = Verão a Deus | Pacificadores = Serão chamados filhos de Deus | Perseguidos por causa da justiça = Deles é o reino dos céus :: Agora a lista está completa. :: Mateus 5:7–10
 ? 2 Qual promessa aparece na primeira e na última bem-aventurança da lista? :: O reino dos céus | O consolo | A herança da terra | A misericórdia :: Ela abre e fecha a lista, como uma moldura. :: Mateus 5:3, 10
 ? 2 Falando de perseguição, Jesus lembrou quem já tinha sofrido antes. Quem? {id:b12461} :: Os profetas | Os reis de Roma | Os pescadores | Os magos :: Quem sofre por ser fiel está em boa companhia. :: Mateus 5:12
-O 2 Coloque estas bem-aventuranças na ordem em que aparecem em Mateus 5. {id:d1b73e} :: Pobres em espírito > Os que choram > Misericordiosos > Pacificadores :: Repetir em ordem ajuda a decorar. :: Mateus 5:3–9
+O 2 Coloque as oito bem-aventuranças na ordem de Mateus 5. {id:d1b73e} :: Pobres em espírito > Os que choram > Humildes > Fome e sede de justiça > Misericordiosos > Puros de coração > Pacificadores > Perseguidos por causa da justiça :: Repetir em ordem ajuda a decorar. :: Mateus 5:3–10
 ? 2 Dois amigos pararam de se falar. O que faz um pacificador? :: Ajuda os dois a conversar | Escolhe um lado | Espalha a história | Finge que não viu :: Fazer a paz dá trabalho, e vale a pena.
 ? 3 Riram de você porque não colou na prova. Qual bem-aventurança conforta? :: A dos perseguidos por causa da justiça | A dos que choram pelos mortos | A dos humildes que herdam a terra | A dos que têm sede e fome :: “Por causa da justiça”: por ter feito o certo. :: Mateus 5:10
 
@@ -89,7 +89,7 @@ A Dois quadros :: Nos versos 1 a 4, Deus é pastor. No verso 5, Ele é o dono da
 ? 1 No Salmo 23, para onde Deus leva suas ovelhas? {id:e62f80} :: Pastos verdes e águas tranquilas | Deserto e pedras quentes | Mercado e cidade grande | Mar aberto e ilhas :: Comida, água e descanso. :: Salmo 23:2
 ? 2 No Salmo 23, o que o pastor carrega e que dá segurança à ovelha? {id:dfe6e3} :: Vara e cajado | Espada e escudo | Lâmpada e corda | Arco e flecha :: Um para defender, outro para guiar. :: Salmo 23:4
 ? 2 No Salmo 23, por que Davi não tem medo no vale escuro? {id:bb2c8e} :: Deus está com ele | O vale é curto | Ele leva uma lança | Já é de manhã :: O vale existe. A companhia também. :: Salmo 23:4
-O 2 Coloque as cenas do Salmo 23 em ordem. :: Pastos verdes > Vale escuro > Mesa preparada > Casa do Senhor :: Um passeio que termina em casa. :: Salmo 23
+O 2 Coloque as cenas do Salmo 23 em ordem. {id:a7d2ec} :: Pastos verdes > Águas tranquilas > Vale escuro > Mesa preparada > Casa do Senhor :: Um passeio que termina em casa. :: Salmo 23
 ? 2 No verso 5 do Salmo 23, o que transborda? {id:0466e5} :: O cálice | O rio | O poço | A cesta :: Deus dá com fartura. :: Salmo 23:5
 ? 2 No Salmo 23, o que acompanhará Davi todos os dias da vida? {id:b880b6} :: Bondade e fidelidade de Deus | Fama e muitas riquezas | Soldados e cavalos | Sorte e calmaria :: Duas companheiras que não se cansam. :: Salmo 23:6
 ? 3 Um amigo perdeu o avô. Que parte do Salmo 23 consola mais? :: “Tu estás comigo” no vale escuro | O óleo derramado na cabeça | Os pastos onde a ovelha come | A mesa diante dos inimigos :: Estar junto também é um jeito de consolar. :: Salmo 23:4
@@ -360,7 +360,7 @@ N Zacarias 4:6 :: Então, ele me disse: Esta é a palavra do SENHOR para Zorobab
 ? 2 De volta do cativeiro, o que o profeta Ageu animava o povo a construir? {id:26a7d3} :: O Templo | Um navio | Uma ponte | Um palácio :: O novo parecia pequeno perto do antigo. :: Ageu 2:3–4
 ? 2 Na visão de Zacarias 4, o que havia ao lado do candelabro de ouro? {id:052820} :: Duas oliveiras | Dois leões | Duas pombas | Dois soldados :: O azeite não faltava para a lâmpada. :: Zacarias 4:2–3
 ? 2 No tempo de Zacarias, quem era o governador que terminaria a obra com a ajuda de Deus? {id:2e8a6b} :: Zorobabel | Zaqueu | Zedequias | Zebedeu :: Quatro nomes com Z. Só um construiu! :: Zacarias 4:9
-P 2 Miqueias, Ageu e Zacarias: ligue cada profeta ao seu recado. {id:bfae46} :: Miqueias = Espadas viram arados | Ageu = Coragem para construir | Zacarias = Pelo meu Espírito | Jonas = Compaixão por Nínive :: Recados curtos, lições grandes.
+P 2 Jonas, Miqueias, Ageu e Zacarias: ligue cada profeta ao seu recado. {id:bfae46} :: Jonas = Compaixão por Nínive | Miqueias = Espadas viram arados | Ageu = Coragem para construir | Zacarias = Pelo meu Espírito :: Recados curtos, lições grandes.
 ? 3 O projeto da unidade começou pequeno e sem graça. O que Zacarias 4:10 lembra? :: Não despreze os começos pequenos | Só grandes obras têm valor | É melhor deixar para outro ano | Copie o projeto de outra unidade :: Deus gosta de sementes.
 
 L malaquias | O último recado | II.6 | Caderno Pioneiro, p. 20; Malaquias 3–4

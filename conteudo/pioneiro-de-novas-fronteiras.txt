@@ -58,7 +58,7 @@ N Lucas 10:37 :: Vá e faça o mesmo.
 A A pergunta :: Um perito na lei quis saber: “E quem é o meu próximo?”. Jesus respondeu com uma história.
 A O herói inesperado :: Judeus e samaritanos não se davam bem. Mesmo assim, foi o samaritano que parou.
 ? 2 Na parábola do bom samaritano, de onde o homem ferido vinha descendo? :: De Jerusalém | De Nazaré | De Damasco | De Belém :: A estrada de Jerusalém a Jericó descia por um lugar deserto, bom para ladrões. :: Lucas 10:30
-? 2 Na parábola de Lucas 10, para onde o samaritano levou o homem ferido? :: Uma hospedaria | O Templo | A casa dele | O palácio :: Levou no próprio animal e cuidou dele a noite toda. :: Lucas 10:34
+? 2 Na parábola de Lucas 10, para onde o samaritano levou o homem ferido? :: Uma hospedaria | O Templo | A casa dele | O palácio :: Levou no próprio animal e cuidou dele ali. :: Lucas 10:34
 ? 2 O sacerdote e o levita da parábola trabalhavam no Templo. Por que isso chama a atenção? :: Conheciam a lei do amor e não ajudaram | Eram fracos demais para carregar alguém | Estavam feridos pelos mesmos ladrões | Não sabiam o caminho para a cidade :: Saber o que é certo não basta: amar é parar e ajudar. :: Lucas 10:31–32
 ? 3 O que a ajuda do samaritano custou a ele? :: Tempo, dinheiro e segurança | Só umas palavras bonitas | Nada, porque era rico | A amizade do sacerdote :: Ele parou numa estrada perigosa, usou o que tinha e ainda pagou a hospedagem. :: Lucas 10:33–35
 ? 2 Quanto o bom samaritano pagou para cuidarem do homem ferido? {id:f0b922} :: Dois denários | Trinta moedas | Um anel de ouro | Nada, saiu escondido :: E prometeu pagar o resto na volta. :: Lucas 10:35
@@ -72,7 +72,7 @@ A Antes de ajudar :: Fale com seus pais ou líder e pergunte à pessoa do que el
 ? 1 Qual destas ajudas aos vizinhos está no caderno? {id:c73e24} :: Cuidar das plantas de quem viajou | Fazer a prova no lugar do colega | Dirigir o carro do vizinho | Emprestar a senha do celular :: Também vale guardar a correspondência e ajudar numa mudança.
 P 2 Ligue cada vizinho à ajuda que combina. {id:a022b8} :: Idoso com jardim = Varrer as folhas | Família de mudança = Encaixotar objetos | Vizinho em viagem = Cuidar das plantas :: Cada pessoa, um cuidado.
 ? 2 Você quer ajudar um vizinho. Como fazer isso com segurança? {id:4ca322} :: Com a família sabendo e um adulto por perto | Sozinho, sem contar para ninguém de casa | De noite, para ninguém descobrir a ajuda | Na casa de um estranho que chamou na rua :: Bondade e cuidado andam juntos.
-? 2 O bom samaritano fez algo que a gente às vezes esquece. O quê? {id:97b434} :: Voltou a cuidar no dia seguinte | Contou para todo mundo que ajudou | Pediu uma moeda de recompensa | Deu bronca no homem machucado :: Ele acompanhou até o fim. :: Lucas 10:35
+? 2 O bom samaritano fez algo que a gente às vezes esquece. O quê? {id:97b434} :: Continuou cuidando no dia seguinte | Contou para todo mundo que ajudou | Pediu uma moeda de recompensa | Deu bronca no homem machucado :: Ele acompanhou até o fim. :: Lucas 10:35
 ? 3 Você ajudou uma família, e alguém quer postar a foto dela chorando. O que você diz? :: Melhor não: é o momento difícil dela | Pode, assim o clube fica famoso | Pode, se a foto ficar bonita | Só se ganhar muitas curtidas :: Dignidade vem antes da curtida.
 V 1 Ajudar só vale se a pessoa agradecer. :: F :: A gente ajuda por amor, não pelo aplauso.
 
