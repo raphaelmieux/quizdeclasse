@@ -22,7 +22,10 @@ export function calar() {
 }
 
 // deixa o texto como uma pessoa diria
-export const dizer = (t) => t.replace(/_{2,}/g, ' … ').replace(/(\d+):(\d+)/g, '$1, versículo $2').replace(/(\d)\s*[–-]\s*(\d)/g, '$1 a $2')
+// “1 Samuel” é “primeiro Samuel”; as cartas são “primeira Coríntios”
+const VOLUMES = /(^|[^\d:])((?:[123](?:, | e ))*[123]) (Samuel|Reis|Crônicas|Coríntios|Tessalonicenses|Timóteo|Pedro|João)(?![a-zà-ú])/g;
+const volumes = (_, antes, ns, livro) => `${antes}${ns.replace(/\d/g, (n) => ['primeir', 'segund', 'terceir'][n - 1] + (/^(Sam|Rei|Crô)/.test(livro) ? 'o' : 'a'))} ${livro}`;
+export const dizer = (t) => t.replace(VOLUMES, volumes).replace(/_{2,}/g, ' … ').replace(/(\d+):(\d+)/g, '$1, versículo $2').replace(/(\d)\s*[–-]\s*(\d)/g, '$1 a $2')
   .replace(/\bcap\. /g, 'capítulo ').replace(/, NVI\b/g, '').replace(/\bJA\b/g, 'jota á').replace(/[“”"✓✗×→]/g, ' ').replace(/\s+/g, ' ').trim();
 
 // partes: [elemento que acende, texto]. Uma fala curta por vez: textos longos param no meio em alguns celulares.

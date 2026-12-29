@@ -63,34 +63,35 @@ O 1 Coloque em ordem os cinco primeiros livros do Novo Testamento. {id:b7e2c9} :
 ? 2 Qual é o livro histórico do Novo Testamento? :: Atos | Apocalipse | Hebreus | Marcos :: Ele conta a história dos primeiros cristãos.
 ? 2 Onde ler sobre o começo da igreja e as viagens de Paulo? :: Em Atos | Em Mateus | Em Judas | Em Filemom :: O nome completo é Atos dos Apóstolos.
 P 2 Ligue cada grupo de livros do Novo Testamento à sua quantidade. {id:22da93} :: Evangelhos = 4 | Histórico = 1 | Cartas = 21 :: 4 + 1 + 21 + 1 profético = 27.
-? 3 Quantos livros ficam entre João e Romanos? :: 1 | 2 | 3 | Nenhum :: Só Atos, ligando a vida de Jesus às cartas.
+? 3 Quantos livros ficam entre o Evangelho de João e Romanos? {id:bd6c7b} :: 1 | 2 | 3 | Nenhum :: Só Atos, ligando a vida de Jesus às cartas.
 
 L nt2 | Cartas de Paulo | II.1 | Caderno Companheiro, p. 9
 A O que é uma epístola :: Epístola é carta. As igrejas liam as cartas em voz alta para aprender e se animar.
-A Cartas para igrejas :: Romanos, 1 e 2 Coríntios, Gálatas, Efésios, Filipenses, Colossenses, 1 e 2 Tessalonicenses.
-A Cartas para pessoas :: 1 e 2 Timóteo, Tito e Filemom. São nomes de gente!
+A Cartas para igrejas :: Romanos, 1 Coríntios, 2 Coríntios, Gálatas, Efésios, Filipenses, Colossenses, 1 Tessalonicenses e 2 Tessalonicenses.
+A Cartas para pessoas :: 1 Timóteo, 2 Timóteo, Tito e Filemom. São nomes de gente!
 ? 1 Muitos livros do Novo Testamento são chamados de epístolas. O que quer dizer epístola? {id:26f40d} :: Carta | Canção | Oração | Lista :: Quase todo o Novo Testamento foi escrito em forma de carta.
 ? 1 Qual livro vem logo depois de Atos dos Apóstolos? {id:17aba3} :: Romanos | Gálatas | Tiago | Hebreus :: Romanos abre as cartas.
-O 2 Coloque estas cartas de Paulo na ordem em que aparecem na Bíblia. {id:9812ff} :: Romanos > 1 Coríntios > Gálatas > Efésios > Filipenses > Colossenses :: Dica: depois de Coríntios vem G, E, F, C.
+O 2 Coloque em ordem as seis primeiras cartas de Paulo na Bíblia. {id:9812ff} :: Romanos > 1 Coríntios > 2 Coríntios > Gálatas > Efésios > Filipenses :: Logo depois vem Colossenses.
+O 3 Estas cartas de Paulo vêm uma depois da outra na Bíblia. Coloque em ordem. :: Colossenses > 1 Tessalonicenses > 2 Tessalonicenses > 1 Timóteo > 2 Timóteo > Tito :: Logo depois vem Filemom.
 ? 2 Qual destas cartas foi escrita para uma pessoa? :: Tito | Efésios | Romanos | Gálatas :: Timóteo, Tito e Filemom eram pessoas.
 ? 2 Que carta vem logo depois de Efésios? :: Filipenses | Colossenses | Gálatas | Tito :: Efésios, Filipenses, Colossenses.
 ? 2 Qual destes nomes dá título a duas cartas de Paulo, a primeira e a segunda? {id:8944e2} :: Tessalonicenses | Efésios | Tito | Filemom :: Há 1 e 2 Tessalonicenses, assim como 1 e 2 Coríntios e 1 e 2 Timóteo.
-P 2 Ligue cada carta de Paulo a quem a recebeu. {id:c001cb} :: Romanos = Igreja em Roma | Coríntios = Igreja em Corinto | Efésios = Igreja em Éfeso | Tito = Uma pessoa :: O nome da carta costuma dizer para quem ela foi.
-? 3 Qual destas listas de cartas de Paulo está na ordem da Bíblia? {id:ea4d16} :: 2 Timóteo, Tito, Filemom | Tito, 2 Timóteo, Filemom | Filemom, Tito, 2 Timóteo | Tito, Filemom, 2 Timóteo :: As cartas para pessoas seguem: 1 e 2 Timóteo, Tito, Filemom.
+P 2 Ligue cada carta de Paulo a quem a recebeu. {id:c001cb} :: Romanos = Igreja em Roma | 1 Coríntios = Igreja em Corinto | Efésios = Igreja em Éfeso | Tito = Uma pessoa :: O nome da carta costuma dizer para quem ela foi.
+? 3 Qual destas listas de cartas de Paulo está na ordem da Bíblia? {id:ea4d16} :: 1 Timóteo, 2 Timóteo, Tito | Tito, 1 Timóteo, 2 Timóteo | 1 Timóteo, Tito, 2 Timóteo | 2 Timóteo, 1 Timóteo, Tito :: As cartas para pessoas são 1 Timóteo, 2 Timóteo, Tito e Filemom.
 
 L nt3 | De Hebreus a Apocalipse | II.1 | Caderno Companheiro, p. 9
-A As últimas cartas :: Hebreus, Tiago, 1 e 2 Pedro, 1, 2 e 3 João e Judas.
+A As últimas cartas :: Hebreus, Tiago, 1 Pedro, 2 Pedro, 1 João, 2 João, 3 João e Judas.
 A O livro profético :: Apocalipse fecha a Bíblia com a vitória de Jesus, a Sua volta e a Nova Terra.
 A Achar rápido :: Abra a Bíblia mais perto do fim. Evangelhos vêm primeiro, cartas no meio, Apocalipse na última parte.
 ? 1 Qual é o último livro da Bíblia? :: Apocalipse | Judas | Atos | Hebreus :: É também o único livro profético do Novo Testamento.
 ? 1 A que grupo de livros pertence Apocalipse? {id:b30d51} :: Profético | Evangelho | Histórico | Carta :: Ele mostra em símbolos a vitória final de Jesus.
-O 2 Coloque estes livros do fim da Bíblia na ordem em que aparecem. {id:486875} :: Hebreus > Tiago > 1 Pedro > 1 João > Judas > Apocalipse :: Judas é o vizinho de Apocalipse.
+O 2 Coloque em ordem os cinco últimos livros da Bíblia. {id:486875} :: 1 João > 2 João > 3 João > Judas > Apocalipse :: Judas é o vizinho de Apocalipse.
 ? 2 Quantas cartas de João existem? :: 3 | 1 | 2 | 4 :: E ainda o Evangelho de João, que não é carta.
 ? 2 Qual livro vem logo antes de Apocalipse? :: Judas | 3 João | Tiago | Hebreus :: Judas tem só um capítulo.
 ? 2 Qual destes NÃO está no Novo Testamento? :: Jonas | Judas | Tiago | Tito :: Jonas é um dos profetas do Antigo Testamento.
 P 3 Ligue cada livro do Novo Testamento ao seu grupo. {id:6849bb} :: Marcos = Evangelho | Atos = Histórico | Colossenses = Carta | Apocalipse = Profético :: Agora os 27 estão arrumados na sua cabeça.
 ? 3 Você abriu em Tiago e procura Filipenses. Para que lado vai? :: Para trás, em direção aos Evangelhos | Para a frente, rumo a Apocalipse | Para o Antigo Testamento | Já está na página certa :: Filipenses vem bem antes de Tiago.
-O 3 Desafio: ponha estes livros do Novo Testamento na ordem da Bíblia. {id:aa11b2} :: Lucas > Atos > Gálatas > Tito > Hebreus > 2 Pedro :: Evangelho, história, cartas de Paulo e as últimas cartas.
+O 3 Desafio: estes seis livros vêm um depois do outro na Bíblia. Coloque em ordem. {id:aa11b2} :: Filemom > Hebreus > Tiago > 1 Pedro > 2 Pedro > 1 João :: Filemom é a última carta para pessoas. Hebreus vem logo depois.
 
 T guardados | Versos no coração | noite | Palavra Viva | estrela
 L versos2 | Proteção e confiança | II.2 | Caderno Companheiro, p. 10
