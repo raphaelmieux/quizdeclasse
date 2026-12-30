@@ -68,7 +68,7 @@ A Dica de memória :: Escreva o texto num cartão, leia em voz alta e repita ama
 N 1 Pedro 3:15 :: Estejam sempre preparados para responder a qualquer pessoa que pedir a razão da esperança que há em vocês.
 N Eclesiastes 9:5 :: Pois os vivos sabem que morrerão, mas os mortos nada sabem
 ? 1 Complete Eclesiastes 9:5: “os vivos sabem que morrerão, mas os mortos ____ sabem”. {id:0fa6f8} :: nada | tudo | ainda | muito :: A morte é como um sono sem sonhos. :: Eclesiastes 9:5 {NVI}
-P 2 Volta de Jesus, sábado ou morte? Ligue cada texto ao assunto. {id:21cd6a} :: João 14:1–3 = Volta de Jesus | Êxodo 20:8–11 = Sábado | Eclesiastes 9:5 = Estado dos mortos | 2 Timóteo 3:16 = Inspiração da Bíblia :: Quatro cartões para começar hoje.
+P 2 Volta de Jesus, sábado, morte ou Bíblia? Ligue cada texto ao assunto. {id:21cd6a} :: João 14:1–3 = Volta de Jesus | Êxodo 20:8–11 = Sábado | Eclesiastes 9:5 = Estado dos mortos | 2 Timóteo 3:16 = Inspiração da Bíblia :: Quatro cartões para começar hoje.
 ? 2 Que texto da Bíblia fala da morte como um sono? {id:bebb19} :: João 11:11–14 | Marcos 11:1–7 | Atos 3:1–8 | Lucas 2:41–52 :: Jesus disse que ia acordar Lázaro. :: João 11:11–14
 ? 2 Que texto conta que o sábado vem desde a Criação? :: Gênesis 2:1–3 | Lucas 15:1–7 | Rute 1:16 | Salmos 23:1 :: Muito antes do Sinai. :: Gênesis 2:1–3
 ? 2 Segundo Atos 1:11, como Jesus vai voltar? :: Do mesmo jeito que subiu | Em segredo, sem ninguém ver | Como um bebê, outra vez | Só em sonhos :: De forma real e visível. :: Atos 1:11
@@ -82,7 +82,7 @@ N Efésios 2:8 :: Pois pela graça vocês são salvos, por meio da fé, e isto n
 N Apocalipse 22:12 :: Eis que venho em breve! A minha recompensa está comigo, e retribuirei a cada um de acordo com o que fez.
 ? 1 Complete Efésios 2:8: “pela ____ vocês são salvos, por meio da fé”. {id:da6e53} :: graça | força | lei | obra :: Presente não se compra. :: Efésios 2:8 {NVI}
 ? 1 O que Jesus traz com Ele quando voltar, em Apocalipse 22:12? :: A recompensa | A multa | A espada | A balança :: E a promessa vem com “em breve”. :: Apocalipse 22:12
-P 2 Graça, conversão, juízo ou recompensa? Ligue cada texto ao assunto. {id:c92cfe} :: Efésios 2:8 = Graça | João 3:3 = Conversão | 2 Coríntios 5:10 = Juízo | Apocalipse 19:10 = Espírito de Profecia :: Mais quatro cartões na coleção.
+P 2 Graça, conversão, juízo ou Espírito de Profecia? Ligue cada texto ao assunto. {id:c92cfe} :: Efésios 2:8 = Graça | João 3:3 = Conversão | 2 Coríntios 5:10 = Juízo | Apocalipse 19:10 = Espírito de Profecia :: Mais quatro cartões na coleção.
 ? 2 Se a salvação é um presente, para que serve a lei? {id:df445c} :: Para mostrar o pecado e o caminho | Para comprar o perdão | Para nada, ela foi cancelada | Para separar ricos e pobres :: Ela é o espelho. Jesus é quem limpa. :: Romanos 3:20, 31
 ? 2 Qual é o melhor sentido de conversão? :: Mudar de direção e seguir Jesus | Decorar todas as doutrinas | Trocar de roupa no sábado | Sentir um arrepio no culto :: Deus muda o coração, e os pés mudam de rumo.
 ? 2 Por que o juízo é boa notícia para quem confia em Jesus? :: Ele é o nosso advogado | Ele não vai olhar nada | Ele só julga os outros | Ele perdeu os registros :: Quem morreu por nós nos defende. :: 1 João 2:1

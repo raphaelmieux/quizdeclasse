@@ -85,7 +85,7 @@ N Apocalipse 2:4 :: “No entanto, contra você tenho isto: você abandonou o se
 ? 1 Na carta do Apocalipse, o que a igreja de Éfeso tinha abandonado? {id:5c0d10} :: O primeiro amor | O livro da lei | A cidade | Os apóstolos :: Trabalhava muito e amava pouco. :: Apocalipse 2:4 {NVI}
 ? 2 Das igrejas do Apocalipse, qual era pobre em dinheiro, mas rica para Deus? {id:093707} :: Esmirna | Éfeso | Pérgamo | Tiatira :: Ela sofria e continuava fiel. :: Apocalipse 2:9
 ? 2 O que Jesus promete a quem for fiel em Esmirna? :: A coroa da vida | Uma casa nova | O trono de César | Um barco cheio :: Vale mais do que a coroa de um rei. :: Apocalipse 2:10
-P 2 Ligue cada igreja do Apocalipse à promessa de Jesus. {id:d4045c} :: Éfeso = Árvore da vida | Esmirna = Coroa da vida | Pérgamo = Pedra branca | Tiatira = Estrela da manhã :: Cada carta traz um presente. :: Apocalipse 2:7–28
+P 2 Ligue cada uma das quatro primeiras igrejas do Apocalipse à promessa de Jesus. {id:d4045c} :: Éfeso = Árvore da vida | Esmirna = Coroa da vida | Pérgamo = Pedra branca | Tiatira = Estrela da manhã :: Cada carta traz um presente. :: Apocalipse 2:7–28
 ? 2 Na carta do Apocalipse, que problema havia na igreja de Tiatira? {id:fb79fa} :: Aceitava uma falsa profetisa | Não tinha onde se reunir | Brigava por comida | Perseguia os pobres :: Mesmo com amor e serviço, faltava cuidado com o ensino. :: Apocalipse 2:19–20
 V 2 Nas cartas às igrejas do Apocalipse, Jesus só dá bronca. {id:19d649} :: F :: Ele conhece o esforço de cada uma e promete coisas lindas.
 ? 3 Seu clube faz mil atividades e ninguém mais ora junto. A carta a qual igreja serve? {id:a0c8ab} :: Éfeso | Esmirna | Filadélfia | Pérgamo :: É hora de voltar ao primeiro amor. :: Apocalipse 2:4–5
@@ -98,6 +98,7 @@ N Apocalipse 3:20 :: Eis que estou à porta e bato. Se alguém ouvir a minha voz
 ? 1 Complete o que Jesus disse a Laodiceia: “Eis que estou à porta e ____”. {id:91c517} :: bato | espero | canto | chamo :: Ele não arromba. Ele pede licença. :: Apocalipse 3:20 {NVI}
 ? 2 Das igrejas do Apocalipse, qual tinha fama de viva, mas estava morta? {id:a9dd6e} :: Sardes | Esmirna | Tiatira | Filadélfia :: Aparência não é vida. :: Apocalipse 3:1
 ? 2 Na carta do Apocalipse, o que Jesus elogia na igreja de Filadélfia? {id:cd9e19} :: Guardou a palavra com pouca força | Construiu um templo enorme | Tinha soldados corajosos | Era a cidade mais rica da Ásia :: Pouca força e muita fidelidade. :: Apocalipse 3:8
+P 2 Ligue cada uma das três últimas igrejas do Apocalipse à promessa de Jesus. :: Sardes = Vestes brancas e nome no livro da vida | Filadélfia = Coluna no templo de Deus | Laodiceia = Lugar com Jesus no trono :: Com estas, as sete promessas estão completas. :: Apocalipse 3:5, 12, 21
 P 2 Jesus ofereceu remédios a Laodiceia. Ligue cada um ao que ele resolve. {id:876887} :: Ouro refinado = Pobreza | Vestes brancas = Nudez | Colírio = Cegueira :: Jesus oferece tudo o que faltava. :: Apocalipse 3:17–18
 O 2 Coloque as sete igrejas na ordem das cartas do Apocalipse. {id:51f417} :: Éfeso > Esmirna > Pérgamo > Tiatira > Sardes > Filadélfia > Laodiceia :: Jesus mandou João escrever às sete, nesta ordem. :: Apocalipse 1:11
 V 2 A carta a Laodiceia, a mais dura, termina com Jesus prometendo um lugar no trono. {id:088617} :: V :: Até Laodiceia pode vencer! :: Apocalipse 3:21
