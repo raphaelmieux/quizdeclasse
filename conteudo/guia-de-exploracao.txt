@@ -239,7 +239,7 @@ N Provérbios 12:25 :: A ansiedade oprime o coração do homem, mas uma palavra 
 ? 1 Complete Provérbios 12:25, sobre o coração ansioso: “uma palavra ____ o anima”. {id:1b3666} :: bondosa | longa | nova | alta :: Você pode ser essa palavra. :: Provérbios 12:25 {NVI}
 ? 2 Um amigo conta que está sofrendo. Qual é a melhor primeira resposta? {id:99b7db} :: “Obrigado por me contar” | “Isso não é nada” | “Eu já passei por pior” | “Você precisa se animar” :: Acolher vem antes de aconselhar.
 ? 2 Numa roda de conversa sobre tristeza, qual regra ajuda? {id:c1872f} :: Ninguém é obrigado a contar sua história | Todos têm de falar algo pessoal | Pode rir se for engraçado | O que se ouve pode ser espalhado :: Mas risco de vida ou abuso se conta a um adulto.
-V 2 Sentir tristeza é falta de fé. :: F :: Davi e Elias choraram, e até Jesus chorou. :: João 11:35
+V 2 Sentir tristeza é falta de fé. :: F :: Davi chorou, Elias desanimou, e até Jesus chorou. :: 2 Samuel 18:33; 1 Reis 19:4; João 11:35
 ? 2 Como apresentar uma palestra sobre um tema delicado? :: Com respeito, fontes boas e onde pedir ajuda | Com imagens chocantes para todos lembrarem | Com o nome de colegas como exemplo | Com piadas para ficar mais leve :: Alguém na plateia pode estar vivendo aquilo.
 O 2 Um amigo está sofrendo. Coloque em ordem o jeito de ajudar. {id:03099d} :: Perceber > Perguntar e ouvir > Buscar um adulto > Continuar por perto :: Você não precisa resolver sozinho.
 ? 3 Um amigo diz que não aguenta mais viver e pede segredo. O que fazer? {id:5e4f43} :: Ficar com ele e chamar um adulto agora | Prometer segredo e esperar passar | Dizer que é exagero dele | Mandar uma mensagem amanhã :: Alguns segredos precisam ser quebrados por amor. Ligue 188 ou 192.

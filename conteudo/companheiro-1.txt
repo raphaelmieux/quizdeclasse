@@ -91,7 +91,7 @@ O 2 Coloque em ordem os cinco últimos livros da Bíblia. {id:486875} :: 1 João
 ? 2 Qual destes NÃO está no Novo Testamento? :: Jonas | Judas | Tiago | Tito :: Jonas é um dos profetas do Antigo Testamento.
 P 3 Ligue cada livro do Novo Testamento ao seu grupo. {id:6849bb} :: Marcos = Evangelho | Atos = Histórico | Colossenses = Carta | Apocalipse = Profético :: Agora os 27 estão arrumados na sua cabeça.
 ? 3 Você abriu em Tiago e procura Filipenses. Para que lado vai? :: Para trás, em direção aos Evangelhos | Para a frente, rumo a Apocalipse | Para o Antigo Testamento | Já está na página certa :: Filipenses vem bem antes de Tiago.
-O 3 Desafio: estes seis livros vêm um depois do outro na Bíblia. Coloque em ordem. {id:aa11b2} :: Filemom > Hebreus > Tiago > 1 Pedro > 2 Pedro > 1 João :: Filemom é a última carta para pessoas. Hebreus vem logo depois.
+O 3 Desafio: estes seis livros vêm um depois do outro na Bíblia. Coloque em ordem. {id:aa11b2} :: Filemom > Hebreus > Tiago > 1 Pedro > 2 Pedro > 1 João :: Filemom fecha a lista das cartas com o nome de Paulo. Hebreus vem logo depois.
 
 T guardados | Versos no coração | noite | Palavra Viva | estrela
 L versos2 | Proteção e confiança | II.2 | Caderno Companheiro, p. 10
@@ -175,7 +175,7 @@ L rocha | A rocha e a serpente | II.3 | Números 20–21
 A Bater ou falar? :: Sem água, o povo reclamou. Deus mandou Moisés falar à rocha. Irritado, ele bateu nela. Por isso não entrou em Canaã.
 A Despedidas :: Miriã morreu em Cades. Arão morreu no monte Hor, e o filho Eleazar ficou no lugar dele.
 A A serpente de bronze :: Serpentes picaram o povo. Moisés ergueu uma serpente de bronze num poste. Quem olhava com fé, vivia. Jesus disse que ela apontava para a cruz.
-? 1 Faltava água no deserto. O que Deus mandou Moisés fazer com a rocha? {id:81f239} :: Falar com ela | Bater nela | Empurrá-la | Pintá-la :: Ele bateu duas vezes, com raiva. :: Números 20:8–11
+? 1 Em Números 20, faltou água no fim da viagem. O que Deus mandou Moisés fazer com a rocha? {id:81f239} :: Falar com ela | Bater nela | Empurrá-la | Pintá-la :: Anos antes, em Êxodo 17, a ordem foi bater. Dessa vez era só falar, mas ele bateu duas vezes. :: Números 20:8–11; Êxodo 17:6
 ? 1 Picados por cobras, os israelitas olhavam para a serpente que Moisés ergueu. De que ela era feita? {id:20139c} :: Bronze | Ouro | Madeira | Barro :: Quem olhava para ela vivia. :: Números 21:9
 ? 2 Moisés desobedeceu e bateu na rocha. Qual foi a consequência? {id:eb42df} :: Não entrou na terra prometida | Voltou sozinho para o Egito | Perdeu a voz por sete dias | Deixou de falar com Deus :: Até líderes queridos de Deus colhem consequências. :: Números 20:12
 ? 2 Quem ficou no lugar de Arão como sacerdote? :: Eleazar | Josué | Calebe | Fineias :: Eleazar era filho de Arão. :: Números 20:22–29

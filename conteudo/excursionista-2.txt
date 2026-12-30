@@ -181,10 +181,10 @@ V 2 Jesus disse à samaritana que só se pode adorar a Deus em Jerusalém. {id:b
 ? 3 Outra pessoa foi escolhida para o cargo que você queria. O que João Batista faria? :: Ficaria feliz e ajudaria | Diria que foi injusto e sairia | Torceria para dar errado | Fingiria que não queria :: “Ele deve crescer.”
 
 L jo56 | Pão para a multidão | II.6 | Caderno Excursionista, p. 17; João 5–6
-A O tanque de Betesda :: Um homem esperava ali fazia 38 anos. Jesus perguntou se ele queria ser curado.
+A O tanque de Betesda :: Ali estava um homem doente havia 38 anos. Jesus perguntou se ele queria ser curado.
 A Cinco pães :: Um menino entregou o lanche. Jesus alimentou cinco mil homens.
 N João 6:35 :: Eu sou o pão da vida. Aquele que vem a mim nunca terá fome; aquele que crê em mim nunca terá sede.
-? 2 No tanque de Betesda, que pergunta Jesus fez ao homem doente? :: “Você quer ser curado?” | “Quem é o seu pai?” | “Por que não se levanta?” | “Quanto você pode pagar?” :: Ele esperava havia 38 anos. Jesus perguntou primeiro o que ele queria. :: João 5:6
+? 2 No tanque de Betesda, que pergunta Jesus fez ao homem doente? :: “Você quer ser curado?” | “Quem é o seu pai?” | “Por que não se levanta?” | “Quanto você pode pagar?” :: Ele estava doente havia 38 anos. Jesus perguntou primeiro o que ele queria. :: João 5:5–6
 ? 1 Complete o que Jesus disse depois de alimentar a multidão: “Eu sou o ____ da vida”. {id:9538ec} :: pão | rei | dono | rio :: Jesus sustenta por dentro. :: João 6:35 {NVI}
 ? 2 Na multiplicação dos pães, quem achou o menino que tinha um lanche? {id:36bb94} :: André | Judas | Tomé | Mateus :: De novo levando alguém a Jesus! :: João 6:8–9
 ? 2 De que eram os cinco pães do menino que ajudou a alimentar a multidão? {id:c68a6e} :: Cevada | Trigo | Milho | Centeio :: O pão das famílias pobres. :: João 6:9

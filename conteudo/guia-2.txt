@@ -67,7 +67,7 @@ N Atos 10:34–35 :: Agora percebo verdadeiramente que Deus não trata as pessoa
 ? 1 Deus mandou Pedro à casa de Cornélio. Que profissão ele tinha? {id:563051} :: Oficial do exército | Pescador | Cobrador de impostos | Carpinteiro :: Um centurião romano. :: Atos 10:1
 ? 2 Pedro viu um lençol cheio de animais descer do céu. O que ele entendeu? {id:b125f4} :: Não chamar ninguém de impuro | Que podia comer qualquer animal | Que devia virar soldado romano | Que era hora de voltar a pescar :: Ele mesmo explica o sentido. :: Atos 10:28
 ? 2 Complete o que Pedro disse na casa de Cornélio: “Deus não trata as pessoas com ____”. {id:7d9648} :: parcialidade | carinho | paciência | verdade :: Não há preferidos. :: Atos 10:34 {NVI}
-? 2 Em que cidade os discípulos foram chamados de cristãos pela primeira vez? :: Antioquia | Jerusalém | Roma | Jope :: O apelido pegou. :: Atos 11:26
+? 2 Em que cidade os discípulos foram chamados de cristãos pela primeira vez? :: Antioquia | Jerusalém | Roma | Jope :: Era a Antioquia da Síria. O apelido pegou. :: Atos 11:26
 ? 2 O que a igreja fazia enquanto Pedro estava preso? :: Orava muito | Juntava armas | Fugia da cidade | Escrevia ao rei :: E um anjo abriu a prisão. :: Atos 12:5–7
 ? 2 Solto da prisão, Pedro bateu à porta. Quem reconheceu a voz dele e esqueceu de abrir? {id:e5e580} :: Rode | Marta | Lídia | Safira :: De tanta alegria! :: Atos 12:13–14
 V 2 A visão do lençol foi dada para mudar a lista de alimentos de Pedro. :: F :: O assunto eram as pessoas que ele evitava. :: Atos 10:28
@@ -78,7 +78,7 @@ A Enviados :: Em Antioquia, a igreja jejuou, orou e enviou Barnabé e Saulo.
 A Aplausos perigosos :: Em Listra, quiseram adorar os dois como deuses. Eles rasgaram as roupas e disseram: somos gente como vocês.
 N Atos 13:47 :: Pois assim o Senhor nos ordenou: “Eu fiz de você uma luz para os gentios, para que você leve a salvação até os confins da terra”.
 ? 2 Na primeira viagem de Paulo, um jovem ajudante desistiu e voltou para casa. Quem? :: João Marcos | Timóteo | Silas | Tito :: Mais tarde ele voltou a servir, e Paulo o elogiou. Quem desiste pode recomeçar. :: Atos 13:13; 2 Timóteo 4:11
-? 1 Que cidade enviou Paulo e Barnabé na primeira viagem missionária? {id:dc91ce} :: Antioquia | Belém | Atenas | Corinto :: Depois de orar e jejuar. :: Atos 13:1–3
+? 1 Que cidade enviou Paulo e Barnabé na primeira viagem missionária? {id:dc91ce} :: Antioquia da Síria | Belém de Judá | Atenas | Corinto :: Depois de orar e jejuar. A outra Antioquia, a da Pisídia, eles visitaram na viagem. :: Atos 13:1–3
 ? 2 Em que ilha Paulo e Barnabé pregaram primeiro? {id:492457} :: Chipre | Malta | Patmos | Creta :: Era a terra de Barnabé. :: Atos 13:4
 ? 2 Em Listra, o que aconteceu com o homem que nunca tinha andado, quando Paulo falou com ele? {id:7da165} :: Levantou e andou | Fugiu da cidade | Foi preso | Ficou rico :: Ele estava ouvindo Paulo com fé. :: Atos 14:8–10
 ? 2 O que a multidão de Listra pensou de Paulo e Barnabé? :: Que eram deuses | Que eram ladrões | Que eram reis | Que eram loucos :: Eles recusaram na hora. :: Atos 14:11–15
