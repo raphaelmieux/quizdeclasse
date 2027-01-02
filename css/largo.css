@@ -1,10 +1,10 @@
 /* telas largas: menu fixo à esquerda e conteúdo na área toda. Só vale com a condição que está no index.html */
 :root{--lado:284px;--ini:340px;--dir:40px;--vh:100dvh}
 .so-largo{display:grid!important}img.so-largo{display:block!important}
-nav{inset:20px auto 20px 24px;width:var(--lado);max-width:none;margin:0;padding:0 20px 20px;display:flex;flex-direction:column;gap:12px;pointer-events:auto;background:#f0d9a8 var(--mapa) 50% 0/384px auto;image-rendering:pixelated;border:0 solid transparent;border-image:var(--rasgo-cheio) 6/12px/12px round;filter:drop-shadow(0 8px 0 #35180c33)}
+nav{inset:20px auto 20px 24px;width:var(--lado);max-width:none;margin:0;padding:0 20px 20px;display:flex;flex-direction:column;gap:12px;pointer-events:auto;background:#f0d9a8 var(--mapa) 50% 0/384px auto;image-rendering:pixelated;border:0 solid transparent;border-image:var(--rasgo-cheio) 6/12px/11px round;filter:drop-shadow(0 8px 0 #35180c33)}
 nav::before{display:none}
 nav>img{width:258px;height:auto;margin:-10px 0 0 -7px;flex:none}
-nav .chapa,nav .chapa.av{grid-template:"s n" auto "s t" auto/64px 1fr;gap:2px 10px;align-items:center;justify-items:start;align-content:center;text-align:left;width:100%;height:auto;min-height:72px;padding:8px 10px;font-size:22px;line-height:1.1;margin-bottom:6px;-webkit-backdrop-filter:none;backdrop-filter:none}
+nav .chapa,nav .chapa.av{grid-template:"s n" auto "s t" auto/64px 1fr;gap:2px 10px;align-items:center;justify-items:start;align-content:center;text-align:left;width:100%;height:auto;min-height:72px;padding:8px 10px;font-size:22px;line-height:1.1;margin-bottom:6px}
 nav .chapa .simbolo{grid-area:s;justify-self:center}nav .chapa b{grid-area:n;font-weight:400;text-decoration:none}nav .chapa.av b{font-size:19px}nav .chapa small{grid-area:t;font-size:16px}
 nav button[data-ir]:not(.chapa){height:52px;width:100%;grid-template-columns:40px 1fr auto;justify-items:start;align-items:center;gap:10px;padding:0 12px;font-size:21px}
 nav .pingo{position:static}
@@ -60,7 +60,7 @@ main{margin:0 var(--dir) 0 var(--ini);max-width:none;padding:28px 0 44px}
 .retorno h2{font-size:29px}
 
 .vitoria{margin:0 auto}.vitoria.simples{display:grid;grid-template-columns:auto minmax(0,460px);gap:60px;justify-content:center;align-content:center;align-items:center}
-.simples>.tigre{zoom:1.5}.simples .quadro{padding:34px;background-color:#f3dfb4}
+.simples>.tigre{zoom:1.5}.simples .quadro{padding:34px;--veu:1}
 dialog{max-width:640px}
 
 @media(max-width:1199px){:root{--lado:232px;--ini:272px;--dir:28px}

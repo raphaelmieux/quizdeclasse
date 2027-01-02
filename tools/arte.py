@@ -281,8 +281,10 @@ def main():
         if agua: b = np.vstack([bordas(n, t, q)[0] for q in range(4)]); css += f'.onda-{n}{{background-image:{uri(ondas(n))}}}\n'
         css += f'.chao-{n}{{background-image:{uri(t)}}}\n'
         if n != 'ouro': css += f'.borda-{n}{{background-image:{uri(b)}}}\n.topo-{n}{{background-image:{uri(tp)}}}\n'
-    mapa = papel(); veu = mapa.copy(); veu[..., 3] = 158  # 62%: por cima das paisagens
-    css += f":root{{--mapa:{uri(mapa)};--mapa-veu:{uri(veu)};--rasgo:{uri(rasgo((250, 238, 208, 158), (122, 82, 38, 255)))};--rasgo-cheio:{uri(rasgo((240, 217, 168, 255), (122, 82, 38, 255)))};--rasgo-bom:{uri(rasgo((214, 243, 208, 255), (28, 138, 60, 255)))};--rasgo-ruim:{uri(rasgo((255, 229, 220, 255), (194, 47, 19, 255)))}}}\n"
+    mapa = papel()
+    # beirada dos papéis translúcidos: o traço é mais escuro porque clareia junto com o papel
+    fibras = ''.join(f'--fibra-{n}:{uri(rasgo((*rgb(c), 255), (*rgb(t), 255)))};' for n, c, t in (('mapa', '#f0d9a8', '#4a240a'), ('claro', '#fffaeb', '#2c1000'), ('ouro', '#ffd45c', '#70400f'), ('sol', '#ffe28f', '#4a240a')))
+    css += f":root{{--mapa:{uri(mapa)};{fibras}--rasgo-cheio:{uri(rasgo((240, 217, 168, 255), (122, 82, 38, 255)))};--rasgo-bom:{uri(rasgo((214, 243, 208, 255), (28, 138, 60, 255)))};--rasgo-ruim:{uri(rasgo((255, 229, 220, 255), (194, 47, 19, 255)))}}}\n"
     css += ':root{' + ';'.join(f'--{n}:{uri(im)}' for n, im in pecas.pecas().items()) + '}\n'
     css += f".ceu-dia{{background-image:{uri(ceu(['#7cc8f5', '#a9e1ff', '#d6f2ff', '#fff0d2', '#ffe0b8'], 420, 8))}}}\n.ceu-noite{{background-image:{uri(ceu(['#120d3d', '#241a63', '#463089', '#7a469c', '#b85f94'], 300, 128, 60))}}}\n"
     (RAIZ / 'css/arte.css').write_text(css)
