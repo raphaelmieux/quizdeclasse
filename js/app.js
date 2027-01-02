@@ -159,7 +159,7 @@ const assunto = (l) => l.ctx || l.fonte;
 function comecar(s) {
   clearInterval(sessao?.relogio);
   const fila = [...s.questoes];
-  sessao = { ...s, fila, total: fila.length, feitas: 0, primeiras: 0, perguntas: fila.filter((q) => q.tipo !== 'aula').length, errou: new Set(), seguidas: 0, melhor: 0, gasto: 0, vez: 0 };
+  sessao = { ...s, fila, total: fila.length, feitas: 0, primeiras: 0, perguntas: fila.filter((q) => q.tipo !== 'aula').length, errou: new Set(), seguidas: estado.combo.n, melhor: 0, gasto: 0, vez: 0 };
   if (s.tempo) {
     sessao.inicio = performance.now();
     let antes = sessao.inicio;
@@ -194,7 +194,7 @@ function proxima() {
   const p = lugarDe(s);
   app.className = `t-sessao ${s.tempo ? 'desafio' : ''}`;
   if (app.dataset.p !== p || !$('.mesa')) { app.innerHTML = `${A.cenario(p)}<div class="mesa"></div>`; app.dataset.p = p; }
-  $('.mesa').innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}<b class="combo" ${s.seguidas > 1 ? '' : 'hidden'}>${s.seguidas > 1 ? placar(s.seguidas) : ''}</b><button class="cheia" data-ajustar aria-label="Som e música">${A.icone('engrenagem', 24)}</button>${botaoCheia()}</header><main class="q">${q.tipo === 'aula' || q.tipo === 'aviso' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
+  $('.mesa').innerHTML = `<header class="s-topo"><button class="x" data-sair aria-label="Sair da fase">×</button><div class="pg" role="progressbar" aria-label="Progresso" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>${s.tempo ? `<b class="relogio">${A.icone('relogio', 24)}<span>${mmss(s.tempo - s.gasto)}</span></b>` : ''}<b class="combo" data-g="${M.combo(s.seguidas).grau}" ${s.seguidas > 1 ? '' : 'hidden'}>${s.seguidas > 1 ? placar(s.seguidas) : ''}</b><button class="cheia" data-ajustar aria-label="Som e música">${A.icone('engrenagem', 24)}</button>${botaoCheia()}</header><main class="q">${q.tipo === 'aula' || q.tipo === 'aviso' ? cartao(q) : pergunta(q)}</main><div class="retorno" aria-live="polite"></div>`;
   s.travado = s.lendo = false;
   scrollTo(0, 0);
   const h = $('.q h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
@@ -230,9 +230,8 @@ function responder(certo, detalhe = '') {
   const q = s.fila.shift(), vez = ++s.vez;
   if (!q.volta) { M.registrar(estado, q.id, certo); if (certo) s.primeiras++; else s.errou.add(q.id); }
   M.anotarErro(estado, q.id, certo);
-  s.seguidas = certo ? s.seguidas + 1 : 0;
+  s.seguidas = M.contarCombo(estado, certo);
   s.melhor = Math.max(s.melhor, s.seguidas);
-  estado.seq = Math.max(estado.seq, s.seguidas);
   if (certo || s.tempo) s.feitas++;
   else {
     // o erro volta no fim da fase, quantas vezes for preciso, até a resposta certa
@@ -404,7 +403,7 @@ function fimSessao() {
   const botoes = s.daFogueira
     ? `${faltam ? '<button class="forte" data-acao="diaria">Continuar a revisão</button>' : ''}<button class="${faltam ? 'leve' : 'forte'}" data-acao="fogueira">Voltar à fogueira</button>${botaoNuvem()}`
     : `<button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${botaoNuvem()}${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : botaoCert(s)}`;
-  tela(`${A.cenario(lugarDe(s))}<main class="vitoria simples">${A.tigre(true, 'g')}<div class="quadro"><h1>${tudo ? 'Sem errar nenhuma!' : s.daFogueira ? 'Revisão concluída!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira${s.errou.size ? ' e corrigiu todas as outras' : ''}.</p>${s.melhor > 2 ? `<div class="mini-fogo">${A.icone('estrela', 32)}<b>Melhor combo: x${s.melhor}</b></div>` : ''}${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}${restam}<div class="op">${botoes}</div></div></main>`, { classe: 't-vitoria t-fim' });
+  tela(`${A.cenario(lugarDe(s))}<main class="vitoria simples">${A.tigre(true, 'g')}<div class="quadro"><h1>${tudo ? 'Sem errar nenhuma!' : s.daFogueira ? 'Revisão concluída!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira${s.errou.size ? ' e corrigiu todas as outras' : ''}.</p>${s.melhor > 2 ? `<div class="mini-fogo">${A.icone('estrela', 32)}<b>${s.melhor === s.seguidas ? `Combo x${s.melhor}, e continua!` : `Melhor combo: x${s.melhor}`}</b></div>` : ''}${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}${restam}<div class="op">${botoes}</div></div></main>`, { classe: 't-vitoria t-fim' });
 }
 const botaoCert = (s) => (s.no && C.completa(atual(), estado) ? `<button class="leve" data-acao="certificado" data-c="${atual().id}">Ver meu certificado</button>` : '');
 
@@ -473,7 +472,7 @@ function telaFogueira() {
     <p>${f.hoje ? 'Fogueira acesa hoje. Ela cresce a cada dia seguido de estudo.' : f.atual ? 'Faça uma fase hoje para ela continuar crescendo.' : f.total ? 'Uma fase hoje e o fogo volta. O que você aprendeu continua com você.' : 'Complete uma fase e o fogo começa.'}</p>
     <div class="semana">${semana.map((d) => `<span class="${estado.dias.includes(d) ? 'sim' : ''}">${letra(d)}${A.icone('fogo', 24)}</span>`).join('')}</div>
     <section class="painel"><h2>Revisão do dia</h2><p>${!vistas ? 'Quando você fizer a primeira lição, as revisões aparecem aqui.' : n ? `${n} ${n === 1 ? 'pergunta pediu' : 'perguntas pediram'} para voltar hoje.` : 'Tudo em dia! Se quiser, dá para treinar mais um pouco.'}</p>${vistas ? `<button class="forte" data-acao="diaria">${n ? 'Revisar agora' : 'Treinar mais'}</button>` : ''}</section>
-    <section class="painel recordes"><h2>Seus recordes</h2><dl><div><dt>Maior fogueira</dt><dd>${f.maior} ${f.maior === 1 ? 'dia' : 'dias'}</dd></div><div><dt>Acertos seguidos</dt><dd>${estado.seq}</dd></div><div><dt>Dias de estudo</dt><dd>${f.total}</dd></div></dl></section></main>`, { classe: 't-fogueira ceu-noite', aba: 'fogueira' });
+    <section class="painel recordes"><h2>Seus recordes</h2><dl><div><dt>Maior fogueira</dt><dd>${f.maior} ${f.maior === 1 ? 'dia' : 'dias'}</dd></div><div><dt>Combo agora</dt><dd>${estado.combo.n}</dd></div><div><dt>Maior combo</dt><dd>${estado.seq}</dd></div><div><dt>Dias de estudo</dt><dd>${f.total}</dd></div></dl></section></main>`, { classe: 't-fogueira ceu-noite', aba: 'fogueira' });
 }
 
 // ---------- distintivos ----------
