@@ -408,26 +408,30 @@ a.forte{display:grid;place-items:center;text-align:center;text-decoration:none!i
 /* ---------- os materiais do jogo ----------
    papel de mapa rasgado: o que informa e a navegação; branco com contorno: o que se responde ou digita;
    dourado: a ação principal; madeira: nomes de lugar; a cor da classe fica no emblema. */
-.painel,.semana,.quadro,.vitoria .aviso,.classes button,.pagina{background:#fffaeb8c;border:0 solid transparent;border-image:var(--rasgo) 6/12px/12px round}
-nav button,.chapa,.ficha,.cheia,.s-topo .x,.relogio,.combo,.semana,.t-fogueira .painel,.quadro,.vitoria .aviso{background:var(--mapa-veu) 50% 0/384px auto;image-rendering:pixelated;border:0 solid transparent;border-image:var(--rasgo) 6/12px/12px round}
-nav button{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+/* O papel é uma camada só (::before): miolo e beirada rasgada são opacos, se sobrepõem em 1px e ficam translúcidos juntos.
+   Assim não há emenda nem diferença de tom entre eles, em nenhum tamanho de tela.
+   --papel: o miolo; --fibra: a beirada da mesma cor; --veu: a transparência. */
+:where(.painel,.semana,.quadro,.vitoria .aviso,.classes button,.pagina,.boas,nav button:not(.forte),.chapa,.ficha,.cheia,.s-topo .x,.relogio){position:relative;isolation:isolate;--papel:#f0d9a8 var(--mapa) 50% 110px/384px auto;--fibra:var(--fibra-mapa);--veu:.66}
+.painel,.semana,.quadro,.vitoria .aviso,.classes button,.pagina,.boas,nav button:not(.forte),.chapa,.ficha,.cheia,.s-topo .x,.relogio{background:none;image-rendering:pixelated;border:0}
+.painel::before,.semana::before,.quadro::before,.vitoria .aviso::before,.classes button::before,.pagina::before,.boas::before,nav button:not(.forte)::before,.chapa::before,.ficha::before,.cheia::before,.s-topo .x::before,.relogio::before{content:"";position:absolute;z-index:-1;inset:-1px;pointer-events:none;background:var(--papel);opacity:var(--veu);image-rendering:pixelated;border:0 solid transparent;border-image:var(--fibra) 6/12px/11px round}
+.painel,.classes button,.pagina,.boas{--papel:#fffaeb;--fibra:var(--fibra-claro);--veu:.55}
+nav button{--veu:.82}
 /* nas telas de leitura, o texto some antes de passar por baixo dos botões */
 nav::before{content:"";position:absolute;z-index:-1;inset:-44px -100vw 0;background:var(--mapa) 50% 0/384px auto;image-rendering:pixelated;-webkit-mask:linear-gradient(#0000,#000 44px);mask:linear-gradient(#0000,#000 44px)}
 .t-trilha nav::before{display:none}.t-fogueira nav::before{background:#b85f94}
-nav [aria-current]{background:#ffd45ce6}
+nav button[aria-current]{--papel:#ffd45c;--fibra:var(--fibra-ouro);--veu:.94}
 nav [aria-current] .ic{color:var(--cls)}
 nav button:active,.chapa:active,.ficha:active,.classes button:active{transform:translateY(4px)}
-.classes button:has(em){background:#ffe28fb3}
+.classes button:has(em){--papel:#ffe28f;--fibra:var(--fibra-sol);--veu:.7}
 .cheia,.s-topo .x{width:36px;height:36px}.s-topo{padding-top:calc(20px + env(safe-area-inset-top));gap:17px;padding-inline:22px}.relogio,.combo{padding:6px 4px;min-height:36px}.s-topo .relogio{font-size:15px;gap:4px}.pg{min-width:20px}
 .chapa small{white-space:nowrap}.topo{gap:23px;padding:calc(20px + env(safe-area-inset-top)) 24px 0}.topo .chapa.av{font-size:22px;padding-left:4px}.topo .chapa.av small{white-space:normal}.topo .cheia{margin:2px 0 0}.topo .chapa{padding:4px 4px 4px 0;column-gap:8px}.ficha{padding:8px 8px;min-height:40px}
 .cheia.canto{top:calc(20px + env(safe-area-inset-top));right:24px}
-.t-fogueira .painel,.t-fogueira .cheia,.semana{background-color:#faeed04d}.t-fogueira .painel{color:var(--tinta)}.fogueira{gap:34px;padding-inline:26px}.fogueira h1+p{margin-top:-20px}.semana{margin:0}
+.t-fogueira .painel,.t-fogueira .cheia,.semana{--papel:#f0d9a8 var(--mapa) 50% 110px/384px auto;--fibra:var(--fibra-mapa);--veu:.74}.t-fogueira .painel{color:var(--tinta)}.fogueira{gap:34px;padding-inline:26px}.fogueira h1+p{margin-top:-20px}.semana{margin:0}
 .ajustes,.classes,.album{padding-inline:26px}
 .album{display:grid;gap:36px}.album .painel{padding-inline:12px}.grade li{font-size:17px}.album h1{font-size:35px;margin-right:56px}
-.combo[data-g="3"],.combo[data-g="4"]{background:var(--ouro)}.combo[data-g="5"],.combo[data-g="6"]{background:#c9102f}
-dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;border-image:var(--rasgo-cheio) 6/12px/12px round}
+dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;border-image:var(--rasgo-cheio) 6/12px/11px round}
 @media(min-width:620px){dialog{padding:12px}}
-.retorno>div{border:0 solid transparent;border-image:var(--r) 6/12px 0 0/12px 0 0 round}
+.retorno>div{border:0 solid transparent;border-image:var(--r) 6/12px 0 0/11px 0 0 round}
 .quadro{image-rendering:auto}
 .pagina{padding:24px 20px;display:grid;gap:14px;min-width:0}.texto .pagina{gap:16px}
 #sobre{padding-inline:26px}
@@ -454,7 +458,7 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
    celular: um mapa com ilhas que passam por baixo dos botões. telas largas: o mapa ao lado e as ilhas no mar. */
 .entrada{--logo:344px;--z:1;--alto:166px;--vao:232px;position:relative;display:flex;flex-direction:column;align-items:center;width:100%;max-width:none;margin:0;padding:0;min-height:100dvh;overflow:hidden}
 .folheto{position:relative;z-index:1;flex:1;display:flex;flex-direction:column;align-items:center;width:min(332px,100vw - 28px);padding:calc(4px + env(safe-area-inset-top)) 0 calc(42px + env(safe-area-inset-bottom))}
-.papel{position:absolute;inset:calc(var(--alto) + env(safe-area-inset-top)) 0 calc(20px + env(safe-area-inset-bottom));background:linear-gradient(90deg,#0000 33%,#6b3f1214 33%,#6b3f1208 66.5%,#fff3 66.5%,#0000 72%),#f0d9a8 var(--mapa) 50% 0/384px auto;image-rendering:pixelated;border:0 solid transparent;border-image:var(--rasgo-cheio) 6/12px/12px round;filter:drop-shadow(0 8px 0 #35180c33)}
+.papel{position:absolute;inset:calc(var(--alto) + env(safe-area-inset-top)) 0 calc(20px + env(safe-area-inset-bottom));background:linear-gradient(90deg,#0000 33%,#6b3f1214 33%,#6b3f1208 66.5%,#fff3 66.5%,#0000 72%),#f0d9a8 var(--mapa) 50% 0/384px auto;image-rendering:pixelated;border:0 solid transparent;border-image:var(--rasgo-cheio) 6/12px/11px round;filter:drop-shadow(0 8px 0 #35180c33)}
 .ilhas{position:absolute;inset:0;overflow:hidden}
 .ilhas>*{zoom:var(--z);margin-left:50%}
 .ilhas svg{position:absolute;overflow:visible;fill:none;stroke:#8a4b1c;stroke-width:4;stroke-dasharray:10 8;shape-rendering:crispEdges}
@@ -464,7 +468,7 @@ dialog{padding-top:12px;overflow-x:clip}dialog>div{border:0 solid transparent;bo
 .entrada h1{position:relative;font-size:0;margin:0 -30px var(--vao)}
 .entrada h1 img{display:block;width:min(var(--logo),100vw - 8px);height:auto;image-rendering:pixelated}
 .entrada .op{position:relative;width:min(284px,100vw - 76px);margin-top:auto;gap:14px}
-.boas{display:flex;align-items:center;gap:12px;text-align:left;font-size:20px;line-height:1.2;padding:8px 10px;background:#fffaeb99;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);border:0 solid transparent;border-image:var(--rasgo) 6/12px/12px round}
+.boas{display:flex;align-items:center;gap:12px;text-align:left;font-size:20px;line-height:1.2;padding:8px 10px;--veu:.62}
 .boas .simbolo{flex:none}.boas b{display:block;text-decoration:none;font-size:23px;font-weight:400}
 .do-drive{display:flex;align-items:center;justify-content:center;gap:10px;padding-inline:10px;font-size:22px}
 .do-drive img{image-rendering:auto}
