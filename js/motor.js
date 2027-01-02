@@ -7,7 +7,7 @@ export const MINIMO_DESAFIO = 8;
 export const hoje = (d = new Date()) => Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 86400000);
 
 export const estadoNovo = () => ({
-  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0, pend: [], cert: null,
+  v: 1, classe: 'amigo', itens: {}, nos: {}, rec: {}, dist: {}, dias: [], seq: 0, combo: { n: 0, t: 0 }, pend: [], cert: null,
   ajustes: { som: true, musica: true, volume: 5, trilha: 0, cheia: true, calmo: false, livre: false }, mod: 0,
 });
 
@@ -216,6 +216,12 @@ export function paraReforcar(classe, estado) {
 }
 
 // ---------- combo: acertos seguidos comemorados em degraus ----------
+// Atravessa lições, revisões, desafios e dias; só um erro zera. n: acertos agora, t: quando mudou
+export function contarCombo(estado, certo, agora = Date.now()) {
+  estado.combo = { n: certo ? (estado.combo?.n || 0) + 1 : 0, t: agora };
+  estado.seq = Math.max(estado.seq, estado.combo.n);
+  return estado.combo.n;
+}
 export const COMBOS = [[3, 'Boa sequência!'], [5, 'Que garra!'], [8, 'Rugido de tigre!'], [10, 'Imparável!'], [15, 'Mestre da trilha!'], [20, 'Lendário!']];
 export function combo(n) {
   const grau = COMBOS.filter(([m]) => n >= m).length;
@@ -237,7 +243,7 @@ export function encaixar(ordem, item, lugar) {
 export function falta(a, b) {
   const nova = (x = {}, y = {}, pior) => Object.keys(x).some((k) => !(k in y) || pior(x[k], y[k]));
   return nova(a.itens, b.itens, (x, y) => x.t > y.t) || nova(a.nos, b.nos, () => false) || nova(a.rec, b.rec, (x, y) => x < y) || nova(a.dist, b.dist, () => false)
-    || (a.dias || []).some((d) => !(b.dias || []).includes(d)) || (a.seq || 0) > (b.seq || 0) || (!!a.cert && (!b.cert || nova(a.cert.datas, b.cert.datas, () => false)));
+    || (a.dias || []).some((d) => !(b.dias || []).includes(d)) || (a.seq || 0) > (b.seq || 0) || (a.combo?.t || 0) > (b.combo?.t || 0) || (!!a.cert && (!b.cert || nova(a.cert.datas, b.cert.datas, () => false)));
 }
 export function mesclar(a, b) {
   const r = { ...estadoNovo(), ...a, itens: { ...a.itens }, nos: { ...a.nos }, rec: { ...a.rec }, dist: { ...a.dist } };
@@ -247,6 +253,7 @@ export function mesclar(a, b) {
   for (const [k, v] of Object.entries(b.dist || {})) r.dist[k] = Math.min(v, r.dist[k] ?? Infinity);
   r.dias = [...new Set([...(a.dias || []), ...(b.dias || [])])].sort((x, y) => x - y);
   r.seq = Math.max(a.seq || 0, b.seq || 0);
+  r.combo = { ...((b.combo?.t || 0) > (a.combo?.t || 0) ? b : r).combo }; // vale o do último aparelho usado
   // o certificado tem um dono só: vale o nome que foi confirmado primeiro
   const cs = [a.cert, b.cert].filter(Boolean).sort((x, y) => x.em - y.em);
   r.cert = cs.length ? { ...cs[0], datas: { ...cs[1]?.datas, ...cs[0].datas } } : null;

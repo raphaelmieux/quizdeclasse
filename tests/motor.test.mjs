@@ -163,10 +163,21 @@ test('certificado: só com a trilha inteira, e o primeiro nome fica', () => {
   assert.equal(M.mesclar(M.estadoNovo(), M.estadoNovo()).cert, null);
 });
 
+test('combo atravessa fases, só o erro zera, e o backup traz o mais recente', () => {
+  const e = M.estadoNovo();
+  for (let i = 1; i <= 4; i++) assert.equal(M.contarCombo(e, true, i), i);
+  assert.equal(M.contarCombo(e, false, 5), 0);
+  assert.equal(M.contarCombo(e, true, 6), 1);
+  assert.equal(e.seq, 4);
+  const antigo = { ...M.estadoNovo(), combo: { n: 9, t: 3 } }, semCombo = M.estadoNovo(); delete semCombo.combo;
+  assert.equal(M.mesclar(antigo, e).combo.n, 1); assert.equal(M.mesclar(e, antigo).combo.n, 1);
+  assert.equal(M.mesclar(e, semCombo).combo.n, 1); assert.equal(M.mesclar(semCombo, semCombo).combo.n, 0);
+});
+
 test('falta aponta só o que o outro aparelho não tem', () => {
   const a = { itens: { x: { t: 5 } }, nos: { n: 1 }, rec: { d: 40 }, dist: { d: 1 }, dias: [1], seq: 3 }, b = structuredClone(a);
   assert.equal(M.falta(a, b), false);
-  for (const muda of [(e) => { e.itens.x.t = 6; }, (e) => { e.nos.m = 1; }, (e) => { e.rec.d = 30; }, (e) => { e.dias.push(2); }, (e) => { e.seq = 4; }, (e) => { e.cert = { em: 1, datas: {} }; }]) {
+  for (const muda of [(e) => { e.itens.x.t = 6; }, (e) => { e.nos.m = 1; }, (e) => { e.rec.d = 30; }, (e) => { e.dias.push(2); }, (e) => { e.seq = 4; }, (e) => { e.combo = { n: 0, t: 9 }; }, (e) => { e.cert = { em: 1, datas: {} }; }]) {
     const c = structuredClone(a); muda(c);
     assert.equal(M.falta(c, b), true); assert.equal(M.falta(b, c), false); assert.equal(M.falta(M.mesclar(b, c), c), false);
   }
