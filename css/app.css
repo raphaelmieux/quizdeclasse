@@ -531,3 +531,8 @@ body:has(.regular[open]) .desafio .q{visibility:hidden}/* o relógio para, entã
 /* o combo agora atravessa as fases: com o relógio junto, o topo do desafio usa letras mais estreitas */
 @media (max-width:430px){.desafio .s-topo .combo,.desafio .s-topo .relogio{font:400 17px/1 Pixel,Arcade,monospace;padding-inline:2px}.desafio .s-topo .combo .ic{display:none}}
 @media (max-width:370px){.desafio .s-topo .relogio .ic{display:none}.desafio .s-topo{padding-inline:20px;gap:15px}}
+/* placar do combo: retângulo de cor única, com contorno em degrau de pixel, sem o papel rasgado */
+.combo,.combo[data-g]{background:#fffaf0;color:#35180C;border:0;border-image:none;padding:0 8px;min-height:30px;margin-inline:3px;box-shadow:0 -3px #35180C,0 3px #35180C,-3px 0 #35180C,3px 0 #35180C}
+.combo[data-g="3"],.combo[data-g="4"]{background:var(--ouro)}
+.combo[data-g="5"],.combo[data-g="6"]{background:#c9102f;color:#fff}
+@media (max-width:430px){.desafio .s-topo .combo{padding-inline:5px}}
