@@ -526,3 +526,5 @@ body:has(.regular[open]) .desafio .q{visibility:hidden}/* o relógio para, entã
 .volume input:focus-visible{outline:4px solid #0a4da3;outline-offset:2px}
 /* listas de 5 a 8 no celular: uma casa vazia por vez e só as peças que faltam, para a lista e as peças caberem juntas */
 @media(max-width:700px){.casas:has(li:nth-child(5)) li:empty~li:empty,.casas:has(li:nth-child(5))+.banco button:disabled{display:none}}
+/* contador da revisão com três ou quatro algarismos: encosta na borda do botão em vez de sair dele */
+@media (max-width:999px){.pingo.longo{left:auto;right:0;padding:0 3px;font:400 12px/20px Pixel,Arcade,monospace}}
