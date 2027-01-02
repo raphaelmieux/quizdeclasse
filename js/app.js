@@ -61,7 +61,7 @@ function tela(html, { classe = '', aba = null } = {}) {
   clearInterval(sessao?.relogio);
   app.className = classe;
   const n = aba === null ? 0 : M.vencidas(todas(), estado), c = atual(), i = c && M.noAtual(c, estado), feitos = c?.nos.filter((x) => estado.nos[x.id]).length;
-  app.innerHTML = html + (classe.includes('t-capa') || (aba && aba !== 'trilha') || classe === 't-classes' ? botaoCheia('canto') : '') + (aba === null ? '' : `<nav aria-label="Principal"><img class="so-largo" src="img/logo.png" width="258" height="156" alt="Quiz de Classe"><button class="chapa so-largo ${daClasse(c.id).avancada ? 'av' : ''}" data-ir="classes" aria-label="${esc(c.nome)}: trocar de classe">${simboloDe(c.id)}<b>${esc(c.nome)}</b><small>${feitos} de ${c.nos.length} fases</small></button>${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo" aria-label="${n} para revisar">${Math.min(n, 99)}</i>` : ''}</button>`).join('')}<div class="prox so-largo">${i < c.nos.length ? `<p>Próxima fase<b>${esc(c.nos[i].nome)}</b></p><button class="forte" data-acao="proxima">Jogar</button>` : `<p>Trilha completa!</p><button class="forte" data-acao="certificado" data-c="${c.id}">Certificado</button>`}</div></nav>`);
+  app.innerHTML = html + (classe.includes('t-capa') || (aba && aba !== 'trilha') || classe === 't-classes' ? botaoCheia('canto') : '') + (aba === null ? '' : `<nav aria-label="Principal"><img class="so-largo" src="img/logo.png" width="258" height="156" alt="Quiz de Classe"><button class="chapa so-largo ${daClasse(c.id).avancada ? 'av' : ''}" data-ir="classes" aria-label="${esc(c.nome)}: trocar de classe">${simboloDe(c.id)}<b>${esc(c.nome)}</b><small>${feitos} de ${c.nos.length} fases</small></button>${ABAS.map(([id, nome, ic]) => `<button data-ir="${id}" ${id === aba ? 'aria-current="page"' : ''}>${A.icone(ic, 32)}<span>${nome}</span>${id === 'fogueira' && n ? `<i class="pingo ${n > 99 ? 'longo' : ''}" aria-label="${n} para revisar">${n}</i>` : ''}</button>`).join('')}<div class="prox so-largo">${i < c.nos.length ? `<p>Próxima fase<b>${esc(c.nos[i].nome)}</b></p><button class="forte" data-acao="proxima">Jogar</button>` : `<p>Trilha completa!</p><button class="forte" data-acao="certificado" data-c="${c.id}">Certificado</button>`}</div></nav>`);
   scrollTo(0, 0);
 }
 const IR = { trilha: telaTrilha, fogueira: telaFogueira, distintivos: telaDistintivos, ajustes: telaAjustes, classes: telaClasses, instrutor: telaInstrutor };
@@ -279,12 +279,14 @@ function cliqueSessao(b) {
   if ('ouvir' in b.dataset) return lerTela(b);
   if ('ajustar' in b.dataset) return regular();
   const s = sessao, q = s.fila[0], d = b.dataset;
+  // quem saiu da Fogueira para revisar volta para ela
+  const volta = s?.daFogueira ? telaFogueira : telaTrilha, resto = s?.daFogueira ? 'e as outras perguntas esperam você na Fogueira' : 'mas a fase recomeça depois';
   if ('sair' in d && estado.pend.length) {
     const n = estado.pend.length;
     if (s.aoFim) return dialogo(`<h2>Quase lá!</h2><p>${n === 1 ? 'Falta corrigir 1 resposta' : `Faltam corrigir ${n} respostas`}. Depois você pode sair.</p>`, [['Continuar corrigindo']]);
-    return dialogo(`<h2>Antes de sair</h2><p>${n === 1 ? 'Corrija 1 resposta' : `Corrija ${n} respostas`} e pronto. O que você já fez fica guardado, mas a fase recomeça depois.</p>`, [['Corrigir e sair', () => { s.fim = true; clearInterval(s.relogio); corrigir(telaTrilha); }], ['Continuar jogando']]);
+    return dialogo(`<h2>Antes de sair</h2><p>${n === 1 ? 'Corrija 1 resposta' : `Corrija ${n} respostas`} e pronto. O que você já fez fica guardado, ${resto}.</p>`, [['Corrigir e sair', () => { s.fim = true; clearInterval(s.relogio); corrigir(volta); }], ['Continuar jogando']]);
   }
-  if ('sair' in d) return dialogo('<h2>Sair agora?</h2><p>O que você já respondeu fica guardado, mas a fase recomeça depois.</p>', [['Continuar jogando'], ['Sair', () => { s.fim = true; clearInterval(s.relogio); guardar(); telaTrilha(); }]]);
+  if ('sair' in d) return dialogo(`<h2>Sair agora?</h2><p>O que você já respondeu fica guardado, ${resto}.</p>`, [['Continuar jogando'], ['Sair', () => { s.fim = true; clearInterval(s.relogio); guardar(); volta(); }]]);
   if ('segue' in d) { if (!s.travado) { s.fila.shift(); s.feitas++; } return proxima(); }
   if (s.travado) return;
   if ('pista' in d) {
@@ -397,8 +399,12 @@ function fimSessao() {
   concluir();
   som('fim');
   const f = M.fogueira(estado), tudo = s.errou.size === 0;
-  const depois = s.depois;
-  tela(`${A.cenario(lugarDe(s))}<main class="vitoria simples">${A.tigre(true, 'g')}<div class="quadro"><h1>${tudo ? 'Sem errar nenhuma!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira${s.errou.size ? ' e corrigiu todas as outras' : ''}.</p>${s.melhor > 2 ? `<div class="mini-fogo">${A.icone('estrela', 32)}<b>Melhor combo: x${s.melhor}</b></div>` : ''}${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}<div class="op"><button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${botaoNuvem()}${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : botaoCert(s)}</div></div></main>`, { classe: 't-vitoria t-fim' });
+  const depois = s.depois, faltam = s.daFogueira ? M.vencidas(todas(), estado) : 0;
+  const restam = !s.daFogueira ? '' : `<p class="restam">${!faltam ? 'Tudo em dia! Você revisou todas as perguntas de hoje.' : `${faltam === 1 ? 'Ainda falta <b>1 pergunta</b>' : `Ainda faltam <b>${faltam} perguntas</b>`} para revisar hoje.`}</p>`;
+  const botoes = s.daFogueira
+    ? `${faltam ? '<button class="forte" data-acao="diaria">Continuar a revisão</button>' : ''}<button class="${faltam ? 'leve' : 'forte'}" data-acao="fogueira">Voltar à fogueira</button>${botaoNuvem()}`
+    : `<button class="forte" data-acao="${depois ? 'depois' : 'trilha'}">${depois ? 'Tentar o desafio de novo' : 'Continuar'}</button>${botaoNuvem()}${depois ? '<button class="leve" data-acao="trilha">Voltar à trilha</button>' : botaoCert(s)}`;
+  tela(`${A.cenario(lugarDe(s))}<main class="vitoria simples">${A.tigre(true, 'g')}<div class="quadro"><h1>${tudo ? 'Sem errar nenhuma!' : s.daFogueira ? 'Revisão concluída!' : 'Fase concluída!'}</h1><p>Você acertou <b>${s.primeiras} de ${s.perguntas}</b> logo na primeira${s.errou.size ? ' e corrigiu todas as outras' : ''}.</p>${s.melhor > 2 ? `<div class="mini-fogo">${A.icone('estrela', 32)}<b>Melhor combo: x${s.melhor}</b></div>` : ''}${s.errou.size ? '<p>As que escaparam voltam amanhã na revisão.</p>' : ''}${primeiroDoDia ? `<div class="mini-fogo">${A.icone('fogo', 32)}<b>${f.atual} ${f.atual === 1 ? 'dia' : 'dias'} de fogueira</b></div>` : ''}${restam}<div class="op">${botoes}</div></div></main>`, { classe: 't-vitoria t-fim' });
 }
 const botaoCert = (s) => (s.no && C.completa(atual(), estado) ? `<button class="leve" data-acao="certificado" data-c="${atual().id}">Ver meu certificado</button>` : '');
 
@@ -453,7 +459,8 @@ const ACOES = {
   desligarnuvem: () => dialogo('<h2>Desligar o backup?</h2><p>O jogo para de salvar no Google neste aparelho. O progresso daqui e a cópia que já está no Google continuam guardados.</p>', [['Manter ligado'], ['Desligar', () => { desligarNuvem(); gravar(); telaAjustes(); }]]),
   proxima: () => abrirNo(M.noAtual(atual(), estado)),
   ampliar: () => { dialogo(`<div class="moldura"><img src="${imagem.url}" alt="${esc($('.diploma img').alt)}"></div>`, [['Fechar']]); caixa.classList.add('ampliado'); },
-  diaria: () => semPendencia(() => comecar({ no: null, questoes: M.montarDiaria(todas(), estado), titulo: 'Revisão do dia' })),
+  diaria: () => semPendencia(() => comecar({ no: null, questoes: M.montarDiaria(todas(), estado), titulo: 'Revisão do dia', daFogueira: true })),
+  fogueira: () => corrigir(telaFogueira),
 };
 
 // ---------- fogueira ----------
